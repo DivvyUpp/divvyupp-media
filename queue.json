@@ -750,7 +750,7 @@
  {
   "id": "2026-11-28-s16-tuesday",
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-28",
   "file": "reels/2026-11-28-s16-tuesday.mp4",
   "cover": "reels/2026-11-28-s16-tuesday_cover.jpg",
@@ -762,6 +762,6 @@
   "tiktok_caption": "Keep saying you'll start saving next month? Next month is Tuesday.\n\nResearchers looked at Google searches for \"diet\", gym visits and goal sign-ups. All of them jumped right after a new week, a new month, a new year or a birthday. They call it the fresh start effect. (Observational data: it shows when people start, not that starting then works better.)\n\nTry it: on Tuesday, December 1, write down how much you'll save each month and set up an automatic transfer that day.\n\nStudy: Dai, Milkman & Riis, \"The Fresh Start Effect,\" Management Science, 2014.\n\nSend this to the friend who keeps saying \"I'll start next month\" 📅\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #savingmoney #moneytips #freshstart #research",
   "first_comment": "📄 The study: Dai, Milkman & Riis, \"The Fresh Start Effect,\" Management Science, 2014\nhttps://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
   "hypothesis": "hypotheses/2026-11-28.md",
-  "note": "Time-bound: the hook is only true until Mon Nov 30. If not posted by the 10pm ET slot on Nov 30, do not post it."
+  "note": "Time-bound: the hook is only true until Mon Nov 30. If not posted by the 10pm ET slot on Nov 30, do not post it. v5 (Srini's animation notes) approved by Srini in chat 2026-11-28 ~13:00 ET for the next slot (16:57)."
  }
 ]
