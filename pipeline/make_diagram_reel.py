@@ -197,6 +197,11 @@ def e_text(cv, e, t, T):
     st = T.at(e, "strike")
     if st is not None and t >= st: col = mix(col, GREY, ease((t - st) / 0.3))
     anchor = {"l": "lm", "m": "mm", "r": "rm"}[e.get("align", "m")]
+    if e.get("typing"):                                 # typewriter: characters appear one by one from "at"
+        full = e["text"]; n = int(round(len(full) * clamp((t - T.t_in(e)) / e["typing"])))
+        if n <= 0 or T.fade(e, t) <= 0: return
+        w = cv.tl(full, f); x0 = {"l": e["x"], "m": e["x"] - w / 2, "r": e["x"] - w}[e.get("align", "m")]
+        cv.text(x0, e["y"], full[:n], f, col, T.fade(e, t), anchor="lm"); return
     if e.get("pop"):
         sz = e.get("s", 44) * (0.6 + 0.4 * back(T.u(e, t, 0.45))); f = F(e.get("w", "b"), sz)
         cv.text(e["x"], e["y"], e["text"], f, col, min(1, k * 2), anchor=anchor)
@@ -316,7 +321,14 @@ def e_bubble(cv, e, t, T):
     if tail in ("l", "r"):
         bx = x - w * 0.22 if tail == "l" else x + w * 0.22; d = -1 if tail == "l" else 1
         cv.poly([(bx - 22, y + h / 2 - 2), (bx + 22, y + h / 2 - 2), (bx + d * 30, y + h / 2 + 40 * sc)], fill, k)
-    for i, l in enumerate(lines): cv.text(x, y - (len(lines) - 1) * lh / 2 + i * lh, l, f, col, k)
+    shown = None
+    if e.get("typing"):                                 # typewriter inside the bubble (box is full size from the start)
+        tot = sum(len(l) for l in lines); shown = int(round(tot * clamp((t - T.t_in(e) - 0.15) / e["typing"])))
+    for i, l in enumerate(lines):
+        yl = y - (len(lines) - 1) * lh / 2 + i * lh
+        if shown is None: cv.text(x, yl, l, f, col, k); continue
+        part = l[:max(0, shown)]; shown -= len(l)
+        if part: cv.text(x - cv.tl(l, f) / 2, yl, part, f, col, k, anchor="lm")
 
 def e_toggle(cv, e, t, T):
     """An iOS-style switch with a label: off (grey) until "on_at", then the knob slides and the track turns orange."""
@@ -593,15 +605,24 @@ def e_couple(cv, e, t, T):
         if t >= tm:
             for who in ("him", "her"):
                 if who in m and m[who] != cur[who]: cur[who] = m[who]; since[who] = tm
-    X = e["x"]
+    if e.get("dim"):                                    # slowly fade out between two phrases, down to "k"
+        dm = e["dim"]; a0, a1 = T.anchor(dm["from"]), T.anchor(dm["to"])
+        k *= 1 - (1 - dm.get("k", 0.4)) * clamp((t - a0) / max(a1 - a0, 0.01))
+    ex_dx = ex_dy = 0.0; ex_s = 1.0
+    if e.get("exit"):                                   # blow away: drift off, shrink and fade
+        ex = e["exit"]; a = clamp((t - T.anchor(ex["at"])) / ex.get("dur", 0.7)); a2 = a * a
+        ex_dx, ex_dy, ex_s = ex.get("dx", -520) * a2, ex.get("dy", -260) * a2, 1 - 0.5 * a
+        k *= 1 - a
+        if k <= 0.01: return
+    X = e["x"] + ex_dx
     if e.get("move"):                                       # slide to a new x, e.g. to make room for a second couple
         mv = e["move"]; X = X + (mv["x"] - X) * ease((t - T.anchor(mv["at"])) / mv.get("dur", 0.5))
-    if e.get("label"): cv.text(X, e["y"] + h / 2 + 40, e["label"], F("xb", e.get("label_s", 32)), COLS.get(e.get("label_col", "ink"), INK), k)
+    if e.get("label"): cv.text(X, e["y"] + ex_dy + h / 2 + 40, e["label"], F("xb", e.get("label_s", 32)), COLS.get(e.get("label_col", "ink"), INK), k)
     for i, who in enumerate(("him", "her")):
         if show not in ("both", who): continue
         cx = X + ((i - 0.5) * gap if show == "both" else 0)
         b = t - since[who]; bounce = math.sin(min(b / 0.35, 1) * math.pi) * 0.06 if 0 <= b < 0.35 else 0.0
-        sc = (0.6 + 0.4 * back(u)) * (1 + bounce); hh = h * sc
+        sc = (0.6 + 0.4 * back(u)) * (1 + bounce) * ex_s; hh = h * sc
         mood = cur[who]
         if e.get("talk") == who and mood in ("happy", "neutral"):
             a0, a1 = T.at(e, "talk_from"), T.at(e, "talk_until")
@@ -610,7 +631,7 @@ def e_couple(cv, e, t, T):
                 if lv: mood = f"{mood}_m{lv}"
         im = sprite(who, mood, hh)
         if k < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * k)))
-        x0, y0 = cx - im.width / S / 2, e["y"] + h / 2 - hh               # feet stay on the floor line
+        x0, y0 = cx - im.width / S / 2, e["y"] + ex_dy + h / 2 - hh       # feet stay on the floor line
         if BG["im"] is not None:
             fy = e["y"] + h / 2; cv.d.ellipse([(cx - hh * 0.26) * S, (fy - 7) * S, (cx + hh * 0.26) * S, (fy + 9) * S], fill=(120, 70, 40, int(38 * k)))
         cv.im.paste(im, (int(x0 * S), int(y0 * S)), im)
