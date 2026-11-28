@@ -26,6 +26,19 @@
      "path": "queue.json"
     }
    ]
+  },
+  {
+   "started_at": "2026-11-28T13:37:54-05:00",
+   "finished_at": "2026-11-28T13:37:54-05:00",
+   "status": "ok",
+   "trigger": "manual",
+   "summary": "Step 3b re-run from the chat session: the 06:05 TikTok + YouTube stats routine got its numbers but could not push (repo not attached to that routine; 403). TikTok: 10 videos, 1 follower, 0 views on every video; the last 6 have 0 seconds watched.",
+   "outputs": [
+    {
+     "label": "TikTok + YouTube numbers",
+     "path": "metrics/2026-11-28.json"
+    }
+   ]
   }
  ]
 }
