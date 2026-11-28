@@ -75,6 +75,8 @@ RED = (205, 45, 35)
 COLS = {"ink": INK, "orange": ORANGE, "grey": GREY, "muted": MUTED, "white": WHITE}
 LEAD, TAIL = 0.08, 0.9
 TITLE_Y, CAP_Y, CAP_CX, CAP_W = 300, 1545, 480, 800
+HEAD_Y = 330
+BG_COL = (249, 245, 239)                                # = CREAM (the band behind "headline" captions)                                            # first line of "headline" captions
 SERIF = {"serif": "/System/Library/Fonts/Supplemental/Georgia Italic.ttf",
          "serif_b": "/System/Library/Fonts/Supplemental/Georgia Bold Italic.ttf"}
 _sf, _shadow = {}, {}
@@ -315,6 +317,37 @@ def e_bubble(cv, e, t, T):
         bx = x - w * 0.22 if tail == "l" else x + w * 0.22; d = -1 if tail == "l" else 1
         cv.poly([(bx - 22, y + h / 2 - 2), (bx + 22, y + h / 2 - 2), (bx + d * 30, y + h / 2 + 40 * sc)], fill, k)
     for i, l in enumerate(lines): cv.text(x, y - (len(lines) - 1) * lh / 2 + i * lh, l, f, col, k)
+
+def e_toggle(cv, e, t, T):
+    """An iOS-style switch with a label: off (grey) until "on_at", then the knob slides and the track turns orange."""
+    k = T.fade(e, t) * clamp(T.u(e, t, 0.3) * 3)
+    if k <= 0: return
+    x, y, lab = e["x"], e["y"], e.get("label", "")
+    on = T.at(e, "on_at"); u = ease((t - on) / 0.3) if on is not None and t >= on else 0.0
+    if lab: cv.text(x, y, lab, F("xb", e.get("s", 44)), INK, k, anchor="lm")
+    tx = e.get("tx", x + 560); w, h = 132, 76
+    cv.rect([tx, y - h / 2, tx + w, y + h / 2], h / 2, fill=mix(MUTED, ORANGE, u), k=k)
+    kx = tx + h / 2 + (w - h) * u; cv.circle(kx, y, h / 2 - 7, fill=WHITE, k=k)
+
+def e_counter(cv, e, t, T):
+    """A number that ticks from "from" to "to" over "dur" (fmt like "${:,.0f}"), optionally struck through at "strike"."""
+    k = T.fade(e, t) * clamp(T.u(e, t, 0.2) * 3)
+    if k <= 0: return
+    u = ease(clamp((t - T.t_in(e)) / e.get("dur", 0.8))); v = e["from"] + (e["to"] - e["from"]) * u
+    txt = e.get("fmt", "{:,.0f}").format(v); f = F(e.get("w", "d"), e.get("s", 120)); col = COLS.get(e.get("col", "ink"), INK)
+    st = T.at(e, "strike")
+    if st is not None and t >= st: col = mix(col, GREY, ease((t - st) / 0.3))
+    cv.text(e["x"], e["y"], txt, f, col, k)
+    if st is not None and t >= st:
+        w = cv.tl(txt, f); x0 = e["x"] - w / 2
+        cv.line([(x0 - 10, e["y"]), (x0 - 10 + (w + 20) * ease((t - st) / 0.3), e["y"])], RED, max(6, e.get("s", 120) / 12), k)
+
+def e_tap(cv, e, t, T):
+    """A finger tap: a dot presses and a ring spreads out from it at "at"."""
+    t0 = T.t_in(e); a = (t - t0) / 0.6
+    if a < 0 or a > 1: return
+    cv.circle(e["x"], e["y"], 26 * (1 - 0.3 * clamp(a * 3)), fill=INK, k=0.35 * (1 - a))
+    cv.circle(e["x"], e["y"], 26 + 70 * ease(a), outline=ORANGE, w=6, k=1 - a)
 
 def e_card(cv, e, t, T):
     u = T.u(e, t, 0.5); k = T.fade(e, t) * clamp(u * 2.5)
@@ -819,7 +852,7 @@ def e_tierhl(cv, e, t, T):
         p = 14 - i * 5; cv.rect([b[0] - p, b[1] - p, b[2] + p, b[3] + p], 18 + p, outline=ORANGE, w=5, k=k * a * pulse)
     cv.rect(b, 16, outline=ORANGE, w=4, k=k)
 
-DRAW = {"diverge": e_diverge, "bubble": e_bubble, "tierhl": e_tierhl, "tiers": e_tiers, "tieritem": e_tieritem, "research": e_research, "crowd": e_crowd, "couple": e_couple, "text": e_text, "chip": e_chip, "chart": e_chart, "card": e_card, "panel": e_panel, "bars": e_bars, "lock": e_lock,
+DRAW = {"toggle": e_toggle, "counter": e_counter, "tap": e_tap, "diverge": e_diverge, "bubble": e_bubble, "tierhl": e_tierhl, "tiers": e_tiers, "tieritem": e_tieritem, "research": e_research, "crowd": e_crowd, "couple": e_couple, "text": e_text, "chip": e_chip, "chart": e_chart, "card": e_card, "panel": e_panel, "bars": e_bars, "lock": e_lock,
         "target": e_target, "qring": e_qring, "accounts": e_accounts, "avatar": e_avatar, "curve": e_curve,
         "ticket": e_ticket, "tag": e_tag, "clock": e_clock, "line": e_line, "dot": e_dot, "statement": e_statement}
 
@@ -945,6 +978,45 @@ def karaoke(cv, cap, t):
             cv.text(x, y, w[0], f, WHITE, kc * (1.0 if said else 0.42), anchor="lm")
             x += tw + sp
 
+def headline(cv, cap, t, hl):
+    """Spoken words typed on at the top of the frame as they're said (the reference style Srini picked, 2026-11-28):
+    big type, words appear on their own timing, phrases listed in the scene's "hl" sit on an orange pill."""
+    st, _, ws = cap; f = F("xb", 72); sp = cv.tl(" ", f) + 8; lh = 98; maxw = 960
+    lines, cur, cw = [], [], 0.0
+    for w in ws:
+        tw = cv.tl(w[0], f)
+        if cur and cw + sp + tw > maxw: lines.append(cur); cur, cw = [], 0.0
+        cw += (sp if cur else 0) + tw; cur.append((w, tw))
+    if cur: lines.append(cur)
+    hlw = set()
+    for ph in hl:
+        target = [norm(x) for x in ph.split() if norm(x)]; nw = [norm(w[0]) for w in ws]
+        for i in range(len(nw) - len(target) + 1):
+            if nw[i:i + len(target)] == target: hlw.update(id(ws[i + j]) for j in range(len(target)))
+    band = HEAD_Y + lh * (len(lines) - 1) + 70                # the words get their own clean band: the moving
+    cv.rect([0, 0, W, band], 0, fill=BG_COL, k=1)              # diagram slides under it, never through the text
+    for yy in range(12): cv.rect([0, band + yy * 3, W, band + yy * 3 + 3], 0, fill=BG_COL, k=1 - yy / 12)
+    for li, l in enumerate(lines):
+        x = W / 2 - (sum(tw for _, tw in l) + sp * (len(l) - 1)) / 2; y = HEAD_Y + lh * li
+        for w, tw in l:
+            u = clamp((t - w[1] + 0.06) / 0.12)                # said words go solid; the rest of the line waits faintly,
+            if u > 0 and id(w) in hlw:                         # so a still frame still reads (frame 0 included)
+                cv.rect([x - 12, y - 50, x + tw + 12, y + 48], 16, fill=ORANGE, k=u)
+            col = WHITE if (id(w) in hlw and u > 0.5) else INK
+            cv.text(x, y + (1 - ease(u)) * 6, w[0], f, col, 0.22 + 0.78 * u, anchor="lm")
+            x += tw + sp
+
+def cam_at(sc, t):
+    """Camera (zoom z around cx, cy) from the scene's "cam" keyframes; eased between keys, 0.45 s per move."""
+    keys = sc.get("cam")
+    if not keys: return 1.0, W / 2, H / 2
+    z, cx, cy = 1.0, W / 2, H / 2
+    for k_ in keys:
+        tk = sc["_T"].anchor(k_.get("at", 0)); u = ease(clamp((t - tk) / k_.get("dur", 0.45)))
+        if u <= 0: break
+        z += (k_.get("z", 1.0) - z) * u; cx += (k_.get("cx", W / 2) - cx) * u; cy += (k_.get("cy", H / 2) - cy) * u
+    return z, cx, cy
+
 def click(n, gain):
     t = np.arange(int(0.06 * SR)) / SR
     return (np.sin(2 * np.pi * 1500 * t) * np.exp(-t / 0.014) + np.random.default_rng(n).normal(0, 1, len(t)) * np.exp(-t / 0.003) * 0.25) * gain
@@ -997,9 +1069,20 @@ def main():
                 for e in sc.get("elements", []): DRAW[e["type"]](lay, e, t, sc["_T"])
                 cv.im = Image.blend(cv.im, lay.im, op); cv.d = ImageDraw.Draw(cv.im, "RGBA")
         sc = scenes[j]; prev = scenes[j - 1]["title"] if j else None
+        z, cx, cy = cam_at(sc, t)
+        if z != 1.0 or cx != W / 2 or cy != H / 2:            # move the camera over the diagram (not the words)
+            cw, ch = W * S / z, H * S / z; x0 = min(max(cx * S - cw / 2, 0), W * S - cw); y0 = min(max(cy * S - ch / 2, 0), H * S - ch)
+            cv.im = cv.im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W * S, H * S), Image.BICUBIC)
+            cv.d = ImageDraw.Draw(cv.im, "RGBA")
+        cur = [c for c in caps if c[0] <= t + 0.04]
+        if spec.get("cap_style") == "headline":
+            if not cur and caps: cur = caps[:1]                 # before the first word: the first line waits faintly
+            if cur:
+                c = cur[-1]; hl = next((s_.get("hl", []) for s_ in scenes if c[2][0] in s_["_words"]), [])
+                headline(cv, c, t, hl)
+            return cv.out()
         kt = 1.0 if (prev == sc["title"] or j == 0) else ease((t - sc["t0"]) / 0.3)
         rich(cv, W / 2, TITLE_Y, sc["title"], 44, kt)
-        cur = [c for c in caps if c[0] <= t + 0.04]
         if cur and spec.get("cap_style") == "karaoke": karaoke(cv, cur[-1], t)
         elif cur:
             st, s, _ = cur[-1]; kc = ease((t - st + 0.04) / 0.1); f = F("b", 50)

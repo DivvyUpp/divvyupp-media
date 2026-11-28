@@ -2,123 +2,86 @@
  "id": "2026-11-28-s16-tuesday",
  "format": "diagram",
  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
- "speed": 1.15,
- "max_gap": 0.3,
- "cap_style": "karaoke",
+ "speed": 1.3,
+ "max_gap": 0.18,
+ "cap_style": "headline",
  "cover_at": [
   0,
   "Tuesday"
  ],
- "note": "V2 Study Reel from study bank S16 (Dai, Milkman & Riis, Management Science 2014). Hook = persona pick B6. Time-bound: only true until Mon Nov 30. | Revised 2026-11-28 (Srini): the answer 'NEXT MONTH IS TUESDAY.' replaces the question in the same size; no blank stretches (each scene's picture is up from its first frame).",
+ "note": "V2 Study Reel from study bank S16 (Dai, Milkman & Riis, Management Science 2014). Hook = persona pick B6. Time-bound: only true until Mon Nov 30. | Revised 2026-11-28 (Srini): the answer 'NEXT MONTH IS TUESDAY.' replaces the question in the same size; no blank stretches (each scene's picture is up from its first frame). | v4 2026-11-28 (Srini's reference reel): spoken words typed on at the top with orange key phrases (no caption box), one 'Savings plan' card that changes state, camera pushes to what's being said, faster delivery (speed 1.3, pauses 0.18 s).",
  "scenes": [
   {
-   "title": "be *honest*",
+   "title": "",
    "text": "[knowing] Keep saying you'll start saving next month? Next month is Tuesday.",
+   "hl": [
+    "Tuesday."
+   ],
    "elements": [
     {
+     "type": "panel",
+     "x": 130,
+     "y": 620,
+     "w": 820,
+     "h": 710,
+     "at": 0,
+     "instant": true
+    },
+    {
      "type": "text",
-     "text": "KEEP SAYING YOU'LL",
-     "x": 540,
-     "y": 370,
-     "s": 88,
-     "w": "d",
+     "text": "Savings plan",
+     "x": 180,
+     "y": 690,
+     "s": 46,
+     "w": "xb",
      "col": "ink",
      "at": 0,
      "instant": true,
-     "until": "Next month is"
+     "align": "l"
     },
     {
      "type": "text",
-     "text": "START SAVING",
-     "x": 540,
-     "y": 465,
-     "s": 88,
-     "w": "d",
+     "text": "Start saving",
+     "x": 180,
+     "y": 800,
+     "s": 40,
+     "w": "b",
+     "col": "grey",
+     "at": 0,
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "text",
+     "text": "next month",
+     "x": 900,
+     "y": 800,
+     "s": 46,
+     "w": "xb",
      "col": "ink",
      "at": 0,
      "instant": true,
-     "until": "Next month is"
+     "align": "r",
+     "strike": "Tuesday"
     },
     {
      "type": "text",
-     "text": "NEXT MONTH?",
-     "x": 540,
-     "y": 560,
-     "s": 88,
-     "w": "d",
-     "col": "orange",
-     "at": 0,
-     "instant": true,
-     "until": "Next month is"
-    },
-    {
-     "type": "text",
-     "text": "NEXT MONTH",
-     "x": 540,
-     "y": 400,
-     "s": 120,
-     "w": "d",
-     "col": "ink",
-     "at": "month is",
-     "pop": true
-    },
-    {
-     "type": "text",
-     "text": "IS TUESDAY.",
-     "x": 540,
-     "y": 540,
-     "s": 120,
+     "text": "TUE, DEC 1",
+     "x": 900,
+     "y": 890,
+     "s": 84,
      "w": "d",
      "col": "orange",
      "at": "Tuesday",
+     "align": "r",
      "pop": true
-    },
-    {
-     "type": "couple",
-     "show": "him",
-     "x": 240,
-     "y": 760,
-     "h": 300,
-     "at": 0,
-     "moods": [
-      {
-       "at": 0,
-       "him": "neutral"
-      },
-      {
-       "at": "Tuesday",
-       "him": "worried"
-      }
-     ],
-     "instant": true
-    },
-    {
-     "type": "bubble",
-     "x": 690,
-     "y": 760,
-     "w": 460,
-     "s": 40,
-     "text": "I'll start\nnext month.",
-     "tail": "l",
-     "style": "white",
-     "at": 0,
-     "instant": true
-    },
-    {
-     "type": "panel",
-     "x": 170,
-     "y": 930,
-     "w": 720,
-     "h": 420,
-     "at": 0,
-     "instant": true
     },
     {
      "type": "text",
      "text": "DECEMBER",
      "x": 540,
      "y": 990,
-     "s": 34,
+     "s": 30,
      "w": "xb",
      "col": "grey",
      "at": 0,
@@ -128,8 +91,8 @@
      "type": "text",
      "text": "Mon",
      "x": 214,
-     "y": 1060,
-     "s": 28,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -138,9 +101,9 @@
     {
      "type": "text",
      "text": "Tue",
-     "x": 322,
-     "y": 1060,
-     "s": 28,
+     "x": 327,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -149,9 +112,9 @@
     {
      "type": "text",
      "text": "Wed",
-     "x": 430,
-     "y": 1060,
-     "s": 28,
+     "x": 440,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -160,9 +123,9 @@
     {
      "type": "text",
      "text": "Thu",
-     "x": 538,
-     "y": 1060,
-     "s": 28,
+     "x": 553,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -171,9 +134,9 @@
     {
      "type": "text",
      "text": "Fri",
-     "x": 646,
-     "y": 1060,
-     "s": 28,
+     "x": 666,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -182,9 +145,9 @@
     {
      "type": "text",
      "text": "Sat",
-     "x": 754,
-     "y": 1060,
-     "s": 28,
+     "x": 779,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
@@ -193,29 +156,31 @@
     {
      "type": "text",
      "text": "Sun",
-     "x": 862,
-     "y": 1060,
-     "s": 28,
+     "x": 892,
+     "y": 1045,
+     "s": 30,
      "w": "b",
      "col": "grey",
      "at": 0,
      "instant": true
     },
     {
-     "type": "dot",
-     "x": 322,
-     "y": 1150,
-     "r": 42,
-     "col": "orange",
-     "at": "Tuesday",
-     "pulse": true
+     "type": "text",
+     "text": "1",
+     "x": 327,
+     "y": 1120,
+     "s": 44,
+     "w": "xb",
+     "col": "ink",
+     "at": 0,
+     "instant": true
     },
     {
      "type": "text",
      "text": "2",
-     "x": 430,
-     "y": 1150,
-     "s": 40,
+     "x": 440,
+     "y": 1120,
+     "s": 44,
      "w": "xb",
      "col": "ink",
      "at": 0,
@@ -224,9 +189,9 @@
     {
      "type": "text",
      "text": "3",
-     "x": 538,
-     "y": 1150,
-     "s": 40,
+     "x": 553,
+     "y": 1120,
+     "s": 44,
      "w": "xb",
      "col": "ink",
      "at": 0,
@@ -235,9 +200,9 @@
     {
      "type": "text",
      "text": "4",
-     "x": 646,
-     "y": 1150,
-     "s": 40,
+     "x": 666,
+     "y": 1120,
+     "s": 44,
      "w": "xb",
      "col": "ink",
      "at": 0,
@@ -246,9 +211,9 @@
     {
      "type": "text",
      "text": "5",
-     "x": 754,
-     "y": 1150,
-     "s": 40,
+     "x": 779,
+     "y": 1120,
+     "s": 44,
      "w": "xb",
      "col": "ink",
      "at": 0,
@@ -257,20 +222,9 @@
     {
      "type": "text",
      "text": "6",
-     "x": 862,
-     "y": 1150,
-     "s": 40,
-     "w": "xb",
-     "col": "ink",
-     "at": 0,
-     "instant": true
-    },
-    {
-     "type": "text",
-     "text": "1",
-     "x": 322,
-     "y": 1150,
-     "s": 40,
+     "x": 892,
+     "y": 1120,
+     "s": 44,
      "w": "xb",
      "col": "ink",
      "at": 0,
@@ -280,8 +234,8 @@
      "type": "text",
      "text": "7",
      "x": 214,
-     "y": 1250,
-     "s": 40,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -290,9 +244,9 @@
     {
      "type": "text",
      "text": "8",
-     "x": 322,
-     "y": 1250,
-     "s": 40,
+     "x": 327,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -301,9 +255,9 @@
     {
      "type": "text",
      "text": "9",
-     "x": 430,
-     "y": 1250,
-     "s": 40,
+     "x": 440,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -312,9 +266,9 @@
     {
      "type": "text",
      "text": "10",
-     "x": 538,
-     "y": 1250,
-     "s": 40,
+     "x": 553,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -323,9 +277,9 @@
     {
      "type": "text",
      "text": "11",
-     "x": 646,
-     "y": 1250,
-     "s": 40,
+     "x": 666,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -334,9 +288,9 @@
     {
      "type": "text",
      "text": "12",
-     "x": 754,
-     "y": 1250,
-     "s": 40,
+     "x": 779,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
@@ -345,43 +299,62 @@
     {
      "type": "text",
      "text": "13",
-     "x": 862,
-     "y": 1250,
-     "s": 40,
+     "x": 892,
+     "y": 1205,
+     "s": 44,
      "w": "b",
      "col": "ink",
      "at": 0,
      "instant": true
     },
     {
-     "type": "chip",
-     "text": "TUE, DEC 1",
-     "x": 322,
-     "y": 1360,
+     "type": "dot",
+     "x": 327,
+     "y": 1120,
+     "r": 44,
+     "col": "orange",
+     "at": "Tuesday",
+     "pulse": true
+    },
+    {
+     "type": "text",
+     "text": "1",
+     "x": 327,
+     "y": 1120,
      "s": 44,
-     "style": "orange",
+     "w": "xb",
+     "col": "white",
      "at": "Tuesday"
+    },
+    {
+     "type": "tap",
+     "x": 327,
+     "y": 1120,
+     "at": "Tuesday"
+    }
+   ],
+   "cam": [
+    {
+     "at": "Tuesday",
+     "z": 1.12,
+     "cx": 540,
+     "cy": 1000
     }
    ]
   },
   {
-   "title": "the *study*",
+   "title": "",
    "text": "And that's when people actually start. Gym visits, diet searches and goal sign-ups all jump after a new month, a Monday or a birthday.",
+   "hl": [
+    "jump"
+   ],
    "elements": [
     {
-     "type": "line",
-     "pts": [
-      [
-       530,
-       648
-      ],
-      [
-       870,
-       648
-      ]
-     ],
-     "col": "muted",
-     "width": 8,
+     "type": "panel",
+     "x": 90,
+     "y": 600,
+     "w": 900,
+     "h": 680,
      "at": 0,
      "instant": true
     },
@@ -389,204 +362,12 @@
      "type": "line",
      "pts": [
       [
-       530,
-       828
+       700,
+       680
       ],
       [
-       870,
-       828
-      ]
-     ],
-     "col": "muted",
-     "width": 8,
-     "at": 0,
-     "instant": true
-    },
-    {
-     "type": "line",
-     "pts": [
-      [
-       530,
-       1008
-      ],
-      [
-       870,
-       1008
-      ]
-     ],
-     "col": "muted",
-     "width": 8,
-     "at": 0,
-     "instant": true
-    },
-    {
-     "type": "text",
-     "text": "THAT'S WHEN PEOPLE START",
-     "x": 540,
-     "y": 400,
-     "s": 72,
-     "w": "d",
-     "col": "ink",
-     "at": 0,
-     "instant": true
-    },
-    {
-     "type": "text",
-     "text": "gym visits",
-     "x": 190,
-     "y": 620,
-     "s": 46,
-     "w": "xb",
-     "col": "ink",
-     "at": 0,
-     "align": "l",
-     "instant": true
-    },
-    {
-     "type": "line",
-     "pts": [
-      [
-       530,
-       648
-      ],
-      [
-       690,
-       648
-      ],
-      [
-       720,
-       592
-      ],
-      [
-       870,
-       592
-      ]
-     ],
-     "col": "orange",
-     "width": 10,
-     "dur": 0.6,
-     "at": "Gym visits"
-    },
-    {
-     "type": "text",
-     "text": "diet searches",
-     "x": 190,
-     "y": 800,
-     "s": 46,
-     "w": "xb",
-     "col": "ink",
-     "at": 0,
-     "align": "l",
-     "instant": true
-    },
-    {
-     "type": "line",
-     "pts": [
-      [
-       530,
-       828
-      ],
-      [
-       690,
-       828
-      ],
-      [
-       720,
-       772
-      ],
-      [
-       870,
-       772
-      ]
-     ],
-     "col": "orange",
-     "width": 10,
-     "dur": 0.6,
-     "at": "diet searches"
-    },
-    {
-     "type": "text",
-     "text": "goal sign-ups",
-     "x": 190,
-     "y": 980,
-     "s": 46,
-     "w": "xb",
-     "col": "ink",
-     "at": 0,
-     "align": "l",
-     "instant": true
-    },
-    {
-     "type": "line",
-     "pts": [
-      [
-       530,
-       1008
-      ],
-      [
-       690,
-       1008
-      ],
-      [
-       720,
-       952
-      ],
-      [
-       870,
-       952
-      ]
-     ],
-     "col": "orange",
-     "width": 10,
-     "dur": 0.6,
-     "at": "goal sign-ups"
-    },
-    {
-     "type": "chip",
-     "text": "new month",
-     "x": 230,
-     "y": 1150,
-     "s": 38,
-     "style": "orange",
-     "at": 0
-    },
-    {
-     "type": "chip",
-     "text": "Monday",
-     "x": 540,
-     "y": 1150,
-     "s": 38,
-     "style": "orange",
-     "at": 0
-    },
-    {
-     "type": "chip",
-     "text": "birthday",
-     "x": 840,
-     "y": 1150,
-     "s": 38,
-     "style": "orange",
-     "at": 0
-    },
-    {
-     "type": "chip",
-     "text": "observational \u00b7 not an experiment",
-     "x": 540,
-     "y": 1290,
-     "s": 32,
-     "style": "soft",
-     "at": "birthday"
-    },
-    {
-     "type": "line",
-     "pts": [
-      [
-       705,
-       575
-      ],
-      [
-       705,
-       1070
+       700,
+       1190
       ]
      ],
      "col": "ink",
@@ -598,153 +379,435 @@
     {
      "type": "chip",
      "text": "THE 1ST",
-     "x": 705,
-     "y": 540,
-     "s": 36,
+     "x": 700,
+     "y": 650,
+     "s": 34,
      "style": "ink",
      "at": 0,
      "instant": true
-    }
-   ],
-   "gap_before": 0.8
-  },
-  {
-   "title": "the *why*",
-   "text": "Researchers call it the fresh start effect. A new date makes last month's slip-ups feel like the old you.",
-   "elements": [
+    },
     {
      "type": "text",
-     "text": "FRESH START",
-     "x": 540,
-     "y": 450,
-     "s": 110,
-     "w": "d",
-     "col": "orange",
+     "text": "gym visits",
+     "x": 140,
+     "y": 760,
+     "s": 46,
+     "w": "xb",
+     "col": "ink",
      "at": 0,
-     "pop": false,
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       780
+      ],
+      [
+       930,
+       780
+      ]
+     ],
+     "col": "muted",
+     "width": 8,
+     "at": 0,
      "instant": true
     },
     {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       780
+      ],
+      [
+       690,
+       780
+      ],
+      [
+       712,
+       720
+      ],
+      [
+       930,
+       720
+      ]
+     ],
+     "col": "orange",
+     "width": 12,
+     "dur": 0.5,
+     "at": "Gym visits"
+    },
+    {
+     "type": "text",
+     "text": "diet searches",
+     "x": 140,
+     "y": 940,
+     "s": 46,
+     "w": "xb",
+     "col": "ink",
+     "at": 0,
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       960
+      ],
+      [
+       930,
+       960
+      ]
+     ],
+     "col": "muted",
+     "width": 8,
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       960
+      ],
+      [
+       690,
+       960
+      ],
+      [
+       712,
+       900
+      ],
+      [
+       930,
+       900
+      ]
+     ],
+     "col": "orange",
+     "width": 12,
+     "dur": 0.5,
+     "at": "diet searches"
+    },
+    {
+     "type": "text",
+     "text": "goal sign-ups",
+     "x": 140,
+     "y": 1120,
+     "s": 46,
+     "w": "xb",
+     "col": "ink",
+     "at": 0,
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       1140
+      ],
+      [
+       930,
+       1140
+      ]
+     ],
+     "col": "muted",
+     "width": 8,
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       500,
+       1140
+      ],
+      [
+       690,
+       1140
+      ],
+      [
+       712,
+       1080
+      ],
+      [
+       930,
+       1080
+      ]
+     ],
+     "col": "orange",
+     "width": 12,
+     "dur": 0.5,
+     "at": "goal sign-ups"
+    },
+    {
+     "type": "chip",
+     "text": "new month",
+     "x": 230,
+     "y": 1380,
+     "s": 40,
+     "style": "orange",
+     "at": "new month"
+    },
+    {
+     "type": "chip",
+     "text": "Monday",
+     "x": 490,
+     "y": 1380,
+     "s": 40,
+     "style": "orange",
+     "at": "Monday"
+    },
+    {
+     "type": "chip",
+     "text": "birthday",
+     "x": 730,
+     "y": 1380,
+     "s": 40,
+     "style": "orange",
+     "at": "birthday"
+    },
+    {
+     "type": "chip",
+     "text": "observational \u00b7 not an experiment",
+     "x": 500,
+     "y": 1490,
+     "s": 32,
+     "style": "soft",
+     "at": "birthday"
+    }
+   ],
+   "cam": [
+    {
+     "at": "Gym visits",
+     "z": 1.12,
+     "cx": 560,
+     "cy": 780
+    },
+    {
+     "at": "diet searches",
+     "z": 1.12,
+     "cx": 560,
+     "cy": 950
+    },
+    {
+     "at": "goal sign-ups",
+     "z": 1.12,
+     "cx": 560,
+     "cy": 1120
+    },
+    {
+     "at": "new month",
+     "z": 1.0
+    }
+   ],
+   "gap_before": 0.9
+  },
+  {
+   "title": "",
+   "text": "Researchers call it the fresh start effect. A new date makes last month's slip-ups feel like the old you.",
+   "hl": [
+    "fresh start effect."
+   ],
+   "elements": [
+    {
      "type": "couple",
      "show": "him",
-     "x": 300,
-     "y": 800,
-     "h": 340,
+     "x": 540,
+     "y": 1010,
+     "h": 600,
      "at": 0,
+     "instant": true,
      "moods": [
       {
        "at": 0,
        "him": "sad"
-      }
-     ],
-     "label": "November",
-     "label_col": "grey"
-    },
-    {
-     "type": "couple",
-     "show": "him",
-     "x": 780,
-     "y": 800,
-     "h": 340,
-     "at": 0,
-     "moods": [
+      },
       {
-       "at": 0,
+       "at": "new date",
        "him": "happy"
       }
-     ],
-     "label": "December",
-     "label_col": "orange"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NOVEMBER",
+     "x": 540,
+     "y": 1400,
+     "s": 80,
+     "w": "d",
+     "col": "grey",
+     "at": 0,
+     "instant": true,
+     "until": "new date"
+    },
+    {
+     "type": "text",
+     "text": "DECEMBER",
+     "x": 540,
+     "y": 1400,
+     "s": 80,
+     "w": "d",
+     "col": "orange",
+     "at": "new date",
+     "pop": true
     },
     {
      "type": "bubble",
-     "x": 540,
-     "y": 1250,
-     "w": 460,
-     "s": 40,
+     "x": 640,
+     "y": 660,
+     "w": 520,
+     "s": 46,
      "text": "That was old me.",
-     "tail": "none",
+     "tail": "l",
      "style": "orange",
      "at": "old you"
+    }
+   ],
+   "cam": [
+    {
+     "at": "slip-ups",
+     "z": 1.12,
+     "cx": 540,
+     "cy": 1000
     }
    ]
   },
   {
-   "title": "do *this*",
+   "title": "",
    "text": "So on Tuesday, the first, write down how much you'll save each month, and set up an automatic transfer that day.",
+   "hl": [
+    "automatic transfer"
+   ],
    "elements": [
     {
      "type": "panel",
-     "x": 170,
-     "y": 420,
-     "w": 740,
-     "h": 480,
-     "at": 0
+     "x": 130,
+     "y": 620,
+     "w": 820,
+     "h": 620,
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "Savings plan",
+     "x": 180,
+     "y": 690,
+     "s": 46,
+     "w": "xb",
+     "col": "ink",
+     "at": 0,
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "text",
+     "text": "Start",
+     "x": 180,
+     "y": 800,
+     "s": 40,
+     "w": "b",
+     "col": "grey",
+     "at": 0,
+     "instant": true,
+     "align": "l"
     },
     {
      "type": "text",
      "text": "TUE, DEC 1",
-     "x": 540,
-     "y": 510,
-     "s": 80,
+     "x": 900,
+     "y": 800,
+     "s": 60,
      "w": "d",
      "col": "orange",
-     "at": 0
+     "at": 0,
+     "instant": true,
+     "align": "r"
     },
     {
      "type": "text",
-     "text": "I'll save $______",
-     "x": 540,
-     "y": 660,
-     "s": 52,
-     "w": "xb",
-     "col": "ink",
-     "at": 0
-    },
-    {
-     "type": "text",
-     "text": "every month",
-     "x": 540,
-     "y": 740,
+     "text": "Each month",
+     "x": 180,
+     "y": 960,
      "s": 40,
      "w": "b",
      "col": "grey",
-     "at": 0
-    },
-    {
-     "type": "chip",
-     "text": "automatic transfer",
-     "x": 540,
-     "y": 840,
-     "s": 38,
-     "style": "ink",
-     "at": "automatic"
-    },
-    {
-     "type": "couple",
-     "show": "him",
-     "x": 540,
-     "y": 1080,
-     "h": 320,
      "at": 0,
-     "moods": [
-      {
-       "at": 0,
-       "him": "happy"
-      }
-     ]
+     "instant": true,
+     "align": "l"
+    },
+    {
+     "type": "text",
+     "text": "$ ______",
+     "x": 900,
+     "y": 960,
+     "s": 56,
+     "w": "xb",
+     "col": "ink",
+     "at": 0,
+     "instant": true,
+     "align": "r"
+    },
+    {
+     "type": "tap",
+     "x": 800,
+     "y": 960,
+     "at": "write down"
+    },
+    {
+     "type": "toggle",
+     "x": 180,
+     "y": 1120,
+     "label": "Automatic transfer",
+     "s": 42,
+     "tx": 770,
+     "at": 0,
+     "instant": true,
+     "on_at": "automatic"
+    },
+    {
+     "type": "tap",
+     "x": 870,
+     "y": 1120,
+     "at": "automatic"
+    }
+   ],
+   "cam": [
+    {
+     "at": "write down",
+     "z": 1.12,
+     "cx": 560,
+     "cy": 960
+    },
+    {
+     "at": "automatic",
+     "z": 1.12,
+     "cx": 560,
+     "cy": 1110
     }
    ]
   },
   {
-   "title": "send *it*",
+   "title": "",
    "text": "[warm] Send this to the friend who keeps saying, I'll start next month.",
+   "hl": [
+    "I'll start next month."
+   ],
    "elements": [
     {
      "type": "couple",
      "x": 540,
-     "y": 600,
-     "h": 360,
+     "y": 720,
+     "h": 340,
      "gap": 460,
      "at": 0,
      "instant": true,
@@ -768,7 +831,7 @@
     {
      "type": "ticket",
      "x": 540,
-     "y": 1080,
+     "y": 1120,
      "w": 640,
      "h": 190,
      "title": "Next month",
@@ -779,8 +842,8 @@
      "type": "text",
      "text": "Dai, Milkman & Riis",
      "x": 540,
-     "y": 1280,
-     "s": 30,
+     "y": 1300,
+     "s": 32,
      "w": "b",
      "col": "grey",
      "at": 0
@@ -789,8 +852,8 @@
      "type": "text",
      "text": "Management Science, 2014",
      "x": 540,
-     "y": 1325,
-     "s": 30,
+     "y": 1345,
+     "s": 32,
      "w": "m",
      "col": "grey",
      "at": 0
@@ -799,7 +862,7 @@
      "type": "chip",
      "text": "Full study in the caption",
      "x": 540,
-     "y": 1415,
+     "y": 1435,
      "s": 38,
      "style": "soft",
      "at": 0
