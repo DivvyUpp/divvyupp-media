@@ -190,12 +190,7 @@ Reference build: `hooks/2026-11-28-s10-v2.json` (S10 rebuilt: result first, two 
 6. **Readable on a phone:** nothing under ~30 px; people take 20–35% of the frame when they matter; no empty
    lower 40% unless captions sit there.
 7. **23–30 s, no recap.** The move, then the send line, then stop.
-8. **Reference style (Srini, 2026-11-28; first used in S16 v4):** `"cap_style": "headline"` (the spoken words type on at
-   the top, key phrases from each scene's `"hl"` on an orange pill, no caption box at the bottom); one object on
-   screen that changes state (`toggle`, `counter`, `tap`, a value struck and replaced) instead of elements popping into
-   an empty frame; a `"cam"` push-in to whatever is being said; faster delivery (`"speed": 1.3`, `"max_gap": 0.18`).
-   Reference: a 20 s @getripping reel at 4.1 spoken words a second with a change every 0.5–1 s.
-9. Dialogue (`bubble`) is allowed for the "why" or as a cold open; illustrative lines are never presented as study
+8. Dialogue (`bubble`) is allowed for the "why" or as a cold open; illustrative lines are never presented as study
    quotes.
 
 **Topic families (Srini, 2026-11-28):** a study that has already been built may be built again as a follow-up with a
