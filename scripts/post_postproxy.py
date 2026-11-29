@@ -39,7 +39,16 @@ import urllib.request
 
 API = "https://api.postproxy.dev"
 PROFILES = {"tiktok": "MZU39X", "youtube": "rOUpVX"}  # @getdivvyupp (GET /api/profiles)
+# TikTok paused (Srini asked to get TikTok back on track, 2026-11-29): every API-posted video got 0 views and 0 s
+# watched since 2026-11-27 midday, with no violations and the account public. While the account warms up by hand and
+# one native in-app post is tested, the Post run sends main Reels to YouTube only. Turn back on: set True.
+ENABLED = {"tiktok": False, "youtube": True}
 PLATFORMS = ("tiktok", "youtube")
+
+
+def enabled():
+    """Platforms the scheduled Post run sends to (PLATFORMS minus any switched off in ENABLED)."""
+    return tuple(p for p in PLATFORMS if ENABLED.get(p, True))
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # YouTube custom thumbnails need a phone-verified channel: confirmed 2026-11-27 (Studio > Settings > Channel >
 # Feature eligibility: Intermediate features Enabled). Set False to send YouTube uploads without a thumbnail.

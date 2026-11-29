@@ -179,7 +179,7 @@ def run(entry_id, dry_run=False, key=None, opener=None, sleep=None, queue_path=N
     if dry_run:
         out = {"instagram": None if ig_state(e) else ig_payload(e)}
         if main_entry:
-            todo = [p for p in pp.PLATFORMS if not (e.get(f"{p}_id") or e.get(f"{p}_postproxy_id"))]
+            todo = [p for p in pp.enabled() if not (e.get(f"{p}_id") or e.get(f"{p}_postproxy_id"))]
             out["tiktok_youtube"] = pp.build_payload(e, todo) if todo else None
         print(json.dumps(out, indent=1, ensure_ascii=False))
         return 0
@@ -195,8 +195,13 @@ def run(entry_id, dry_run=False, key=None, opener=None, sleep=None, queue_path=N
             return code
     if not main_entry:
         return 0
+    on = pp.enabled()
+    for p in pp.PLATFORMS:
+        if p not in on: log(f"{p}: switched off in post_postproxy.ENABLED, not sent")
+    if not on:
+        return 0
     try:
-        return pp.run(entry_id, key=key, opener=opener, sleep=sleep, queue_path=queue_path, log=log)
+        return pp.run(entry_id, platforms=on, key=key, opener=opener, sleep=sleep, queue_path=queue_path, log=log)
     except pp.Refused as err:
         if "nothing left" in str(err):
             log(f"tiktok/youtube: {err}")

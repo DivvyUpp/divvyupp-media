@@ -27,6 +27,21 @@ def comments(*rows):
 
 
 @pytest.fixture(autouse=True)
+def _all_platforms_on(monkeypatch):
+    """These tests cover the full three-platform path; the TikTok pause is tested on its own below."""
+    monkeypatch.setitem(pp.ENABLED, "tiktok", True)
+
+
+def test_tiktok_switched_off_posts_youtube_only(tmp_path, monkeypatch, capsys):
+    monkeypatch.setitem(pp.ENABLED, "tiktok", False)
+    assert pp.enabled() == ("youtube",)
+    p = write_queue(tmp_path, [entry()])
+    pr.run("r1", dry_run=True, queue_path=p)
+    out = json.loads(capsys.readouterr().out)
+    assert out["tiktok_youtube"]["profiles"] == ["rOUpVX"] and "tiktok" not in out["tiktok_youtube"]["platforms"]
+
+
+@pytest.fixture(autouse=True)
 def _no_repo_covers(tmp_path_factory, monkeypatch):
     monkeypatch.setattr(pp, "ROOT", str(tmp_path_factory.mktemp("root")))
 

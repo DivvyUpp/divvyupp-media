@@ -19,6 +19,14 @@ Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyu
   YouTube only when Srini asks for that specific Reel. A Reel missing from any of the three is a `partial` run that
   Srini hears about. Approval covers all three platforms; nothing unapproved goes anywhere. Instagram vs TikTok is
   compared per Reel at 72 h on the same scorecard; read it after ~14 paired Reels.
+- **TikTok paused (2026-11-29, Srini asked to get TikTok back on track).** All 10 API-posted TikToks got 0 views; the last
+  6 got 0 seconds watched in total, with no violations ("No outstanding issues"), every post set to Everyone and the
+  account public. Likely cause: a brand-new account posting a burst through an app, including near-identical re-cuts
+  (S10 three times, S8 and the tier list twice). Until Srini says otherwise the Post run sends main Reels to Instagram
+  and YouTube only (`ENABLED["tiktok"] = False` in `scripts/post_postproxy.py`; a missing TikTok is not a `partial`
+  run). Plan: Srini warms the account by hand for 3-4 days (photo, bio, follow 20-30 niche creators, watch/like/
+  comment), then posts ONE video natively in the TikTok app (trending sound at low volume, short caption, no link) to
+  test native vs API. **TikTok only ever gets distinct videos: never a re-cut of one it already has.**
 - @getdivvyupp is the single main account for all DivvyUpp content (the personal @srinithinks account is retired).
 - Cadence (Srini, 2026-11-20, rapid-test phase): **up to 3 Reels a day** (changed 2026-11-21 from 4), one per slot at about noon, 5pm and
   10pm ET, one Reel per proven format per day so every format gets a daily read. The Post run posts one approved Reel
