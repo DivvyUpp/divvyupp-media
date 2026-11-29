@@ -134,7 +134,8 @@ of it. Two lines are already adjusted to the pricing rules below (marked †).
 > making better decisions every single day.
 >
 > That's how DivvyUpp started. Not as a business idea, but as a personal experiment. I've spent months building it
-> with AI, alongside my full-time job. I use it every day with my own money. And it's working for me.
+> with AI, alongside my full-time job. I use it every day with my own money. And it's working for me: I save about
+> $1,000 a month with it, even in months I still overspend.
 >
 > Now I want to find out whether it can work for other people. But there's something I want to do differently this
 > time. Most budgeting apps charge you for access to their tools. Whether those tools actually help you save money is
@@ -156,7 +157,9 @@ of it. Two lines are already adjusted to the pricing rules below (marked †).
 > This is Day Zero.
 
 † Srini's draft said "achieve their monthly savings goals and stay within their spending limits" and "If it works for
-you, you pay $9.99". Changed to the savings goal only and "after the beta", per the pricing rules below.
+you, you pay $9.99". Changed to the savings goal only and "after the beta", per the pricing rules below. "It's
+working for me" gained the $1,000 a month line (Srini, 2026-11-29) so it agrees with the Real Numbers story, where he
+still overspends.
 
 **Founder facts (stated by Srini, 2026-11-28 and 2026-11-29; use only these, never inflate them):**
 - About 25 years building technology. A full-time job alongside DivvyUpp. No marketing background.
