@@ -60,6 +60,32 @@
           "permalink": "https://www.instagram.com/p/DgV2dVAynqU"
         }
       ]
+    },
+    {
+      "started_at": "2026-11-29T18:46:49-05:00",
+      "finished_at": "2026-11-29T18:51:00-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Posted 2026-11-29-s17-ostrich (S17 Remotion rebuild) to Instagram and YouTube Shorts at ~18:48 ET, moved up from the 10pm slot at Srini's request; TikTok is paused. two-plans takes the 10pm slot.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-29-s17-ostrich",
+          "hook": "He only checks his account when he knows it's good news.",
+          "status": "posted",
+          "file": "reels/2026-11-29-s17-ostrich-v2.mp4",
+          "permalink": "https://www.instagram.com/p/DgWC0dBhlYC"
+        }
+      ]
     }
   ]
 }

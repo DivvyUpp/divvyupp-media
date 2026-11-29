@@ -807,7 +807,7 @@
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "posted",
   "post_date": "2026-11-29",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
@@ -822,7 +822,15 @@
   "topic_family": "S17",
   "first_comment": "📄 The study: Sicherman, Loewenstein, Seppi & Utkus, \"Financial Attention,\" Review of Financial Studies, 2016\nhttps://www.cmu.edu/dietrich/sds/docs/loewenstein/FinancialAttention.pdf",
   "not_before": "21:00",
-  "note": " | v2 (2026-11-29): rebuilt in the Founder-series Remotion style (src/S17Ostrich.tsx), script unchanged, designed cover. Approved by Srini in chat 2026-11-29 ~15:20 ET for the 10pm slot (not_before 21:00 so the Founder Reel keeps the 5pm slot). Package test: see Card B addendum."
+  "note": " | v2 (2026-11-29): rebuilt in the Founder-series Remotion style (src/S17Ostrich.tsx), script unchanged, designed cover. Approved by Srini in chat 2026-11-29 ~15:20 ET for the 10pm slot (not_before 21:00 so the Founder Reel keeps the 5pm slot). Package test: see Card B addendum.",
+  "instagram_postproxy_id": "54tJl0E",
+  "instagram_url": "https://www.instagram.com/p/DgWC0dBhlYC",
+  "instagram_id": "DgWC0dBhlYC",
+  "posted_at": "2026-11-29T18:48:24-05:00",
+  "first_comment_id": "18120961475123998",
+  "youtube_postproxy_id": "6Mtx2rZ",
+  "youtube_url": "https://www.youtube.com/watch?v=NS759Szda3A",
+  "youtube_id": "NS759Szda3A"
  },
  {
   "kind": "main",
