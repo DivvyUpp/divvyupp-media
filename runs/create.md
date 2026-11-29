@@ -3,7 +3,7 @@
 Learn from what posted, then make today's Reel around one clear bet. Never post in this run.
 
 ## 0. Set up
-`bash pipeline/setup.sh` (once per machine). `TZ=America/New_York date +%F` gives today. Read `PLAYBOOK.md`,
+`bash pipeline/setup.sh` (once per machine; it also installs `remotion/node_modules` and Remotion's headless browser). `TZ=America/New_York date +%F` gives today. Read `PLAYBOOK.md`,
 `learnings.md`, `backlog.md` and the last 3 files in `hypotheses/`. Read today's `research/<today>.md` only to quote
 one line of it to Srini (if the Research run has not written it, say so and carry on); ideas never come from it.
 
@@ -71,7 +71,7 @@ different treatment and `parent_id` set. Build to the **V2 Study Reel standard**
 **exploration slot** (PLAYBOOK).
 Only ideas Srini said he would send are ever built (PLAYBOOK "Srini judges send-worthiness"). Use the row's numbers,
 caveat and move exactly; never round a number up. The full caveat goes in the caption; an essential qualifier goes
-on screen as a short evidence label (PLAYBOOK V2 item 5, 2026-11-28); Study Reels use the karaoke captions and Style C characters by default. Set the row's `built` date. Name the recipient
+on screen as a short evidence label (PLAYBOOK V2 item 5, 2026-11-28); Study Reels use the Remotion word-timed headline and Style C characters by default (`remotion/README.md`). Set the row's `built` date. Name the recipient
 on the card before scripting, put the send prompt on screen, and keep the product out of the video. If no approved
 row is left, say so in the note to Srini and build no Study Reel that day. The persona
 reviewers each answer "Who would you send this to, and why?"; a script where either can't name someone is rewritten.
@@ -93,21 +93,28 @@ reviewers each answer "Who would you send this to, and why?"; a script where eit
    review and the changes in `hypotheses/<today>.md`.
 4. No trial variants until 200 followers (Trial Reels need it).
 
-## 6. Render
-No Runway in this run (Srini, 2026-11-21): use only images that are in the repo, such as Dollar Bill in
-`pipeline/assets/characters/` and the drawn presenters. Never point a spec at a `/tmp` path: older `hooks/` specs
-reference Runway images from past chat sessions that no longer exist. Srini polishes the visuals himself after review.
-Use `pipeline/make_story_reel.py` with a spec in `hooks/<today>-a.json` (trial variants `-t1`, `-t2`), or another
-format if the bet calls for it and the tool exists. `--check` first and look at every still; then render. Then render the cover: set the spec's `"cover_at"` to `[0, "<last words of the hook>"]` (the hook frame with all
-its text on screen; Srini, 2026-11-27) and run with `--cover`; commit `reels/<id>_cover.jpg` with the video. The Post
-run sends it as the Instagram cover. Save each
+## 6. Render (Remotion only; Srini, 2026-11-29)
+Every Reel is built in Remotion in the house style. **Follow `remotion/README.md` step by step**; the three Reels of
+2026-11-29 (`remotion/src/S10Person.tsx`, `S17Ostrich.tsx`, `TwoPlans.tsx`) are the bar and the starting point.
+Never use the old Python renderers (`make_diagram_reel.py`, `make_story_reel.py` and the rest) for a Reel, and never
+fall back to them: if Remotion can't install or render, stop, say exactly what failed in the note to Srini, and queue
+nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo (`remotion/public/couple/`).
+1. Write `hooks/<id>.json` (voice, speed 1.15, `scenes[].text`), then
+   `python3 pipeline/mix_reel.py hooks/<id>.json <short>`; it prints each word's index and time.
+2. Copy the closest reference composition to `remotion/src/<Name>.tsx`, anchor every beat to a word with `at(i)`,
+   write `<Name>Cover`, register both in `remotion/src/Root.tsx`.
+3. `npx tsc -p .`, then a still at every beat; look at every still against the house rules in the README (something
+   new every 0.5-1 s, first screen never empty, true-scale charts, no white-on-white pills, safe zones, consistent
+   terms). Fix, then render `reels/<id>.mp4` and the designed cover `reels/<id>_cover.jpg`.
+4. The cold review (step 5.3) sees these stills. Commit the composition, the words file and the voice track
+   (`remotion/src/`, `remotion/public/<short>.wav`) with the video, so Srini's edits can start from them. Save each
 video as `reels/<id>.mp4`: the dashboard shows it there for Srini to review (the repo is public; Srini accepted on
 2026-11-21 that Reels waiting for review are visible).
 
 ## 7. Queue and send
 1. Add queue entries with `"status": "pending_review"`, `"post_date": today`, `"kind": "main"`, `"file"`, `"hook"`,
    a caption each, a `"tiktok_caption"` (same text without the "Link in the comments" line: name the study inline instead, since TikTok
-   gets no first comment; under 2,000 characters), and `"hypothesis": "hypotheses/<today>.md"`. Commit and push `reels/`, `hooks/`, `queue.json` and
+   gets no first comment; under 2,000 characters), and `"hypothesis": "hypotheses/<today>.md"`. Commit and push `reels/`, `hooks/`, `remotion/`, `queue.json` and
    today's run log record to main straight away, so the Reels show on the dashboard
    (https://divvyupp.github.io/divvyupp-media/dashboard/) before you message Srini.
 2. Send Srini a push notification (PushNotification): "<n> Reels ready for review" with the review page link

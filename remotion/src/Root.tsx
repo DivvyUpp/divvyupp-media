@@ -1,0 +1,17 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {S10Person, END_S10P, S10Cover} from './S10Person';
+import {S17Ostrich, END_S17O, S17Cover} from './S17Ostrich';
+import {TwoPlans, END_TP} from './TwoPlans';
+import {TwoPlansCover} from './TwoPlansCover';
+
+// Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
+const V = {fps: 30, width: 1080, height: 1920};
+export const RemotionRoot: React.FC = () => (<>
+  <Composition id="S10Person" component={S10Person} durationInFrames={END_S10P} {...V}/>
+  <Composition id="S10Cover" component={S10Cover} durationInFrames={1} {...V}/>
+  <Composition id="S17Ostrich" component={S17Ostrich} durationInFrames={END_S17O} {...V}/>
+  <Composition id="S17Cover" component={S17Cover} durationInFrames={1} {...V}/>
+  <Composition id="TwoPlans" component={TwoPlans} durationInFrames={END_TP} {...V}/>
+  <Composition id="TwoPlansCover" component={TwoPlansCover} durationInFrames={1} {...V}/>
+</>);

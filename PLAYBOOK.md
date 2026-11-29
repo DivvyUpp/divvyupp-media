@@ -34,8 +34,14 @@ Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyu
   reach per Reel, propose cutting back. If anything fails, stop and tell Srini; do not retry a publish blindly (check the entry's Postproxy post ids with
   `GET /api/posts/<id>` before anything else, so nothing posts twice). Trial Reels follow the same
   approval rule as any post: only entries Srini approved.
+- **Every Reel is built in Remotion (Srini, 2026-11-29): the house style of the Founder series "Day Zero" Reel and
+  the three Reels of 2026-11-29** (S10 person-led, S17 ostrich, two-plans). How to build one and the house rules:
+  `remotion/README.md`. Never ship a Reel from the old Python renderers (`make_diagram_reel.py`,
+  `make_story_reel.py` and the rest); if Remotion can't render, stop and tell Srini. Where older sections below
+  name karaoke captions, Anton titles or spec `elements`, the Remotion version replaces them; the storytelling
+  rules (V2 standard, openings, evidence labels) still apply.
 - Brand: warm off-white background, orange #E04A1A, near-black #15100F, Plus Jakarta Sans.
-  **Display font (Srini, 2026-11-28): Anton**, in CAPITALS, for the hook line, key headline words and big numbers only
+  **Display font (Srini, 2026-11-28; old Python renderers only, not used in Remotion Reels): Anton**, in CAPITALS, for the hook line, key headline words and big numbers only
   (`"w": "d"` in specs; `F("d", size)` in code; free OFL font, installed by `pipeline/setup.sh`). Everything else
   (captions, labels, chips, citations) stays Plus Jakarta Sans. No green: orange = spending/problem, near-black = kept/safe.
 - Voice (agreed with Srini 2026-11-16): ElevenLabs, model `eleven_v3`, **Jessica** (`cgSgspJ2msm6clMCkdW9`) for presenter C,
@@ -353,7 +359,8 @@ A real study, its real number, and a move you can copy, the way evidence-based f
   the payoff away: rewrite it. This holds even when screen 2 is the cover frame (Srini, 2026-11-26: S10 v2 named the
   joint account there and had to be redone): the cover teases the result ("couples who made this one change stayed
   happier"), and its caption is one whole thought (`cap_split: "sentence"`) so the still reads on its own.
-- **Default look for every Study Reel (Srini, 2026-11-26, first used in S10 v3):** `"cap_style": "karaoke"` captions
+- **Default look for every Study Reel (Srini, 2026-11-26, first used in S10 v3; since 2026-11-29 the Remotion
+  word-timed headline replaces the karaoke captions, see `remotion/README.md`):** `"cap_style": "karaoke"` captions
   (spoken words in a dark box, current word on an orange pill) and the Style C characters (`couple` element,
   sprites from `pipeline/couple_sprites.js`) whose faces follow the story: confused/worried on the problem, happy on
   the win, frustrated/sad for "the others". Use the same characters for individuals too (`"show": "him"` or `"her"`)

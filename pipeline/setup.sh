@@ -15,4 +15,8 @@ fi
 if [ ! -d "$CACHE/fonts/package" ]; then
   mkdir -p "$CACHE/fonts" && (cd "$CACHE/fonts" && npm pack -q @fontsource/plus-jakarta-sans >/dev/null && tar xzf ./*.tgz)
 fi
+# Remotion: every Reel is built here (Srini, 2026-11-29). Node 18+ is required.
+if [ -f "$HERE/../remotion/package-lock.json" ]; then
+  (cd "$HERE/../remotion" && { [ -d node_modules ] || npm ci --no-audit --no-fund; } && npx remotion browser ensure)
+fi
 echo "setup ok"
