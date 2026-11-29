@@ -166,7 +166,8 @@ still overspends.
 - Startup about ten years ago (2016): a collaborative video app, venture-backed. You started a video and friends added
   their clips to it; no other platform did that then. It grew to thousands of users, then the market moved to
   Musical.ly (lip-sync), which became TikTok, and it couldn't grow further. Say "ten years ago" in voice (show 2016 on
-  screen) and "thousands of users"; never 100,000. Never claim another company copied the format. It later pivoted
+  screen) and "thousands of users"; never 100,000. Never frame it as a failure in a pitch Reel (Srini,
+  2026-11-29). Never claim another company copied the format. It later pivoted
   to everyday trivia questions with a few million answers; that count is Srini's estimate, not for use without a source. Say "thousands of users", never a precise count (Srini, 2026-11-29). Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
   Musical.ly investor around the time Musical.ly was acquired for around a billion dollars; say "around a billion",
   never a precise figure.
@@ -186,8 +187,8 @@ still overspends.
   with "after the beta" in the voiceover, on screen or in the caption of the same Reel.
 - The outcome is the **savings goal only**. Never add "or overspend" or any second condition (Srini, 2026-11-28).
 - Never "you only pay if it works" without the savings-goal condition, and never a price without it.
-- A price may be said once the condition sits next to it: "After the beta, if you reach your monthly savings goal, you
-  pay $9.99. If you don't, you pay nothing." (Srini approved for Day Zero, 2026-11-29.) Never "once we launch".
+- Founder series Reels don't say the price (Srini, 2026-11-29): "After the beta, you pay only in a month you hit your
+  savings goal. Miss it, and you pay nothing." The website carries the price. Never "once we launch".
 
 **Messaging principle (Srini, 2026-11-29; applies to ALL DivvyUpp content): Savings is the outcome. Safe-to-spend is
 the mechanism. DivvyUpp is the system.** Market the outcome; explain the mechanism only in separate educational
@@ -195,22 +196,25 @@ content. Never present "hit your savings goal AND stay within your spending limi
 measures *effective* savings, which already counts overspending (a $1,000 goal, $1,000 moved to savings, then $300
 overspent = $700 effective savings). The savings goal is the only success criterion.
 
-**Episode 0, "Day Zero" (v3, Srini 2026-11-29; about 72 s; ElevenLabs voice, his still photo in a round frame;
-Remotion project `remotion/`, composition `Day0V3`). Order: credential + confession hook, the fix, proof, free beta,
-the bet as a contrast with other apps, the startup as "my second shot", the open question, Day Zero. The startup sits
-at the end on purpose: next to "four followers" it reads as stakes, not as a failure in the middle of the pitch.**
+**Episode 0, "Day Zero" (v4, Srini 2026-11-29; about 78 s; ElevenLabs voice, his still photo in a round frame;
+Remotion project `remotion/`, composition `Day0V4`). No dollar figures: not his savings amount, not the price (the site
+carries the price; the contrast "they charge every month / you pay only in a goal month" does the work). The 2016
+startup is a credential ("my first startup, around collaborative video and trivia"), never framed as a failure, and it
+sets up "this is my second, and this one is personal". "Zero marketing background, four followers" is its own light,
+self-deprecating beat.**
 "I've led teams that have built technology used by over 100 million people. But for years, I couldn't keep the money I
 earned. Good salary. No system. So I built one for myself. No budgeting, no spreadsheets: it sorts every expense into
 fixed or flexible on its own. You save first, and it tells you exactly what you can safely spend, every day. That's
-DivvyUpp. I use it with my own money, and I save about a thousand dollars a month. Now I want to find out if it works
+DivvyUpp. I use it with my own money, and now I save every single month. Ten years ago, I built my first startup,
+around collaborative video and trivia. This is my second. And this one is personal. Now I want to find out if it works
 for other people. The beta is completely free. But here's where it gets interesting. Most budgeting apps charge you
-every month, whether you save a dollar or not. I think that's backwards. After the beta, you pay $9.99 only in a month
-you hit your savings goal. Miss it, and you pay nothing. If you don't succeed, I don't get paid. Ten years ago, I took
-my first shot at a startup. We grew it to thousands of users, but couldn't make it scale. This is my second shot. No
-marketing background. Four followers. My first goal: 100 people hitting their savings goal. Can I build a business
-that only succeeds when its customers do? I don't know yet. I'll build it in public, numbers included. This is Day
-Zero."
-The hook must read in full on frame 1. The collaborative-video and Musical.ly details belong to episode 2.
+every month, whether you save a dollar or not. I think that's backwards. After the beta, you pay only in a month you
+hit your savings goal. Miss it, and you pay nothing. I don't want your money unless I'm helping you keep it. Now, full
+disclosure. I have zero marketing background. And my Instagram has exactly four followers. Thank you, all four of you.
+But I'm on a mission: help 100 people hit their savings goal, and build a stronger foundation for their financial
+future. Can I build a business that only succeeds when its customers do? I don't know yet. I'll build it in public,
+numbers included. This is Day Zero."
+The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
