@@ -1,0 +1,324 @@
+{
+ "id": "2026-11-29-s17-ostrich",
+ "format": "diagram",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "cap_style": "karaoke",
+ "cover_at": [
+  0,
+  "good news"
+ ],
+ "note": "V2 Study Reel from study bank S17 (Sicherman, Loewenstein, Seppi & Utkus, Review of Financial Studies 2016). Bet #5 hook form (one person's moment, third person, illustrative) on a new study. Figures exactly as the bank row: 1.1 million investors, logins fell 9.5% after market declines.",
+ "scenes": [
+  {
+   "title": "the *ostrich*",
+   "text": "[knowing] He only checks his account when he knows it's good news.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "HE ONLY CHECKS HIS ACCOUNT",
+     "x": 540,
+     "y": 380,
+     "s": 80,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "WHEN IT'S GOOD NEWS.",
+     "x": 540,
+     "y": 475,
+     "s": 80,
+     "w": "d",
+     "col": "orange",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 330,
+     "y": 1060,
+     "h": 440,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "x": 740,
+     "y": 760,
+     "w": 420,
+     "s": 44,
+     "text": "Payday!\nLet me look.",
+     "tail": "l",
+     "style": "white",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "chip",
+     "text": "balance: up",
+     "style": "ink",
+     "x": 760,
+     "y": 1000,
+     "s": 40,
+     "at": "good news"
+    }
+   ]
+  },
+  {
+   "title": "the *study*",
+   "text": "He's not alone. When markets dropped, 1.1 million investors logged in 9.5% less. Researchers call it the ostrich effect.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "HE'S NOT ALONE.",
+     "x": 540,
+     "y": 420,
+     "s": 96,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true,
+     "until": "Researchers call"
+    },
+    {
+     "type": "bars",
+     "base": 1150,
+     "x0": 120,
+     "x1": 960,
+     "bars": [
+      {
+       "x": 200,
+       "w": 260,
+       "h": 520,
+       "col": "ink",
+       "label": "logins\nmarket up",
+       "at": 0,
+       "instant": true
+      },
+      {
+       "x": 620,
+       "w": 260,
+       "h": 470,
+       "col": "orange",
+       "label": "logins after\na drop",
+       "at": "markets dropped"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "-9.5%",
+     "x": 750,
+     "y": 600,
+     "s": 110,
+     "w": "d",
+     "col": "orange",
+     "at": "9.5%",
+     "pop": true
+    },
+    {
+     "type": "chip",
+     "text": "1.1 million investors \u00b7 Vanguard data",
+     "style": "soft",
+     "x": 540,
+     "y": 1330,
+     "s": 36,
+     "at": "not alone"
+    },
+    {
+     "type": "text",
+     "text": "THE OSTRICH EFFECT",
+     "x": 540,
+     "y": 420,
+     "s": 72,
+     "w": "d",
+     "col": "ink",
+     "at": "ostrich effect",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "title": "the *why*",
+   "text": "Good news feels good to look at, so we look. Bad news, we look away.",
+   "elements": [
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 300,
+     "y": 850,
+     "h": 340,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy"
+      },
+      {
+       "at": "Bad news",
+       "him": "worried"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "x": 740,
+     "y": 650,
+     "w": 400,
+     "s": 40,
+     "text": "Up? Let me see.",
+     "tail": "l",
+     "style": "white",
+     "at": 0,
+     "until": "Bad news"
+    },
+    {
+     "type": "bubble",
+     "x": 740,
+     "y": 650,
+     "w": 400,
+     "s": 40,
+     "text": "Down? Nope.\nNot today.",
+     "tail": "l",
+     "style": "orange",
+     "at": "Bad news"
+    },
+    {
+     "type": "chip",
+     "text": "good news: look",
+     "style": "ink",
+     "x": 540,
+     "y": 1150,
+     "s": 40,
+     "at": 0
+    },
+    {
+     "type": "chip",
+     "text": "bad news: look away",
+     "style": "orange",
+     "x": 540,
+     "y": 1260,
+     "s": 40,
+     "at": "look away"
+    }
+   ]
+  },
+  {
+   "title": "do *this*",
+   "text": "So put one money check on your calendar each week, good week or bad.",
+   "elements": [
+    {
+     "type": "ticket",
+     "x": 540,
+     "y": 620,
+     "w": 760,
+     "h": 220,
+     "title": "Money check",
+     "sub": "every Sunday \u00b7 good week or bad",
+     "at": "money check"
+    },
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 540,
+     "y": 1060,
+     "h": 320,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "neutral"
+      },
+      {
+       "at": "good week",
+       "him": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "send *it*",
+   "text": "[warm] Send this to the friend who won't open their banking app.",
+   "elements": [
+    {
+     "type": "couple",
+     "x": 540,
+     "y": 600,
+     "h": 360,
+     "gap": 460,
+     "at": 0,
+     "instant": true,
+     "labels": [
+      "you",
+      "your friend"
+     ],
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy",
+       "her": "worried"
+      },
+      {
+       "at": "banking app",
+       "him": "happy",
+       "her": "happy"
+      }
+     ]
+    },
+    {
+     "type": "ticket",
+     "x": 540,
+     "y": 1060,
+     "w": 640,
+     "h": 190,
+     "title": "Money check",
+     "sub": "once a week",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Sicherman, Loewenstein, Seppi & Utkus",
+     "x": 540,
+     "y": 1260,
+     "s": 30,
+     "w": "b",
+     "col": "grey",
+     "at": 0
+    },
+    {
+     "type": "text",
+     "text": "Review of Financial Studies, 2016",
+     "x": 540,
+     "y": 1305,
+     "s": 30,
+     "w": "m",
+     "col": "grey",
+     "at": 0
+    },
+    {
+     "type": "chip",
+     "text": "Full study in the caption",
+     "x": 540,
+     "y": 1395,
+     "s": 38,
+     "style": "soft",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

@@ -24,6 +24,13 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Zero follows from ~900 views** (followers 3 since 2026-11-20): nothing yet gives a stranger a reason to come back.
 - **Audience skews 18–34 (76–82%)**; our buyer is 35–44 (2.6–9.5%). US nouns (named banks) gave 83% US.
 
+## Update 2026-11-29 (72 h reads)
+- Three more 100+-reached Reels refuted on sends (2026-11-26-s10-joint 7.6/1k on one share; 2026-11-26-s11-fights 0;
+  2026-11-27-savings-tiers 0). Across all nine Reels past 100 reached: 3 shares in total. Sends are not yet moving for
+  any format; no rule changes.
+- 2026-11-28-s10-v2 widened to 621 reached and skip rose from 53% to 81% (avg watch 3.5 s): the colder the audience,
+  the worse a group-result opening holds. 2026-11-29 tests a person-led opener (backlog #5) on the same study.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

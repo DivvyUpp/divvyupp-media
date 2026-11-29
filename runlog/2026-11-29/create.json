@@ -1,0 +1,43 @@
+{
+ "run": "create",
+ "date": "2026-11-29",
+ "attempts": [
+  {
+   "started_at": "2026-11-29T06:28:00-05:00",
+   "finished_at": "2026-11-29T06:41:48-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Three Reels for review, all opening on one person's moment (backlog #5, proven but never built): S10 with only the hook changed vs s10-v2, S17 ostrich effect, and an exploration parable (same paycheck, two plans). Postmortems: s10-joint, s11-fights and savings-tiers refuted at 72 h (3 shares in total across all Reels past 100 reached).",
+   "outputs": [
+    {
+     "label": "Hypothesis cards and script workshop",
+     "path": "hypotheses/2026-11-29.md"
+    },
+    {
+     "label": "Learnings update",
+     "path": "learnings.md"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-11-29-s10-person",
+     "hook": "She pays the rent. He pays the groceries. Couples like them got less happy over two years. (S10 follow-up: person-led opener, backlog #5)",
+     "status": "pending_review",
+     "file": "reels/2026-11-29-s10-person.mp4"
+    },
+    {
+     "id": "2026-11-29-s17-ostrich",
+     "hook": "He only checks his account when he knows it's good news. (Study Reel S17, V2, person-led opener)",
+     "status": "pending_review",
+     "file": "reels/2026-11-29-s17-ostrich.mp4"
+    },
+    {
+     "id": "2026-11-29-two-plans",
+     "hook": "He looks at his balance. She looks at one number for today. By the 20th, only one of them is short. (two-person parable, exploration, backlog #25)",
+     "status": "pending_review",
+     "file": "reels/2026-11-29-two-plans.mp4"
+    }
+   ]
+  }
+ ]
+}

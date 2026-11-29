@@ -277,7 +277,9 @@ def e_diverge(cv, e, t, T):
     Each series: name, col (orange|ink|grey), dy (end offset in px, + = down), split_at (phrase/seconds; default
     = the element's at). Names sit at the line ends. Optional gap: {text, at} draws a bracket between the first two
     ends with a label. Built 2026-11-28 for V2 Study Reels (the old chart's faint dashed 'others' line hid the result)."""
-    k = T.fade(e, t)
+    k = T.fade(e, t); ti = T.t_in(e)
+    if ti > 0 and not e.get("instant"):                 # a later "at" now hides the axes until then (2026-11-29)
+        k *= ease((t - ti) / 0.35) if t >= ti else 0.0
     if k <= 0: return
     x0, x1, y, base = e["x0"], e["x1"], e["y"], e["base"]
     cv.line([(x0, base), (x1, base)], MUTED, 3, k, caps=False)

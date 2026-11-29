@@ -1,0 +1,413 @@
+{
+ "id": "2026-11-29-two-plans",
+ "format": "diagram",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "cap_style": "karaoke",
+ "cover_at": [
+  0,
+  "one number for today"
+ ],
+ "note": "Exploration lane (backlog #25, animated two-person parable, 'same paycheck, two plans'), opened with bet #5's person-led form. Illustrative example, labelled on screen; no study, no product in the video. Numbers: same $2,000 on the 5th, rent $1,400 due the 20th; he spends $800 by then (short $200); she sets rent aside first, $600 left over 15 days = $40 a day.",
+ "scenes": [
+  {
+   "title": "same *paycheck*",
+   "text": "[curious] He looks at his balance. She looks at one number for today. By the twentieth, only one of them is short.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "HE LOOKS AT HIS BALANCE.",
+     "x": 540,
+     "y": 370,
+     "s": 80,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "SHE LOOKS AT ONE NUMBER.",
+     "x": 540,
+     "y": 465,
+     "s": 80,
+     "w": "d",
+     "col": "orange",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "$2,000",
+     "x": 300,
+     "y": 700,
+     "s": 110,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "balance",
+     "x": 300,
+     "y": 790,
+     "s": 36,
+     "w": "b",
+     "col": "grey",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "$40",
+     "x": 780,
+     "y": 700,
+     "s": 110,
+     "w": "d",
+     "col": "orange",
+     "at": "one number",
+     "pop": true
+    },
+    {
+     "type": "text",
+     "text": "safe today",
+     "x": 780,
+     "y": 790,
+     "s": 36,
+     "w": "b",
+     "col": "grey",
+     "at": "one number"
+    },
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 300,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy"
+      },
+      {
+       "at": "only one",
+       "him": "worried"
+      }
+     ]
+    },
+    {
+     "type": "couple",
+     "show": "her",
+     "x": 780,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "her": "neutral"
+      },
+      {
+       "at": "only one",
+       "her": "happy"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "BY THE 20TH: ONE IS SHORT",
+     "style": "ink",
+     "x": 540,
+     "y": 1318,
+     "s": 40,
+     "at": "twentieth"
+    },
+    {
+     "type": "chip",
+     "text": "illustrative example",
+     "style": "soft",
+     "x": 540,
+     "y": 1392,
+     "s": 28,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "title": "his *plan*",
+   "text": "Same paycheck, same rent. On the fifth, he sees two thousand dollars and thinks he's fine. But rent comes out on the twentieth.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "SAME PAYCHECK. SAME RENT.",
+     "x": 540,
+     "y": 400,
+     "s": 80,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "chip",
+     "text": "Dec 5",
+     "style": "ink",
+     "x": 300,
+     "y": 560,
+     "s": 40,
+     "at": "fifth"
+    },
+    {
+     "type": "text",
+     "text": "$2,000",
+     "x": 300,
+     "y": 690,
+     "s": 110,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 300,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy"
+      },
+      {
+       "at": "But rent",
+       "him": "worried"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "x": 760,
+     "y": 760,
+     "w": 380,
+     "s": 44,
+     "text": "I'm fine.",
+     "tail": "l",
+     "style": "white",
+     "at": "thinks"
+    },
+    {
+     "type": "chip",
+     "text": "rent $1,400 \u00b7 due the 20th",
+     "style": "orange",
+     "x": 540,
+     "y": 1330,
+     "s": 42,
+     "at": "rent comes out"
+    }
+   ]
+  },
+  {
+   "title": "her *plan*",
+   "text": "She set the rent aside first. That leaves six hundred dollars for the fifteen days until rent, so her number is forty a day.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "RENT ASIDE FIRST.",
+     "x": 540,
+     "y": 400,
+     "s": 96,
+     "w": "d",
+     "col": "orange",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "couple",
+     "show": "her",
+     "x": 300,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "her": "neutral"
+      },
+      {
+       "at": "forty a day",
+       "her": "happy"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "rent $1,400: set aside",
+     "style": "ink",
+     "x": 700,
+     "y": 620,
+     "s": 38,
+     "at": "aside"
+    },
+    {
+     "type": "text",
+     "text": "$600 for 15 days",
+     "x": 700,
+     "y": 790,
+     "s": 70,
+     "w": "d",
+     "col": "ink",
+     "at": "six hundred",
+     "pop": true
+    },
+    {
+     "type": "text",
+     "text": "$40 A DAY",
+     "x": 700,
+     "y": 960,
+     "s": 100,
+     "w": "d",
+     "col": "orange",
+     "at": "forty a day",
+     "pop": true
+    }
+   ]
+  },
+  {
+   "title": "the *20th*",
+   "text": "On the twentieth, rent comes out. He's two hundred short. She's fine.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "DEC 20: RENT DAY",
+     "x": 540,
+     "y": 400,
+     "s": 90,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "-$200",
+     "x": 300,
+     "y": 690,
+     "s": 120,
+     "w": "d",
+     "col": "orange",
+     "at": "two hundred short",
+     "pop": true
+    },
+    {
+     "type": "text",
+     "text": "rent paid",
+     "x": 780,
+     "y": 690,
+     "s": 80,
+     "w": "d",
+     "col": "ink",
+     "at": "She's fine",
+     "pop": true
+    },
+    {
+     "type": "couple",
+     "show": "him",
+     "x": 300,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "him": "worried"
+      },
+      {
+       "at": "short",
+       "him": "sad"
+      }
+     ]
+    },
+    {
+     "type": "couple",
+     "show": "her",
+     "x": 780,
+     "y": 1080,
+     "h": 330,
+     "at": 0,
+     "instant": true,
+     "moods": [
+      {
+       "at": 0,
+       "her": "neutral"
+      },
+      {
+       "at": "fine",
+       "her": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "send *it*",
+   "text": "[warm] A balance shows what you have, not what you're free to spend. Send this to the friend who checks their balance and says they're fine.",
+   "elements": [
+    {
+     "type": "text",
+     "text": "A BALANCE SHOWS WHAT YOU HAVE.",
+     "x": 540,
+     "y": 400,
+     "s": 72,
+     "w": "d",
+     "col": "ink",
+     "at": 0,
+     "instant": true
+    },
+    {
+     "type": "text",
+     "text": "NOT WHAT YOU'RE FREE TO SPEND.",
+     "x": 540,
+     "y": 490,
+     "s": 72,
+     "w": "d",
+     "col": "orange",
+     "at": "not what"
+    },
+    {
+     "type": "couple",
+     "x": 540,
+     "y": 900,
+     "h": 340,
+     "gap": 460,
+     "at": "Send this",
+     "labels": [
+      "you",
+      "your friend"
+     ],
+     "moods": [
+      {
+       "at": 0,
+       "him": "happy",
+       "her": "neutral"
+      },
+      {
+       "at": "they're fine",
+       "him": "happy",
+       "her": "happy"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
