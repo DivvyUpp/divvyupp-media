@@ -59,7 +59,9 @@ All commands from the repo root unless noted.
 
 ## Setup
 
-`bash pipeline/setup.sh` installs the Node packages (`remotion/node_modules`) and Remotion's headless browser.
-If the browser download is blocked in a cloud sandbox, `npx playwright install chromium` and pass
-`--browser-executable=<path>` to `remotion render/still`. If Remotion still can't render, stop and tell Srini:
-never fall back to the old Python renderers.
+`bash pipeline/setup.sh` installs the Node packages (`remotion/node_modules`) and a headless browser. In the cloud
+sandbox Remotion can't download its own browser (remotion.media is unreachable), so `remotion.config.ts` uses the
+preinstalled Playwright `chrome-headless-shell` in `/opt/pw-browsers` automatically; no flag is needed (tested
+2026-11-29: stills, a render with audio and the bundled font all pass). Override with
+`REMOTION_BROWSER_EXECUTABLE=<path>`. If Remotion still can't render, stop and tell Srini: never fall back to the old
+Python renderers.
