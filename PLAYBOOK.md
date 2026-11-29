@@ -195,19 +195,22 @@ content. Never present "hit your savings goal AND stay within your spending limi
 measures *effective* savings, which already counts overspending (a $1,000 goal, $1,000 moved to savings, then $300
 overspent = $700 effective savings). The savings goal is the only success criterion.
 
-**Episode 0, "Day Zero" (v2, approved direction 2026-11-29; about 69 s; ElevenLabs voice, Srini's still photo in a
-round frame; Remotion project `remotion/`, composition `Day0V2`):**
-"I've spent twenty-five years solving complex problems with technology. Yet I struggled with something surprisingly
-basic: keeping the money I earned. Ten years ago, I took a shot at a startup: a collaborative video app. You'd start a
-video, and your friends would add theirs. We raised money and grew it to thousands of users. Then the world moved to
-Musical.ly, which became TikTok, and we couldn't figure out how to scale. Since then, I've led teams whose technology
-reaches over 100 million people. To fix my own money, I built a system: save first, then know exactly what you can
-safely spend, every day. That's DivvyUpp. Now I want to find out if it works for other people. The beta is completely
-free. But here's where it gets interesting. After the beta, if you reach your monthly savings goal, you pay $9.99. If
-you don't, you pay nothing. Because a budgeting app should earn its money by helping you keep yours. No marketing
-background. Four followers. My first goal: 100 people hitting their savings goal. Can I build a business that only
-succeeds when its customers do? I don't know yet. I'll build it in public, numbers included. This is Day Zero."
-The hook (contrast: 25 years of solving problems, couldn't keep the money) must read in full on frame 1.
+**Episode 0, "Day Zero" (v3, Srini 2026-11-29; about 72 s; ElevenLabs voice, his still photo in a round frame;
+Remotion project `remotion/`, composition `Day0V3`). Order: credential + confession hook, the fix, proof, free beta,
+the bet as a contrast with other apps, the startup as "my second shot", the open question, Day Zero. The startup sits
+at the end on purpose: next to "four followers" it reads as stakes, not as a failure in the middle of the pitch.**
+"I've led teams that have built technology used by over 100 million people. But for years, I couldn't keep the money I
+earned. Good salary. No system. So I built one for myself. No budgeting, no spreadsheets: it sorts every expense into
+fixed or flexible on its own. You save first, and it tells you exactly what you can safely spend, every day. That's
+DivvyUpp. I use it with my own money, and I save about a thousand dollars a month. Now I want to find out if it works
+for other people. The beta is completely free. But here's where it gets interesting. Most budgeting apps charge you
+every month, whether you save a dollar or not. I think that's backwards. After the beta, you pay $9.99 only in a month
+you hit your savings goal. Miss it, and you pay nothing. If you don't succeed, I don't get paid. Ten years ago, I took
+my first shot at a startup. We grew it to thousands of users, but couldn't make it scale. This is my second shot. No
+marketing background. Four followers. My first goal: 100 people hitting their savings goal. Can I build a business
+that only succeeds when its customers do? I don't know yet. I'll build it in public, numbers included. This is Day
+Zero."
+The hook must read in full on frame 1. The collaborative-video and Musical.ly details belong to episode 2.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
