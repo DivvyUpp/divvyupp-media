@@ -203,7 +203,7 @@ startup is a credential ("my first startup, around collaborative video and trivi
 sets up "this is my second, and this one is personal". "Zero marketing background, four followers" is its own light,
 self-deprecating beat.**
 "I've led teams that have built technology used by over 100 million people. But for years, I couldn't keep the money I
-earned. Good salary. No system. So I built one for myself. No budgeting, no spreadsheets: it sorts every expense into
+earned. Good salary. No system. I'm Srini, and I built one for myself. No budgeting, no spreadsheets: it sorts every expense into
 fixed or flexible on its own. You save first, and it tells you exactly what you can safely spend, every day. That's
 DivvyUpp. I use it with my own money, and now I save every single month. Ten years ago, I built my first startup,
 around collaborative video and trivia. This is my second. And this one is personal. Now I want to find out if it works
@@ -216,7 +216,8 @@ But I'm on a mission: help 100 people hit their savings goal, and build a strong
 future. Can I build a business that only succeeds when its customers do? I don't know yet. I'll build it in public,
 numbers included. This is Day Zero. Follow along, and I'll show you every number."
 One spoken ask only, with a reason ("Follow along, and I'll show you every number."); the beta link goes in the
-caption ("Free beta: link in bio"), never a second spoken ask. The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
+caption ("Free beta: link in bio"), never a second spoken ask. His name: a "Srini · Founder, DivvyUpp" tag under the photo from frame 1, and spoken once at the turn ("I'm Srini, and I
+built one"), never as the opening line. The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
