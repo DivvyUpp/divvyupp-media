@@ -34,6 +34,32 @@
           "permalink": "https://www.instagram.com/p/DgVom2TBG_N"
         }
       ]
+    },
+    {
+      "started_at": "2026-11-29T16:57:00-05:00",
+      "finished_at": "2026-11-29T17:02:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted 2026-11-29-founder-day-zero (Founder series Day Zero) to Instagram and YouTube Shorts; TikTok is paused. S17 waits for the 10pm slot (not before 21:00).",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-29-founder-day-zero",
+          "hook": "Day Zero: I couldn't keep the money I earned, so I built a system",
+          "status": "posted",
+          "file": "reels/2026-11-29-founder-day-zero.mp4",
+          "permalink": "https://www.instagram.com/p/DgV2dVAynqU"
+        }
+      ]
     }
   ]
 }
