@@ -780,7 +780,7 @@
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "posted",
   "post_date": "2026-11-29",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
@@ -795,7 +795,15 @@
   "first_comment": "📄 The study: Olson, Rick, Small & Finkel, Journal of Consumer Research, 2023 (Kellogg Insight summary)\nhttps://insight.kellogg.northwestern.edu/article/key-to-happy-marriage-joint-bank-account",
   "topic_family": "S10",
   "parent_id": "2026-11-28-s10-v2",
-  "note": "Hook-only test vs 2026-11-28-s10-v2 (scenes 2-4 identical). TikTok is paused; TikTok only ever gets distinct videos, and S10 is already on TikTok several times, so do not send this one there. | v2 (2026-11-29 ~15:00 ET): rebuilt in the Founder-series Remotion style (src/S10Person.tsx), line changed to 'stayed happy over the same two years', designed cover. Approved by Srini in chat 2026-11-29 ~15:00 ET: post now (Instagram + YouTube). No longer a hook-only test: see Card A addendum."
+  "note": "Hook-only test vs 2026-11-28-s10-v2 (scenes 2-4 identical). TikTok is paused; TikTok only ever gets distinct videos, and S10 is already on TikTok several times, so do not send this one there. | v2 (2026-11-29 ~15:00 ET): rebuilt in the Founder-series Remotion style (src/S10Person.tsx), line changed to 'stayed happy over the same two years', designed cover. Approved by Srini in chat 2026-11-29 ~15:00 ET: post now (Instagram + YouTube). No longer a hook-only test: see Card A addendum.",
+  "instagram_postproxy_id": "jdtpmlz",
+  "instagram_url": "https://www.instagram.com/p/DgVom2TBG_N",
+  "instagram_id": "DgVom2TBG_N",
+  "posted_at": "2026-11-29T14:59:26-05:00",
+  "first_comment_id": "17882096931563781",
+  "youtube_postproxy_id": "DjtZzrd",
+  "youtube_url": "https://www.youtube.com/watch?v=YSIcdpLZ7io",
+  "youtube_id": "YSIcdpLZ7io"
  },
  {
   "kind": "main",

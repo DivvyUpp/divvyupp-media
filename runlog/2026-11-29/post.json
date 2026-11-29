@@ -8,6 +8,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post. Today's three Reels (2026-11-29-s10-person, s17-ostrich, two-plans) are still pending review."
+    },
+    {
+      "started_at": "2026-11-29T14:57:07-05:00",
+      "finished_at": "2026-11-29T15:01:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted 2026-11-29-s10-person (S10 Remotion rebuild) to Instagram and YouTube Shorts; TikTok is paused. Founder Day Zero is approved and waits for the next slot.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-29-s10-person",
+          "hook": "She pays the rent. He pays the groceries. Couples like them got less happy over two years.",
+          "status": "posted",
+          "file": "reels/2026-11-29-s10-person-v2.mp4",
+          "permalink": "https://www.instagram.com/p/DgVom2TBG_N"
+        }
+      ]
     }
   ]
 }
