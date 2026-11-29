@@ -1,74 +1,81 @@
 {
- "run": "post",
- "date": "2026-11-28",
- "attempts": [
-  {
-   "started_at": "2026-11-28T09:00:30-05:00",
-   "finished_at": "2026-11-28T09:05:10-05:00",
-   "status": "ok",
-   "trigger": "manual",
-   "summary": "Posted the paycheck jar Reel (wordless exploration, 'Money in: payday. Money out: every day.') at 9:00 ET as Srini asked, on Instagram, TikTok and YouTube.",
-   "reels": [
+  "run": "post",
+  "date": "2026-11-28",
+  "attempts": [
     {
-     "id": "2026-11-28-paycheck-jar",
-     "hook": "Money in: payday. Money out: every day. (wordless paycheck jar, exploration)",
-     "status": "posted",
-     "file": "reels/2026-11-28-paycheck-jar.mp4",
-     "permalink": "https://www.instagram.com/p/DgSbEVxOpCW"
-    }
-   ]
-  },
-  {
-   "started_at": "2026-11-28T11:58:31-05:00",
-   "finished_at": "2026-11-28T12:02:23-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Noon slot: posted the S15 chores Study Reel ('Hate folding laundry?') on Instagram, TikTok and YouTube Shorts via Postproxy; first comment with the study link posted (pin it in the app).",
-   "outputs": [
-    {
-     "label": "Queue",
-     "path": "queue.json"
+      "started_at": "2026-11-28T09:00:30-05:00",
+      "finished_at": "2026-11-28T09:05:10-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Posted the paycheck jar Reel (wordless exploration, 'Money in: payday. Money out: every day.') at 9:00 ET as Srini asked, on Instagram, TikTok and YouTube.",
+      "reels": [
+        {
+          "id": "2026-11-28-paycheck-jar",
+          "hook": "Money in: payday. Money out: every day. (wordless paycheck jar, exploration)",
+          "status": "posted",
+          "file": "reels/2026-11-28-paycheck-jar.mp4",
+          "permalink": "https://www.instagram.com/p/DgSbEVxOpCW"
+        }
+      ]
     },
     {
-     "label": "Experiment log",
-     "path": "experiment-log.csv"
-    }
-   ],
-   "reels": [
-    {
-     "id": "2026-11-28-s15-chores",
-     "hook": "Hate folding laundry? Paying to skip a chore put people in a better mood than buying themselves a thing. (Study Reel S15, V2)",
-     "status": "posted",
-     "file": "reels/2026-11-28-s15-chores.mp4",
-     "permalink": "https://www.instagram.com/p/DgSvVWfJw4w"
-    }
-   ]
-  },
-  {
-   "started_at": "2026-11-28T16:57:20-05:00",
-   "finished_at": "2026-11-28T17:03:30-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "5pm slot: posted the S16 fresh-start Study Reel ('Next month is Tuesday') on Instagram, TikTok and YouTube Shorts via Postproxy; first comment with the study link posted (pin it in the app).",
-   "outputs": [
-    {
-     "label": "Queue",
-     "path": "queue.json"
+      "started_at": "2026-11-28T11:58:31-05:00",
+      "finished_at": "2026-11-28T12:02:23-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Noon slot: posted the S15 chores Study Reel ('Hate folding laundry?') on Instagram, TikTok and YouTube Shorts via Postproxy; first comment with the study link posted (pin it in the app).",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-28-s15-chores",
+          "hook": "Hate folding laundry? Paying to skip a chore put people in a better mood than buying themselves a thing. (Study Reel S15, V2)",
+          "status": "posted",
+          "file": "reels/2026-11-28-s15-chores.mp4",
+          "permalink": "https://www.instagram.com/p/DgSvVWfJw4w"
+        }
+      ]
     },
     {
-     "label": "Experiment log",
-     "path": "experiment-log.csv"
-    }
-   ],
-   "reels": [
+      "started_at": "2026-11-28T16:57:20-05:00",
+      "finished_at": "2026-11-28T17:03:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "5pm slot: posted the S16 fresh-start Study Reel ('Next month is Tuesday') on Instagram, TikTok and YouTube Shorts via Postproxy; first comment with the study link posted (pin it in the app).",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-28-s16-tuesday",
+          "hook": "Keep saying you'll start saving next month? Next month is Tuesday. (Study Reel S16, V2)",
+          "status": "posted",
+          "file": "reels/2026-11-28-s16-tuesday.mp4",
+          "permalink": "https://www.instagram.com/p/DgTRrXDA_HQ"
+        }
+      ]
+    },
     {
-     "id": "2026-11-28-s16-tuesday",
-     "hook": "Keep saying you'll start saving next month? Next month is Tuesday. (Study Reel S16, V2)",
-     "status": "posted",
-     "file": "reels/2026-11-28-s16-tuesday.mp4",
-     "permalink": "https://www.instagram.com/p/DgTRrXDA_HQ"
+      "started_at": "2026-11-28T21:57:48-05:00",
+      "finished_at": "2026-11-28T21:57:54-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post (10pm slot)."
     }
-   ]
-  }
- ]
+  ]
 }
