@@ -163,8 +163,11 @@ still overspends.
 
 **Founder facts (stated by Srini, 2026-11-28 and 2026-11-29; use only these, never inflate them):**
 - About 25 years building technology. A full-time job alongside DivvyUpp. No marketing background.
-- 2016 startup: a collaborative video platform, venture-backed, grew it to thousands of users, before TikTok; it
-  did not scale. Say "thousands of users", never a precise count (Srini, 2026-11-29). Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
+- Startup about ten years ago (2016): a collaborative video app, venture-backed. You started a video and friends added
+  their clips to it; no other platform did that then. It grew to thousands of users, then the market moved to
+  Musical.ly (lip-sync), which became TikTok, and it couldn't grow further. Say "ten years ago" in voice (show 2016 on
+  screen) and "thousands of users"; never 100,000. Never claim another company copied the format. It later pivoted
+  to everyday trivia questions with a few million answers; that count is Srini's estimate, not for use without a source. Say "thousands of users", never a precise count (Srini, 2026-11-29). Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
   Musical.ly investor around the time Musical.ly was acquired for around a billion dollars; say "around a billion",
   never a precise figure.
 - Led teams whose apps and mobile SDKs reach over 100 million users, and whose products enabled over $100 million in
@@ -183,20 +186,28 @@ still overspends.
   with "after the beta" in the voiceover, on screen or in the caption of the same Reel.
 - The outcome is the **savings goal only**. Never add "or overspend" or any second condition (Srini, 2026-11-28).
 - Never "you only pay if it works" without the savings-goal condition, and never a price without it.
+- A price may be said once the condition sits next to it: "After the beta, if you reach your monthly savings goal, you
+  pay $9.99. If you don't, you pay nothing." (Srini approved for Day Zero, 2026-11-29.) Never "once we launch".
 
-**Episode 0, "Day Zero" (approved by Srini 2026-11-29; about 60 s; his voice over his still photo in a round frame,
-Real Numbers style, `hooks/2026-11-29-founder-ep0.json`, every scene animated to the words):**
-"I've spent twenty-five years building technology. In 2016, I took a shot at a startup: a video app, before TikTok.
-We grew it to thousands of users, but couldn't scale it any further. Since then, I've led teams whose technology
-reaches over 100 million people. But I was making good money, and not keeping enough of it. So I built a system for
-myself: save first, then know exactly what you can safely spend, every day. That's DivvyUpp. Now I want to find out
-if it works for other people. So I'm opening a free beta that anyone can try. You pay absolutely nothing. Here's
-what's different. Most budgeting apps charge you every month, whether or not they help you reach your goals. I want
-to change that. I only want to get paid when you get the result you came for. So after the beta, you pay the
-subscription only in a month you hit your savings goal. No marketing background. Four followers. My first goal: 100
-people hitting their savings goal. I'll build it in public, numbers included. This is Day Zero."
-No price in this script, and no claim about other apps' prices (no checked source). Never say other apps offer "no
-guaranteed outcomes": it implies DivvyUpp guarantees one.
+**Messaging principle (Srini, 2026-11-29; applies to ALL DivvyUpp content): Savings is the outcome. Safe-to-spend is
+the mechanism. DivvyUpp is the system.** Market the outcome; explain the mechanism only in separate educational
+content. Never present "hit your savings goal AND stay within your spending limit" as two conditions: DivvyUpp
+measures *effective* savings, which already counts overspending (a $1,000 goal, $1,000 moved to savings, then $300
+overspent = $700 effective savings). The savings goal is the only success criterion.
+
+**Episode 0, "Day Zero" (v2, approved direction 2026-11-29; about 69 s; ElevenLabs voice, Srini's still photo in a
+round frame; Remotion project `remotion/`, composition `Day0V2`):**
+"I've spent twenty-five years solving complex problems with technology. Yet I struggled with something surprisingly
+basic: keeping the money I earned. Ten years ago, I took a shot at a startup: a collaborative video app. You'd start a
+video, and your friends would add theirs. We raised money and grew it to thousands of users. Then the world moved to
+Musical.ly, which became TikTok, and we couldn't figure out how to scale. Since then, I've led teams whose technology
+reaches over 100 million people. To fix my own money, I built a system: save first, then know exactly what you can
+safely spend, every day. That's DivvyUpp. Now I want to find out if it works for other people. The beta is completely
+free. But here's where it gets interesting. After the beta, if you reach your monthly savings goal, you pay $9.99. If
+you don't, you pay nothing. Because a budgeting app should earn its money by helping you keep yours. No marketing
+background. Four followers. My first goal: 100 people hitting their savings goal. Can I build a business that only
+succeeds when its customers do? I don't know yet. I'll build it in public, numbers included. This is Day Zero."
+The hook (contrast: 25 years of solving problems, couldn't keep the money) must read in full on frame 1.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
