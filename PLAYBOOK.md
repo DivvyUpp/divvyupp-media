@@ -115,8 +115,8 @@ of it. Two lines are already adjusted to the pricing rules below (marked †).
 
 > I've spent the last 25 years building technology and solving problems.
 >
-> Back in 2016, I took a shot at entrepreneurship. We built a collaborative video platform, raised money and grew to
-> around 100,000 users. This was before TikTok took over the world. At one point, I was sitting in the office of an
+> Back in 2016, I took a shot at entrepreneurship. We built a collaborative video platform, raised money and grew it to
+> thousands of users. This was before TikTok took over the world. At one point, I was sitting in the office of an
 > early Musical.ly investor when the company was acquired for around a billion dollars. They went on to become a
 > global phenomenon. We couldn't figure out how to scale.
 >
@@ -163,8 +163,8 @@ still overspends.
 
 **Founder facts (stated by Srini, 2026-11-28 and 2026-11-29; use only these, never inflate them):**
 - About 25 years building technology. A full-time job alongside DivvyUpp. No marketing background.
-- 2016 startup: a collaborative video platform, venture-backed, grew to around 100,000 users, before TikTok; it did
-  not scale. Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
+- 2016 startup: a collaborative video platform, venture-backed, grew it to thousands of users, before TikTok; it
+  did not scale. Say "thousands of users", never a precise count (Srini, 2026-11-29). Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
   Musical.ly investor around the time Musical.ly was acquired for around a billion dollars; say "around a billion",
   never a precise figure.
 - Led teams whose apps and mobile SDKs reach over 100 million users, and whose products enabled over $100 million in
@@ -184,15 +184,19 @@ still overspends.
 - The outcome is the **savings goal only**. Never add "or overspend" or any second condition (Srini, 2026-11-28).
 - Never "you only pay if it works" without the savings-goal condition, and never a price without it.
 
-**Episode 0, "Day Zero" (about 45 s; Srini's voice over his still photo in a round frame, Real Numbers style,
-`make_realnumbers_reel.py` with `"presenter"` and `"audio"`):**
-"I've spent 25 years building technology. In 2016, I took a shot at a startup: a video app, before TikTok. We grew to
-about 100,000 users, and couldn't figure out how to scale. Since then, I've led teams whose technology reaches over
-100 million people. But I was making good money, and not keeping enough of it. So I built a system for myself: save
-first, then know exactly what you can safely spend, every day. That's DivvyUpp. Now I want to find out if it works
-for other people. After the beta, you pay $9.99 only in a month you hit your savings goal. Miss it, and you pay
-nothing. A full-time job. No marketing background. Four followers. My first goal: 100 people hitting their savings
-goal. I'll build it in public, numbers included. This is Day Zero."
+**Episode 0, "Day Zero" (approved by Srini 2026-11-29; about 60 s; his voice over his still photo in a round frame,
+Real Numbers style, `hooks/2026-11-29-founder-ep0.json`, every scene animated to the words):**
+"I've spent twenty-five years building technology. In 2016, I took a shot at a startup: a video app, before TikTok.
+We grew it to thousands of users, but couldn't scale it any further. Since then, I've led teams whose technology
+reaches over 100 million people. But I was making good money, and not keeping enough of it. So I built a system for
+myself: save first, then know exactly what you can safely spend, every day. That's DivvyUpp. Now I want to find out
+if it works for other people. So I'm opening a free beta that anyone can try. You pay absolutely nothing. Here's
+what's different. Most budgeting apps charge you every month, whether or not they help you reach your goals. I want
+to change that. I only want to get paid when you get the result you came for. So after the beta, you pay the
+subscription only in a month you hit your savings goal. No marketing background. Four followers. My first goal: 100
+people hitting their savings goal. I'll build it in public, numbers included. This is Day Zero."
+No price in this script, and no claim about other apps' prices (no checked source). Never say other apps offer "no
+guaranteed outcomes": it implies DivvyUpp guarantees one.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
