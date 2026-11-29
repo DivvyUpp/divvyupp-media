@@ -1,0 +1,13 @@
+{"run": "research", "date": "2026-11-29", "attempts": [{
+  "started_at": "2026-11-29T05:57:00-05:00", "finished_at": "2026-11-29T06:04:00-05:00",
+  "status": "partial", "trigger": "scheduled",
+  "summary": "Openings: s10-v2 skip rose from 53% to 81% as reach widened to 621. In 878 niche Shorts, titles about a person hit 3x+ 25% of the time vs 2% for 'you' call-outs, so the proven but unbuilt bet #5 (third-person opening) is proposed next. Added bet #16 (founder confession opener, needs proof) and pitched studies S38-S41.",
+  "blocker": "Partial: study PDFs, AOL and Reddit hosts are blocked by the network policy, so S38-S41 numbers and two audience phrases come from search excerpts.",
+  "outputs": [
+    {"label": "Research brief", "path": "research/2026-11-29.md"},
+    {"label": "Backlog", "path": "backlog.md"},
+    {"label": "Study bank (S38-S41 pitched)", "path": "research/study-bank.md"},
+    {"label": "Pain language", "path": "research/pain-language.md"},
+    {"label": "Shorts pull", "path": "research/shorts-2026-11-29.csv"}
+  ]
+}]}

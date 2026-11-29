@@ -23,6 +23,8 @@ first line of a Reel. Phrases only: no usernames or anything that identifies a p
 | "This has been so freeing" (after cutting gifts to kids only, on a set budget per child) | same Short | https://www.youtube.com/shorts/E7c5m8TsiVM | 2026-11-26 | 1 |
 | "Killing himself so she can stay home" (about a one-income dad on long hours; the top comments pile on the wife, 6,292 likes) | YouTube comments, Caleb Hammer "Stay-At-Home Mom VS Dad With TWO Jobs" (2.7x) | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-11-27 | 3 (also "Poor guy is TIRED!", "That poor guy. Can see the exhaustion") |
 | "The problem is a lack of appreciation of what the other side is contributing" (a minority view, 5 likes) | same Short | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-11-27 | 1 |
+| "Money comes in and money goes out and I'm not even sure where it goes" (a $180K earner, age 24; commenters told him to budget and check his bank activity) | Reddit post, quoted in Benzinga coverage on AOL (seen in a search summary; aol.com and reddit.com blocked, so neither page was opened) | https://www.aol.com/articles/poor-background-making-180k-24-153052680.html | 2026-11-29 | 1 |
+| "Thought I'd find the problem" (after 4 months tracking every dollar, still broke) | Reddit post, as headlined in AOL/Benzinga coverage (not opened: aol.com blocked) | https://www.aol.com/articles/spent-4-months-tracking-every-040109467.html | 2026-11-29 | 1 |
 
 ## What the comments say about *how* to speak to this pain (2026-11-23)
 Under Shorts about well-paid people with nothing left, most top comments **judge** the person instead of relating:
