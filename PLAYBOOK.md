@@ -49,6 +49,8 @@ Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyu
   mentions the 90-day guarantee, refunds or a subscription. Caption line: "DivvyUpp is free while we're in beta. Get
   started at divvyupp.com". The old guarantee Reels (Nov 15-19) stay up as they are; their captions were changed in
   `queue.json` (old text kept as `caption_before_beta`) and Srini edits them by hand in Instagram.
+  **Exception (Srini, 2026-11-28): Founder series Reels** may describe the outcome pricing, worded only as that
+  section allows ("after the beta", savings goal only). All other formats keep this rule.
 - No competitor names, no maths equations on screen, no invented testimonials. The founder figure is
   "about $1,000 a month" saved; don't inflate it.
 
@@ -84,6 +86,62 @@ the same promise they just heard. The site headline is "Know what you can safely
 as the closing promise, and never in a way that implies DivvyUpp moves or holds money (it's read-only). Study Reels
 have no product line at all; this applies to formats that end on DivvyUpp. If the site headline changes, change
 this line to match.
+
+## Founder series (Srini, 2026-11-28)
+A founder-led series, in Srini's own face and voice, built on a four-step frame: underdog, credibility, conviction,
+quest. The frame is about Srini as a person, not about one budget scenario. It runs alongside the other formats; it
+does not replace them. It is exempt from the "pain moment needs research proof" rule, because its story is Srini's,
+but every number in it must come from the founder facts below.
+
+**The quest (the question the whole series follows):** *Can a budgeting company make money by helping people keep
+theirs?* Measured as: can DivvyUpp get **100 people to hit their monthly savings goal**. Progress is shown only as a
+total from the app's recorded savings-goal outcomes, never anyone's amounts, names or accounts.
+
+**The three statements** (reuse them word for word across Reels):
+1. Pain: "Making money and keeping money are two very different skills."
+2. Philosophy: "Save first. Spend what's left. Not the other way around."
+3. Business experiment: "If you don't succeed, I don't get paid."
+
+**Founder facts (stated by Srini, 2026-11-28; use only these, never inflate them):**
+- About 25 years building software.
+- A venture-backed startup in 2016: a short-video app before TikTok. It raised money and did not scale.
+  Say "a short-video app, before TikTok", not "a version of TikTok".
+- Led teams whose apps and mobile SDKs reach over 100 million users, and whose products enabled over $100 million in
+  revenue.
+- Leads work on how AI and agentic development help teams.
+- Made good money and still struggled to keep it; built DivvyUpp for himself; now saves about $1,000 a month with it.
+- Never name his employer, past or present.
+- **Not cleared yet:** Srini's past credit card debt. Ask Srini for the figure and his OK in chat for that Reel (it is not stored here: this repo is public),
+  and never imply DivvyUpp paid it off.
+- One credential per Reel. Reveal the background gradually; never read out a resume.
+
+**Pricing wording (the only allowed forms while the beta runs):**
+- "After the beta, if you miss your savings goal, that month is free." / "If you don't succeed, I don't get paid."
+  with "after the beta" in the voiceover, on screen or in the caption of the same Reel.
+- The outcome is the **savings goal only**. Never add "or overspend" or any second condition (Srini, 2026-11-28).
+- Never "you only pay if it works" without the savings-goal condition, and never a price without it.
+
+**Episode 0 (about 30-35 s, Srini on camera):**
+"I've spent 25 years building software. I've led teams whose technology reached over 100 million people. But
+despite making good money, I struggled to keep it. So I built a budgeting app for myself. Now I'm on a mission to
+help 100 people reach their monthly savings goals. And here's the catch: after the beta, if you miss your savings
+goal, you don't pay. I want to see if I can build a business that only succeeds when you do. Follow the experiment."
+Show the follower count and the 713 Reel views a month on screen instead of saying them.
+
+**Episode list (one idea per Reel):**
+| Ep | Hook |
+|---|---|
+| 0 | Can I build a business that only succeeds when you do? |
+| 1 | How I made good money and still ended up in credit card debt. (Debt figure only once cleared, see above.) |
+| 2 | I built a short-video app in 2016, before TikTok. It failed. |
+| 3 | Why making more money doesn't necessarily make you wealthier. |
+| 4 | Why I'm building a budgeting app you might never have to pay for. (Caption says "after the beta".) |
+| 5 | The one number I check before spending money every day. |
+| 6 | Can AI help a solo founder build a real company? (AI stays a side story; the viewer's money is the main one.) |
+| 7 | Week one of the experiment: the real numbers. |
+
+The "Real Numbers" December budget story (Srini's own overspending and his $400 December test) is one storyline
+inside this series. Episodes that film anyone else need their consent and show totals only.
 
 ## Story Reels and presenter characters (agreed with Srini 2026-11-15)
 A story Reel tells the whole loop, not just a hook: pain → save first (approved body, part 1) → the daily/weekly
