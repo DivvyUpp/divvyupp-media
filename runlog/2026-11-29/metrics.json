@@ -1,0 +1,31 @@
+{
+ "run": "metrics",
+ "date": "2026-11-29",
+ "attempts": [
+  {
+   "started_at": "2026-11-29T05:54:55-05:00",
+   "finished_at": "2026-11-29T05:56:48-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Read 20 Reels from the last 8 days via Windsor. Followers: 5 (up from 4). Non-follower views yesterday: 880. Logged read_d1 for 2026-11-28-paycheck-jar (137 views, 0 shares), -s15-chores (120 views, 0 shares) and -s16-tuesday (69 views, 1 share, 17.2 sends per 1,000 reached), read_72h for 2026-11-26-s10-joint, -s11-fights and 2026-11-27-savings-tiers. Filled media_id by shortcode for the 3 Postproxy posts of 2026-11-28 in queue.json and experiment-log.csv. 2026-11-28-s10-v2 is now at 683 views with skip 81.2%. TikTok/YouTube are added by the 06:05 run.",
+   "outputs": [
+    {
+     "label": "Instagram numbers",
+     "path": "metrics/2026-11-29.json"
+    },
+    {
+     "label": "Experiment log",
+     "path": "experiment-log.csv"
+    },
+    {
+     "label": "Followers",
+     "path": "followers.csv"
+    },
+    {
+     "label": "Queue (media_id filled)",
+     "path": "queue.json"
+    }
+   ]
+  }
+ ]
+}
