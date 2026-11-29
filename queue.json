@@ -807,20 +807,22 @@
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-29",
-  "format": "diagram",
+  "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
   "id": "2026-11-29-s17-ostrich",
-  "file": "reels/2026-11-29-s17-ostrich.mp4",
-  "cover": "reels/2026-11-29-s17-ostrich_cover.jpg",
+  "file": "reels/2026-11-29-s17-ostrich-v2.mp4",
+  "cover": "reels/2026-11-29-s17-ostrich-v2_cover.jpg",
   "spec": "hooks/2026-11-29-s17-ostrich.json",
   "lane": "exploit",
   "hook": "He only checks his account when he knows it's good news. (Study Reel S17, V2, person-led opener)",
   "caption": "He only checks his account when he knows it's good news. He's not alone.\n\nResearchers looked at Vanguard data on 1.1 million investors: after the market dropped, they logged in to their accounts 9.5% less. They call it the ostrich effect. (Investors only, and the authors note that looking away may also stop people panic-selling. The guy above is an example.)\n\nTry it: put one money check on your calendar each week, good week or bad.\n\nStudy: Sicherman, Loewenstein, Seppi & Utkus, \"Financial Attention,\" Review of Financial Studies, 2016. Link in the comments.\n\nSend this to the friend who won't open their banking app 🙈\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #moneytips #ostricheffect #moneyhabits #research",
   "tiktok_caption": "He only checks his account when he knows it's good news. He's not alone.\n\nResearchers looked at Vanguard data on 1.1 million investors: after the market dropped, they logged in to their accounts 9.5% less. They call it the ostrich effect. (Investors only, and the authors note that looking away may also stop people panic-selling. The guy above is an example.)\n\nTry it: put one money check on your calendar each week, good week or bad.\n\nStudy: Sicherman, Loewenstein, Seppi & Utkus, \"Financial Attention,\" Review of Financial Studies, 2016.\n\nSend this to the friend who won't open their banking app 🙈\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #moneytips #ostricheffect #moneyhabits #research",
   "topic_family": "S17",
-  "first_comment": "📄 The study: Sicherman, Loewenstein, Seppi & Utkus, \"Financial Attention,\" Review of Financial Studies, 2016\nhttps://www.cmu.edu/dietrich/sds/docs/loewenstein/FinancialAttention.pdf"
+  "first_comment": "📄 The study: Sicherman, Loewenstein, Seppi & Utkus, \"Financial Attention,\" Review of Financial Studies, 2016\nhttps://www.cmu.edu/dietrich/sds/docs/loewenstein/FinancialAttention.pdf",
+  "not_before": "21:00",
+  "note": " | v2 (2026-11-29): rebuilt in the Founder-series Remotion style (src/S17Ostrich.tsx), script unchanged, designed cover. Approved by Srini in chat 2026-11-29 ~15:20 ET for the 10pm slot (not_before 21:00 so the Founder Reel keeps the 5pm slot). Package test: see Card B addendum."
  },
  {
   "kind": "main",
