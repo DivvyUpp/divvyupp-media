@@ -4,6 +4,9 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; CACHE="$HERE/.cache"; mkdir -p "$CACHE"
 # python3 -m pip, not pip: in the cloud sandbox `pip` belongs to Python 3.13 while `python3` is 3.11 (2026-11-29)
 python3 -m pip install -q kokoro-onnx soundfile numpy pillow cairosvg onnx librosa --break-system-packages 2>/dev/null || python3 -m pip install -q kokoro-onnx soundfile numpy pillow cairosvg onnx librosa
+# The sandbox's system Pillow is built for another Python and breaks `from PIL import Image`; pip counts it as installed,
+# so force our own copy (cloud test, 2026-11-29). Harmless where Pillow is already fine.
+python3 -c "from PIL import Image" 2>/dev/null || python3 -m pip install -q --ignore-installed pillow --break-system-packages 2>/dev/null || python3 -m pip install -q --ignore-installed pillow
 command -v ffmpeg >/dev/null || { echo "ffmpeg is required"; exit 1; }
 REL=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s "$CACHE/kokoro.onnx" ] || curl -sSL -o "$CACHE/kokoro.onnx" "$REL/kokoro-v1.0.onnx"
