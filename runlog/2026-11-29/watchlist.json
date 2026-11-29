@@ -1,0 +1,6 @@
+{"run": "watchlist", "date": "2026-11-29", "attempts": [{
+  "started_at": "2026-11-29T05:00:00-05:00", "finished_at": "2026-11-29T05:17:00-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Re-checked all 28 accounts: none removed. Added 4 niche accounts (Tyler Gardner, Mike the Credit Guy, Keeping It Real With Credit, American Consumer Credit Counseling); niche list now 23. 40 topic searches and ~50 handle look-ups vetted; near misses (Her First 100K at 49,900 subs) still out.",
+  "outputs": [{"label": "Watchlist", "path": "research/watchlist.md"}, {"label": "Watchlist CSV", "path": "research/watchlist.csv"}]
+}]}
