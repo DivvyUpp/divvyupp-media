@@ -210,11 +210,13 @@ around collaborative video and trivia. This is my second. And this one is person
 for other people. The beta is completely free. But here's where it gets interesting. Most budgeting apps charge you
 every month, whether you save a dollar or not. I think that's backwards. After the beta, you pay only in a month you
 hit your savings goal. Miss it, and you pay nothing. I don't want your money unless I'm helping you keep it. Now, full
-disclosure. I have zero marketing background. And my Instagram has exactly four followers. Thank you, all four of you.
+disclosure. I have zero marketing background. And my Instagram has exactly four followers. (Music stops; a cricket hops
+across, chirping.) Thank you, all four of you.
 But I'm on a mission: help 100 people hit their savings goal, and build a stronger foundation for their financial
 future. Can I build a business that only succeeds when its customers do? I don't know yet. I'll build it in public,
-numbers included. This is Day Zero."
-The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
+numbers included. This is Day Zero. Follow along, and I'll show you every number."
+One spoken ask only, with a reason ("Follow along, and I'll show you every number."); the beta link goes in the
+caption ("Free beta: link in bio"), never a second spoken ask. The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
