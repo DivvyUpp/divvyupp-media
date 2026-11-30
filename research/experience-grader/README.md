@@ -41,3 +41,24 @@ payoff (v1) 0.42. A model judging titles alone was at chance (`../gate-tests/cal
 - Text only: it can't see faces, celebrity, visuals or audio energy, and it can't separate two hooks on the same body
   (s10-v2 and s10-person both score ~22). Hooks are settled by A/B pairs (PLAYBOOK).
 - YouTube breakout is a proxy for Instagram sends. Our own Reels replace the proxy as they accumulate.
+
+## v2 + one image (2026-11-30, same day)
+`grader_vis.py` adds the Short's cover image (YouTube thumbnail URL, passed to the model, nothing downloaded) and one
+item, `visual_hook` ("would the first frame alone stop a scroller?"). Combined score = experience score + 4 ×
+visual_hook (weight set on dev).
+
+| | Dev | **Held-out test** |
+|---|---|---|
+| Text only (v2) | 0.75 | 0.73 |
+| Text + image, experience score | 0.75 | 0.77 |
+| visual_hook alone | 0.71 | 0.63 |
+| **Combined** | 0.78 | **0.78** (95% range 0.66–0.88) |
+
+One image adds about 5 points on held-out channels. Full frames (first frame + a few through the video) need the
+video file; see "Next: an Instagram bank".
+
+## Next: an Instagram bank (proposed, needs Srini)
+Instagram's Business Discovery API (official) returns other professional accounts' Reels with `view_count`, likes,
+comments, permalink and usually `media_url`. With it: ~50 recent Reels per creator for 30–50 money/couples creators,
+labelled views ÷ that creator's median (hits AND flops), transcribed and framed from `media_url`, then deleted. Needs
+a Meta app token for @getdivvyupp (Srini) and his OK to fetch the public video files for analysis only.
