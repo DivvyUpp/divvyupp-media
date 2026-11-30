@@ -18,26 +18,33 @@ const GROUPS = autoGroups(W);
 const HL = new Set([6, 7, 13, 14, 16, 20, 31, 32, 33, 38, 39, 42, 50, 52, 56, 57, 58, 62, 74, 75, 83, 86, 87, 90, 94, 97, 100, 101, 112, 113]);
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
 
-const Receipt: React.FC<{p: number}> = ({p}) => (
-  <div style={{opacity: Math.min(p * 1.6, 1), transform: `translateY(${(1 - Math.min(p, 1)) * 80}px)`}}>
-    <Box w={440} style={{padding: '26px 30px'}}>
-      <Cap t="Table 6 · dinner for 6"/>
-      {[['Mains', '$198'], ['Drinks', '$46'], ['Tax + tip', '$42']].map(([a, b]) => (
-        <div key={a} style={{display: 'flex', justifyContent: 'space-between', fontSize: 30, fontWeight: 700, color: C.grey, marginTop: 12}}><span>{a}</span><span>{b}</span></div>))}
-      <div style={{height: 3, background: C.line, margin: '16px 0 10px'}}/>
-      <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 46, fontWeight: 800, letterSpacing: -1}}><span>Total</span><span>$286</span></div>
-    </Box>
-  </div>
+// Opening (Srini 2026-11-30: "the start can use more activity"): the lines pop in one by one, the total counts up,
+// then flashes orange on "bill".
+const Receipt: React.FC<{rows: number[]; total: number; hot: boolean}> = ({rows, total, hot}) => (
+  <Box w={440} style={{padding: '26px 30px'}}>
+    <Cap t="Table 6 · dinner for 6"/>
+    {[['Mains', '$198'], ['Drinks', '$46'], ['Tax + tip', '$42']].map(([a, b], i) => (
+      <div key={a} style={{display: 'flex', justifyContent: 'space-between', fontSize: 30, fontWeight: 700, color: C.grey, marginTop: 12,
+        opacity: Math.min(rows[i] * 1.6, 1), transform: `translateX(${(1 - Math.min(rows[i], 1)) * -60}px)`}}><span>{a}</span><span>{b}</span></div>))}
+    <div style={{height: 3, background: C.line, margin: '16px 0 10px'}}/>
+    <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 46, fontWeight: 800, letterSpacing: -1, color: hot ? C.orange : C.ink}}>
+      <span>Total</span><span>${Math.round(total)}</span></div>
+  </Box>
 );
 
 // ---------------- scene 1: the bill, "I get points", the table cheers ----------------
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
   const grab = sp(f, at(3), bounce), say = sp(f, at(8) - 2, bounce), charged = sp(f, at(12), bounce), cheer = sp(f, at(15), bounce);
-  const cam = interpolate(f, [0, S2], [1, 1.05], CL);
+  const rows = [sp(f, -8, bounce), sp(f, 5, bounce), sp(f, 11, bounce)];
+  const total = 198 + 46 * Math.min(rows[1], 1) + 42 * Math.min(rows[2], 1);
+  const hot = f >= at(7) - 2 && f < at(8) + 6;
+  const g = Math.min(grab, 1.1);
+  const cam = interpolate(f, [0, 12, S2], [1.08, 1, 1.05], {...CL, easing: ease});
   return (
     <AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 60%'}}>
-      <div style={{position: 'absolute', left: GRID.l, top: 650, transform: `rotate(${-3 * Math.min(grab, 1)}deg) translateX(${grab * 10}px)`}}><Receipt p={1}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 650, transform: `translate(${g * -10}px, ${g * 40}px) rotate(${-8 * g}deg)`, transformOrigin: '20% 80%'}}>
+        <Receipt rows={rows} total={total} hot={hot}/></div>
       <div style={{position: 'absolute', left: 560, top: 660}}>
         <Box w={450} style={{padding: '22px 26px', opacity: Math.min(charged * 1.6, 1), transform: `translateY(${(1 - Math.min(charged, 1)) * -50}px)`}}>
           <Cap t="Rewards card"/>
@@ -45,9 +52,11 @@ const Hook: React.FC = () => {
           <div style={{fontSize: 30, fontWeight: 800, color: C.orange, marginTop: 4}}>+ points earned</div>
         </Box>
       </div>
-      <div style={{position: 'absolute', left: 520, top: 920}}><Bubble p={say} dark text="Put it on mine. I get points." w={450}/></div>
+      <div style={{position: 'absolute', left: 560, top: 1000}}><Bubble p={say} dark text="Put it on mine. I get points." w={450}/></div>
       <Chip p={cheer} t="Everyone cheers" x={560} y={1160} size={32}/>
-      <div style={{position: 'absolute', left: 110, top: 1110}}><Person who="him" mood={f >= at(8) ? 'happy' : 'neutral'} h={520} from={1} changedAt={at(8)}/></div>
+      <div style={{position: 'absolute', left: 110, top: 1110}}><Person who="him" mood={f >= at(3) ? 'happy' : 'neutral'} h={520} from={1} changedAt={at(3)}/></div>
+      <div style={{position: 'absolute', left: 600, top: 1330}}><Person who="her" mood={f >= at(15) ? 'happy' : 'neutral'} h={300} from={9} changedAt={at(15)}/></div>
+      <div style={{position: 'absolute', left: 800, top: 1330}}><Person who="him" mood={f >= at(15) ? 'happy' : 'neutral'} h={300} from={18} changedAt={at(15)}/></div>
     </AbsoluteFill>
   );
 };
@@ -178,7 +187,7 @@ const Send: React.FC = () => {
 };
 
 const SFX: [string, number, number][] = ([
-  ['pop', at(3), 0.3], ['pop', at(8) - 2, 0.35], ['pop', at(12), 0.3], ['pop', at(15), 0.35],
+  ['pop', 5, 0.2], ['pop', 11, 0.2], ['pop', 9, 0.25], ['pop', 18, 0.25], ['pop', at(3), 0.3], ['pop', at(7) - 2, 0.25], ['pop', at(8) - 2, 0.35], ['pop', at(12), 0.3], ['pop', at(15), 0.35],
   ['whoosh', S2, 0.45], ['pop', at(31), 0.3], ['pop', at(38), 0.3], ['thud', at(52), 0.5], ['pop', at(44), 0.25],
   ['whoosh', S3, 0.45], ['thud', at(62), 0.45],
   ['whoosh', S4, 0.45], ['pop', S4 + 4, 0.35], ['pop', at(80), 0.3], ['pop', at(83), 0.3], ['pop', at(87), 0.3],
