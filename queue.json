@@ -872,7 +872,7 @@
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "posted",
   "post_date": "2026-11-29",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
@@ -885,7 +885,14 @@
   "caption": "Her paycheck stops tomorrow. $8,300 in checking. How many days does it last?\n\nDivide the balance by monthly bills and you'd guess about 45 days. In date order, the first bill she can't cover lands on day 36 (Jan 5, daycare).\n\nFind your own day tonight:\n1. Your checking balance\n2. Every bill and weekly cost, by date\n3. Subtract in date order. The first bill you can't cover is your day.\n\nIllustrative example: mortgage $2,400 on the 1st, daycare $1,300 on the 5th, car $480 on the 12th, utilities and phone $310 on the 15th, groceries and gas $240 every Saturday.\n\nSend this to whoever you split bills with.",
   "tiktok_caption": "Her paycheck stops tomorrow. $8,300 in checking. How many days does it last?\n\nDivide the balance by monthly bills and you'd guess about 45 days. In date order, the first bill she can't cover lands on day 36 (Jan 5, daycare).\n\nFind your own day tonight:\n1. Your checking balance\n2. Every bill and weekly cost, by date\n3. Subtract in date order. The first bill you can't cover is your day.\n\nIllustrative example: mortgage $2,400 on the 1st, daycare $1,300 on the 5th, car $480 on the 12th, utilities and phone $310 on the 15th, groceries and gas $240 every Saturday.\n\nSend this to whoever you split bills with.",
   "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2, Gate 2 84/85 after one rewrite, Gate 3 82/85 after a polish pass. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30. Illustrative example, labelled on screen and in the caption. See Card D. | Moved up by Srini in chat 2026-11-29 ~20:15 ET: posts in the Sun 10pm slot to test a gate-passing Reel against reality.",
-  "not_before": "21:00"
+  "not_before": "21:00",
+  "instagram_postproxy_id": "54tJmPJ",
+  "instagram_url": "https://www.instagram.com/p/DgWYyaEJXN4",
+  "instagram_id": "DgWYyaEJXN4",
+  "posted_at": "2026-11-29T22:00:24-05:00",
+  "youtube_postproxy_id": "kZtX0Ew",
+  "youtube_url": "https://www.youtube.com/watch?v=2_qcrS4b4dA",
+  "youtube_id": "2_qcrS4b4dA"
  },
  {
   "kind": "main",
