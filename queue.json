@@ -966,7 +966,7 @@
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -980,7 +980,8 @@
   "tiktok_caption": "\"I never go near my limit.\" Then the bank raises it.\n\nIn US credit card account data, debt rose right after a credit-limit increase: on average about 10 to 14 cents for every extra dollar of limit, so about $200 to $280 on a $2,000 increase. The effect was biggest for people near their limit, and a 2025 Federal Reserve study found it even in accounts nowhere near the limit. Caveat: these are averages from account data (the first study covers the 1990s); your own card may differ. The woman and her numbers are an example, not from the study.\n\nTry it: next time that alert comes, decline the increase, or ask your card to stop offering them.\n\nStudy: Gross & Souleles, \"Do Liquidity Constraints and Interest Rates Matter for Consumer Behavior?\" Quarterly Journal of Economics, 2002; Bord, Kovacs & Moran, Federal Reserve FEDS working paper, 2025.\n\nSend this to the friend who says \"I never go near my limit\"\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #creditcards #creditlimit #moneyhabits #research",
   "topic_family": "S29",
   "first_comment": "📄 The study: Gross & Souleles, \"Do Liquidity Constraints and Interest Rates Matter for Consumer Behavior?\" Quarterly Journal of Economics, 2002; Bord, Kovacs & Moran, Federal Reserve FEDS working paper, 2025\nhttps://www.nber.org/papers/w8314",
-  "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review."
+  "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
+  "approved_note": "Srini 2026-11-30 in chat: \"The S29 limit one is pretty good... approve that\""
  },
  {
   "kind": "main",
