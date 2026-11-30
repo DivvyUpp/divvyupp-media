@@ -31,6 +31,19 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - 2026-11-28-s10-v2 widened to 621 reached and skip rose from 53% to 81% (avg watch 3.5 s): the colder the audience,
   the worse a group-result opening holds. 2026-11-29 tests a person-led opener (backlog #5) on the same study.
 
+## Update 2026-11-30 (weekly review W48)
+- **First breakout: 2026-11-29-s10-person** (person-led opener + Remotion style, S10 couples study): 1,610 views / 1,358
+  reached at ~15 h, skip 35.9%, avg watch 0.53 of length, 19 shares = 14.0 sends per 1,000, 5 saves. Followers +1 the
+  next day (5 -> 6). One Reel, two variables (opener and style): promising, not a rule. s17-ostrich (same package,
+  different topic) didn't break out (100 reached, 48.1% skip, 0 sends), so the topic carries part of it.
+- **Group-result and "you" openers lost at 72 h on 4 of 4 Reels this week** (2026-11-26-s10-joint, -s11-fights,
+  2026-11-27-s10-answer, 2026-11-28-s10-v2): 0 or 1 share each; s10-v2's skip rose to 81% as reach widened.
+- **Shorter cuts alone didn't help** (2026-11-26-s8-short, 2026-11-27-savings-tiers-30): both refuted. Length is not the lever.
+- **W48 funnel:** 0 Instagram landings on divvyupp.com all week, even with 1,911 non-follower views on 11-29.
+  4 sign-ups and 3 bank links came from direct/unattributed traffic.
+- **Gate 2 (2026-11-30-s11-dishes, dropped):** a quiz whose answer most viewers already guess ("money") loses
+  retention at the reveal; the judges' DMs were all about the screenshot-ready checklist. One script, gate scores only.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

@@ -1,0 +1,297 @@
+{
+ "couple": {
+  "understood_at_2s": "He left the dishes again. I recognize the argument, but I don't yet know this is about money or why I should stop.",
+  "changed_by_5s": "The $80 joint-card charge turns a chore gripe into an A/B quiz. The narrator starts asking which fight predicts divorce at 4.2s.",
+  "scroll_away_second": "2.0s \u2014 I'd swipe before the $80 charge lands; so far it looks like another dishes Reel.",
+  "question_waiting_on": "If I make it to 5.0s, I'd wait to see whether fights about chores or money were more predictive of divorce. I'm not waiting to find out what happens to the couple, because the Reel hasn't made that a question.",
+  "payoff_answered": "Yes, narrowly: at 6.4s, 'The money one' answers the quiz. The weekly check-in is useful, but the $80 story never gets a real ending. Overall: 61/100 \u2014 do not publish.",
+  "unexplained_premises": "We never learn who made the $80 purchase, what it was for, or why it upset her. At 21.9s it's marked 'talked' and they're smiling, but we never hear what they said or agreed to. At 22.4s the Reel raises 'Joint account or separate?' and sends me elsewhere for the answer.",
+  "spine": {
+   "commit": "5.0s \u2014 the A/B cards ask me to pick a fight.",
+   "tension": "3.6s \u2014 the joint-card notification lands and she looks frustrated.",
+   "reveal": "6.4s \u2014 'The money one.'",
+   "mirror": "21.9s \u2014 the same $80 charge appears on the weekly check-in list, where I can picture reviewing it with my partner, though no actual conversation is shown."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 3.6s, the unexplained $80 joint-card notification captures the exact 'wait, what was this?' moment my partner and I argue about."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0.3s, 'He left the dishes again' looks like a familiar chores skit, and even at 2.4s the $80 amount isn't visible."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 5.0s the A/B cards give me a reason to wait for the answer, but at 8.0s 'Researchers followed more than forty-five hundred couples' starts after the only question has already been resolved."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "'The money one' at 6.4s delivers the quiz answer, but the $80 order is merely stamped 'talked' at 21.9s instead of getting an explanation or resolution."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "The '15 minutes \u00b7 once a week \u00b7 together' card at 21.9s gives me a routine I could try, but no prompts or steps I'd need to reopen the Reel for."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "The 'Send this to your partner' chip at 21.9s names an obvious recipient, but forwarding a Reel framed around divorce would feel more like a warning about us than a helpful suggestion."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 5.0s, pitting dishes against one $80 charge makes the comparison concrete, but 'The money one' at 6.4s is the answer I'd already guessed."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 7.6s, the dishes card fades while the $80 card lights up, so I can read the answer on mute without waiting for the headline."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "ending_emotion": "Mild annoyance: in the last three seconds I'm watching a Follow button instead of seeing how they handled the charge.",
+  "sender_look": "If I sent it to my partner, I'd look like I was indirectly saying I'm worried about our fights, not offering a practical way to talk about them.",
+  "fixes": [
+   "Put the dishes and $80 notification side by side in the first frame with the full question visible: 'Which better predicted divorce in a study: fights about chores or fights about money?'",
+   "After the reveal, show who made the $80 purchase, why it caught the other partner off guard, and what they agreed to do next; make clear the scene is illustrative and the study didn't test the check-in.",
+   "Cut the profile teaser and end on a screenshot-ready check-in card: '15 minutes. What surprised us? What was it for? What will we flag next time?'"
+  ]
+ },
+ "high": {
+  "understood_at_2s": "He left the dishes again. I read this as a chores skit, not a Reel about money or my relationship. Nothing yet makes me stop.",
+  "changed_by_5s": "The $80 joint-card alert and the two answer cards turn the skit into a quiz. Now I have a reason to give it another second: I want to see whether my guess is right.",
+  "scroll_away_second": "2.0s \u2014 I'd swipe before the $80 charge is clear. If I made it to the quiz, I'd likely leave at 7.2s, once the answer lands.",
+  "question_waiting_on": "If I reach the quiz: which kind of disagreement was a stronger predictor of divorce, chores or money?",
+  "payoff_answered": "Yes. At 6.4s, 'The money one' answers the quiz, and 10.9\u201315.0s clarifies that the study compared categories of disagreement, not individual charges. The weekly check-in gives me something to try, but the couple's story never earns its happy ending. Verdict: 53/100, do not publish.",
+  "unexplained_premises": "The $80 is labeled 'Online order,' but I never learn what was bought, who bought it, or why it upset her. The charge gets marked 'talked' and the couple smiles, but I never hear what they said, what the disagreement cost them, or what they decided. 'Joint account or separate?' is a new question explicitly deferred to the profile.",
+  "spine": {
+   "commit": "4.2s \u2014 'Which fight predicts divorce?' asks me to pick a side, too late for the opening two seconds.",
+   "tension": "3.6s \u2014 the $80 joint-card alert and her reaction add a second source of friction; the A/B cards turn it into a choice.",
+   "reveal": "6.4s \u2014 'The money one,' with the $80 card highlighted.",
+   "mirror": "15.7s \u2014 the weekly check-in asks me to picture reviewing charges with my partner; the same $80 charge returns, but the conversation is skipped."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 3.6s, the surprise charge on a joint card captures a real friction point: we can afford the purchase and still be out of sync about spending."
+   },
+   "scroll_stopping": {
+    "pts": 1,
+    "evidence": "At 0.3s, 'He left the dishes again' looks like a familiar chores skit, with no money angle or surprising stakes visible."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 4.2s, 'Which fight predicts divorce?' buys a couple of seconds for a guess, but 'The money one' at 6.4s closes the only clear question."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 6.4s the quiz gets a direct answer, but by 21.9s the unexplained $80 order is simply marked 'talked' and both characters are smiling."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 15.7\u201321.7s, 'fifteen minutes, once a week' is easy to remember, but the checklist gives me no prompts or decision rule worth reopening."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 21.9s, 'Send this to your partner' names the obvious recipient, but forwarding a divorce-prediction quiz could sound more like a warning than an invitation."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 4.2s, putting dishes and an $80 charge head-to-head makes a familiar money-fights point into a specific guessing game."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 7.6s, the dishes card fades and the $80 card lights up, so the visual resolves the choice even with the sound off."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "ending_emotion": "Mild annoyance, not sadness: in the last three seconds I'm watching someone tap Follow instead of seeing what the couple did about the charge.",
+  "sender_look": "Sending it to my partner would make me look like I'm hinting that our spending fights are a threat to the relationship, not like I'm offering an easy way to talk.",
+  "fixes": [
+   "Put both cards and the full question on screen by 1.5s: 'Dirty dishes or a surprise $80 charge: which kind of disagreement better predicted divorce?'",
+   "Close the illustrative story: say what the $80 bought and why it bothered her, then show the actual agreement they reach. Keep the study finding separate from what happens to this fictional couple.",
+   "Replace the profile teaser with a screenshot-ready 15-minute agenda: flag one surprise charge, ask what it was for, and agree on one heads-up rule for next week. Present it as something to try, not a proven way to prevent divorce."
+  ]
+ },
+ "single": {
+  "understood_at_2s": "He left the dishes again. I get that it's a recurring annoyance, but I don't yet know this is about money or why I should stop.",
+  "changed_by_5s": "The $80 joint-card charge turns a familiar chore gripe into a choice: which kind of fight is the stronger divorce predictor?",
+  "scroll_away_second": "8.0 s \u2014 I've heard 'The money one,' and the next line starts with the sample size rather than giving me a new reason to stay.",
+  "question_waiting_on": "Do money fights or chore fights predict divorce more strongly? Once it says money, I have no clear reason to expect a practical next step.",
+  "payoff_answered": "Yes for the quiz: 'The money one' at 6.4 s, clarified at 10.9 s as a comparison between types of disagreements, not a prediction about one $80 charge. The weekly check-in is usable, but the couple's story doesn't resolve and the ending sends me elsewhere for a new answer.",
+  "unexplained_premises": "The $80 charge is labeled 'Online order,' but we never learn what it was for, why it mattered to their budget, or what the couple decided. The 'talked' badges and smiles skip the resolution. 'Joint account or separate?' is raised at 22.4 s and left unanswered in the Reel.",
+  "spine": {
+   "commit": "4.2 s \u2014 'Which fight predicts divorce?' asks me to pick a side.",
+   "tension": "3.4 s \u2014 the $80 joint-card charge gives the couple a second point of friction.",
+   "reveal": "6.4 s \u2014 'The money one.'",
+   "mirror": "15.7 s \u2014 'So try fifteen minutes, once a week' brings the idea into my household."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 3.4 s, the unexpected $80 joint-card charge feels consequential when one paycheck covers the household and there's little left over."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0.3 s, 'He left the dishes again' looks like a familiar chore gripe, with neither the $80 charge nor the divorce stakes visible."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 4.2 s, 'Which fight predicts divorce?' buys me one guess, but the 6.4 s answer closes the loop before the 8.0 s sample-size beat."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 6.4 s, 'The money one' answers the quiz, but at 21.7 s the $80 charge is merely marked 'talked,' so I never see what it cost them or how they handled it."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "At 15.7 s, 'fifteen minutes, once a week' gives me a calendar idea, but the checklist doesn't show what to ask or decide when a charge is disputed."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 21.7 s, 'Send this to your partner' names the obvious recipient, but after the divorce quiz it would read more like a warning about us than a low-pressure invitation."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 6.4 s, 'The money one' confirms the answer I'd already guessed from the dishes-versus-$80 setup."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5.0 s the A/B cards let me choose at a glance, and at 7.6 s the orange highlight on B makes the answer clear without sound."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "ending_emotion": "Mild annoyance in the last three seconds: I leave on a Follow prompt, not on the useful check-in idea.",
+  "sender_look": "I'd look like I was hinting that our spending arguments put the relationship at risk; it would expose my own worry more than help my partner start a conversation.",
+  "fixes": [
+   "Put the dishes and $80 alert on screen together in the first second and ask, 'Which kind of fight better predicts divorce?' by 2.0 s.",
+   "After the reveal, show what the order was, why $80 mattered that week, and what they agreed to do about it; keep the study citation and 'predicts, not proof' on the reveal card instead of pausing for the sample size.",
+   "Cut the joint-versus-separate teaser and end on a screenshot-ready card: '15 minutes weekly: Which charge surprised us? What bill is due next? What will we check with each other before buying?'"
+  ]
+ },
+ "parent": {
+  "understood_at_2s": "He left the dishes again. I recognize that annoyance, but I don't yet know why I should stop for this particular couple.",
+  "changed_by_5s": "The $80 joint-card charge gives me a second household gripe, and the A/B cards turn the scene into a quiz about which fight predicts divorce.",
+  "scroll_away_second": "8.0s \u2014 I've already heard 'The money one,' and the study sample size doesn't give me a new question to stick around for.",
+  "question_waiting_on": "Once the two options appear, I want to know which kind of disagreement was more strongly linked to divorce: chores or money.",
+  "payoff_answered": "Yes, at 6.4s: money. The comparison at 10.9s clarifies the finding, and the weekly check-in is useful on its own, but the answer is easy to guess and the couple's story never shows what changed. It fails the Stranger Test.",
+  "unexplained_premises": "The $80 is labeled 'Online order,' but we never learn who bought what or why it upset her. The Reel calls both incidents fights without showing either one, then marks the charge 'talked' and shows them smiling without telling us what they decided. The joint-or-separate question at 22.4s is explicitly deferred to another Reel.",
+  "spine": {
+   "commit": "4.2s \u2014 'Which fight predicts divorce?' asks me to pick, too late for the first-two-second hook.",
+   "tension": "3.6s \u2014 the $80 joint-card alert lands beside the unfinished dishes, but the couple's conflict doesn't develop beyond their expressions.",
+   "reveal": "6.4s \u2014 'The money one'; the B card lights up.",
+   "mirror": "15.7s \u2014 'So try fifteen minutes, once a week' turns the example into something I could do with my partner."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 3.6s, the $80 joint-card alert next to the sink full of dishes puts two familiar household stressors in the same frame."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0.3s, 'He left the dishes again' is recognizable, but the competing charge and divorce question aren't visible in the first two seconds."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The A/B question at 4.2s buys a couple of seconds, but 'The money one' at 6.4s closes the only clear open question."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 21.9s, the original $80 charge is simply marked 'talked' beside a smiling couple, so I get a routine but not the resolution to the scene that opened the Reel."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 21.9s, '15 minutes, once a week, together' is easy to remember without saving, and the checklist gives me no prompt for what to say when a charge is disputed."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 21.9s, 'Send this to your partner' names a recipient, but after the divorce framing at 4.2s it risks sounding like a warning rather than a helpful invitation."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 5.0s, putting dishes and a specific $80 charge head-to-head makes the comparison concrete, even if 'The money one' is the answer I'd expected."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 7.6s, the orange outline on B and the faded A let me read the answer instantly even with the sound off."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "ending_emotion": "Mild annoyance, not sadness: the last three seconds are a follow prompt instead of the end of the couple's story.",
+  "sender_look": "If I sent it to my partner, I'd look like I was hinting that our spending is a relationship problem, not simply suggesting a time to check the bill.",
+  "fixes": [
+   "In the first two seconds, show both cards and ask: 'Dishes or a surprise $80 charge: which kind of fight was more strongly linked to divorce?'",
+   "Close the illustrative story on the same charge: 'He put the kid's $80 field-trip fee on the joint card. She'd already set that money aside for groceries. They moved $80 from savings this time and agreed to text before an unplanned charge over $50.'",
+   "Replace the profile tease with a screenshot-ready card: '15 minutes after bedtime: flag one surprise charge, ask what it was for, agree on one next step.' Present it as a tip to try, not a result the study proved."
+  ]
+ },
+ "early": {
+  "understood_at_2s": "He left the dishes again. I get the annoyance, but I don't yet know this is about shared money or why I should stop.",
+  "changed_by_5s": "The $80 joint-card alert turns a chore gripe into an A/B quiz: which disagreement is more closely linked to divorce?",
+  "scroll_away_second": "8.0s \u2014 I already got the answer, and the study-size card doesn't give me a new question to stick around for.",
+  "question_waiting_on": "At 5.0s, I want to know whether the recurring dishes fight or the surprise $80 charge is the stronger divorce predictor. Once B lights up, I'm not waiting on anything else.",
+  "payoff_answered": "Yes, the quiz is answered at 6.4s and qualified at 10.9\u201315.0s: money disagreements were a stronger predictor, not proof of causation. The weekly check-in is useful, but it doesn't resolve the couple's story, and the last beat is a follow pitch. 55/100; fails the Stranger Test and publish bar.",
+  "unexplained_premises": "The $80 charge is only labeled 'Online order': we never learn who made it, what it was for, or why it upset her. The couple goes from frustrated to smiling after the charge is marked 'talked,' but we never hear what they said or decided. The ending also raises 'Joint account or separate?' and sends me elsewhere for the answer.",
+  "spine": {
+   "commit": "4.2s \u2014 'Which fight predicts divorce?' asks me to pick a side, after the two-second hook window.",
+   "tension": "3.4s \u2014 the surprise $80 joint-card charge gives the dishes a rival, but no actual disagreement plays out.",
+   "reveal": "6.4s \u2014 'The money one.'",
+   "mirror": "15.7s \u2014 'So try fifteen minutes, once a week' turns the finding into something I could do with my partner."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 3.6s, the joint-card alert makes the problem specific: an $80 purchase hits a shared account and one partner doesn't recognize it."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0.3s, 'He left the dishes again' reads like a familiar chore skit, with no money angle or stakes yet."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "The A/B question at 4.2s buys a guess, but 'The money one' at 6.4s resolves it before the 8.0s study-size card gives me another reason to stay."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 21.9s, the opening $80 charge is marked 'talked' and the couple is smiling, but I still don't know what happened or what they agreed to."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 21.9s, '15 minutes \u00b7 once a week \u00b7 together' is easy to remember, but the three 'talked' tags give me no prompts I'd need to reopen the Reel for."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "At 21.9s, the timer gives me something concrete to send a friend who just opened a joint card, but the divorce framing makes the on-screen 'Send this to your partner' prompt feel loaded."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 5.0s, dishes versus an $80 charge is a specific comparison, but the 6.4s answer that money fights are the bigger signal is the one I'd already guessed."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 7.6s, the $80 card lights up while the dishes card fades, so I can make a guess and read the answer on mute."
+   }
+  },
+  "dm": {
+   "to": "My friend who just opened a joint credit card with their fianc\u00e9 and asked how to handle surprise purchases.",
+   "message": "For the new joint card: steal the 15-minute Sunday check-in, not the divorce headline."
+  },
+  "ending_emotion": "Impatience, not sadness: the last three seconds feel like watching an ad tap its own Follow button.",
+  "sender_look": "With that DM, I'd look helpful because I'm passing along a routine they asked for; sending it cold to my partner could look like a warning about our relationship.",
+  "fixes": [
+   "Put the dishes and the $80 joint-card alert side by side in the first frame and ask, 'Which argument was more strongly linked to divorce: chores or money?' by 2.0s.",
+   "After the reveal, put '4,500+ couples; association, not causation' on the answer card instead of giving the sample size its own beat, then resolve the illustrative charge: 'He ordered an $80 desk lamp; she was upset because they'd agreed to flag shared purchases over $50. They moved it to his personal card.'",
+   "Cut the 'Joint or separate?' teaser and end on a screenshot-ready check-in: '15 minutes weekly: What was this charge? Shared or personal? What should we flag before buying next time?'"
+  ]
+ }
+}

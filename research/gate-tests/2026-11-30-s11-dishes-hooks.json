@@ -1,0 +1,122 @@
+{
+ "couple": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "none",
+    "at_2s": "A stat about money fights and divorce. Feels like I already got the point.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Is it the $80 or the 'it's nothing' that makes this fight such a bad sign?",
+    "at_2s": "A normal spending question turning into a fight because one person brushes the other off.",
+    "send_to": "my partner, but not right after we've had this exact fight"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Is $80 really more of a red flag than being ignored every night?",
+    "at_2s": "A quiz about which of three very familiar fights is the worst sign for a marriage.",
+    "send_to": "my partner, to see if we pick the same one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "at_2s": "A couple fighting over a purchase even though they've already split the bills.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "none",
+    "at_2s": "A divorce-stat countdown. The dishes sound familiar, but 'his weekends' is too vague to hook me.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Did the researchers actually track that question, or just money fights in general?",
+    "at_2s": "A real study, maybe, with a suspiciously specific $80 hook.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "What do they actually fight about?",
+    "at_2s": "A setup about splitting bills that doesn't give me enough to care about the reveal.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Is it really the money fight? The dishes are the one I'd be mad about all week.",
+    "at_2s": "Two ordinary fights, with a claim that one tells you more about whether the marriage lasts.",
+    "send_to": "my friend who vents to me about doing all the dishes"
+   }
+  ]
+ },
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "none",
+    "at_2s": "Money fights predict divorce. I feel like I already got the point.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Is it the $80 or the way he brushes her off?",
+    "at_2s": "An unexplained charge, and whether it\u2019s really a fight about trust.",
+    "send_to": "My sister, who would have something to say about 'it\u2019s nothing.'"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "It\u2019s the money one, right?",
+    "at_2s": "A relationship quiz where the oddly specific answer is probably the right one.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What did they spend $80 on?",
+    "at_2s": "A skit about a couple who split the bills but still argue over spending.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What fight was worse than one person getting the whole weekend to themselves?",
+    "at_2s": "Which recurring fight actually tells you something about whether a couple will split.",
+    "send_to": "My friend who\u2019s tired of being the default parent every Saturday."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Did the study actually track that question, or just how often couples fought about money?",
+    "at_2s": "A study about money arguments and divorce, with an $80 example made to sound like a finding.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "So what do they fight about?",
+    "at_2s": "A vague setup about a couple who split bills. I can\u2019t tell where it\u2019s going.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Really? The dishes aren\u2019t about the dishes either.",
+    "at_2s": "A comparison of money fights and fights about who does the housework.",
+    "send_to": "My friend who just texted me a picture of the sink."
+   }
+  ]
+ }
+}

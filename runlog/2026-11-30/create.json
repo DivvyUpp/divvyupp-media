@@ -1,0 +1,37 @@
+{
+ "run": "create",
+ "date": "2026-11-30",
+ "attempts": [
+  {
+   "started_at": "2026-11-30T06:27:00-05:00",
+   "finished_at": "2026-11-30T06:46:04-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Monday review done: W48 scorecard (20 Reels, avg 197 views vs 350 target, 0 Instagram landings, 4 sign-ups / 3 bank links all sources, followers 3 to 6), 4 postmortems refuted, Growth Tracker updated. No Reel queued: the one buildable bet (S11 couples follow-up, backlog #12) failed Gate 2 twice (59, then 72; bar 75) and was dropped.",
+   "blocker": "No other approved study-bank row can be built: S12's effect sizes can't be checked (www.russellsage.org is blocked in this session), and S42/S43 plus S18-S41 still need Srini's send/no mark.",
+   "outputs": [
+    {
+     "label": "Card, weekly review and gate records",
+     "path": "hypotheses/2026-11-30.md"
+    },
+    {
+     "label": "Weekly funnel",
+     "path": "funnel/2026-W48.json"
+    },
+    {
+     "label": "Learnings",
+     "path": "learnings.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Gate 2 judges v2",
+     "path": "research/gate-tests/2026-11-30-s11-dishes-gate2-v2.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}

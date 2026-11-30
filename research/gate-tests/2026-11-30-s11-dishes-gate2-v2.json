@@ -1,0 +1,297 @@
+{
+ "couple": {
+  "understood_at_2s": "I'd stop: the dishes and a mystery $80 charge on the joint card are both fights I recognize, and the divorce question makes me pick one.",
+  "changed_by_5s": "Not much. The narrator starts asking the same divorce question I've already read, and I still don't know what the $80 bought.",
+  "scroll_away_second": "8.2s. I got the answer I expected, and nothing has told me there's a better reveal coming.",
+  "question_waiting_on": "Is it the dishes or the surprise charge? I wait long enough to check my guess, but the Reel doesn't give me a reason yet to wonder what the charge displaced.",
+  "payoff_answered": "Yes: money disagreements were the stronger predictor in the cited study. That's a clear but predictable answer. The lamp versus groceries is the better reveal, and the checklist is useful, but the couple's story skips from the money being gone to both of them smiling.",
+  "unexplained_premises": "We learn what he bought and what she'd earmarked the money for, but not whether he knew about the grocery plan or how they covered groceries that week. The new routine tells me what they do now, not how they resolved this fight. The outro also asks 'Joint or separate?' and sends me elsewhere for the answer.",
+  "spine": {
+   "commit": "0.0s: Pick dishes or the $80 joint-card charge.",
+   "tension": "3.6s: The charge is highlighted and she looks frustrated, but the actual cost of the purchase is still hidden.",
+   "reveal": "7.3s: 'The money one'; 18.5s: the same $80 was already earmarked for groceries.",
+   "mirror": "25.8s: 'Over $50? Text first' gives me a rule I can picture using with my partner."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 18.5s, the $80 desk lamp sits beside a crossed-out grocery budget, showing exactly how two people can have different plans for the same shared money."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0.0s, the dishes and the $80 joint-card alert are readable side by side under 'Which fight predicts divorce?', so I can make a guess even on mute."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 4.3s, the narrator repeats 'Which fight predicts divorce?' without adding a wrinkle that would keep me watching once my guess is confirmed."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 19.0s, 'Now they take fifteen minutes a week' jumps straight to the routine without showing what happened to the grocery shortfall."
+   },
+   "saveability": {
+    "pts": 5,
+    "evidence": "At 25.8s, the full 15-minute checklist gives me a screenshot I can pull up on Sunday to review charges, sort them, and agree on when to text first."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "At 25.8s, 'Over $50? Text first' gives me a concrete proposal for my partner, although the opening divorce question risks making the send feel like a warning."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 18.5s, striking out the groceries makes 'we each had a different plan for the same $80' more specific than the familiar 'money fights matter' takeaway."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 18.5s, the matching $80 amounts and the grocery strike-through let me see what the lamp cost this couple beyond its sticker price."
+   }
+  },
+  "dm": {
+   "to": "My partner",
+   "message": "Skip to 0:25 \u2014 want to try the $50 text-first rule for the joint card this week?"
+  },
+  "ending_emotion": "Mild annoyance, not sadness: in the last three seconds I'm watching a simulated follow instead of getting more time to read the checklist.",
+  "sender_look": "With that DM, I look like I'm suggesting a small experiment we can both try; without it, the divorce hook could make me look like I'm taking a swipe at my partner.",
+  "fixes": [
+   "Bring the story cost forward: put the lamp and the crossed-out grocery $80 side by side by second 5 instead of repeating the opening question, then give the study answer in one sentence.",
+   "Finish the illustrative scene before introducing the checklist: 'He thought the $80 was free to spend. They returned the lamp and put the $80 back toward groceries.'",
+   "Cut the profile and follow animation; hold the full checklist through the last frame, with 'Over $50 on the joint card? Text first' and the study citation on screen."
+  ]
+ },
+ "high": {
+  "understood_at_2s": "I\u2019d stop at the first frame: dishes versus an $80 joint-card charge is a choice I can make before the narrator finishes, and the divorce question makes me want to check my guess.",
+  "changed_by_5s": "Nothing material. The narration is only now asking the question I already read at 0.0s; I still don\u2019t know what made this particular charge a fight.",
+  "scroll_away_second": "8.2s, right after \u201cThe money one.\u201d I got the answer I expected, and I haven\u2019t been given a reason to wait for the lamp story or the checklist.",
+  "question_waiting_on": "Do money disagreements really predict divorce better than recurring fights about chores? After that, I\u2019d need an earlier reason to care what the $80 bought.",
+  "payoff_answered": "The study comparison answers the quiz, and the check-in gives me something usable. But the couple\u2019s immediate problem never gets resolved on screen. Overall: 71/100, below the publish bar.",
+  "unexplained_premises": "We learn that the $80 bought a lamp and that she\u2019d set it aside for groceries, but not whether he knew about her plan or how they covered groceries that week; the story jumps straight to a new routine and smiles. The 26.3s joint-or-separate question is explicitly sent to another Reel, not answered here.",
+  "spine": {
+   "commit": "0.0s \u2014 the A/B cards and divorce question ask me to pick a side.",
+   "tension": "3.6s \u2014 the highlighted joint-card charge and their expressions set up a conflict, but the grocery stakes are still hidden.",
+   "reveal": "7.3s \u2014 money wins the quiz; 18.5s \u2014 the crossed-out grocery budget reveals what the lamp actually cost them.",
+   "mirror": "19.0s \u2014 the weekly check-in starts; by 25.8s I can see exactly what I could try with my own partner."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 18.5s, the crossed-out grocery budget shows how an ordinary joint-card purchase can undo a plan one partner thought was settled."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0.0s, the side-by-side dishes and $80 charge cards let me make an instant guess about a surprisingly high-stakes question."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 4.3s the narrator starts repeating the question visible at 0.0s, and the predictable answer at 7.3s gives me an easy exit before the story resumes."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 18.5s the grocery money is marked \u201cgone,\u201d but at 19.0s the Reel jumps to the weekly check-in without showing how they handled the shortfall."
+   },
+   "saveability": {
+    "pts": 5,
+    "evidence": "At 25.8s I can screenshot the entire 15-minute agenda: review charges, sort shared versus personal, and text before spending over $50."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "The 25.8s checklist gives me a concrete reason to send it to a friend who just opened a joint account, but the 0.0s divorce framing would make sending it to my partner feel like a warning."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "\u201cThe money one\u201d at 7.3s isn\u2019t a surprise, but the lamp and groceries cards at 18.5s make the more interesting point that two people had different plans for the same $80."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 18.5s, putting the lamp receipt beside the crossed-out grocery allocation makes the trade-off clear without another line of narration."
+   }
+  },
+  "dm": {
+   "to": "A friend who just opened a joint account with their partner.",
+   "message": "For the new joint card: steal the three rules at 0:25. Pick your own text-first number."
+  },
+  "ending_emotion": "Mild annoyance: in the last three seconds, the useful checklist is gone and I\u2019m watching the account follow itself.",
+  "sender_look": "Practical and helpful if I send it to that friend with the timestamp; sent to my partner without context, it could look like a veiled complaint about our spending.",
+  "fixes": [
+   "Cut the repeated spoken quiz. Answer it by 4s with \u201cIn one study, money disagreements were a stronger predictor,\u201d then immediately give me a second question: \u201cBut why did an $80 lamp start this fight?\u201d",
+   "Give the illustrative couple an actual ending before the checklist: \u201cHe didn\u2019t know she\u2019d set it aside. He returned the lamp, and they used the refund for groceries.\u201d Then show why they agreed to text first next time.",
+   "Drop the profile animation and hold the completed checklist through the last frame; label $50 as their example threshold and keep the study citation readable on the same screen."
+  ]
+ },
+ "single": {
+  "understood_at_2s": "I\u2019m being asked to pick which fight better predicts divorce: the dishes he left again or the surprise $80 charge on their joint card. On one paycheck, that charge would stop my thumb.",
+  "changed_by_5s": "Not much. The narrator starts repeating the divorce question that was already on screen, and I still don\u2019t know what the $80 bought or why it matters to this couple.",
+  "scroll_away_second": "8.2s \u2014 I\u2019ve heard \u201cThe money one,\u201d and nothing yet tells me there\u2019s a better story or something I can use if I stay.",
+  "question_waiting_on": "Is the recurring chores fight or the surprise charge the stronger predictor? The question I\u2019d actually stay for is what that $80 was supposed to cover, but the Reel doesn\u2019t plant it before answering the quiz.",
+  "payoff_answered": "The quiz is answered at 7.3s and qualified by the survey card at 12.8s. The grocery reveal and the checklist are more rewarding, but the couple\u2019s immediate problem never gets resolved on screen. 69/100: do not publish; retention and payoff both miss the 4/5 gate.",
+  "unexplained_premises": "We learn he bought a lamp with the joint card and she\u2019d earmarked that money for groceries, but not why he thought the money was available or how they covered groceries that week. The Reel jumps from the shortfall to a smiling couple with a new routine. \u201cJoint or separate?\u201d raises a new question and sends me elsewhere for the answer.",
+  "spine": {
+   "commit": "0.0s \u2014 The A/B cards and divorce question invite me to pick a side.",
+   "tension": "3.6s \u2014 Both problems are in view and their expressions sour, but the stakes haven\u2019t changed since the first frame.",
+   "reveal": "7.3s \u2014 \u201cThe money one\u201d answers the quiz.",
+   "mirror": "18.5s \u2014 The crossed-out grocery money makes me think of the week I\u2019ve already budgeted, not just the charge I\u2019m seeing."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 18.5s, \u201cShe\u2019d saved that money for groceries\u201d turns an $80 purchase into a real problem for a household with little room in the weekly budget."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0.0s, the dishes and $80 joint-card charge sit beside \u201cWhich fight predicts divorce?\u201d, so I can make a guess even with the sound off."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 5.8s, the narrator is still repeating \u201cWhich fight predicts divorce?\u201d instead of giving me a new detail that would hold me past the obvious answer."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 20.0s, the couple is already smiling over a new check-in before the Reel has shown how they handled the grocery money marked \u201cgone\u201d at 18.5s."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 25.8s, the 15-minute checklist gives me three things I can pull up on Sunday: review charges, sort shared from personal, and agree when to text first."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 25.8s, \u201cSend it to your partner\u201d asks me to forward a divorce-framed Reel that can read as a warning when all I want to share is the checklist."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 18.5s, the lamp and the groceries show two plans for the same $80, a sharper insight than the quiz\u2019s \u201cThe money one\u201d answer."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 18.5s, pairing the lamp\u2019s \u2212$80 with the crossed-out grocery $80 lets me see what the purchase displaced without another line of narration."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "ending_emotion": "Mild annoyance in the last three seconds: I\u2019d just found something useful, and now I\u2019m watching a Follow button get tapped.",
+  "sender_look": "If I sent it to my partner, I\u2019d look like I was hinting that their spending threatens our marriage, not offering a quick way to plan the week.",
+  "fixes": [
+   "Put the household stakes on screen by 2s: \u201cHe spent $80 on a lamp. That was this week\u2019s grocery money.\u201d Cut the repeated quiz and use one short, qualified line for the survey finding.",
+   "Give the illustrative couple one line that explains the mismatch and resolves the shortfall: \u201cHe didn\u2019t know she\u2019d set the money aside. He canceled the order before it shipped, and they bought groceries.\u201d Then introduce the check-in.",
+   "Replace the profile teaser and Follow animation with a three-second hold on the checklist, ending with \u201cPick a text-first amount that fits your budget\u201d so $50 reads as this couple\u2019s choice, not a universal rule."
+  ]
+ },
+ "parent": {
+  "understood_at_2s": "I\u2019m being asked to pick which is the bigger divorce warning sign: dishes left again or an unexpected $80 charge on a joint card. I stop because I know what a surprise $80 can do to a week\u2019s budget.",
+  "changed_by_5s": "Nothing substantive. The narrator starts asking the same question that was already on screen at 0.0s.",
+  "scroll_away_second": "9.0s \u2014 I got the answer at 7.3s, and the ranking card looks like a repeat; there\u2019s no hint yet that the $80 was grocery money.",
+  "question_waiting_on": "Is the recurring chore fight or the surprise joint-card charge the stronger predictor in the study?",
+  "payoff_answered": "Yes: money fights, with a clear prediction-not-causation caveat. The grocery reveal makes the $80 matter, and the check-in is useful, but the story skips how they fixed that week\u2019s shortfall. Weighted score: 72/100. Do not publish: retention and payoff also miss their 4/5 gates.",
+  "unexplained_premises": "The lamp explains the charge, but we never learn whether he knew the $80 was earmarked or how they covered groceries that week. The weekly check-in explains what they do next time, not how this fight ended. The closing \u2018Joint or separate?\u2019 question is explicitly deferred to another Reel.",
+  "spine": {
+   "commit": "0.0s \u2014 the A/B cards ask me to pick a fight.",
+   "tension": "3.6s \u2014 both sides of the conflict are clear and the answer is still withheld, but the stakes haven\u2019t changed.",
+   "reveal": "7.3s \u2014 \u2018The money one\u2019; 18.5s \u2014 the lamp cost them the $80 set aside for groceries.",
+   "mirror": "25.8s \u2014 the completed check-in card gives me a rule I can picture using with my partner."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 18.5s, the desk-lamp charge sits beside \u2018Groceries\u2019 with $80 crossed out, showing exactly how one purchase can derail a week\u2019s household budget."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0.0s, \u2018The dishes\u2019 and \u2018$80 charge\u2019 sit above \u2018Which fight predicts divorce?\u2019, so I can make a guess before the narrator finishes the setup."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 4.3s the narrator repeats the opening question, and at 9.0s the ranking starts restating the answer without giving me a new reason to wait."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 18.5s the grocery money is marked \u2018gone,\u2019 but at 19.0s \u2018Now they take fifteen minutes a week\u2019 jumps straight to prevention without resolving the shortfall."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 25.8s the screenshot-ready card gives me a 15-minute agenda I could pull up when we sit down to review the joint card."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "At 25.8s \u2018Over $50? Text first\u2019 gives me a concrete proposal for my partner, though the 0.0s divorce framing makes a practical suggestion sound like a warning."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 18.5s the lamp and grocery cards show two plans for the same $80, a sharper insight than the predictable \u2018money fights matter\u2019 answer at 7.3s."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 18.5s the side-by-side $80 cards and the grocery strike-through let me see what the lamp displaced without needing the narration."
+   }
+  },
+  "dm": {
+   "to": "My partner, who shares the grocery budget and joint card with me",
+   "message": "Skip to 0:25. Want to try the 15-minute check-in Sunday after bedtime and pick a text-first limit for the joint card?"
+  },
+  "ending_emotion": "Mild annoyance in the last three seconds: I\u2019ve just gotten something useful, and now I\u2019m watching a simulated follow tap.",
+  "sender_look": "With the timestamp, I look practical and like I\u2019m proposing a rule for both of us; without it, sending a divorce hook to my partner could read as a passive-aggressive warning.",
+  "fixes": [
+   "Cut the repeated spoken question at 4.3\u20136.7s. Give the study answer by about 4s, then immediately open the next question: \u2018So what did that $80 replace?\u2019",
+   "Give the illustrative couple a one-line resolution before the checklist: \u2018He didn\u2019t know the $80 was set aside, so he canceled the lamp order and they used the money for groceries.\u2019",
+   "Replace the 26.3s profile promo with a three-second hold on the full checklist, and frame $50 as their example threshold, not a rule every couple should use."
+  ]
+ },
+ "early": {
+  "understood_at_2s": "I see two fights I\u2019m supposed to pick between: dishes left again or a surprise $80 joint-card charge. The divorce question makes me stop long enough to place a bet.",
+  "changed_by_5s": "Nothing new about the couple. The narrator starts asking the question I already read on the opening screen.",
+  "scroll_away_second": "26.3s, when the checklist disappears and the Reel turns into a profile tour.",
+  "question_waiting_on": "Do money fights really predict divorce better than recurring fights about chores? Once I get that answer, I still want to know what made this particular $80 charge a fight.",
+  "payoff_answered": "The quiz is answered at 7.3s and qualified by the survey card at 12.8s. The lamp-versus-groceries reveal makes the conflict concrete, and the checklist is worth saving, but the couple\u2019s story skips the resolution. 74/100 \u2014 below the publish bar, with payoff at 3/5.",
+  "unexplained_premises": "The Reel shows what the $80 was for and why she was upset, but not why he thought that money was available or what they did about groceries that week. It jumps from the grocery budget being gone to both of them smiling over a new routine. The closing \u201cJoint or separate?\u201d question is explicitly deferred to another Reel.",
+  "spine": {
+   "commit": "0.0s \u2014 the A/B cards and divorce question ask me to pick a side.",
+   "tension": "3.6s \u2014 the joint-card charge is still unexplained, and her expression tells me it landed badly.",
+   "reveal": "7.3s \u2014 money wins the quiz; 18.5s \u2014 the grocery budget being crossed out reveals what the lamp actually cost them.",
+   "mirror": "19.0s \u2014 the weekly check-in turns their fight into a routine I could try, with all three steps visible at 25.8s."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 18.5s, the lamp and crossed-out grocery budget show a concrete problem for couples who share a card but haven\u2019t agreed what the shared money is for."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0.0s, \u201cThe dishes\u201d versus \u201c$80 charge\u201d under \u201cWhich fight predicts divorce?\u201d gives me a specific choice I can make with the sound off."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 3.6s, the charge is still labeled only \u201cOnline order,\u201d so even if I\u2019ve guessed the quiz answer, I want to see what he bought and why it mattered."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The 18.5s \u201cGroceries \u2026 gone\u201d card shows what the purchase cost, but at 20.0s they\u2019re already smiling through a check-in without showing how they handled the shortfall."
+   },
+   "saveability": {
+    "pts": 5,
+    "evidence": "At 25.8s, the 15-minute card gives me a reusable agenda: review the charges, sort shared from personal, and text before spending over $50."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "The 25.8s checklist is useful to a friend who just opened a joint card, but the 0.0s divorce framing makes the suggested partner send feel more pointed than helpful."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 18.5s, the matching $80 amounts make a familiar budgeting point more specific: the same money was already groceries to one person and available to spend to the other."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 18.5s, putting the lamp receipt beside a crossed-out grocery budget lets me see the tradeoff without another line of explanation."
+   }
+  },
+  "dm": {
+   "to": "My friend who just opened a joint card with their partner.",
+   "message": "For the new joint card: the checklist at 0:25 is worth stealing. Pick a \u2018text first\u2019 amount before either of you has to guess."
+  },
+  "ending_emotion": "Mild annoyance in the last three seconds: I wanted another moment with the useful card, not an animated follow tap.",
+  "sender_look": "Helpful and practical to the friend who just opened a joint card; sent cold to my own partner, it could read as a warning about their spending.",
+  "fixes": [
+   "Put \u201cWhich fight predicts divorce more strongly in a study: chores or money?\u201d in the opening headline, cut the spoken repeat at 4.3s, and reveal the answer around 4s.",
+   "Close the illustrative story before the checklist: \u201cHe didn\u2019t know the $80 was for groceries. He returned the lamp, and they used the refund for groceries.\u201d Then show the rule they agreed on for next time.",
+   "Replace the profile tour with a four-second hold on the completed checklist and an invitation to pick a text-first amount together; keep the study citation legible on that final card."
+  ]
+ }
+}

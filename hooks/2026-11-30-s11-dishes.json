@@ -1,0 +1,25 @@
+{
+ "id": "2026-11-30-s11-dishes",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "note": "Study bank S11 follow-up (topic family S11, parent_id 2026-11-26-s11-fights), backlog #12 couples follow-up with a profile-pointer ending, person-led opener (#1). Illustrative example; study: Dew, Britt & Huston, Family Relations 2012 (4,500+ US couples, survey, predicts not cause). v2 after Gate 2 (59): both options + question in frame 0, sample size folded into the reveal, the $80 story resolved, screenshot-ready check-in card.",
+ "scenes": [
+  {
+   "text": "[curious] He left the dishes again. She found an eighty-dollar charge. Which fight predicts divorce?"
+  },
+  {
+   "text": "The money one. Money fights predicted divorce more strongly than fights about chores or time."
+  },
+  {
+   "text": "His charge? An eighty-dollar lamp. She'd saved that money for groceries."
+  },
+  {
+   "text": "Now they take fifteen minutes a week: every charge, shared or personal, and over fifty, text first."
+  },
+  {
+   "text": "[warm] Joint or separate? It's on our page."
+  }
+ ]
+}
