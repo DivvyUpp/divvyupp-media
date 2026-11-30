@@ -81,8 +81,8 @@
               1,
               1,
               1,
-              0,
-              0,
+              1,
+              1,
               0
             ],
             "source": "direct"
@@ -486,7 +486,7 @@
       "founder_video.played"
     ],
     "from": "2026-11-23",
-    "generated_at": "2026-11-30T11:29:12.975088663Z",
+    "generated_at": "2026-11-30T23:38:52.159307566Z",
     "source_filter": null,
     "stages": [
       "landing",
@@ -507,7 +507,7 @@
     "timezone": "America/New_York",
     "to": "2026-11-29"
   },
-  "fetched_at": "2026-11-30T11:29:13Z",
+  "fetched_at": "2026-11-30T23:38:52Z",
   "from": "2026-11-23",
   "instagram": {
     "days": [
@@ -736,7 +736,7 @@
       "founder_video.played"
     ],
     "from": "2026-11-23",
-    "generated_at": "2026-11-30T11:29:12.749996814Z",
+    "generated_at": "2026-11-30T23:38:51.936238217Z",
     "source_filter": "instagram",
     "stages": [
       "landing",
