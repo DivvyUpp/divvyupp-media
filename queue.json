@@ -835,7 +835,7 @@
  {
   "kind": "main",
   "status": "approved",
-  "post_date": "2026-11-29",
+  "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
   "id": "2026-11-29-two-plans",
@@ -846,8 +846,8 @@
   "hook": "He looks at his balance. She looks at her safe-to-spend number. By the 20th, one of them is short. (two-person parable, exploration, backlog #25)",
   "caption": "He looks at his balance. She looks at her safe-to-spend number. By the 20th, only one of them is short.\n\nIllustrative example: same $2,000 on the 5th, same $1,400 rent due the 20th. He spends from the balance and ends up $200 short on rent day. She sets the rent aside first, which leaves $600 for the 15 days until rent: $40 a day.\n\nYour balance shows what's there, not what's safe to spend.\n\nSend this to the friend who checks their balance and says they're fine.\n\nKnow what you can safely spend — before you spend it. DivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #budgeting #moneytips #paycheck #rent",
   "tiktok_caption": "He looks at his balance. She looks at her safe-to-spend number. By the 20th, only one of them is short.\n\nIllustrative example: same $2,000 on the 5th, same $1,400 rent due the 20th. He spends from the balance and ends up $200 short on rent day. She sets the rent aside first, which leaves $600 for the 15 days until rent: $40 a day.\n\nYour balance shows what's there, not what's safe to spend.\n\nSend this to the friend who checks their balance and says they're fine.\n\nKnow what you can safely spend — before you spend it. DivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #budgeting #moneytips #paycheck #rent",
-  "note": "Exploration slot: illustrative example, labelled on screen and in the caption. No study. | v2 (2026-11-29): rebuilt in the Founder-series Remotion style (src/TwoPlans.tsx), 'safe to spend' wording at start, middle and end, designed cover. Approved by Srini in chat 2026-11-29 ~16:00 ET to post Mon 2026-11-30 at 9:00 ET (one-off routine; not_before 09:00). See Card C addendum. | Moved up by Srini in chat 2026-11-29 ~18:35 ET ('learn more quickly'): posts in the Sun 10pm slot; S17 moved from that slot to ~18:45 ET.",
-  "not_before": "21:00"
+  "note": "Exploration slot: illustrative example, labelled on screen and in the caption. No study. | v2 (2026-11-29): rebuilt in the Founder-series Remotion style (src/TwoPlans.tsx), 'safe to spend' wording at start, middle and end, designed cover. Approved by Srini in chat 2026-11-29 ~16:00 ET to post Mon 2026-11-30 at 9:00 ET (one-off routine; not_before 09:00). See Card C addendum. | Moved up by Srini in chat 2026-11-29 ~18:35 ET ('learn more quickly'): posts in the Sun 10pm slot; S17 moved from that slot to ~18:45 ET. | Bumped by Srini 2026-11-29 ~20:15 ET from the Sun 10pm slot to the Mon noon slot (paycheck-stops takes Sun 10pm).",
+  "not_before": "11:00"
  },
  {
   "id": "2026-11-29-founder-day-zero",
@@ -873,7 +873,7 @@
  {
   "kind": "main",
   "status": "approved",
-  "post_date": "2026-11-30",
+  "post_date": "2026-11-29",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-29.md",
   "lane": "explore",
@@ -884,7 +884,8 @@
   "hook": "Her paycheck stops tomorrow. $8,300 in checking. How many days does it last? (illustrative countdown, gate test)",
   "caption": "Her paycheck stops tomorrow. $8,300 in checking. How many days does it last?\n\nDivide the balance by monthly bills and you'd guess about 45 days. In date order, the first bill she can't cover lands on day 36 (Jan 5, daycare).\n\nFind your own day tonight:\n1. Your checking balance\n2. Every bill and weekly cost, by date\n3. Subtract in date order. The first bill you can't cover is your day.\n\nIllustrative example: mortgage $2,400 on the 1st, daycare $1,300 on the 5th, car $480 on the 12th, utilities and phone $310 on the 15th, groceries and gas $240 every Saturday.\n\nSend this to whoever you split bills with.",
   "tiktok_caption": "Her paycheck stops tomorrow. $8,300 in checking. How many days does it last?\n\nDivide the balance by monthly bills and you'd guess about 45 days. In date order, the first bill she can't cover lands on day 36 (Jan 5, daycare).\n\nFind your own day tonight:\n1. Your checking balance\n2. Every bill and weekly cost, by date\n3. Subtract in date order. The first bill you can't cover is your day.\n\nIllustrative example: mortgage $2,400 on the 1st, daycare $1,300 on the 5th, car $480 on the 12th, utilities and phone $310 on the 15th, groceries and gas $240 every Saturday.\n\nSend this to whoever you split bills with.",
-  "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2, Gate 2 84/85 after one rewrite, Gate 3 82/85 after a polish pass. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30. Illustrative example, labelled on screen and in the caption. See Card D."
+  "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2, Gate 2 84/85 after one rewrite, Gate 3 82/85 after a polish pass. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30. Illustrative example, labelled on screen and in the caption. See Card D. | Moved up by Srini in chat 2026-11-29 ~20:15 ET: posts in the Sun 10pm slot to test a gate-passing Reel against reality.",
+  "not_before": "21:00"
  },
  {
   "kind": "main",
@@ -901,6 +902,6 @@
   "caption": "$150K a year. Can you afford a $650K house?\n\nThe 30% rule says $3,750 a month on housing. The monthly bill: $3,558 principal and interest (30-year fixed, 20% down, 7.28% = Freddie Mac's weekly average on Nov 19, 2026) + about $596 property tax (1.1%, assumed) + about $150 insurance (assumed) = $4,304. That's $554 over the line; the bill is 30% of income at about $172K a year.\n\nEstimates, not a quote. The 30% rule is a budgeting guideline, not what a lender approves. Add HOA and mortgage insurance if they apply.\n\nCheck any listing: loan = price minus down payment, payment at today's 30-year rate, plus tax, insurance and HOA, x 12 / 0.3.\n\nSend it to whoever keeps sending you listings.",
   "tiktok_caption": "$150K a year. Can you afford a $650K house?\n\nThe 30% rule says $3,750 a month on housing. The monthly bill: $3,558 principal and interest (30-year fixed, 20% down, 7.28% = Freddie Mac's weekly average on Nov 19, 2026) + about $596 property tax (1.1%, assumed) + about $150 insurance (assumed) = $4,304. That's $554 over the line; the bill is 30% of income at about $172K a year.\n\nEstimates, not a quote. The 30% rule is a budgeting guideline, not what a lender approves. Add HOA and mortgage insurance if they apply.\n\nCheck any listing: loan = price minus down payment, payment at today's 30-year rate, plus tax, insurance and HOA, x 12 / 0.3.\n\nSend it to whoever keeps sending you listings.",
   "not_before": "17:00",
-  "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2 after one rewrite of backlog #11, Gate 2 80/81, Gate 3 81/81 after a polish pass. Rate 7.28% = Freddie Mac PMMS Nov 19 2026 (checked). Tax and insurance are labelled assumptions. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30 (5pm slot). See Card E."
+  "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2 after one rewrite of backlog #11, Gate 2 80/81, Gate 3 81/81 after a polish pass. Rate 7.28% = Freddie Mac PMMS Nov 19 2026 (checked). Tax and insurance are labelled assumptions. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30 (5pm slot). See Card E. | 2026-11-29 ~20:15 ET: stays in the Mon 5pm slot."
  }
 ]
