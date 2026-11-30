@@ -81,7 +81,7 @@ Do **not** give it the card, the research, the bet's reasoning, the creator's se
 > You are a skeptical, distracted stranger scrolling Instagram. You owe this video nothing. Do not reward effort,
 > technical polish, research or the intended message; judge only what you actually experience. Name the exact second
 > you would scroll away, how strong the payoff is, and the specific person you would send it to (or say "nobody").
-> Name any premise the video sets up but never explains or frames as a what-if.
+> Name any premise the video sets up but never explains, and any part of the story left unfinished.
 > Score every line of the scorecard with one sentence of evidence.
 
 Record the reviewer's full answer and score on the card.
@@ -96,11 +96,11 @@ Record the reviewer's full answer and score on the card.
 - Every claim is accurate and supported (the evidence rules in `PLAYBOOK.md` still apply).
 - Every discovery Reel has a credible reason to be saved or sent.
 - Never confuse production effort with value to the viewer.
-- **Complete the story (Srini, 2026-11-29).** Every premise the video sets up is either explained or plainly framed
-  as a what-if ("What if her paycheck stopped tomorrow?"). The viewer is never left asking "why did that happen?"
-  or "is this real?". A story Reel has a setup, a turn and an end: who, what happened and why, what it cost, how it
-  ended. An unexplained premise caps payoff at 3/5. (First case: the 2026-11-30 paycheck-stops Reel says "her
-  paycheck stops tomorrow" and never says why.)
+- **Complete the story (Srini, 2026-11-29).** Every premise the video sets up is explained inside the story: if
+  her paycheck stops, say why ("She was laid off on Friday"). The viewer is never left asking "why did that
+  happen?". A story Reel has a setup, a turn and an end: who, what happened and why, what it cost, how it ended.
+  Don't dodge the explanation by turning the story into a what-if question. An unexplained premise caps payoff at
+  3/5. (First case: the 2026-11-30 paycheck-stops Reel says "her paycheck stops tomorrow" and never says why.)
 
 ## Calibration
 
