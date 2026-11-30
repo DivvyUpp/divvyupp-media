@@ -16,8 +16,8 @@ if `runlog/<today>/create.json` already has an attempt; N = 1 + the number of at
   - **Queue cap:** if `queue.json` already holds 6 or more unposted entries with status `approved`, or with status
     `pending_review` and a `post_date` in the last 2 days, build nothing. Log "queue full" and finish. Older
     `pending_review` entries don't count: Srini never picked them, so they are not waiting for a slot.
-  - Approval deadline in the note to Srini: the next Post slot (pass 2: by 4:30pm ET for the 5pm slot; pass 3: by
-    9:30pm ET for the 10pm slot). Later approvals go out in the next free slot.
+  - Approval deadline in the note to Srini: the next Post slot (slots at about 9am, noon, 3pm, 6pm and 9pm ET since
+    2026-11-30). Later approvals go out in the next free slot.
 - Append a new attempt to `runlog/<today>/create.json` with `"pass": N`. Never overwrite an earlier attempt.
 
 ## 0. Set up
@@ -185,7 +185,7 @@ video as `reels/<id>.mp4`: the dashboard shows it there for Srini to review (the
    - research: one line from today's brief;
    - postmortem: one line per Reel judged today (verdict and why);
    - today's card (bet, variable, prediction);
-   - captions; ask him to approve, edit or reject each **by 11:30am ET** (he reviews from about 9am; the Post slots are noon, 5pm and 10pm, and anything approved later goes out in the next free slot).
+   - captions; ask him to approve, edit or reject each **by 11:30am ET** (he reviews from about 9am; the Post slots are about 9am, noon, 3pm, 6pm and 9pm, and anything approved later goes out in the next free slot).
    Put the dashboard link at the top. On Mondays, put the weekly scorecard first.
 4. When he replies: apply edits (re-render and resend anything that changed), set approved entries to
    `"approved"`, set rejected ones to `"rejected"` and delete their video from `reels/`, then commit and push `hooks/`,

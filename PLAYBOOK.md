@@ -35,8 +35,8 @@ Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyu
   comment), then posts ONE video natively in the TikTok app (trending sound at low volume, short caption, no link) to
   test native vs API. **TikTok only ever gets distinct videos: never a re-cut of one it already has.**
 - @getdivvyupp is the single main account for all DivvyUpp content (the personal @srinithinks account is retired).
-- Cadence (Srini, 2026-11-20, rapid-test phase): **up to 3 Reels a day** (changed 2026-11-21 from 4), one per slot at about noon, 5pm and
-  10pm ET, one Reel per proven format per day so every format gets a daily read. The Post run posts one approved Reel
+- Cadence (Srini, 2026-11-20, rapid-test phase): **up to 5 Reels a day** (3 from 2026-11-21; 5 from 2026-11-30), one per slot at
+  about 9am, noon, 3pm, 6pm and 9pm ET, one Reel per proven format per day so every format gets a daily read. The Post run posts one approved Reel
   per slot, oldest first. Trial Reels stay off until 200 followers. If the scorecard shows extra posts hurting
   reach per Reel, propose cutting back. If anything fails, stop and tell Srini; do not retry a publish blindly (check the entry's Postproxy post ids with
   `GET /api/posts/<id>` before anything else, so nothing posts twice). Trial Reels follow the same
@@ -413,7 +413,7 @@ Scheduled runs (times changed 2026-11-21 so Create's Reels are ready when Srini 
 | 05:53 | Metrics pull | `runs/metrics.md` | Pull Instagram numbers with Windsor into `metrics/<date>.json`, `experiment-log.csv` and `followers.csv`. Data only. |
 | 05:57 | Research | `runs/research.md` | Look outward. Find better ways to make content that works, from any creator, tool or format. Feed `backlog.md`. Not tied to any one framework. |
 | 06:27 | Create | `runs/create.md` | Postmortem on recent Reels → update `learnings.md` → pick bets → workshop the scripts → render → send to Srini. On Mondays it starts with the weekly review. |
-| 11:57, 16:57, 21:57 | Post | `runs/post.md` | Post one approved Reel per slot, oldest first. |
+| 8:57, 11:57, 14:57, 17:57, 20:57 | Post | `runs/post.md` | Post one approved Reel per slot, oldest first. |
 
 Srini approves each day's videos in chat, ideally by 11:30am ET (he reviews from about 9am). No approval, no post.
 

@@ -1,4 +1,4 @@
-# Post run (3 slots a day: about noon, 5pm and 10pm ET)
+# Post run (5 slots a day since 2026-11-30: about 9am, noon, 3pm, 6pm and 9pm ET)
 
 Post today's approved Reels to @getdivvyupp. Only entries Srini explicitly approved may ever be posted.
 
