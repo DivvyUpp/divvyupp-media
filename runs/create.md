@@ -51,11 +51,13 @@ numbers with Windsor and commits them before this run starts.
 ## 3. Postmortem
 For each Reel with a fresh `read_72h` (and, as an early signal only, yesterday's `read_d1`):
 1. Compare with its card's prediction. Verdict: **supported**, **refuted** or **inconclusive** (noise rules apply).
-2. Put the card's `gate3_score`, its judge DMs and Srini's send mark next to the result (`VIEWER-FIRST.md`
+2. Put the card's `gate3_score`, its **experience score** (`research/experience-grader/`), its judge DMs and Srini's send mark next to the result (`VIEWER-FIRST.md`
    "Calibration"): did they predict sends per 1,000 reached and watch time? Then ask why, in one or two lines. Was it the bet, the script, or the execution (voice, visuals, length)?
    Use watch time against video length to say where viewers left.
 3. Write the postmortem at the bottom of that Reel's `hypotheses/<date>.md`, and fill `verdict` and `learning` in
    `experiment-log.csv`.
+Append each Reel with 100+ reached to `research/experience-grader/scores_own_and_prospective.json` (`own_posted`:
+   score, reach, skip, sends/1k), so our own results replace the YouTube proxy over time.
 4. Update `learnings.md` only as the noise rules allow. Note which goal layer moved, not just views.
 
 ## 4. Pick today's bets (rapid-test phase: up to 3 Reels a day)
@@ -74,6 +76,10 @@ each from a `research/study-bank.md` row with status **approved**: a row with no
 first), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
 different treatment and `parent_id` set. Build to the **V2 Study Reel standard** (PLAYBOOK). One slot a day may be the
 **exploration slot** (PLAYBOOK).
+**Experience score (Srini, 2026-11-30; prediction only, not yet a pass/fail bar):** score every script at Gate 2 and
+every render at Gate 3 with `research/experience-grader/grader.py` (rubric v2, two runs, mean of `score.py`). Put the
+score and the judge's DM on the card and in the note to Srini. Prefer the higher-scoring version when rewriting. It
+does not replace the gates until Srini says so.
 **Hook A/B (Srini, 2026-11-30):** one slot a day may be a hook variant B of an earlier Reel (PLAYBOOK "Hook A/B
 pairs as main posts"): same body, new first ~3 s and cover, posted 20+ h after A. Prefer bodies that got sends but a
 high skip rate. A variant B does not need a new study row.

@@ -1,0 +1,43 @@
+# Experience grader (v2, locked 2026-11-30)
+
+**What it predicts:** whether a Reel is an experience people pass on, measured on public data as "breaks out vs its
+own channel's normal" (views ÷ channel median). Shares aren't public on YouTube, so this is the proxy; our own Reels
+add real sends as they post.
+
+## The bank
+- `bank_index.json`: 336 YouTube money Shorts from 24 channels (from `research/shorts-2026-11-29.csv`). Per channel:
+  5 breakouts (median 3.5x), 4 middle (1.0x), 5 flops (0.4x), all at least 8 days old. 16 channels are **dev**
+  (used to choose the rubric and weights), 8 are **test** (held out, scored once).
+- Transcripts are **not committed** (third-party content, public repo). `build_bank.py` refetches them
+  (`youtube-transcript-api`, in a venv). The local copy lives in `~/divvyupp-video-bank/` on Srini's Mac.
+- Instagram winners from Gump (4 so far; transcripts cost 1 Gump credit each) and our own posted Reels are scored too.
+
+## The grader
+`grader.py` (rubric `v2`) has one judge (`gpt-6.2-sol`) read the opening text and every spoken word, then answer
+concrete items: story, turn, reaction, stakes, conflict, tell_someone, instruction, sender_look, the DM.
+`score.py` turns it into a 0–100 **experience score**: the six story items count for, instruction counts against.
+Weights were locked on dev before the test run.
+
+## Back-test (same-channel breakout vs flop pairs; 0.50 = chance)
+| | Dev (16 channels, 400 pairs) | **Held-out test (8 channels, 190 pairs)** |
+|---|---|---|
+| Old Gate 3 weighting (payoff heaviest) | 0.56 | – |
+| v1 best single item (reveal) | 0.71 | – |
+| **v2 experience score** | 0.75 | **0.73** (95% range 0.58–0.87) |
+
+Mean score by tier on test: breakout 38, middle 31, flop 27. Single items on dev: turn 0.72, tell_someone 0.68,
+story 0.68, stakes 0.67, reaction 0.66, conflict 0.65; **instruction 0.37 (more telling = fewer breakouts)**;
+payoff (v1) 0.42. A model judging titles alone was at chance (`../gate-tests/calibration-2026-11-30.md`).
+
+## On our own Reels and Instagram
+- Our 15 posted Reels score 16–51 (most below the public flop mean of 27). vs low skip: +0.30 (old gate −0.29);
+  vs sends: +0.04. n = 13, one breakout: not enough to judge yet.
+- Instagram winners: Rachel Cruze call-in 89, Ramit couple session 83, NerdWallet red flags 37, a 5.4M "four bank
+  accounts" advice clip 11 (a celebrity speaker; the grader can't see that).
+- **Logged before results (2026-11-30):** Money Line ep. 1 = 87, two-plans = 31, house-ladder = 29. The grader
+  predicts Money Line beats both on sends and watch ratio at 72 h.
+
+## Limits
+- Text only: it can't see faces, celebrity, visuals or audio energy, and it can't separate two hooks on the same body
+  (s10-v2 and s10-person both score ~22). Hooks are settled by A/B pairs (PLAYBOOK).
+- YouTube breakout is a proxy for Instagram sends. Our own Reels replace the proxy as they accumulate.

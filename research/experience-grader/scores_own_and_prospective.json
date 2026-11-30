@@ -1,0 +1,153 @@
+{
+ "own_posted": [
+  {
+   "id": "2026-11-26-s10-joint",
+   "experience_score": 24.3,
+   "reach": 131,
+   "skip": 0.557,
+   "sends_per_1k": 7.633587786259542
+  },
+  {
+   "id": "2026-11-26-s11-fights",
+   "experience_score": 21.4,
+   "reach": 111,
+   "skip": 0.474,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-26-s8-short",
+   "experience_score": 24.3,
+   "reach": 104,
+   "skip": 0.717,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-27-s10-answer",
+   "experience_score": 22.9,
+   "reach": 131,
+   "skip": 0.562,
+   "sends_per_1k": 7.633587786259542
+  },
+  {
+   "id": "2026-11-27-savings-tiers",
+   "experience_score": 21.4,
+   "reach": 126,
+   "skip": 0.563,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-27-savings-tiers-30",
+   "experience_score": 25.7,
+   "reach": 109,
+   "skip": 0.556,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-28-paycheck-jar",
+   "experience_score": 15.7,
+   "reach": 107,
+   "skip": 0.642,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-28-real-numbers-01",
+   "experience_score": 51.4,
+   "reach": 55,
+   "skip": 0.746,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-28-s10-v2",
+   "experience_score": 21.4,
+   "reach": 621,
+   "skip": 0.812,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-28-s15-chores",
+   "experience_score": 17.1,
+   "reach": 105,
+   "skip": 0.566,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-28-s16-tuesday",
+   "experience_score": 20.0,
+   "reach": 91,
+   "skip": 0.699,
+   "sends_per_1k": 10.989010989010989
+  },
+  {
+   "id": "2026-11-29-founder-day-zero",
+   "experience_score": 34.3,
+   "reach": 50,
+   "skip": 0.792,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-29-s10-person",
+   "experience_score": 22.9,
+   "reach": 1387,
+   "skip": 0.359,
+   "sends_per_1k": 13.698630136986301
+  },
+  {
+   "id": "2026-11-29-s17-ostrich",
+   "experience_score": 20.0,
+   "reach": 101,
+   "skip": 0.481,
+   "sends_per_1k": 0.0
+  },
+  {
+   "id": "2026-11-30-paycheck-stops",
+   "experience_score": 37.1,
+   "reach": 130,
+   "skip": 0.477,
+   "sends_per_1k": 0.0
+  }
+ ],
+ "prospective_logged_2026-11-30": [
+  {
+   "id": "2026-11-30-money-line-ep1",
+   "experience_score": 87.2,
+   "dm": {
+    "to": "My partner",
+    "message": "The banana part got me \ud83d\ude02 But have we actually counted how many months we'd be paying for two daycares?"
+   }
+  },
+  {
+   "id": "2026-11-30-house-ladder",
+   "experience_score": 28.6,
+   "dm": {
+    "to": "My friend who keeps sending me house listings",
+    "message": "That $650k place you sent me\u2014did you realize it could be $4,300 a month even with 20% down?"
+   }
+  },
+  {
+   "id": "2026-11-29-two-plans",
+   "experience_score": 31.4,
+   "dm": {
+    "to": "a friend who budgets by checking their balance",
+    "message": "The $40 a day thing actually makes sense. Might try it next payday."
+   }
+  }
+ ],
+ "instagram_winners_gump": [
+  {
+   "id": "ig-wealth-4accounts",
+   "experience_score": 11.4
+  },
+  {
+   "id": "ig-rachelcruze-melody",
+   "experience_score": 88.6
+  },
+  {
+   "id": "ig-ramit-1m-couple",
+   "experience_score": 82.9
+  },
+  {
+   "id": "ig-nerdwallet-redflags",
+   "experience_score": 37.1
+  }
+ ]
+}
