@@ -910,5 +910,22 @@
   "tiktok_caption": "$150K a year. Can you afford a $650K house?\n\nThe 30% rule says $3,750 a month on housing. The monthly bill: $3,558 principal and interest (30-year fixed, 20% down, 7.28% = Freddie Mac's weekly average on Nov 19, 2026) + about $596 property tax (1.1%, assumed) + about $150 insurance (assumed) = $4,304. That's $554 over the line; the bill is 30% of income at about $172K a year.\n\nEstimates, not a quote. The 30% rule is a budgeting guideline, not what a lender approves. Add HOA and mortgage insurance if they apply.\n\nCheck any listing: loan = price minus down payment, payment at today's 30-year rate, plus tax, insurance and HOA, x 12 / 0.3.\n\nSend it to whoever keeps sending you listings.",
   "not_before": "17:00",
   "note": "Gate-test Reel (VIEWER-FIRST.md): Gate 1 pass x2 after one rewrite of backlog #11, Gate 2 80/81, Gate 3 81/81 after a polish pass. Rate 7.28% = Freddie Mac PMMS Nov 19 2026 (checked). Tax and insurance are labelled assumptions. Approved by Srini in chat 2026-11-29 ~20:00 ET to post Mon 2026-11-30 (5pm slot). See Card E. | 2026-11-29 ~20:15 ET: stays in the Mon 5pm slot."
+ },
+ {
+  "kind": "main",
+  "status": "approved",
+  "post_date": "2026-11-30",
+  "not_before": "21:00",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-11-29.md",
+  "lane": "explore",
+  "id": "2026-11-30-money-line-ep1",
+  "file": "reels/2026-11-30-money-line-ep1.mp4",
+  "cover": "reels/2026-11-30-money-line-ep1_cover.jpg",
+  "spec": "hooks/2026-11-30-money-line-ep1.json",
+  "hook": "They make $210K. Can they afford a second kid? (The Money Line ep. 1: animated call-in show, two caricature hosts)",
+  "caption": "They make $210K. Can they afford a second kid?\n\nTake-home: $12,000 a month. Fixed bills: $9,100, including a $4,850 mortgage on an $800K house. A second daycare leaves $1,100 a month for food and everything else. For four people.\n\nBut two daycares only overlap for 12 months. With the car paid off in March, they're about $550 short a month: $6,600 to save before September.\n\nThe overlap test:\n1. Take-home minus every fixed bill.\n2. Count the months the new cost overlaps.\n3. Save the gap first.\n\nIllustrative example. Want your money on the show? Comment CALL.\n\nSend it to whoever is pricing out baby number two.",
+  "tiktok_caption": "They make $210K. Can they afford a second kid?\n\nTake-home: $12,000 a month. Fixed bills: $9,100, including a $4,850 mortgage on an $800K house. A second daycare leaves $1,100 a month for food and everything else. For four people.\n\nBut two daycares only overlap for 12 months. With the car paid off in March, they're about $550 short a month: $6,600 to save before September.\n\nThe overlap test:\n1. Take-home minus every fixed bill.\n2. Count the months the new cost overlaps.\n3. Save the gap first.\n\nIllustrative example. Want your money on the show? Comment CALL.\n\nSend it to whoever is pricing out baby number two.",
+  "note": "Format test (Srini, 2026-11-29/30): animated call-in series 'The Money Line', hosts Graham (jaded, British) and Bree (upbeat), caller Jess voice-only; hosts made and lip-synced in Runway. Gate 3 (five persona judges): 72 median, 5/5 credible DMs, below the 80 bar; same judges scored a real 358K-view Ramsey clip 38, so the gate is miscalibrated for this format and did not veto. Srini's wife said she'd watch it. Approved by Srini in chat 2026-11-30 to post; scheduled for the Mon 10pm slot. Numbers in hooks/2026-11-30-money-line-ep1.json note."
  }
 ]

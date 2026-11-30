@@ -1,0 +1,121 @@
+{
+ "id": "2026-11-30-money-line-ep1",
+ "format": "The Money Line (animated call-in series), episode 1. Illustrative composite scenario.",
+ "note": "Format test requested by Srini 2026-11-29. Numbers: take-home $12,000/mo; fixed: mortgage+tax $4,850, daycare $1,800, two car payments $1,100 (one = $550 ends in March), student loans $700, utilities+insurance $650 = $9,100. Second daycare +$1,800 -> $10,900; left $1,100. Everything else (food, gas, the rest) $2,200/mo. Overlap Sept->Sept 12 months; with the $550 car payment gone: $12,000-$10,350 = $1,650 vs $2,200 -> short $550/mo x 12 = $6,600. Pre-baby saving now $700/mo (12,000-9,100-2,200), $1,250 after March: Dec-Aug ~ $9,600 possible, so $6,600 is doable.",
+ "voices": {
+  "graham": "F7n0VEnrij6y8mtpFPfu",
+  "bree": "FGY2WhTYpPnrIDTdsKH5",
+  "jess": "EXAVITQu4vr4xnSDxMaL"
+ },
+ "model": "eleven_v3",
+ "speed": {
+  "graham": 1.18,
+  "bree": 1.2,
+  "jess": 1.18
+ },
+ "lines": [
+  {
+   "who": "bree",
+   "text": "[excited] You're on The Money Line! Jess, go!"
+  },
+  {
+   "who": "jess",
+   "text": "[nervous, talking fast] Hi! Love the show. So my husband and I make about two-ten, and we want a second baby, but daycare is, like,",
+   "gap": -0.35
+  },
+  {
+   "who": "graham",
+   "text": "[deadpan] How much is the house."
+  },
+  {
+   "who": "jess",
+   "text": "[hesitant] ...Eight hundred."
+  },
+  {
+   "who": "graham",
+   "text": "[long sigh] Of course it is."
+  },
+  {
+   "who": "bree",
+   "text": "[scolding] Graham!"
+  },
+  {
+   "who": "graham",
+   "text": "Mortgage?"
+  },
+  {
+   "who": "jess",
+   "text": "[defensive, fast] Like forty-eight fifty? With taxes. Plus daycare, eighteen hundred, two car payments, student loans,",
+   "gap": -0.4
+  },
+  {
+   "who": "graham",
+   "text": "[cutting in] Stop. Stop talking. Nine thousand one hundred dollars. Gone. Before you've bought a single banana."
+  },
+  {
+   "who": "jess",
+   "text": "[offended] We don't even eat bananas."
+  },
+  {
+   "who": "graham",
+   "text": "[dry] Wise. You can't afford them.",
+   "gap": -0.1
+  },
+  {
+   "who": "bree",
+   "text": "[laughing] Graham!"
+  },
+  {
+   "who": "graham",
+   "text": "Add a second daycare and you've got eleven hundred a month to feed four humans. That's not a budget. That's a hostage situation."
+  },
+  {
+   "who": "bree",
+   "text": "[excited] Okay, okay, BUT! Your oldest starts kindergarten a year after the baby starts daycare. So the double daycare only lasts twelve months!"
+  },
+  {
+   "who": "graham",
+   "text": "[dry] Twelve months of beans."
+  },
+  {
+   "who": "bree",
+   "text": "[excited] And your car's paid off in March! So you're only about five-fifty short a month. Times twelve: sixty-six hundred. Save that before September, and you're fine!"
+  },
+  {
+   "who": "jess",
+   "text": "[relieved] Oh my God. We can totally do that."
+  },
+  {
+   "who": "graham",
+   "text": "[deadpan] You won't.",
+   "gap": -0.15
+  },
+  {
+   "who": "bree",
+   "text": "[shouting] They WILL."
+  },
+  {
+   "who": "graham",
+   "text": "[sighs] Fine. It's not a daycare problem, Jess. You can't afford your house. The plan gets you through the year, but the house is what you really need to fix. Next caller."
+  },
+  {
+   "who": "bree",
+   "text": "[excited] The overlap test! Take-home minus every fixed bill. Count the overlap months. Save the gap first!"
+  },
+  {
+   "who": "bree",
+   "text": "[excited] That's the show! Thanks for calling The Money Line!"
+  },
+  {
+   "who": "graham",
+   "text": "[deadpan] Please don't call back.",
+   "gap": -0.1
+  },
+  {
+   "who": "bree",
+   "text": "[laughing] GRAHAM!"
+  }
+ ],
+ "gap": 0.1,
+ "tone": "Comedic, irreverent, in-your-face (Srini 2026-11-29): interruptions and overlap, Graham roasts, Bree defends, Jess is defensive."
+}
