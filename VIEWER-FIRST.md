@@ -1,0 +1,108 @@
+# Viewer-first content standard (Srini, 2026-11-29)
+
+Every Reel must earn the attention of a complete stranger who has no relationship with DivvyUpp, Srini or the
+product. We are not producing content to communicate information. We are creating an experience that gives the
+viewer something. The viewer is the beneficiary; DivvyUpp benefits as a consequence.
+
+Source: a @schoolofcontentofficial Reel ("Why 99% of content gets 500 views or less") whose closing rule is: if a
+complete stranger watched this, would they want to share or save it? Srini and ChatGPT turned that rule into the
+gates below. The weights and thresholds are our own starting guesses, not validated predictors: calibrate them
+against our data (see "Calibration").
+
+This file is binding for the Research and Create runs. Where it and an older rule disagree, this file wins.
+
+## The Stranger Test (four questions)
+
+1. **Why would I stop?** Something immediately relevant, surprising or intriguing in the first 2 seconds.
+2. **Why would I keep watching?** An unresolved question, a developing story or an expected payoff.
+3. **Why would I save this?** Something useful enough to come back to.
+4. **Why would I send this, and to whom?** It reminds me of a specific person, says something I feel, or explains
+   something I struggle to put into words.
+
+A Reel passes only with a convincing, **specific** answer to 1 and 2 and to at least one of 3 or 4. "It's
+educational", "it's relatable", "it's engaging" and "the animation is good" are not answers.
+
+## Information vs experience
+
+The money facts don't change; the viewer's experience does. The animation should help the viewer **discover** the
+answer, not illustrate what the narrator already said. Examples (illustrative wording, not approved scripts):
+
+| Information | Experience |
+|---|---|
+| Credit card interest is expensive. | You paid $500 toward your card last month. Watch how much of it actually reduced the debt. |
+| You should build an emergency fund. | Your paycheck stops tomorrow. How many days can you last? |
+| Small expenses add up. | Let's find out where $1,000 disappeared from a checking account. |
+| High earners struggle with money too. | You make $150K a year. So why does payday still feel like a rescue? |
+| Look at safe to spend, not your balance. | Two people, same paycheck. By the 20th one of them is short. Watch where it went. |
+
+## Scorecard (0-5 per line)
+
+| Dimension | Weight | Question |
+|---|---|---|
+| Audience relevance | 15 | Does this address a real problem for our audience? |
+| Scroll-stopping power | 15 | Would a stranger stop within the first 2 seconds? |
+| Retention incentive | 15 | Is there a compelling reason to keep watching after second 3? |
+| Payoff | 20 | Does the ending genuinely reward the viewer? |
+| Saveability | 10 | Is it worth coming back to? |
+| Shareability | 15 | Is there a specific person someone would send it to? |
+| Originality | 5 | Is there a fresh insight or angle? |
+| Visual experience | 5 | Do the visuals help the viewer discover the answer? |
+
+**Score = sum of weight x (points / 5), out of 100.** Score each line with one sentence of evidence from the
+actual script or video (the exact line, the exact second). A score without evidence counts as 0.
+
+**Publish bar: 80/100, AND at least 4/5 on scroll-stopping power, retention incentive and payoff, AND at least 4/5
+on saveability or shareability.**
+
+## Two kinds of Reel
+
+- **Discovery Reels** (Study Reels, exploration slot, everything for the feed): must pass the full bar above.
+- **Trust Reels** (Founder series, anything meant mainly for profile visitors): must still pass questions 1 and 2,
+  but "save or send" may be replaced by "would a profile visitor now understand why DivvyUpp exists and trust it?"
+  Mark the card `reel_type: trust`. Judge trust Reels by profile visits and follows, not views.
+
+## The three gates
+
+| Gate | When | Who scores | Input | Pass |
+|---|---|---|---|---|
+| 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+ |
+| 2. Script | Create step 5.3 (the cold review) | a fresh subagent | the script and the `--check` stills only | 75/100 (visual experience scored 3 by default, since nothing is animated yet) and 4/5 on stopping power, retention and payoff |
+| 3. Final | Create step 6, after render, before queueing | a fresh subagent that has seen nothing of this run | the stills at every beat, the spoken words, the caption, the cover | the publish bar above |
+
+Reject weak concepts before scripting, weak scripts before rendering, and weak finished Reels before queueing.
+A Reel that fails a gate gets one rewrite; if it fails again, drop it and say so in the note to Srini. **Fewer
+Reels that pass beat three that don't.** Never lower a score to make a Reel pass.
+
+## Rules for the independent reviewer (gates 2 and 3)
+
+Give the reviewer this file's "Stranger Test", "Scorecard" and "Non-negotiable rules" sections and the content.
+Do **not** give it the card, the research, the bet's reasoning, the creator's self-score or the playbook. Tell it:
+
+> You are a skeptical, distracted stranger scrolling Instagram. You owe this video nothing. Do not reward effort,
+> technical polish, research or the intended message; judge only what you actually experience. Name the exact second
+> you would scroll away, how strong the payoff is, and the specific person you would send it to (or say "nobody").
+> Score every line of the scorecard with one sentence of evidence.
+
+Record the reviewer's full answer and score on the card.
+
+## Non-negotiable rules
+
+- A strong hook without a strong payoff is a failure.
+- Research-backed information is not, on its own, compelling content.
+- Animation must improve the viewer's experience, not cover for a weak idea.
+- Curiosity must be rewarded, not exploited: the video delivers what the hook promised.
+- The video gives value on its own, without any interest in DivvyUpp.
+- Every claim is accurate and supported (the evidence rules in `PLAYBOOK.md` still apply).
+- Every discovery Reel has a credible reason to be saved or sent.
+- Never confuse production effort with value to the viewer.
+
+## Calibration
+
+Every card records the gate 3 score and each line's points. The 72-hour postmortem (Create step 3) puts the score
+next to the result (sends per 1,000 reached first, then saves, 3-second hold, average watch over length, profile
+visits). After ~14 scored Reels, the Monday review checks whether the score predicts sends and watch time, and
+proposes new weights or a new bar to Srini under "Proposed changes". Until then a high score does not mean a Reel
+will travel; it only means it was worth posting.
+
+The goal is not more Reels. It is more value per second of the viewer's attention: a daily money insight someone
+feels they have to pass on, not a daily money tip.

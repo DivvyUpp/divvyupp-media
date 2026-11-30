@@ -6,6 +6,9 @@ these files win: the loop is changed by editing the repo, not the routine.
 Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyupp-media/<path>`.
 
 ## Ground rules (never break these)
+- **Viewer first (Srini, 2026-11-29): every Reel passes the Stranger Test and the three gates in `VIEWER-FIRST.md`**
+  (idea, script, final; publish bar 80/100 with 4/5 on stopping power, retention and payoff, and on save or send).
+  A Reel that fails twice is dropped, not queued. Fewer Reels that pass beat more that don't.
 - **Nothing is posted anywhere (Instagram, YouTube, TikTok) unless its queue entry has `"status": "approved"`**, set only after Srini
   watched the actual video and said yes in chat. Videos awaiting review are sent to him as files and are
   **not pushed to this public repo** until approved.
