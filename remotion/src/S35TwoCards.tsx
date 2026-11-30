@@ -2,7 +2,8 @@
 // Study: Gathergood, Mahoney, Stewart & Weber, American Economic Review 2019 (NBER w24161; NBER Digest Feb 2018): 1.4 million UK
 // cardholders over two years; on average about 51.5% of extra payments went to the higher-rate card, barely different from a
 // 50-50 split, although the rates differed by 6.3 points on average; people split in proportion to balances. Observational.
-// The 29% / 18% rates and the $500 are illustrative. "Minimums on both, the extra to the highest rate" is arithmetic, not a study number.
+// The 29% / 18% rates and the $500 are illustrative. "All the extra to the highest rate, clear it first" is arithmetic, not a study number.
+// Srini 2026-11-30: busier opening; no "minimums on both" (it sounds like advice to pay little; the $500 is on top of what he pays).
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame, Sequence, Easing} from 'remotion';
 import {Background, C, CL, ease, fontFamily} from './kit';
@@ -13,9 +14,9 @@ import wordsJson from './words_s35c.json';
 const W = wordsJson as Word[];
 const {at, end} = timing(W);
 export const END_S35C = end;
-const S2 = at(21) - 6, S3 = at(29) - 6, S4 = at(49) - 6, S5 = at(90) - 6, S6 = at(105) - 6;
+const S2 = at(21) - 6, S3 = at(29) - 6, S4 = at(49) - 6, S5 = at(90) - 6, S6 = at(113) - 6;
 const GROUPS = autoGroups(W);
-const HL = new Set([2, 4, 7, 8, 11, 17, 18, 20, 22, 25, 26, 28, 30, 40, 41, 44, 48, 50, 54, 57, 58, 61, 67, 70, 71, 77, 81, 82, 88, 89, 94, 96, 98, 102, 103, 110, 112, 115]);
+const HL = new Set([2, 4, 7, 8, 11, 17, 18, 20, 22, 25, 26, 28, 30, 40, 41, 44, 48, 50, 54, 57, 58, 61, 67, 70, 71, 77, 81, 82, 88, 89, 95, 96, 97, 103, 104, 106, 112, 118, 120, 123]);
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
 
 const CardTile: React.FC<{p: number; name: string; rate: string; hot?: boolean; pay?: string; payHot?: boolean; sub?: string}> = ({p, name, rate, hot, pay, payHot, sub}) => (
@@ -35,17 +36,25 @@ const CardTile: React.FC<{p: number; name: string; rate: string; hot?: boolean; 
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
   const extra = sp(f, at(17), bounce);
-  const cam = interpolate(f, [0, S2], [1, 1.05], CL);
+  const cam = interpolate(f, [0, 12, S2], [1.04, 1, 1.05], {...CL, easing: ease});
+  // both cards land at once; each rate counts up as it is said, and that card pulses
+  const a = sp(f, -6, bounce), b = sp(f, 4, bounce);
+  const rA = Math.round(interpolate(f, [at(6), at(8)], [0, 29], CL)), rB = Math.round(interpolate(f, [at(10), at(11) + 4], [0, 18], CL));
+  const pulse = (t: number) => { const d = f - t; return d >= 0 && d < 12 ? Math.sin(d / 12 * Math.PI) * 0.07 : 0; };
+  const bob = (k: number) => (1 + Math.sin((f + k) / 14)) * 4;  // 0-8 px, downward only: never over the label
   return (
     <AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 60%'}}>
       <div style={{position: 'absolute', left: GRID.l, top: 650, display: 'flex', gap: 60}}>
-        <CardTile p={1} name="Card A" rate="29%" hot/>
-        <CardTile p={f < 2 ? 1 : sp(f, at(9) - 4, bounce)} name="Card B" rate="18%"/>
+        <div style={{transform: `translateY(${bob(0)}px) rotate(${1.5 * Math.min(a, 1)}deg) scale(${1 + pulse(at(7))})`}}>
+          <CardTile p={a} name="Card A" rate={f < at(6) ? '?%' : `${rA}%`} hot/></div>
+        <div style={{transform: `translateY(${bob(20)}px) rotate(${-1.5 * Math.min(b, 1)}deg) scale(${1 + pulse(at(11))})`}}>
+          <CardTile p={b} name="Card B" rate={f < at(10) ? '?%' : `${rB}%`}/></div>
       </div>
       <div style={{position: 'absolute', left: GRID.l, top: 960, opacity: Math.min(extra * 1.6, 1), transform: `scale(${0.7 + 0.3 * Math.min(extra, 1.06)})`, transformOrigin: 'left center'}}>
         <Box w={460} style={{padding: '20px 26px'}}><Cap t="Extra this month" c={C.orange}/><div style={{fontSize: 80, fontWeight: 800, letterSpacing: -3, color: C.orange}}>$500</div></Box>
       </div>
-      <div style={{position: 'absolute', left: 580, top: 1150}}><Person who="him" mood="neutral" h={460} from={1}/></div>
+      <div style={{position: 'absolute', left: 580, top: 1150}}><Person who="him" mood={f >= at(17) ? 'happy' : f >= at(7) ? 'worried' : 'neutral'} h={460} from={1}
+        changedAt={f >= at(17) ? at(17) : at(7)}/></div>
     </AbsoluteFill>
   );
 };
@@ -128,25 +137,25 @@ const Study: React.FC = () => {
   );
 };
 
-// ---------------- scene 5: minimums on both, every extra dollar to 29% ----------------
+// ---------------- scene 5: all the extra to 29%, clear it first, then 18% ----------------
 const Fix: React.FC = () => {
   const f = useCurrentFrame();
   const take = sp(f, S5 + 3, bounce);
-  const r1 = sp(f, S5 + 6, bounce), r2 = sp(f, at(97), bounce), shot = sp(f, at(103) + 4, bounce);
+  const r1 = sp(f, at(98), bounce), r2 = sp(f, at(106), bounce), shot = sp(f, at(105) + 4, bounce);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(take * 1.4, 1), transform: `translateY(${(1 - take) * 180}px)`}}>
         <Box w={940} style={{padding: '28px 32px'}}>
           <Cap t="This month's $500 extra"/>
-          {[[r1, 'Card B · 18%', 'minimum only', ''], [r2, 'Card A · 29%', 'minimum + all $500 extra', '+$500']].map(([p, t, s, v], i) => (
-            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20, padding: '18px 22px', marginTop: 14, borderRadius: 20, background: i === 1 ? C.ink : '#F6F2ED',
-              color: i === 1 ? '#fff' : C.ink, opacity: Math.min((p as number) * 1.6, 1), transform: `translateX(${(1 - Math.min(p as number, 1)) * 140}px)`}}>
-              <div style={{flex: 1}}><div style={{fontSize: 40, fontWeight: 800}}>{t as string}</div><div style={{fontSize: 26, fontWeight: 700, color: i === 1 ? '#CFC6BE' : C.grey}}>{s as string}</div></div>
+          {[[r1, '1 · Card A · 29%', 'all $500 extra, until it\'s gone', '+$500'], [r2, '2 · Card B · 18%', 'next, once Card A is cleared', 'then']].map(([p, t, s, v], i) => (
+            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20, padding: '18px 22px', marginTop: 14, borderRadius: 20, background: i === 0 ? C.ink : '#F6F2ED',
+              color: i === 0 ? '#fff' : C.ink, opacity: Math.min((p as number) * 1.6, 1), transform: `translateX(${(1 - Math.min(p as number, 1)) * 140}px)`}}>
+              <div style={{flex: 1}}><div style={{fontSize: 40, fontWeight: 800}}>{t as string}</div><div style={{fontSize: 26, fontWeight: 700, color: i === 0 ? '#CFC6BE' : C.grey}}>{s as string}</div></div>
               <div style={{fontSize: 56, fontWeight: 800, letterSpacing: -2, color: C.orange}}>{v as string}</div></div>))}
         </Box>
       </div>
       <Chip p={shot} t="Screenshot this" x={GRID.l} y={1060} dark size={32}/>
-      <div style={{position: 'absolute', left: 120, top: 1200}}><Person who="him" mood={f >= at(97) ? 'happy' : 'confused'} h={420} from={0} changedAt={at(97)}/></div>
+      <div style={{position: 'absolute', left: 120, top: 1200}}><Person who="him" mood={f >= at(98) ? 'happy' : 'confused'} h={420} from={0} changedAt={at(98)}/></div>
       <div style={{position: 'absolute', left: 500, top: 1200}}><Person who="her" mood="happy" h={420} from={0} changedAt={at(91)}/></div>
     </AbsoluteFill>
   );
@@ -154,10 +163,10 @@ const Fix: React.FC = () => {
 
 const Send: React.FC = () => {
   const f = useCurrentFrame();
-  const cite = sp(f, at(108));
+  const cite = sp(f, at(116));
   return (
     <AbsoluteFill>
-      <ShareSheet start={S6 + 2} tap={at(115) + 4} title="Two cards? Don't split it" sub="extra goes to the higher rate" thumbTop="high rate" thumbBottom="51.5%"
+      <ShareSheet start={S6 + 2} tap={at(123) + 4} title="Two cards? Don't split it" sub="extra goes to the higher rate" thumbTop="high rate" thumbBottom="51.5%"
         who="The friend paying a bit on every card" whoSub="splits it evenly" initials="EC"/>
       <div style={{position: 'absolute', left: GRID.l, top: 1180, fontFamily, opacity: cite}}>
         <div style={{fontSize: 28, fontWeight: 800, color: C.grey}}>Gathergood, Mahoney, Stewart & Weber</div>
@@ -170,12 +179,12 @@ const Send: React.FC = () => {
 };
 
 const SFX: [string, number, number][] = ([
-  ['pop', at(9) - 4, 0.3], ['pop', at(17), 0.35],
+  ['pop', 4, 0.3], ['pop', at(7), 0.25], ['pop', at(11), 0.25], ['pop', at(17), 0.35],
   ['whoosh', S2, 0.4], ['pop', at(22), 0.3], ['pop', at(24), 0.3], ['pop', at(27), 0.35],
   ['whoosh', S3, 0.45], ['pop', at(35) - 2, 0.35], ['pop', at(44) - 2, 0.35],
   ['whoosh', S4, 0.45], ['pop', at(57), 0.3], ['thud', at(71), 0.5], ['pop', at(81), 0.35], ['pop', at(86), 0.3],
-  ['whoosh', S5, 0.45], ['pop', at(94), 0.3], ['pop', at(97), 0.35], ['pop', at(103) + 4, 0.3],
-  ['whoosh', S6, 0.45], ['pop', at(115) + 4, 0.5],
+  ['whoosh', S5, 0.45], ['pop', at(98), 0.35], ['pop', at(106), 0.3], ['pop', at(105) + 4, 0.3],
+  ['whoosh', S6, 0.45], ['pop', at(123) + 4, 0.5],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const S35TwoCards: React.FC = () => (

@@ -40,7 +40,7 @@ const Hook: React.FC = () => {
   const total = 198 + 46 * Math.min(rows[1], 1) + 42 * Math.min(rows[2], 1);
   const hot = f >= at(7) - 2 && f < at(8) + 6;
   const g = Math.min(grab, 1.1);
-  const cam = interpolate(f, [0, 12, S2], [1.08, 1, 1.05], {...CL, easing: ease});
+  const cam = interpolate(f, [0, 12, S2], [1.04, 1, 1.05], {...CL, easing: ease});
   return (
     <AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 60%'}}>
       <div style={{position: 'absolute', left: GRID.l, top: 650, transform: `translate(${g * -10}px, ${g * 40}px) rotate(${-8 * g}deg)`, transformOrigin: '20% 80%'}}>

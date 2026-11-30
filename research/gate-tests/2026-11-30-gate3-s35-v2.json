@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who mentioned splitting extra payments across two cards",
+    "message": "Remember how we were talking about splitting card payments? I didn’t expect the average to be that close to 50/50."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Wait, we've been doing the $250-on-each thing too. Should we put the extra on the higher-rate card this month?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 70.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who mentioned splitting extra payments across two cards",
+   "message": "Remember how we were talking about splitting card payments? I didn’t expect the average to be that close to 50/50."
+  },
+  {
+   "to": "My partner",
+   "message": "Wait, we've been doing the $250-on-each thing too. Should we put the extra on the higher-rate card this month?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "tell_someone",
+  "turn"
+ ],
+ "instruction": 2.0
+}

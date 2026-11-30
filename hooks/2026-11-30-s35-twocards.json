@@ -4,7 +4,7 @@
  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
  "speed": 1.15,
  "max_gap": 0.3,
- "note": "S35 (gate1-pass p4; Gate 2 61.4). Gathergood, Mahoney, Stewart & Weber, AER 2019 (NBER w24161; NBER Digest Feb 2018): 1.4M UK cardholders, 2 years; extra payments to the higher-rate card ~51.5% on average, barely different from 50-50, with an average rate gap of 6.3 points. Observational. Illustrative couple; 29%/18% and $500 are illustrative.",
+ "note": "S35 (gate1-pass p4; Gate 2 61.4). Gathergood, Mahoney, Stewart & Weber, AER 2019 (NBER w24161; NBER Digest Feb 2018): 1.4M UK cardholders, 2 years; extra payments to the higher-rate card ~51.5% on average, barely different from 50-50, with an average rate gap of 6.3 points. Observational. Illustrative couple; 29%/18% and $500 are illustrative. Srini 2026-11-30: no \"minimums on both\" (sounds like advice to pay little); the $500 is extra on top of what he already pays.",
  "scenes": [
   {
    "text": "[curious] He has two credit cards. One charges twenty-nine percent. One charges eighteen. And this month he has five hundred dollars extra."
@@ -19,7 +19,7 @@
    "text": "He's right. Researchers looked at one point four million cardholders in the UK. On average they sent just fifty-one and a half percent of their extra to the expensive card. Basically a coin flip, even when the rates were miles apart."
   },
   {
-   "text": "She takes the phone. Minimums on both. Every extra dollar to the twenty-nine percent card."
+   "text": "She takes the phone. Same five hundred extra. All of it on the twenty-nine percent card. Clear that one first, then the eighteen."
   },
   {
    "text": "Send this to the friend paying a little on every card."
