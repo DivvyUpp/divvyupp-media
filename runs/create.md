@@ -61,7 +61,8 @@ For each Reel with a fresh `read_72h` (and, as an early signal only, yesterday's
 ## 4. Pick today's bets (rapid-test phase: up to 3 Reels a day)
 Today's Reels come from `backlog.md` and nowhere else. **Read `VIEWER-FIRST.md` first; it is binding.** Re-run
 Gate 1 on each bet as you will build it (the Stranger Test, specific answers, `reel_type` discovery or trust, and the
-share brief: recipient, the exact DM, the motive); a bet
+share brief: recipient, the exact DM, the motive, the ending emotion and the sender's look; a sad ending or a
+confessional DM fails); a bet
 that fails is skipped today, with one line why in the note to Srini. Take bets from the top: **proven** first, then
 **supported**; never one marked needs proof or blocked. One Reel per bet, up to 3. Where a bet's row cites a
 research brief, read that part of the brief for its numbers and sources. An idea that is in a brief but not yet in

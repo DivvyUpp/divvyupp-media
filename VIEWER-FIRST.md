@@ -56,6 +56,28 @@ share brief:
 - **The motive:** what sending it says about the sender: they look smart, they are helping, "this is so us", or it
   settles an argument.
 
+### The ending emotion and the sender's look (Srini, 2026-11-29)
+
+People share content that leaves them feeling a high-energy emotion and makes them look good for sending it. Sad
+content is shared less: it is a low-energy emotion. Positive content is shared more than negative content (Berger &
+Milkman, "What Makes Online Content Viral?", *Journal of Marketing Research* 49(2), 2012; Berger, *Contagious*,
+2013, on social currency and practical value). Every share brief therefore names two more things:
+
+- **The ending emotion:** what the viewer feels in the last 3 seconds. Aim for awe or surprise ("I had no idea"),
+  amusement, relief, or useful anxiety that the video resolves with a move ("that could be me, and here's the fix").
+- **The sender's look:** what sending it says about the sender: smart ("look what I found"), helpful ("this will
+  help you"), funny, or "this is so us" in a warm way.
+
+Two hard rules:
+
+1. **A sad ending fails.** If the viewer is left feeling sorry for someone, or hopeless, rewrite the ending into a
+   move the viewer can make, or drop the idea.
+2. **A confession is not a motive.** If sending the video mainly exposes the sender ("we're 19 days from broke"),
+   shareability scores 2/5 at most. Rewrite it so that the sender is passing on a discovery or a fix.
+
+(First case: the 2026-11-29 paycheck-stops Reel passed all three gates with a sad ending and a confessional DM;
+backlog #26 is the rewrite.)
+
 If nobody can write a natural DM, the idea fails Gate 1. "Interesting video" or "thought of you" is not a DM.
 
 ## Audience judges (Srini, 2026-11-29)
@@ -81,7 +103,7 @@ median score clears the bar **and** at least two judges write a credible, specif
 | Retention incentive | 15 | Is there a compelling reason to keep watching after second 3? |
 | Payoff | 20 | Does the ending genuinely reward the viewer? |
 | Saveability | 10 | Is it worth coming back to? |
-| Shareability | 15 | Is there a specific person someone would send it to, with a natural DM? A generic DM scores 2 at most. |
+| Shareability | 15 | Is there a specific person someone would send it to, with a natural DM that makes the sender look smart, helpful or funny? A generic or confessional DM scores 2 at most. |
 | Originality | 5 | Is there a fresh insight or angle? |
 | Visual experience | 5 | Do the visuals help the viewer discover the answer? |
 
@@ -102,7 +124,7 @@ on saveability or shareability.**
 
 | Gate | When | Who scores | Input | Pass |
 |---|---|---|---|---|
-| 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+; a share brief with a natural DM |
+| 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+; a share brief with a natural DM, a high-energy ending emotion (never sad) and a sender's look |
 | 2. Script | Create step 5.3 (the cold review) | the five audience judges | the script and the `--check` stills only | median 75/100 (visual experience scored 3 by default) and 4/5 on stopping power, retention and payoff; all four spine beats named with seconds; 2+ credible DMs |
 | 3. Final | Create step 6, after render, before queueing | the five audience judges, fresh, having seen nothing of this run | the stills at every beat, the spoken words, the caption, the cover | the publish bar above (median) and 2+ credible DMs |
 
@@ -121,6 +143,8 @@ Do **not** give it the card, the research, the bet's reasoning, the creator's se
 > Name any premise the video sets up but never explains, and any part of the story left unfinished.
 > Name the second of each spine beat (commit, tension, reveal, mirror), or say it is missing.
 > Write the exact message you would send with this video, and to whom, or write "nobody".
+> Name the emotion you feel in the last 3 seconds, and what sending this would say about you. If you would feel
+> sad, or sending it would mostly expose your own situation, say so.
 > Score every line of the scorecard with one sentence of evidence.
 
 Record the reviewer's full answer and score on the card.
