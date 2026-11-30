@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always grabs a snack at checkout",
+    "message": "Okay, the clear plastic wall part got me. This is us at checkout 😂"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I always grocery shop with",
+    "message": "This is us at checkout 😂 The clear wall part actually got me."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who always grabs a snack at checkout",
+   "message": "Okay, the clear plastic wall part got me. This is us at checkout 😂"
+  },
+  {
+   "to": "My friend I always grocery shop with",
+   "message": "This is us at checkout 😂 The clear wall part actually got me."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

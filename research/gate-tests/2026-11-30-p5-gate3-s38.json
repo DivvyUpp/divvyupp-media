@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who swears by coffee round-ups",
+    "message": "Lol I thought the round-ups would win too. That $1.40 vs. $32.57 gap got me."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who swears by round-ups",
+    "message": "This made me think of our round-up apps lol. I might keep mine and add a payday transfer."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 62.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who swears by coffee round-ups",
+   "message": "Lol I thought the round-ups would win too. That $1.40 vs. $32.57 gap got me."
+  },
+  {
+   "to": "My friend who swears by round-ups",
+   "message": "This made me think of our round-up apps lol. I might keep mine and add a payday transfer."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 1.0
+}

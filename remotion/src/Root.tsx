@@ -11,6 +11,8 @@ import {MoneyLine, MoneyLineCover, END_ML1} from './MoneyLine';
 import {S25Points, S25PointsCover, END_S25P} from './S25Points';
 import {S29Limit, S29LimitCover, END_S29L} from './S29Limit';
 import {S35TwoCards, S35TwoCardsCover, END_S35C} from './S35TwoCards';
+import {S38Roundups, S38RoundupsCover, END_S38R} from './S38Roundups';
+import {S32Reach, S32ReachCover, END_S32R} from './S32Reach';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -35,4 +37,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S29LimitCover" component={S29LimitCover} durationInFrames={1} {...V}/>
   <Composition id="S35TwoCards" component={S35TwoCards} durationInFrames={END_S35C} {...V}/>
   <Composition id="S35TwoCardsCover" component={S35TwoCardsCover} durationInFrames={1} {...V}/>
+  <Composition id="S38Roundups" component={S38Roundups} durationInFrames={END_S38R} {...V}/>
+  <Composition id="S38RoundupsCover" component={S38RoundupsCover} durationInFrames={1} {...V}/>
+  <Composition id="S32Reach" component={S32Reach} durationInFrames={END_S32R} {...V}/>
+  <Composition id="S32ReachCover" component={S32ReachCover} durationInFrames={1} {...V}/>
 </>);

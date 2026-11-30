@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 57.1,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I usually grocery shop with",
+    "message": "Us buying Reese’s after saying we’re just getting eggs 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My roommate who always grabs candy at checkout",
+    "message": "Lol this is us at Target. The clear wall part actually got me."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 69.1,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend I usually grocery shop with",
+   "message": "Us buying Reese’s after saying we’re just getting eggs 😂"
+  },
+  {
+   "to": "My roommate who always grabs candy at checkout",
+   "message": "Lol this is us at Target. The clear wall part actually got me."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

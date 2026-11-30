@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who uses round-ups",
+    "message": "That $1.40 vs. $32.57 comparison got me. I hadn’t thought about doing both."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who uses round-ups",
+    "message": "Wait, $1.40 vs $32.57 per save. Kinda makes me want to add a payday transfer and keep the round-ups."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who uses round-ups",
+   "message": "That $1.40 vs. $32.57 comparison got me. I hadn’t thought about doing both."
+  },
+  {
+   "to": "A friend who uses round-ups",
+   "message": "Wait, $1.40 vs $32.57 per save. Kinda makes me want to add a payday transfer and keep the round-ups."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 1.0
+}

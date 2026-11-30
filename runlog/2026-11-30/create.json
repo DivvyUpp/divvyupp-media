@@ -104,6 +104,42 @@
           "file": "reels/2026-11-30-s35-twocards.mp4"
         }
       ]
+    },
+    {
+      "pass": 5,
+      "started_at": "2026-11-30T17:05:00-05:00",
+      "finished_at": "2026-11-30T18:05:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Pass 5 built two Study Reels from rows Research pass 5 checked against the papers themselves: S38 (127,243 savings goals: one payday transfer linked to 1.5-3.5x more saved than round-ups) and S32 (students bid 61% more for a snack within reach; behind a clear wall the extra mostly vanished). Gate 2 scores were 58.6 and 60.0, Gate 3 scores 62.3 and 69.1. A fresh reviewer's must-fixes were fixed before the final render. Both are 52-56 s, longer than the 23-30 s standard (flagged). S30 and S42 also passed Gate 1 and are next.",
+      "outputs": [
+        {
+          "label": "Cards, pass 5",
+          "path": "hypotheses/2026-11-30.md"
+        },
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-11-30/preflight-create-p5.json"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-30-s38-roundups",
+          "hook": "Every time she buys a coffee, her app rounds it up and saves the change.",
+          "status": "pending_review",
+          "file": "reels/2026-11-30-s38-roundups.mp4"
+        },
+        {
+          "id": "2026-11-30-s32-reach",
+          "hook": "He's in line at the register. A chocolate bar sits right by his hand.",
+          "status": "pending_review",
+          "file": "reels/2026-11-30-s32-reach.mp4"
+        }
+      ]
     }
   ]
 }

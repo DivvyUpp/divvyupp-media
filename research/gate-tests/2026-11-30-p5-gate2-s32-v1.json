@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I grocery shop with",
+    "message": "The clear wall part got me. We need one between us and the checkout candy 😂"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I grocery shop with",
+    "message": "Okay, the clear wall part got me. Same chocolate bar, still right there, and suddenly people won't pay as much."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend I grocery shop with",
+   "message": "The clear wall part got me. We need one between us and the checkout candy 😂"
+  },
+  {
+   "to": "My friend I grocery shop with",
+   "message": "Okay, the clear wall part got me. Same chocolate bar, still right there, and suddenly people won't pay as much."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

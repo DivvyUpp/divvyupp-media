@@ -1,0 +1,34 @@
+{
+ "id": "2026-11-30-s32-reach",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "note": "S32 (gate1-pass p5; Gate 2 60.0). Bushong, King, Camerer & Rangel, AER 2010: Exp 1, 57 Caltech students, mean bids text 68c, image 71c, real item 113c (WTP +61%). Exp 4, 30 students, real item behind clear plexiglass out of reach: 81c (real 114c, picture 70c). Lab study, snacks. Putting the item back and deciding from the shelf is our move, not tested. The man, friend and $2 bar are illustrative.",
+ "scenes": [
+  {
+   "text": "[curious] He's in line at the register. A chocolate bar sits right by his hand. Online, he'd never pay two dollars for that."
+  },
+  {
+   "text": "His friend watches him grab it anyway. \"You don't even like that one.\""
+  },
+  {
+   "text": "Caltech researchers tested exactly this. Students bid real money on snacks. Shown just the name, they bid sixty-eight cents. A photo, seventy-one. The real snack right in front of them: a dollar thirteen."
+  },
+  {
+   "text": "Sixty-one percent more, for the same snack."
+  },
+  {
+   "text": "Then they put the snack behind a clear plastic wall. Still in plain sight, just out of reach. Bids dropped to eighty-one cents."
+  },
+  {
+   "text": "It wasn't seeing it. It was being able to grab it. His friend laughs."
+  },
+  {
+   "text": "He puts the bar back on the shelf, steps back, and decides from there. He doesn't want it."
+  },
+  {
+   "text": "Send this to the friend who always grabs one more thing at the register."
+  }
+ ]
+}

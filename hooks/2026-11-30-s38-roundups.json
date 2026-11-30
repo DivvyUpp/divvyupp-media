@@ -1,0 +1,31 @@
+{
+ "id": "2026-11-30-s38-roundups",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "note": "S38 (gate1-pass p5; Gate 2 58.6). CFPB, Consumer Savings App Strategies and Savings Outcomes, 2022: 127,243 first savings goals in one app (Qapital), Jan 2019-Sep 2020. Contingent spending rules (round-ups) in 81% of goals, triggered ~58x/month at $1.40 avg; guaranteed (scheduled) rules in 41%, ~5x/month at $32.57 avg; guaranteed rules associated with roughly a 1.5-3.5x larger increase in maximum amount saved and milestone attainment. Observational. The sister/brother are illustrative.",
+ "scenes": [
+  {
+   "text": "[curious] Every time she buys a coffee, her app rounds it up and saves the change. Fifty-eight little saves a month. She's proud of it."
+  },
+  {
+   "text": "Her brother saves once. Every payday, the same amount moves to savings. Boring."
+  },
+  {
+   "text": "She laughs. \"Mine saves all day. Yours saves five times a month.\""
+  },
+  {
+   "text": "Then the US consumer watchdog looked at a hundred and twenty-seven thousand savings goals in one app. Round-up style saves averaged a dollar forty each. Fixed transfers averaged thirty-two fifty-seven."
+  },
+  {
+   "text": "And each fixed transfer rule was linked to one and a half to three and a half times more growth in savings in a year. She stops laughing."
+  },
+  {
+   "text": "She keeps the round-ups, and adds one transfer on payday."
+  },
+  {
+   "text": "Send this to the friend who says, \"My app saves for me.\""
+  }
+ ]
+}
