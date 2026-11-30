@@ -62,3 +62,9 @@ Instagram's Business Discovery API (official) returns other professional account
 comments, permalink and usually `media_url`. With it: ~50 recent Reels per creator for 30–50 money/couples creators,
 labelled views ÷ that creator's median (hits AND flops), transcribed and framed from `media_url`, then deleted. Needs
 a Meta app token for @getdivvyupp (Srini) and his OK to fetch the public video files for analysis only.
+
+**Decision (Srini, 2026-11-30): no Instagram bank for now.** Business Discovery returned `(#10) Application does not
+have permission for this action` with a valid Facebook Login token (EAA…, all scopes, app admin, Development mode,
+v24.0 and v27.0). It needs Advanced Access, which requires registering the business as a Meta **Tech Provider**
+(irreversible) plus App Review. Declined, as was paid scraping (against Instagram's terms). The grader stays on the
+YouTube bank; our own posted Reels (real sends) are the Instagram test set, checked weekly in the Monday review.

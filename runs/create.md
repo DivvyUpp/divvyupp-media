@@ -17,7 +17,11 @@ one line of it to Srini (if the Research run has not written it, say so and carr
    `targets.json` without Srini's explicit agreement.
 3. Promote any pattern that won twice into `learnings.md` (and, if it changes the template, propose it to Srini).
    Retire any that lost twice. Prune `backlog.md`.
-4. Update the Growth Tracker dashboard (https://claude.ai/artifact/8vyZDG1RR62SbamqpwaXzA): attach DivvyUpp/divvyupp
+4. **Experience grader check (Srini, 2026-11-30):** from `research/experience-grader/scores_own_and_prospective.json`
+   (`own_posted`, Reels with 100+ reached at 72 h), report the Spearman correlation of the experience score with
+   sends/1k and with skip, and n. Once n >= 50, also re-run the YouTube-trained weights as a test on our own Reels and
+   say whether they hold. Never re-tune the weights on our own Reels without Srini's OK (keep them as the test set).
+5. Update the Growth Tracker dashboard (https://claude.ai/artifact/8vyZDG1RR62SbamqpwaXzA): attach DivvyUpp/divvyupp
    with push access, `git fetch origin outreach-log`, check out outreach-log, and follow `docs/dashboard/README.md`
    exactly (weekly.csv last week's row, reels.csv a row per posted Reel, actions.csv any loop change). Commit and push
    to outreach-log only (never main), then upload the changed CSVs with upload_asset (slug
