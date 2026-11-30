@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always grabs the dinner bill for points",
+    "message": "Lmao I heard “put it on mine, I get points” in your exact voice."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who always grabs the dinner bill for points",
+    "message": "Lmao this is literally you at dinner. The $38 interest vs. $12 in points got me."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 74.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who always grabs the dinner bill for points",
+   "message": "Lmao I heard “put it on mine, I get points” in your exact voice."
+  },
+  {
+   "to": "My friend who always grabs the dinner bill for points",
+   "message": "Lmao this is literally you at dinner. The $38 interest vs. $12 in points got me."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 1.0
+}

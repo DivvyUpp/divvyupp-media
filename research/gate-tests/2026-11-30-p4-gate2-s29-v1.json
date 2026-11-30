@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just got a credit limit increase",
+    "message": "Didn’t expect this to happen even to people who aren’t close to their limit."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just got a credit limit increase",
+    "message": "Wait, even people who don’t get close to their limit? This made me think of that alert you got."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who just got a credit limit increase",
+   "message": "Didn’t expect this to happen even to people who aren’t close to their limit."
+  },
+  {
+   "to": "My friend who just got a credit limit increase",
+   "message": "Wait, even people who don’t get close to their limit? This made me think of that alert you got."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "story"
+ ],
+ "instruction": 1.0
+}

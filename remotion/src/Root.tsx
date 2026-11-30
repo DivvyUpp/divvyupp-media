@@ -8,6 +8,9 @@ import {PaycheckStops, PaycheckStopsCover, END_PS} from './PaycheckStops';
 import {HouseLadder, HouseLadderCover, END_HL} from './HouseLadder';
 import {S11Dishes, S11DishesCover, END_S11D} from './S11Dishes';
 import {MoneyLine, MoneyLineCover, END_ML1} from './MoneyLine';
+import {S25Points, S25PointsCover, END_S25P} from './S25Points';
+import {S29Limit, S29LimitCover, END_S29L} from './S29Limit';
+import {S35TwoCards, S35TwoCardsCover, END_S35C} from './S35TwoCards';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -26,4 +29,10 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S11DishesCover" component={S11DishesCover} durationInFrames={1} {...V}/>
   <Composition id="MoneyLine" component={MoneyLine} durationInFrames={END_ML1} {...V}/>
   <Composition id="MoneyLineCover" component={MoneyLineCover} durationInFrames={1} {...V}/>
+  <Composition id="S25Points" component={S25Points} durationInFrames={END_S25P} {...V}/>
+  <Composition id="S25PointsCover" component={S25PointsCover} durationInFrames={1} {...V}/>
+  <Composition id="S29Limit" component={S29Limit} durationInFrames={END_S29L} {...V}/>
+  <Composition id="S29LimitCover" component={S29LimitCover} durationInFrames={1} {...V}/>
+  <Composition id="S35TwoCards" component={S35TwoCards} durationInFrames={END_S35C} {...V}/>
+  <Composition id="S35TwoCardsCover" component={S35TwoCardsCover} durationInFrames={1} {...V}/>
 </>);

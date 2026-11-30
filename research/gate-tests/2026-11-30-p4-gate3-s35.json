@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Wait, do we split our extra card payments like this? Might be worth checking which card has the higher rate."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who mentioned splitting payments between two cards",
+    "message": "This made me think of our credit card convo. I didn’t expect the average split to be that close to 50/50."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 72.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "Wait, do we split our extra card payments like this? Might be worth checking which card has the higher rate."
+  },
+  {
+   "to": "My friend who mentioned splitting payments between two cards",
+   "message": "This made me think of our credit card convo. I didn’t expect the average split to be that close to 50/50."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "turn"
+ ],
+ "instruction": 1.0
+}

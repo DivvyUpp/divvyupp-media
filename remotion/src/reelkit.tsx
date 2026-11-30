@@ -130,3 +130,34 @@ export const ShareSheet: React.FC<{start: number; tap: number; title: string; su
     </div>
   );
 };
+
+// headline groups from the words: one sentence per line group, split at a comma (or hard) when longer than `max` words
+export const autoGroups = (W: Word[], max = 8): [number, number][] => {
+  const out: [number, number][] = []; let a = 0;
+  W.forEach((w, i) => {
+    const end = /[.?!]["”]?$/.test(w.w) || i === W.length - 1;
+    const comma = /[,:;]["”]?$/.test(w.w) && i - a + 1 >= 4;
+    if (end || comma || i - a + 1 >= max) { out.push([a, i]); a = i + 1; }
+  });
+  return out;
+};
+
+// a chat bubble: dark for the person on screen, white for the other side
+export const Bubble: React.FC<{p: number; text: string; dark?: boolean; w?: number; size?: number}> = ({p, text, dark, w = 560, size = 40}) => (
+  <div style={{opacity: Math.min(p * 1.6, 1), transform: `translateY(${(1 - Math.min(p, 1)) * 50}px) scale(${0.8 + 0.2 * Math.min(p, 1.05)})`, transformOrigin: dark ? 'left bottom' : 'right bottom'}}>
+    <div style={{maxWidth: w, display: 'inline-block', fontFamily, fontWeight: 800, fontSize: size, lineHeight: 1.2, letterSpacing: -0.5, padding: '22px 30px',
+      borderRadius: 34, borderBottomLeftRadius: dark ? 8 : 34, borderBottomRightRadius: dark ? 34 : 8, background: dark ? C.ink : '#fff', color: dark ? '#fff' : C.ink,
+      boxShadow: '0 10px 26px rgba(60,30,10,0.13)'}}>{text}</div>
+  </div>
+);
+
+// a horizontal bar drawn to true scale: `value` of `max` fills `width`
+export const BarRow: React.FC<{p: number; label: string; value: number; max: number; text: string; width?: number; hot?: boolean}> = ({p, label, value, max, text, width = 560, hot}) => (
+  <div style={{display: 'flex', alignItems: 'center', gap: 18, opacity: Math.min(p * 2, 1)}}>
+    <div style={{width: 250, fontSize: 28, fontWeight: 800, color: hot ? C.ink : C.grey, lineHeight: 1.15}}>{label}</div>
+    <div style={{width, height: 58, position: 'relative'}}>
+      <div style={{position: 'absolute', left: 0, top: 0, height: 58, borderRadius: 14, background: hot ? C.orange : C.ink, width: Math.max(14, width * value / max) * Math.min(p, 1)}}/>
+    </div>
+    <div style={{fontSize: 40, fontWeight: 800, letterSpacing: -1, color: hot ? C.orange : C.ink, whiteSpace: 'nowrap', opacity: Math.min(p * 2, 1)}}>{text}</div>
+  </div>
+);

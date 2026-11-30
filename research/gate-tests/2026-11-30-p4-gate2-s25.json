@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s always talking about credit card points",
+    "message": "The $25 back turning into $191 more debt caught me off guard. Have you ever checked what your points are worth next to the interest?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who always talks about credit card points",
+    "message": "Wait, $25 back and $191 more in card debt? Now I kinda want to check what my points are actually worth."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend who’s always talking about credit card points",
+   "message": "The $25 back turning into $191 more debt caught me off guard. Have you ever checked what your points are worth next to the interest?"
+  },
+  {
+   "to": "My friend who always talks about credit card points",
+   "message": "Wait, $25 back and $191 more in card debt? Now I kinda want to check what my points are actually worth."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

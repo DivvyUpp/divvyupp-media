@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 28.6,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who always has a bunch of carts open",
+    "message": "More than double just because they paid by card?? Not me suddenly rethinking my carts 😂"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always has a bunch of carts open",
+    "message": "More than double for the same tickets is wild. Anyway, how many carts do we have open right now 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My friend who always has a bunch of carts open",
+   "message": "More than double just because they paid by card?? Not me suddenly rethinking my carts 😂"
+  },
+  {
+   "to": "My friend who always has a bunch of carts open",
+   "message": "More than double for the same tickets is wild. Anyway, how many carts do we have open right now 😂"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

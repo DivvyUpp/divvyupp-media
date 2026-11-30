@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 61.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who mentioned splitting extra payments between two cards",
+    "message": "This made me think of what you said about splitting your card payments. The 51.5% stat surprised me."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who mentioned juggling two credit cards",
+    "message": "This made me think of our card convo. I would've split the $500 too."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who mentioned splitting extra payments between two cards",
+   "message": "This made me think of what you said about splitting your card payments. The 51.5% stat surprised me."
+  },
+  {
+   "to": "The friend who mentioned juggling two credit cards",
+   "message": "This made me think of our card convo. I would've split the $500 too."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

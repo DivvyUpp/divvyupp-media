@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 70.0,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always grabs the dinner bill for the points",
+    "message": "Lmao this is you every time the check comes 😂"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who always puts dinner on their card for the points",
+    "message": "Lol the opening line is literally you at dinner"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who always grabs the dinner bill for the points",
+   "message": "Lmao this is you every time the check comes 😂"
+  },
+  {
+   "to": "The friend who always puts dinner on their card for the points",
+   "message": "Lol the opening line is literally you at dinner"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

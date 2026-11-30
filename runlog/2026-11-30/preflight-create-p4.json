@@ -1,0 +1,63 @@
+{
+ "required": {
+  "grader_model": {
+   "ok": true,
+   "detail": "{\"ok\": true}"
+  },
+  "elevenlabs": {
+   "ok": true,
+   "detail": 200
+  },
+  "youtube_api_key": {
+   "ok": true,
+   "detail": "set"
+  }
+ },
+ "sources": {
+  "www.nber.org": false,
+  "papers.ssrn.com": false,
+  "www.russellsage.org": false,
+  "econpapers.repec.org": false,
+  "ideas.repec.org": false,
+  "www.federalreserve.gov": false,
+  "www.consumerfinance.gov": false,
+  "pubsonline.informs.org": false,
+  "academic.oup.com": false,
+  "www.sciencedirect.com": false,
+  "onlinelibrary.wiley.com": false,
+  "journals.sagepub.com": false,
+  "www.aeaweb.org": false,
+  "doi.org": false,
+  "www.povertyactionlab.org": false,
+  "www.hbs.edu": false,
+  "faculty.wharton.upenn.edu": false,
+  "anderson-review.ucla.edu": false,
+  "static1.squarespace.com": false,
+  "osf.io": false,
+  "arxiv.org": false
+ },
+ "blocked_sources": [
+  "www.nber.org",
+  "papers.ssrn.com",
+  "www.russellsage.org",
+  "econpapers.repec.org",
+  "ideas.repec.org",
+  "www.federalreserve.gov",
+  "www.consumerfinance.gov",
+  "pubsonline.informs.org",
+  "academic.oup.com",
+  "www.sciencedirect.com",
+  "onlinelibrary.wiley.com",
+  "journals.sagepub.com",
+  "www.aeaweb.org",
+  "doi.org",
+  "www.povertyactionlab.org",
+  "www.hbs.edu",
+  "faculty.wharton.upenn.edu",
+  "anderson-review.ucla.edu",
+  "static1.squarespace.com",
+  "osf.io",
+  "arxiv.org"
+ ],
+ "ok": true
+}

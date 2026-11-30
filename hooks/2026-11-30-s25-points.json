@@ -1,0 +1,31 @@
+{
+ "id": "2026-11-30-s25-points",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "note": "S25 (gate1-pass p3; Gate 2 under gate.py p4: v2 35.7 borderline, v3 story rewrite 70.0 pass). Agarwal, Chakravorti & Lunn, Chicago Fed WP 2010-19: avg $25 cash back -> +$79/month spending, +$191 debt (first quarter); ~$76 / ~$197 over next nine months; one large US bank; some spending moved from other cards. Illustrative diner; $38 interest / $12 points are illustrative.",
+ "scenes": [
+  {
+   "text": "[playful] Dinner's over. He grabs the whole table's bill. \"Put it on mine. I get points.\" Everyone cheers."
+  },
+  {
+   "text": "But one big bank tracked what really happens when a card pays you about twenty-five dollars back."
+  },
+  {
+   "text": "Those cardholders spent about seventy-nine dollars more a month on that card. And carried about a hundred and ninety-one dollars more card debt."
+  },
+  {
+   "text": "Nine months later, it was still there."
+  },
+  {
+   "text": "So his friend asks him one thing: what did your interest cost you last month? He opens the app. Thirty-eight dollars in interest. Twelve dollars in points."
+  },
+  {
+   "text": "The table goes quiet. Then everyone laughs. Check your two numbers tonight."
+  },
+  {
+   "text": "Send this to the friend who says \"but I get points.\""
+  }
+ ]
+}

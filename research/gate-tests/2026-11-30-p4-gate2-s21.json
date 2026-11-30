@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 25.7,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's been trying to save for a trip",
+    "message": "Four times as many people signed up when it was $5 a day instead of $150 a month. I would've guessed double at most."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s saving for a trip",
+    "message": "The 4x thing surprised me. $5 a day really does sound easier than $150 a month."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My friend who's been trying to save for a trip",
+   "message": "Four times as many people signed up when it was $5 a day instead of $150 a month. I would've guessed double at most."
+  },
+  {
+   "to": "My friend who’s saving for a trip",
+   "message": "The 4x thing surprised me. $5 a day really does sound easier than $150 a month."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

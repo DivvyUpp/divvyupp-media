@@ -1,0 +1,28 @@
+{
+ "id": "2026-11-30-s29-limit",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "max_gap": 0.3,
+ "note": "S29 (gate1-pass p4; Gate 2 58.5). Gross & Souleles, QJE 2002 / NBER w8314: credit-limit increases raised debt immediately, avg 10-14% of the new limit (MPC out of liquidity); largest near the limit. Bord, Kovacs & Moran, Fed FEDS 2025: also in accounts far from the limit. Illustrative person; $200-$280 = 10-14% of $2,000, average.",
+ "scenes": [
+  {
+   "text": "[curious] Her phone buzzes. \"Good news! Your credit limit just went up two thousand dollars.\" She laughs. \"I never go near my limit.\""
+  },
+  {
+   "text": "Researchers watched what happens next in real US card accounts. Debt went up. Right away."
+  },
+  {
+   "text": "About ten to fourteen cents for every new dollar of limit. On her two thousand, that's two hundred to two hundred and eighty dollars more debt, on average."
+  },
+  {
+   "text": "And a twenty twenty-five Federal Reserve study found it even in people nowhere near their limit. People exactly like her."
+  },
+  {
+   "text": "She stops laughing. Next time that alert comes, she taps decline."
+  },
+  {
+   "text": "Send this to the friend who says \"I never go near my limit.\""
+  }
+ ]
+}
