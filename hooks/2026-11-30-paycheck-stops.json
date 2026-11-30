@@ -1,0 +1,23 @@
+{
+ "id": "2026-11-30-paycheck-stops",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.15,
+ "note": "Gate test 2026-11-29, illustrative. Ledger from Dec 1 2026: $8,300; Dec 1 mortgage 2,400; Dec 5 daycare 1,300; Saturdays (Dec 5,12,19,26, Jan 2) groceries+gas 240; Dec 12 car 480; Dec 15 utilities+phone 310; Jan 1 mortgage 2,400 -> $450; Jan 2 -> $210; Jan 5 daycare 1,300 cannot be covered (day 36). Built in Remotion (src/PaycheckStops.tsx, voice gtps.wav); passed all three VIEWER-FIRST gates in a one-off test run.",
+ "scenes": [
+  {
+   "text": "[curious] Her paycheck stops tomorrow. Eighty-three hundred dollars in checking. How many days does it last? Guess."
+  },
+  {
+   "text": "Mortgage on the first. Daycare on the fifth. Groceries and gas every Saturday. The car. The lights. Then January. The mortgage, again."
+  },
+  {
+   "text": "Four hundred fifty left. Then groceries. Then daycare, on the fifth. Day thirty-six. The first bill she can't cover."
+  },
+  {
+   "text": "Your number isn't your balance divided by your bills. It's the first bill you can't cover, in date order. Find yours tonight."
+  },
+  {
+   "text": "Send this to whoever you split bills with."
+  }
+ ]
+}
