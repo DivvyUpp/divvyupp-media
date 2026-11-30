@@ -27,6 +27,13 @@
           "permalink": "https://www.instagram.com/p/DgX0WCxKYlu"
         }
       ]
+    },
+    {
+      "started_at": "2026-11-30T11:58:00-05:00",
+      "finished_at": "2026-11-30T11:58:45-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post: the noon Reel (Money Line ep. 1) already posted at 11:18; two-plans waits for 16:00 and house-ladder for 21:00 (not_before)."
     }
   ]
 }
