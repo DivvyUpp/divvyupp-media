@@ -1,8 +1,9 @@
 # Study bank for Study Reels
 
 Ideas backed by a real study, with the exact number, the caveat and the move. **Create builds only rows with status
-approved** (Srini said he would send it; PLAYBOOK "Srini judges send-worthiness"). Research pitches new rows as
-**pitched** and records Srini's verdict. Never round a number up or drop a caveat.
+gate1-pass or approved** (PLAYBOOK "The gates pick the ideas", 2026-11-30). Research pitches new rows as **pitched**,
+runs Gate 1 on them and sets **gate1-pass** or **gate1-fail** with one line why. Srini no longer marks rows; his
+earlier **approved**, **declined** and **hold** marks stand. Never round a number up or drop a caveat.
 
 | ID | Status | Hook (move + result) | Study and result (no stronger than the source) | Caveat to say | Move | Send to | Source | Built |
 |---|---|---|---|---|---|---|---|---|

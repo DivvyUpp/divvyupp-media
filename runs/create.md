@@ -93,8 +93,8 @@ the backlog isn't ready: leave it. If fewer than 3 bets qualify, make fewer and 
 `hypotheses/<today>.md`; the variable is the format, the control is the median of our last 5 Reels. Lengths 23–30 s for Study
 Reels (V2), others 30–50 s unless the card says otherwise.
 **Until ~1,000 followers, build at least 2 of the day's Reels as Study Reels** (PLAYBOOK "Study Reel format"),
-each from a `research/study-bank.md` row with status **approved**: a row with no `built` date yet (oldest approval
-first), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
+each from a `research/study-bank.md` row with status **gate1-pass** or **approved**: a row with no `built` date yet
+(oldest first; Create does not wait for Srini, PLAYBOOK "The gates pick the ideas"), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
 different treatment and `parent_id` set. Build to the **V2 Study Reel standard** (PLAYBOOK). One slot a day may be the
 **exploration slot** (PLAYBOOK).
 **Experience score (Srini, 2026-11-30; prediction only, not yet a pass/fail bar):** score every script at Gate 2 and
@@ -104,11 +104,15 @@ does not replace the gates until Srini says so.
 **Hook A/B (Srini, 2026-11-30):** one slot a day may be a hook variant B of an earlier Reel (PLAYBOOK "Hook A/B
 pairs as main posts"): same body, new first ~3 s and cover, posted 20+ h after A. Prefer bodies that got sends but a
 high skip rate. A variant B does not need a new study row.
-Only ideas Srini said he would send are ever built (PLAYBOOK "Srini judges send-worthiness"). Use the row's numbers,
+The gates decide what gets built (PLAYBOOK "The gates pick the ideas"); Srini reviews the finished Reels. A
+**borderline** idea (below a gate bar by 5 points or less after its one rewrite, or judges split 2-3 on whether
+they would send it) is not built: list it in the note to Srini under "Borderline: your call", with its score, the
+best judge DM and one line on what failed. If that is the only news from the pass, still send the push
+notification ("1 borderline idea needs your call"). If he says "build it", build it in the next pass. Use the row's numbers,
 caveat and move exactly; never round a number up. The full caveat goes in the caption; an essential qualifier goes
 on screen as a short evidence label (PLAYBOOK V2 item 5, 2026-11-28); Study Reels use the Remotion word-timed headline and Style C characters by default (`remotion/README.md`). Set the row's `built` date. Name the recipient
-on the card before scripting, put the send prompt on screen, and keep the product out of the video. If no approved
-row is left, say so in the note to Srini and build no Study Reel that day. The persona
+on the card before scripting, put the send prompt on screen, and keep the product out of the video. If no **gate1-pass** or
+approved row is left, say so in the note to Srini and build no Study Reel in this pass. The persona
 reviewers each answer "Who would you send this to, and why?"; a script where either can't name someone is rewritten.
 
 ## 5. Script workshop

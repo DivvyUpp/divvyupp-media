@@ -24,8 +24,10 @@ our own data. Until then it is a candidate bet in `backlog.md`.
      paper, J-PAL/regulator report): who was studied and how many, what they did, the measured result worded no
      stronger than the source, the caveat (lab vs field, one company, observational), and one concrete move a viewer
      can copy today. Prefer surprising results with a fun or concrete move; skip advice everyone already knows.
-     Ask Srini in the run's note to mark each "send" or "no"; when he answers in this chat, set the status to
-     **approved** or **declined** and record his reason. Never mark anything approved yourself.
+     **Gate 1 decides, not Srini (Srini, 2026-11-30):** run Gate 1 (`VIEWER-FIRST.md`: the Stranger Test and the
+     share brief) on each new pitch, and on every older row still **pitched** (oldest first, up to 10 a pass). Set
+     the status to **gate1-pass** or **gate1-fail**, with one line why. Rows Srini marked **declined** or **hold**
+     stay as they are. Do not ask Srini to mark rows.
    - **Gump (Srini signed up 2026-11-28; MCP connector "Gump", if the routine has it):** its library of 50K+ view
      TikTok/Instagram videos. Free tools only unless Srini OKs spending: `search_library` / `top_hooks` /
      `analyze_niche` on the day's question, then `get_video_analysis` on up to 3 relevant outliers to fill the

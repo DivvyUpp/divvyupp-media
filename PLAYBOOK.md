@@ -304,11 +304,15 @@ Compare each Reel with our own median, never outside benchmarks; under 100 reach
 "Some posts are built to hold your followers, some are built to be forwarded. They look different" (Marina
 Mogilko): until ~1,000 followers, every Reel is built to be forwarded (see "Send Reel format").
 
-### Srini judges send-worthiness (Srini, 2026-11-24)
-**No idea becomes a Send Reel unless Srini has said he would send it.** Research pitches ideas; Srini marks each
-"send" or "no"; Create builds only "send" ideas, from `research/study-bank.md` (status **approved**). His first
-verdicts: surprising, data-backed, with a fun or concrete move = send; generic advice everyone knows, or a fact with
-no clear "so what do I do", = no. Hot takes without a study behind them didn't pass.
+### The gates pick the ideas; Srini reviews the Reels (Srini, 2026-11-30; replaces "Srini judges send-worthiness" of 2026-11-24)
+Srini is out of idea selection, so the loop can run many times a day. Research sources study ideas by the rules and
+runs Gate 1 on each (`research/study-bank.md` status **gate1-pass** / **gate1-fail**). Create builds from
+**gate1-pass** rows, and Gates 2 and 3 decide what reaches the queue. Srini reviews the finished Reels on the review
+page and approves, edits or rejects each one; nothing posts without that. Only **borderline** ideas (5 points or
+less below a gate bar after the rewrite, or judges split) go to him before building, as "Borderline: your call".
+His earlier verdicts still guide the judges: surprising, data-backed, with a fun or concrete move = send; generic
+advice everyone knows, or a fact with no clear "so what do I do", = no. Hot takes without a study behind them don't
+pass. Rows he marked **declined** or **hold** stay out.
 
 ### V2 Study Reel standard (Srini approved 2026-11-28; supersedes the older Study Reel rules below where they differ)
 Why: every Reel stalls in Instagram's first test batch (~120–150 views), and the retention curves
@@ -384,7 +388,7 @@ Shape, 20–35 s:
 1. **Call-out (0–2 s):** a specific behaviour, in the viewer's own words, that they recognise in themselves or in
    someone they'd send it to ("'I'll save whatever's left.' Nothing is ever left.").
 2. **Contrarian truth (2–8 s):** the non-obvious claim that flips what they believe. It must be true, come from
-   `research/study-bank.md` with status **approved** (Srini said he'd send it); never invent a fact or a number.
+   `research/study-bank.md` with status **gate1-pass** or **approved**; never invent a fact or a number.
 3. **Proof (8–20 s):** one concrete thing they can check: a cited study, an official statistic, or simple math shown
    on screen.
 4. **The fix (20–28 s):** one practical line they can do today.
