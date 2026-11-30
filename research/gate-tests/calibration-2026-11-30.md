@@ -59,3 +59,36 @@ Srini asked whether the grader predicts how Reels actually do. It does not.
 ## Audience (Srini's screenshots, s10-person)
 Non-followers 99.8%. Age 13–17 13.6%, 18–24 48.7%, 25–34 32.4%, **35–44 2.8%**. Women 73.1%.
 Countries: US 37.1%, India 13.3%, Canada 10%, Australia 6.7%, Philippines 6.4% (**about 63% outside the US**).
+
+## Round 2: can a model judge "shareable experience" at all? (same day)
+Srini wants the grader kept for its real job: predicting whether a Reel is an experience people send. Our 15 Reels
+have one breakout, which is too few to test against. So I used the labelled set we already collect:
+`research/shorts-2026-11-29.csv`, 949 money Shorts titles (channel median >= 500), each labelled with its views ÷
+the channel's median. Breakout = 3x+ (109 of 949, 11%). Script: `research/gate-tests/titles_test.py`.
+
+| Judge | AUC (0.5 = chance) | Breakout rate when it scores 4+ |
+|---|---|---|
+| Model: "would this stop a distracted stranger?" (old gate question) | 0.51 | 12% |
+| Model: "one person/couple in a money moment the viewer lives?" (scene) | 0.53 | 16% |
+| Model: "would you send it to one named person?" (send) | 0.50 | 9% |
+| Model: "does sending it make you look good?" (look) | 0.50 | 11% |
+| **Rule: the title names a person (she/he/husband/partner/mom...)** | n/a | **25%** (n = 89) |
+| **Rule: "you" call-out (If you / Stop / Don't / You...)** | n/a | **3%** (n = 37) |
+
+Findings:
+1. **A model's judgment of an opening is at chance**, including the new "experience" questions. Asking it better
+   questions does not fix this.
+2. **A simple rule mined from labelled data beats every model judgment** and predicted our own clean A/B:
+   s10-person ("She pays the rent...") names a person; s10-v2 ("Couples given a joint account...") does not.
+   Caveat: the rule was found on earlier copies of the same Shorts list (11-22, 11-29), so the 25% is in-sample. Our
+   own A/B is the out-of-sample check, and it held.
+3. Titles are not spoken hooks or full videos, and this is YouTube, not Instagram. Treat it as direction.
+
+Proposed grader v2 (for Srini):
+- **Evidence score:** a list of rules, each with a measured lift on labelled data (Shorts set + our own Reels), e.g.
+  "opens on a named person: 2.3x breakout rate", "'you' call-out: 0.3x". A rule enters only after it is tested; the
+  list is re-measured weekly as our own Reels add labels.
+- **The experience spine and send brief stay as the design standard** for writing (commit, tension, reveal, mirror;
+  the DM; the sender's look). They shape the script; they don't predict.
+- **No model pass/fail number** until a model judge beats the rules on held-out data.
+- **Real viewers decide** through hook A/B pairs (PLAYBOOK, 2026-11-30).
