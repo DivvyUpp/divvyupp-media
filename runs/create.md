@@ -1,6 +1,23 @@
-# Create run (daily, 06:27 ET)
+# Create run (pass 1 daily at 06:27 ET; passes 2 and 3 at about 11:27 and 16:27 ET)
 
 Learn from what posted, then make today's Reel around one clear bet. Never post in this run.
+
+## Repeat passes (Srini, 2026-11-30)
+Passes 2 and 3 run right after a Research pass, so more ideas reach the gates each day. A Create run is a later pass
+if `runlog/<today>/create.json` already has an attempt; N = 1 + the number of attempts.
+- Skip step 1 (weekly review), step 2.3 (funnel request) and step 3 (postmortems). Pass 1 did them. Still `git pull`
+  and read the newest metrics.
+- Do steps 4 to 7 as written, with these changes:
+  - Read every research brief of today (`research/<today>.md`, `research/<today>-p<N>.md`).
+  - A bet or study row that failed a gate in an earlier pass today is not tried again today.
+  - Reel ids must not clash with earlier passes. Add the cards to the same `hypotheses/<today>.md` under a
+    "Pass N" heading.
+  - **Queue cap:** if `queue.json` already holds 6 or more unposted entries with status `pending_review` or
+    `approved`, build nothing. Log "queue full" and finish.
+  - Approval deadline in the note to Srini: the next Post slot (pass 2: by 4:30pm ET for the 5pm slot; pass 3: by
+    9:30pm ET for the 10pm slot). Later approvals go out in the next free slot.
+  - If `OPENAI_API_KEY` is missing, skip the experience score and say so. It is not a gate.
+- Append a new attempt to `runlog/<today>/create.json` with `"pass": N`. Never overwrite an earlier attempt.
 
 ## 0. Set up
 `bash pipeline/setup.sh` (once per machine; it also installs `remotion/node_modules` and Remotion's headless browser). `TZ=America/New_York date +%F` gives today. Read `PLAYBOOK.md`,

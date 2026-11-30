@@ -35,6 +35,14 @@ Needs `POSTPROXY_API_KEY` and `api.postproxy.dev`; no connector. Repos: DivvyUpp
 You add TikTok and YouTube numbers to DivvyUpp's daily metrics. Make sure the GitHub repo DivvyUpp/divvyupp-media is available (attach it with push access if it is not, then clone it). Read runs/metrics.md, then run only step 3b: `python3 scripts/fetch_platform_stats.py` from the repo root (needs POSTPROXY_API_KEY, which this environment has). Data only: never post or change anything except the metrics/<today>.json file it writes and this run's runlog/<today>/metrics.json attempt. Commit and push to main (pull --rebase and push once more if rejected). If it fails, append a partial attempt with the error to runlog/<today>/metrics.json, push, and tell Srini.
 ```
 
+## 2d. Research + Create, passes 2 and 3 (Claude Code cloud routine, Srini 2026-11-30) — 11:27 and 16:27 America/New_York
+Same cloud environment as the Post routine. Repos: DivvyUpp/divvyupp-media (push). The 05:57 Research and 06:27
+Create routines stay as pass 1.
+
+```
+You run a later Research + Create pass for DivvyUpp's Instagram Reels loop (@getdivvyupp; DivvyUpp is a safe-to-spend personal finance app, divvyupp.com). Make sure the GitHub repo DivvyUpp/divvyupp-media is available (attach it with push access if it is not, then clone it) and on the latest main. Read PLAYBOOK.md, then runs/research.md and do the Research run as a later pass ("Repeat passes"), then read runs/create.md and do the Create run as a later pass ("Repeat passes"). Those files are the source of truth; if they differ from this prompt, they win. Never sign up for, buy, post, publish or send anything except the review notification and files the Create run names, and never mark anything approved without Srini's explicit yes in this session. If something blocks you, tell Srini exactly what and stop.
+```
+
 ## 3. Post (Claude Code cloud scheduled task "DivvyUpp Reels: post next approved Reel (Postproxy, all 3 platforms)") — three slots a day, 11:57, 16:57 and 21:57 America/New_York
 Runs as a Claude Code cloud session (since 2026-11-27), NOT Cowork: it needs `POSTPROXY_API_KEY` and
 `api.postproxy.dev`, and no connector (Instagram, TikTok and YouTube all post through Postproxy). The old Cowork

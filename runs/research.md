@@ -1,4 +1,4 @@
-# Research run (daily, 05:57 ET)
+# Research run (pass 1 daily at 05:57 ET; passes 2 and 3 at 11:27 and 16:27 ET)
 
 Your job is to look outward. Find better and better ways to make short-form content that works, and turn them into
 bets the Create run can test. You feed the loop; you do not make or post videos.
@@ -89,6 +89,18 @@ our own data. Until then it is a candidate bet in `backlog.md`.
    the brief. Do not edit `PLAYBOOK.md` or `learnings.md` yourself.
 8. Commit and push `research/` and `backlog.md` to main.
 9. Write your run log record (`runlog/<today>/research.json`, see "Run log" in `PLAYBOOK.md`) and push it with the rest; write it even if you stop early.
+
+## Repeat passes (Srini, 2026-11-30: research to create runs 3 times a day)
+The 05:57 run is pass 1. A second routine runs passes 2 and 3 at about 11:27 and 16:27 ET, each one a Research pass
+then a Create pass in one session. If `research/<today>.md` already exists, you are a later pass (N = 1 + the number
+of today's research briefs):
+1. Read today's earlier brief(s) first. Pick a different question, or the open question an earlier pass left. Do not
+   search sources already cited today again.
+2. Write `research/<today>-p<N>.md` in the same shape. Study-bank pitches: up to 5 per pass, none that repeats a row
+   already in `research/study-bank.md`.
+3. Add bets to `backlog.md` only if they pass Gate 1, as in pass 1.
+4. If `research/shorts-<today>.csv` exists, reuse it; do not run `fetch_shorts.py` again (it spends API units).
+5. Append a new attempt to `runlog/<today>/research.json` with `"pass": N`. Never overwrite an earlier attempt.
 
 ## Never
 - Never sign up for, buy, install or connect any tool. Propose it in the brief with cost and terms.
