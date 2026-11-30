@@ -12,8 +12,9 @@ if `runlog/<today>/create.json` already has an attempt; N = 1 + the number of at
   - A bet or study row that failed a gate in an earlier pass today is not tried again today.
   - Reel ids must not clash with earlier passes. Add the cards to the same `hypotheses/<today>.md` under a
     "Pass N" heading.
-  - **Queue cap:** if `queue.json` already holds 6 or more unposted entries with status `pending_review` or
-    `approved`, build nothing. Log "queue full" and finish.
+  - **Queue cap:** if `queue.json` already holds 6 or more unposted entries with status `approved`, or with status
+    `pending_review` and a `post_date` in the last 2 days, build nothing. Log "queue full" and finish. Older
+    `pending_review` entries don't count: Srini never picked them, so they are not waiting for a slot.
   - Approval deadline in the note to Srini: the next Post slot (pass 2: by 4:30pm ET for the 5pm slot; pass 3: by
     9:30pm ET for the 10pm slot). Later approvals go out in the next free slot.
   - If `OPENAI_API_KEY` is missing, skip the experience score and say so. It is not a gate.
