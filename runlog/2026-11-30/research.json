@@ -88,6 +88,28 @@
           "path": "runlog/2026-11-30/preflight-research-p4.json"
         }
       ]
+    },
+    {
+      "pass": 5,
+      "started_at": "2026-11-30T16:27:55-05:00",
+      "finished_at": "2026-11-30T16:58:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Pass 5: with the paper hosts reachable, read the papers behind the blocked-source rows and ran Gate 1 on S39-S43. S30 (tip buttons), S32 (the real item in reach adds about 60%), S38 (one payday transfer beat round-ups 1.5-3.5x in 127,243 goals) and S42 (savers marry spenders, 1,209 married people) pass; S39, S40, S41 and S43 fail; S36 stays blocked-source (repository 503). The pitched queue is now empty.",
+      "outputs": [
+        {
+          "label": "Research brief, pass 5",
+          "path": "research/2026-11-30-p5.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-11-30/preflight-research-p5.json"
+        }
+      ]
     }
   ]
 }
