@@ -955,7 +955,7 @@
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -970,7 +970,8 @@
   "topic_family": "S25",
   "first_comment": "📄 The study: Agarwal, Chakravorti & Lunn, \"Effect of Credit Card Rewards on Spending and Debt,\" Federal Reserve Bank of Chicago Working Paper 2010-19\nhttps://econpapers.repec.org/paper/fipfedhwp/wp-2010-19.htm",
   "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
-  "revision_note": "Srini 2026-11-30: busier opening (receipt lines pop in, friends arrive, he snatches the bill). Words and cover unchanged, so Gate 3 stays 74.8."
+  "revision_note": "Srini 2026-11-30: busier opening (receipt lines pop in, friends arrive, he snatches the bill). Words and cover unchanged, so Gate 3 stays 74.8.",
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
  },
  {
   "kind": "main",
@@ -993,7 +994,7 @@
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1009,11 +1010,12 @@
   "first_comment": "📄 The study: Gathergood, Mahoney, Stewart & Weber, \"How Do Individuals Repay Their Debt? The Balance-Matching Heuristic,\" American Economic Review, 2019\nhttps://www.nber.org/papers/w24161",
   "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
   "gate3_score": 70.6,
-  "revision_note": "Srini 2026-11-30: busier opening; ending no longer says \"minimums on both\" (voice re-recorded). Gate 3 re-run: 70.6 pass."
+  "revision_note": "Srini 2026-11-30: busier opening; ending no longer says \"minimums on both\" (voice re-recorded). Gate 3 re-run: 70.6 pass.",
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1027,11 +1029,12 @@
   "tiktok_caption": "Round-ups save 58 times a month. A payday transfer saves 5 times. Which one saves more?\n\nThe US Consumer Financial Protection Bureau looked at 127,243 first savings goals in one savings app (2019-2020). Round-up style rules were the most popular (81% of goals) and fired about 58 times a month at $1.40 a save. Fixed, scheduled transfers (41% of goals) fired about 5 times a month at $32.57 a save. Each fixed rule was associated with roughly a 1.5 to 3.5 times larger increase in the most saved, and in the chance of reaching milestones like $500, than a round-up style rule. Caveat: one app, and an association, not an experiment: the report can't say whether round-ups add to other saving or replace it. The sister and brother are an example.\n\nTry it: keep your round-ups if you like them, and add one fixed transfer on payday.\n\nStudy: Consumer Financial Protection Bureau, \"Consumer Savings App Strategies and Savings Outcomes,\" 2022.\n\nSend this to the friend who says \"my app saves for me\"\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #savingmoney #moneyhabits #savingstips #research",
   "topic_family": "S38",
   "first_comment": "📄 The study: Consumer Financial Protection Bureau, \"Consumer Savings App Strategies and Savings Outcomes,\" 2022\nhttps://www.consumerfinance.gov/data-research/research-reports/consumer-savings-app-strategies-and-savings-outcomes/",
-  "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review."
+  "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
  },
  {
   "kind": "main",
-  "status": "pending_review",
+  "status": "approved",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1045,6 +1048,7 @@
   "tiktok_caption": "Would you pay more for a snack just because it's right in front of you?\n\nIn a Caltech lab, 57 students bid real money on snacks. Shown just the name, they bid 68 cents on average; a photo, 71 cents; the real snack in front of them, $1.13 (the paper: 61% more). In a follow-up with 30 students, the real snack sat behind a clear plastic wall, still visible but out of reach: bids fell to 81 cents, against $1.14 within reach. Caveat: a lab study with students and snacks, not a store. Putting it back on the shelf before deciding is our tip, not something the study tested. The man and the $2 bar are an example.\n\nTry it: at the register, put it back on the shelf, step back, and decide from there.\n\nStudy: Bushong, King, Camerer & Rangel, \"Pavlovian Processes in Consumer Choice: The Physical Presence of a Good Increases Willingness-to-Pay,\" American Economic Review, 2010.\n\nSend this to the friend who always grabs one more thing at the register\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #impulsebuying #moneyhabits #psychology #research",
   "topic_family": "S32",
   "first_comment": "📄 The study: Bushong, King, Camerer & Rangel, \"Pavlovian Processes in Consumer Choice,\" American Economic Review, 2010\nhttps://www.aeaweb.org/articles?id=10.1257/aer.100.4.1556",
-  "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review."
+  "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
  }
 ]
