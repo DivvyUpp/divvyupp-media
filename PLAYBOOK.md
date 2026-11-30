@@ -480,6 +480,23 @@ Queue entries for trials have `"kind": "trial"`; the main Reel has `"kind": "mai
 Not yet verified end to end: the first trial post must be checked in the Instagram app (it should not appear on the
 grid) and reported to Srini.
 
+### Hook A/B pairs as main posts (until Trial Reels unlock; Srini, 2026-11-30)
+Trial Reels are still locked: Instagram requires a professional account with **200 followers** (re-checked
+2026-11-30; `research/gate-tests/calibration-2026-11-30.md`). Until then, hook tests run as normal posts. Our profile
+gets almost no visits, so a second version doesn't clutter anything that matters.
+Why: the only clean A/B we have (s10-v2 vs s10-person, same body, new opening line) moved skip from 81% to 36%, and the
+grader called it the other way round. Real data picks hooks; the gate does not.
+- **At most one pair a day.** Variant B changes only the first ~3 s (hook line, first frame, cover) and keeps the
+  body byte-identical. Anything else changed makes it a new Reel, not a variant.
+- **Post B at least 20 h after A**, never in the same slot on the same day, with a different cover, so Instagram
+  doesn't treat it as a duplicate.
+- **Best candidates:** a body people sent but most skipped (s16-tuesday: 11 sends/1k, 70% skip; s10-answer and
+  s10-joint: 7.6 sends/1k, 56% skip). Re-open it on a scene the viewer lives in (the s10-person form).
+- Queue fields: `ab_group` (shared id), `ab_variant` (`A`/`B`), `parent_id` = A. Both share one hypothesis card.
+- **Verdict at 24 h and 72 h**, each variant on 100+ reached: a skip gap of 10+ points, or sends/1k 2x, is a result;
+  anything smaller is noise. Log both rows in `experiment-log.csv` with the same `ab_group`.
+- When the account reaches 200 followers, switch to Trial Reels (section above) and stop posting B as a main.
+
 ### Blog loop
 The blog stays weekly because search moves in weeks. Each article or improvement the blog run approves gets a short
 card in `docs/seo/hypotheses.md` on the outreach-log branch of DivvyUpp/divvyupp: target query, bet, prediction,

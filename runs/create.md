@@ -74,6 +74,9 @@ each from a `research/study-bank.md` row with status **approved**: a row with no
 first), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
 different treatment and `parent_id` set. Build to the **V2 Study Reel standard** (PLAYBOOK). One slot a day may be the
 **exploration slot** (PLAYBOOK).
+**Hook A/B (Srini, 2026-11-30):** one slot a day may be a hook variant B of an earlier Reel (PLAYBOOK "Hook A/B
+pairs as main posts"): same body, new first ~3 s and cover, posted 20+ h after A. Prefer bodies that got sends but a
+high skip rate. A variant B does not need a new study row.
 Only ideas Srini said he would send are ever built (PLAYBOOK "Srini judges send-worthiness"). Use the row's numbers,
 caveat and move exactly; never round a number up. The full caveat goes in the caption; an essential qualifier goes
 on screen as a short evidence label (PLAYBOOK V2 item 5, 2026-11-28); Study Reels use the Remotion word-timed headline and Style C characters by default (`remotion/README.md`). Set the row's `built` date. Name the recipient
