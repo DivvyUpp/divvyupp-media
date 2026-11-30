@@ -275,7 +275,7 @@
  {
   "id": "2026-11-22-only12",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-22",
   "file": "reels/2026-11-22-only12.mp4",
   "spec": "hooks/2026-11-22-only12.json",
@@ -283,7 +283,8 @@
   "hook": "You said \"it's only twelve dollars\" six times this week. That's seventy-two dollars. (Dollar Bill rules, Valf voice, seed 1)",
   "caption": "\"It's only $12.\" Six times this week. That's $72.\n\nDollar Bill's three rules:\n1. Small buys count.\n2. Know today's number first. $45 today, a $12 coffee, $33 left, and you knew before you paid.\n3. Savings leave on payday, so the $12 comes out of what's left, not your kid's fund.\n\nKeep the treats. Just let the number count them first.\n\nSave first. Then spend what's safe.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\nLink in bio → divvyupp.com\n\n#moneytips #personalfinance #savingmoney #budgeting #dollarbill",
   "hypothesis": "hypotheses/2026-11-22.md",
-  "note": "Review video in reels/. Voice: seed 1; takes 2-4 sent to Srini as audio. Not approved."
+  "note": "Review video in reels/. Voice: seed 1; takes 2-4 sent to Srini as audio. Not approved.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-22-byage-walk",
@@ -303,7 +304,7 @@
  {
   "id": "2026-11-23-werefine",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-23",
   "file": "reels/2026-11-23-werefine.mp4",
   "spec": "hooks/2026-11-23-werefine.json",
@@ -311,12 +312,13 @@
   "hook": "She asked \"Are we, though?\" He said \"We're fine.\" (split screen, realistic couple photos, Jessica voice, four-layer opening)",
   "caption": "\"Are we, though?\" \"We're fine.\" $310, eight days before payday. 😬\n\nSaving first didn't fix it for them: the money came straight back out, because nobody knew what was safe to spend after it left. One number did.\n\nSend this to whoever says \"we're fine.\"\n\nAn example couple, not real customers.\n\nSave first. Then spend what's safe, guilt-free. divvyupp.com (link in bio)\n\n#couplesandmoney #moneytalk #budgeting #savingmoney #personalfinance",
   "hypothesis": "hypotheses/2026-11-23.md",
-  "note": "Review video in reels/. Not approved."
+  "note": "Review video in reels/. Not approved.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-23-behind",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-23",
   "file": "reels/2026-11-23-behind.mp4",
   "spec": "hooks/2026-11-23-behind.json",
@@ -324,12 +326,13 @@
   "hook": "\"I make good money, and it doesn't feel like it at all.\" (median net worth by age, Fed SCF 2022, realistic photo, Jessica voice, four-layer opening)",
   "caption": "\"I make good money, and it doesn't feel like it at all.\"\n\nHere's what people actually have (median net worth, Federal Reserve Survey of Consumer Finances 2022, home included):\nUnder 35: $39,000\n35–44: $135,600\n45–54: $247,200\n\nRenting? Compare just your cash and retirement, and expect lower.\n\nBehind isn't one number. It's whether yours goes up every month. Save first. Then spend what's safe, guilt-free. divvyupp.com (link in bio)\n\n#personalfinance #networth #savingmoney #moneytips #feelbehind",
   "hypothesis": "hypotheses/2026-11-23.md",
-  "note": "Review video in reels/. Not approved."
+  "note": "Review video in reels/. Not approved.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-23-goodmoney",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-23",
   "file": "reels/2026-11-23-goodmoney.mp4",
   "spec": "hooks/2026-11-23-goodmoney.json",
@@ -338,7 +341,8 @@
   "caption": "\"I make good money, and it doesn't feel like it at all.\" 🦝 Dollar Bill knows why: it goes in week one after payday, when the balance looks huge.\n\n1. That balance is lying: the bills haven't left yet.\n2. Savings leave first, on payday.\n3. What's left is one number for today. Go over? The rest of the week adjusts.\n\nIt doesn't disappear. It just never got a job.\n\nSave first. Then spend what's safe, guilt-free. divvyupp.com (link in bio)\n\n#moneytips #budgeting #savingmoney #personalfinance #dollarbill",
   "hypothesis": "hypotheses/2026-11-23.md",
   "note": "Review video in reels/. Not approved.",
-  "voice_take_note": "Rendered with seed 1; takes 2-4 offered to Srini to pick by ear. Re-render with spec \"seed\" = his pick."
+  "voice_take_note": "Rendered with seed 1; takes 2-4 offered to Srini to pick by ear. Re-render with spec \"seed\" = his pick.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-23-s2-aging",
@@ -377,7 +381,7 @@
  {
   "id": "2026-11-24-s3-raise",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-24",
   "file": "reels/2026-11-24-s3-raise.mp4",
   "spec": "hooks/2026-11-24-s3-raise.json",
@@ -386,7 +390,8 @@
   "caption": "Can't afford to save more right now? You don't have to. Save from your next raise.\n\nIn one well-known study, workers at one company agreed in advance to put part of each future raise into retirement savings. Over about 40 months, their savings rate went from 3.5% to 13.6%. (One employer's plan; a Department of Labor review rates the causal evidence low. One study, not a promise.)\n\nTry it: turn on auto-increase in your 401(k). No 401(k)? Set a rule: half of every raise goes to savings the week it lands.\n\nStudy: Thaler & Benartzi, \"Save More Tomorrow\", Journal of Political Economy, 2004. Link in the comments.\n\nSend this to whoever has a review coming up 📈\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #moneytips #savingmoney #401k #research",
   "first_comment": "📄 The study: Thaler & Benartzi, \"Save More Tomorrow\", Journal of Political Economy, 2004\nhttps://www.chicagobooth.edu/research/rustandy/social-impact-research/research-papers/2004/save-more-tomorrow-using-behavioral-economics-to-increase-employee-saving\n\nHave you ever turned on auto-increase? 👇",
   "hypothesis": "hypotheses/2026-11-24.md",
-  "note": "Review video in reels/. Not approved."
+  "note": "Review video in reels/. Not approved.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-25-s4-lock",
@@ -558,7 +563,7 @@
  {
   "id": "2026-11-27-s13-card",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-27",
   "file": "reels/2026-11-27-s13-card.mp4",
   "spec": "hooks/2026-11-27-s13-card.json",
@@ -569,12 +574,13 @@
   "first_comment": "📄 The study: Thomas, Desai & Seenivasan, \"How Credit Card Payments Increase Unhealthy Food Purchases: Visceral Regulation of Vices\", Journal of Consumer Research, 2011\nhttps://news.cornell.edu/index%2ephp/node/270571",
   "hypothesis": "hypotheses/2026-11-27.md",
   "cover": "reels/2026-11-27-s13-card_cover.jpg (tip #8 frame, 'junk food')",
-  "note": "Create run 2026-11-27. Receipt lines and the $80 set amount are illustrative, not study figures."
+  "note": "Create run 2026-11-27. Receipt lines and the $80 set amount are illustrative, not study figures.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-27-s14-five",
   "kind": "main",
-  "status": "pending_review",
+  "status": "rejected",
   "post_date": "2026-11-27",
   "file": "reels/2026-11-27-s14-five.mp4",
   "spec": "hooks/2026-11-27-s14-five.json",
@@ -585,7 +591,8 @@
   "first_comment": "📄 The study: Dunn, Aknin & Norton, \"Spending Money on Others Promotes Happiness\", Science, 2008\nhttps://news.harvard.edu/gazette/story/2008/04/money-spent-on-others-can-buy-happiness/",
   "hypothesis": "hypotheses/2026-11-27.md",
   "cover": "reels/2026-11-27-s14-five_cover.jpg (tip #9 frame, '$5 > $20')",
-  "note": "Create run 2026-11-27."
+  "note": "Create run 2026-11-27.",
+  "rejected_note": "Srini 2026-11-30: cleared stale review queue (never picked)"
  },
  {
   "id": "2026-11-27-s10-answer",
