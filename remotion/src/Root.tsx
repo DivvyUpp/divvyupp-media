@@ -4,6 +4,8 @@ import {S10Person, END_S10P, S10Cover} from './S10Person';
 import {S17Ostrich, END_S17O, S17Cover} from './S17Ostrich';
 import {TwoPlans, END_TP} from './TwoPlans';
 import {TwoPlansCover} from './TwoPlansCover';
+import {PaycheckStops, PaycheckStopsCover, END_PS} from './PaycheckStops';
+import {HouseLadder, HouseLadderCover, END_HL} from './HouseLadder';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -14,4 +16,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S17Cover" component={S17Cover} durationInFrames={1} {...V}/>
   <Composition id="TwoPlans" component={TwoPlans} durationInFrames={END_TP} {...V}/>
   <Composition id="TwoPlansCover" component={TwoPlansCover} durationInFrames={1} {...V}/>
+  <Composition id="PaycheckStops" component={PaycheckStops} durationInFrames={END_PS} {...V}/>
+  <Composition id="PaycheckStopsCover" component={PaycheckStopsCover} durationInFrames={1} {...V}/>
+  <Composition id="HouseLadder" component={HouseLadder} durationInFrames={END_HL} {...V}/>
+  <Composition id="HouseLadderCover" component={HouseLadderCover} durationInFrames={1} {...V}/>
 </>);
