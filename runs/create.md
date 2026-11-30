@@ -124,10 +124,23 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
 video as `reels/<id>.mp4`: the dashboard shows it there for Srini to review (the repo is public; Srini accepted on
 2026-11-21 that Reels waiting for review are visible).
 
+## Comment CTA (2026-11-30, `engage/PLAN.md`)
+A comment is the only engagement we can answer with a DM; likes, shares and saves can't be messaged. So a caption
+may ask for one keyword comment that starts a ManyChat flow.
+- Use only a keyword whose entry in `engage/keywords.json` has `"live": true`, on the kind of Reel its `use_on`
+  names, with its `caption_line` (light rewording is fine; the keyword stays exactly as listed, upper case).
+  If no keyword fits or none is live, write no comment CTA: never promise a DM that nothing will send.
+- At most one keyword per caption. It sits just before the hashtags, after the share line if there is one. The
+  primary metric is still sends per 1,000 reached: never trade the share line for the keyword.
+- Record it as `"cta_keyword": "<KEYWORD>"` on the queue entry; leave the field out when there is none.
+- TikTok and YouTube have no flow: drop the keyword line from `tiktok_caption`.
+- A new keyword needs a flow in `engage/flows.md` and Srini switching it on in ManyChat first. Propose it in your
+  message to Srini; don't add it to `keywords.json` as live yourself.
+
 ## 7. Queue and send
 1. Add queue entries with `"status": "pending_review"`, `"post_date": today`, `"kind": "main"`, `"file"`, `"hook"`,
    a caption each, a `"tiktok_caption"` (same text without the "Link in the comments" line: name the study inline instead, since TikTok
-   gets no first comment; under 2,000 characters), and `"hypothesis": "hypotheses/<today>.md"`. Commit and push `reels/`, `hooks/`, `remotion/`, `queue.json` and
+   gets no first comment; under 2,000 characters), and `"hypothesis": "hypotheses/<today>.md"` (and `"cta_keyword"` when the caption has a comment CTA, see "Comment CTA" below). Commit and push `reels/`, `hooks/`, `remotion/`, `queue.json` and
    today's run log record to main straight away, so the Reels show on the dashboard
    (https://divvyupp.github.io/divvyupp-media/dashboard/) before you message Srini.
 2. Send Srini a push notification (PushNotification): "<n> Reels ready for review" with the review page link
