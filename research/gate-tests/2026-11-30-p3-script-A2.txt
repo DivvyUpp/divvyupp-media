@@ -1,0 +1,11 @@
+SCRIPT (about 27 s, female voice, word-timed headline at the top of the screen; drawn characters)
+[0-5 s] Voice: "A hundred and fifty dollars a month, or five dollars a day. About the same money. Guess how many more people said yes to five a day."
+On screen from frame 0: two white cards side by side, "$150 / month" and "$5 / day", chip "about the same money"; at "Guess" three tappable guess pills appear: "10% more", "twice as many", "4x as many"; a cursor hovers between them.
+[5-11 s] Voice: "Not ten percent. Not double. About four times as many. That's a field experiment with about nine thousand new users of a savings app."
+On screen: "10% more" is struck through, then "twice as many" is struck through, then "4x as many" lights up orange; two sign-up bars draw to true scale (daily about 4x monthly); evidence label "field experiment · ~9,000 app users".
+[11-16 s] Voice: "The catch? Daily savers quit a little faster. But three months in, more of them were still saving."
+On screen: a "1 month" chip: still in, ~75% of daily vs ~85% of monthly; then "3 months": rows of people icons, the daily group's row of still-saving people is clearly longer.
+[16-23 s] Voice: "So stop putting off a monthly goal. Make it daily. A thousand a month is about thirty-three dollars a day."
+On screen: a white card "Monthly goal $1,000" crossed to "Daily $33"; a phone transfer screen "Every day · $33 · to Savings"; chip "Screenshot this".
+[23-27 s] Voice: "Send this to the friend who's starting next month."
+On screen: a share sheet with "The friend who's starting next month", Send is tapped; small at the bottom: "Hershfield, Shu & Benartzi, Marketing Science 2020 · Full study in the caption".

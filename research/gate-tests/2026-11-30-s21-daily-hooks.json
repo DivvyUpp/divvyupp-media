@@ -1,0 +1,114 @@
+{
+ "high": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Why does $5 a day feel doable when $150 a month feels like another bill?",
+    "about_at_2s": "How framing the same savings amount differently makes it easier to say yes.",
+    "send_to": "My spouse, who goes over our monthly budget with me."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Did four times as many people actually save, or did they just sign up?",
+    "about_at_2s": "A test of whether a daily or monthly dollar amount gets more people to start saving.",
+    "send_to": "My coworker who keeps meaning to set up automatic savings."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What did they replace 'month' with?",
+    "about_at_2s": "A wording change that got more people to save without changing the amount.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What unit would make catching up feel less overwhelming?",
+    "about_at_2s": "Making a savings goal feel manageable by changing how you break it down.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Did those people keep saving after they signed up?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   }
+  ]
+ },
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Why does $5 a day sound doable when $150 a month makes me think of another bill?",
+    "about_at_2s": "The same savings amount can feel more affordable when you hear it as a daily number.",
+    "send_to": "my spouse, who goes over the daycare bill with me"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Did four times as many people actually start saving just because it said $5 a day?",
+    "about_at_2s": "A comparison of how many people start saving when the same amount is shown per day versus per month.",
+    "send_to": "my sister, who\u2019s trying to build an emergency fund"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Would it actually come out of my account every day?"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What did they say instead of 'month'?",
+    "about_at_2s": "Something about how a savings offer was worded got more people to sign up, but I don't know what the offer was yet.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What do you mean by 'unit'?"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "How much were they asking people to save each day?",
+    "about_at_2s": "A big study where more people signed up for the same savings plan when the amount was shown per day.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "How does doing the math change what's left after daycare?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+SCRIPT (about 27 s, female voice, word-timed headline at the top of the screen; drawn characters)
+[0-5 s] Voice: "Same sold-out basketball tickets. One group could only pay cash. The other, only by card. Guess how much more the card group bid."
+On screen from frame 0: a ticket card "Sold-out game · 2 tickets"; below it two drawn people, one holding a cash bill (label "cash only"), one holding a card (label "card only"); at "Guess" three guess pills: "10% more", "a third more", "more than double".
+[5-10 s] Voice: "More than twice as much. Same tickets. And the card group had to pay within a day, so nobody was borrowing."
+On screen: "10% more" and "a third more" are struck through, "more than double" lights up orange; two bid bars draw to true scale, the card bar more than 2x the cash bar; evidence label "MIT experiment · MBA students · real auction"; then a chip "paid within a day · no borrowing".
+[10-16 s] Voice: "The researchers' read: paying by card just hurts less, so the same thing seems worth more."
+On screen: the card person's face relaxes while the cash person winces as the bill leaves the hand; a small "pain of paying" meter: cash high, card low.
+[16-23 s] Voice: "So before your next big buy, write down what you'd pay in cash. At checkout, that's your limit."
+On screen: a sticky note "Max (in cash): $200" stuck next to an online cart total "$268"; the Checkout button greys out with "over your number"; chip "Screenshot this".
+[23-27 s] Voice: "Send this to the friend with twelve carts open."
+On screen: a share sheet with "The friend with twelve carts open", Send is tapped; small at the bottom: "Prelec & Simester, Marketing Letters 2001 · Full study in the caption".

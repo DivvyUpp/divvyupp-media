@@ -1,0 +1,11 @@
+SCRIPT (about 27 s, female voice, word-timed headline at the top of the screen; drawn characters)
+[0-4 s] Voice: "'But I get points.' One bank tracked what happened when it gave cardholders cash back. Guess what twenty-five dollars back did."
+On screen from frame 0 (readable muted): a chat bubble from a drawn man, "But I get points.", next to a bank notification "+$25 cash back"; question "What did $25 back do to their spending?"; three guess pills already visible: "nothing", "+$25 a month", "+$79 a month".
+[4-10 s] Voice: "They spent about seventy-nine dollars more a month on that card. And carried about a hundred and ninety-one dollars more debt on it."
+On screen: "nothing" and "+$25 a month" are struck through, "+$79 a month" lights up orange; three bars draw to true scale: "cash back $25", "more spent $79 / month", "more debt $191 / month"; evidence label "one large US bank · first 3 months".
+[10-15 s] Voice: "Some of that spending moved over from their other cards. But the extra debt on the rewards card didn't go away. Nine months later, it was still there."
+On screen: arrows show some spending sliding over from two other cards (label "moved from other cards"); then a calendar strip runs 3 → 12 months while the "+$191 debt" bar stays the same height (label "~$197 a month, months 4-12").
+[15-23 s] Voice: "So before you count your points, check two numbers: this month's card total against last month's, and the interest you paid. If the interest beats the points, the points cost you."
+On screen: a white card "Before you count your points" with rows that tick in: "1 · Card total: this month vs last", "2 · Interest paid this month", "3 · Points earned", and a verdict line "Interest > points? The points cost you."; chip "Screenshot this".
+[23-27 s] Voice: "Send this to the friend who says 'but I get points.'"
+On screen: a share sheet with "The 'but I get points' friend", Send is tapped; small at the bottom: "Agarwal, Chakravorti & Lunn, Federal Reserve Bank of Chicago, 2010 · Full study in the caption".

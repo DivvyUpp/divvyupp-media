@@ -1,0 +1,11 @@
+SCRIPT (about 27 s, female voice, word-timed headline at the top of the screen; drawn characters)
+[0-4 s] Voice: "'But I get points.' One bank tracked what happened when it gave cardholders cash back. Guess what twenty-five dollars back did."
+On screen from frame 0 (readable muted): a chat bubble from a drawn man, "But I get points.", next to a bank notification "+$25 cash back"; question "What did $25 back do to their spending?"; three guess pills already visible: "nothing", "+$25 a month", "+$79 a month".
+[4-9 s] Voice: "About seventy-nine dollars more spending a month on that card. And about a hundred and ninety-one dollars more card debt."
+On screen: "nothing" and "+$25 a month" are struck through, "+$79 a month" lights up orange; three bars draw to true scale: "cash back $25", "more spending $79 a month", "more card debt $191"; evidence label right under the bars: "one large US bank · some spending moved from other cards".
+[9-14 s] Voice: "So did it fade once the novelty wore off? Nine months later, the extra spending and the extra debt were both still there."
+On screen: a month strip runs from month 3 to month 12; the two bars stay at the same height the whole way ("about $76 a month more spending", "about $197 more debt"); the man's face goes from smug to unsure.
+[14-22 s] Voice: "So once a month, put two numbers side by side: the interest you paid, and your points in dollars. If the interest is bigger, the points cost you."
+On screen: a white card "Points check · once a month" with two rows that fill in: "Interest paid: $38" and "Points, in dollars: $12", then a verdict line in orange "The points cost you $26" (label "illustrative numbers"); chip "Screenshot this".
+[22-26 s] Voice: "Send this to the friend who says 'but I get points.'"
+On screen: a share sheet with "The 'but I get points' friend", Send is tapped; the man reads it and laughs; small at the bottom: "Agarwal, Chakravorti & Lunn, Federal Reserve Bank of Chicago, 2010 · Full study in the caption".

@@ -1,0 +1,277 @@
+{
+ "couple": {
+  "understood_at_2s": "I recognize 'But I get points' from our own card conversations, and I can already tap out a guess in my head: did $25 back change spending by nothing, $25, or $79 a month?",
+  "changed_by_5s": "The $79-a-month option lights up. I expected the number to be closer to $25, but the answer is about spending on that card, not necessarily spending across all cards.",
+  "scroll_away_second": "22s \u2014 I've seen the worked example, and the last beat is an instruction to share rather than another payoff.",
+  "question_waiting_on": "How much did spending on the card change after the $25 reward? Once I see $79, I want to know if the bump lasted.",
+  "payoff_answered": "The reveal is strong: the bars show about $79 more monthly spending on that card and $191 more card debt, and the timeline shows that both increases persisted. The ending is weaker: comparing interest with rewards tells me whether interest outweighed the rewards, not whether the reward made us spend more or where our money went.",
+  "unexplained_premises": "The opening asks what $25 did to 'their spending,' but the result is for one card; the small label says some spending shifted from other cards without showing how much was actually new. The worked example also calls the $26 difference what 'the points cost you,' even though the comparison doesn't establish that points caused the interest.",
+  "spine": {
+   "commit": "0s \u2014 'But I get points' gets a 'that's us,' and the three visible answers give me a guess to make.",
+   "tension": "9s \u2014 after the initial reveal, 'So did it fade once the novelty wore off?' makes me wait to see whether the spending and debt increases stuck.",
+   "reveal": "4s \u2014 two guesses are crossed out and +$79 a month lights up; the bars show how it compares with the reward, and the 9\u201314s timeline answers the follow-up.",
+   "mirror": "14s \u2014 the monthly interest-versus-points card gives me a check I can run on our statement tonight, though it doesn't test whether points changed our spending."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 0s, 'But I get points' sounds like a line from our own spending arguments, even if the 14\u201322s check is mainly useful when we're paying card interest."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, the familiar excuse and three readable guesses let me play along on mute before I've decided whether to keep watching."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 3s I still want to see which guess wins at 4s, and at 9s 'So did it fade?' gives me a specific reason to stay for the timeline."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The 4\u201314s sequence answers the quiz and shows persistence, but the 14\u201322s verdict 'The points cost you $26' turns a comparison into a causal claim and leaves the net spending question open."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 14\u201322s, 'Screenshot this' appears beside a two-number subtraction I can remember without saving the Reel."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "At 22\u201326s, 'the friend who says \u201cbut I get points\u201d' gives me a specific recipient, but the interest example can make the send sound like I'm assuming they carry a balance."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 9\u201314s, seeing the spending and debt increases still there nine months later is fresher than the familiar advice at 14\u201322s to compare rewards with interest."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s, the crossed-out guesses and scaled bars let me discover the answer without audio, though the card-switching caveat is easier to miss than the $79."
+   }
+  },
+  "dm": {
+   "to": "My friend who always pitches the points card when we split dinner.",
+   "message": "You know our \u2018but I get points\u2019 dinner debate? I guessed $25. The $79 was on that card, not necessarily $79 more overall\u2014that\u2019s the bit I almost missed."
+  },
+  "end_emotion": "A quick smile at the friend laughing, then mild resistance to being told to send it; not sad.",
+  "sender_look": "With that DM, I'd look like I caught a distinction worth sharing; sending it cold could look like a swipe at my friend's finances.",
+  "total": 68.0
+ },
+ "high": {
+  "understood_at_2s": "I recognize \u201cBut I get points\u201d as the excuse I use to justify putting more on my card. I can make a guess with the sound off: $25 back probably means $25 more spending, not $79.",
+  "changed_by_5s": "The $79 option lights up. I was thinking about what the bank gave back; now I\u2019m looking at how much more people charged to that card.",
+  "scroll_away_second": "22s \u2014 I\u2019ve seen the nine-month result and the worked example. Once the Reel tells me who to send it to, there\u2019s nothing left I\u2019m waiting to learn.",
+  "question_waiting_on": "Did people really charge $79 more per month after getting $25 back, and was that just a short-lived bump?",
+  "payoff_answered": "Yes on the hook: the Reel shows $79 more per month on that card and says the increase was still there nine months later. That\u2019s a satisfying answer. The weaker payoff is the personal check: $38 in interest minus $12 in rewards shows that rewards didn\u2019t cover the interest, not that the points caused a $26 loss.",
+  "unexplained_premises": "The Reel doesn\u2019t tell me how much of the $79 was new spending versus charges moved from other cards. It also never establishes whether chasing points caused the interest in the example, so the verdict \u201cThe points cost you $26\u201d doesn\u2019t follow.",
+  "spine": {
+   "commit": "0s \u2014 The three guesses are already visible; I pick \u201c+$25 a month.\u201d",
+   "tension": "9s \u2014 \u201cSo did it fade once the novelty wore off?\u201d puts the larger stakes on the table: was this a temporary bump or a lasting increase in spending and debt?",
+   "reveal": "4s \u2014 My $25 guess gets crossed out and $79 lights up; at 9\u201314s the timeline shows that the bump didn\u2019t go away.",
+   "mirror": "14s \u2014 I can pull up my own statement and check whether my rewards covered my interest, even if the Reel overstates what that comparison proves."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 14\u201322s, putting interest paid next to rewards in dollars gives me a concrete way to check whether a perk I brag about is offsetting a real expense."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, \u201cBut I get points\u201d and the three readable guesses let me recognize my own excuse and make a bet before the voiceover finishes."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 3s my guess is still unresolved, and at 9s \u201cSo did it fade once the novelty wore off?\u201d gives me a second reason to stay."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The $79 reveal at 4s answers my guess, but the 14\u201322s verdict \u201cThe points cost you $26\u201d claims more than the $38 interest and $12 rewards example shows."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "The \u201cPoints check \u00b7 once a month\u201d card at 14\u201322s is easy to use on statement day, but I don\u2019t need to save a screenshot to remember two numbers, especially with that misleading verdict."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The 0s line \u201cBut I get points\u201d is close enough to an actual dinner-table quote that I\u2019d send it as a callback to the friend who always insists on putting the group bill on their card."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 9\u201314s, showing the spending and debt increases still there nine months later is fresher than the usual warning that rewards aren\u2019t free money."
+   },
+   "visual_experience": {
+    "pts": 5,
+    "evidence": "At 4\u20139s, crossing out my guess and drawing the $25 and $79 bars to scale lets me see how far off I was without needing the audio."
+   }
+  },
+  "dm": {
+   "to": "The friend who always grabs the group dinner bill for the points.",
+   "message": "\u2018But I get points\u2019 \u2014 you, before the waiter even puts the check down \ud83d\ude02"
+  },
+  "end_emotion": "Mildly amused, not sad; the guy laughing makes it feel like a friendly callout.",
+  "sender_look": "I\u2019d look like I remembered a running joke and found a number that makes it funnier, not like I was hinting at my own credit-card balance.",
+  "total": 75.0
+ },
+ "single": {
+  "understood_at_2s": "A bank gave cardholders $25 cash back, and I\u2019m being asked to guess how much more they spent. I\u2019d tap +$79 in my head because it looks like the one they put there to surprise me.",
+  "changed_by_5s": "My guess is confirmed: about $79 more per month on that card. The part I wasn\u2019t expecting was the $191 in extra card debt.",
+  "scroll_away_second": "22s \u2014 I\u2019ve read the $38 vs. $12 check, and the share prompt tells me there\u2019s nothing else to find out.",
+  "question_waiting_on": "Did getting $25 back change what people spent, and by how much? At 9s, I have a second question: did the bump go away?",
+  "payoff_answered": "Moderate (3/5). I get the answer for that card and learn the bump persisted. But I still don\u2019t know how much more those households spent overall, and the ending checks whether interest outweighs rewards, not whether rewards made me spend more.",
+  "unexplained_premises": "At 4\u20139s, the caveat says some spending moved from other cards but never tells me how much of the $79 was actually new spending. At 14\u201322s, the math shows that interest exceeded rewards by $26, but the verdict 'The points cost you $26' doesn\u2019t establish that the points caused the interest.",
+  "spine": {
+   "commit": "0s \u2014 I can pick one of the three answers before the voiceover finishes asking.",
+   "tension": "9s \u2014 Now that I\u2019ve seen the extra debt, I want to know if it went away; the month strip makes me wait for month 12.",
+   "reveal": "4s \u2014 The +$79 pill lights up and the $191 debt bar dwarfs the $25 reward, though the biggest guess was already the obvious pick.",
+   "mirror": "14s \u2014 I\u2019m prompted to pull up my own card statement and compare interest paid with the dollar value of my rewards."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 14\u201322s, '$38' in interest against '$12' in rewards gives me a specific place to look for money we\u2019re losing on an already tight budget."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, 'But I get points' next to '+$25 cash back' and three readable guesses gives me a familiar argument and something to answer even on mute."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 3s, I\u2019m a second away from finding out if my guess was right, and at 9s, 'So did it fade once the novelty wore off?' gives me a fresh reason to stay."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 4\u20139s, the $79 and $191 bars answer the card-level question, but 'some spending moved from other cards' leaves me unsure how much extra spending actually hit the household budget."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "At 14\u201322s, the two-row 'Points check' is usable on statement day, but 'Screenshot this' asks me to save a comparison simple enough to remember."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The 0s 'But I get points' bubble makes me think of the friend who pitches his travel card at dinner, and the 14\u201322s check gives me a useful comeback instead of just a dig."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 9\u201314s, the spending and debt sticking around through month 12 is less predictable than the familiar 'interest eats your rewards' ending."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s, seeing the $191 debt bar next to the $25 reward makes the gap land faster than hearing the numbers alone."
+   }
+  },
+  "dm": {
+   "to": "My friend who recommends his travel rewards card every time we split a dinner bill.",
+   "message": "Your 'but I get points' line made the opening \ud83d\ude02 The interest-vs-points check at 0:14 is actually worth doing."
+  },
+  "end_emotion": "A little amused when the guy laughs, though watching the video tap Send for me feels pushy.",
+  "sender_look": "I\u2019d look like a friend who remembered his running joke and sent him a useful check, not like I was confessing that we\u2019re stretched.",
+  "total": 73.0
+ },
+ "parent": {
+  "understood_at_2s": "I recognize the line from our household budget talks: \u201cBut I get points.\u201d The screen asks me to guess whether $25 back changed what people spent.",
+  "changed_by_5s": "I guessed +$25 a month; the Reel lights up +$79 a month on that card and adds $191 in extra card debt.",
+  "scroll_away_second": "22s \u2014 I\u2019ve seen the $38-versus-$12 check; the share prompt gives me nothing else to watch for.",
+  "question_waiting_on": "Did $25 back change spending by more than $25 a month? Once I see $79, I want to know whether that bump wore off.",
+  "payoff_answered": "Yes on the bank\u2019s card: spending rose by about $79 a month, some of it shifted from other cards, and the increase was still there nine months later. The $38-versus-$12 check is useful, but it shows interest exceeding rewards by $26, not that the rewards caused the interest.",
+  "unexplained_premises": "The Reel never says whether the $25 was a one-time reward or recurring, even though it compares that amount with monthly spending. The note about spending shifting from other cards also leaves me without a number for how much total spending actually rose.",
+  "spine": {
+   "commit": "0s \u2014 I pick +$25 a month from the three visible answers.",
+   "tension": "9s \u2014 \u201cSo did it fade once the novelty wore off?\u201d makes me watch the month strip to see whether the extra spending and debt come back down.",
+   "reveal": "4s \u2014 My +$25 guess is crossed out and +$79 lights up; the bars show how much bigger the increase on that card was.",
+   "mirror": "14s \u2014 The two-row check gives me something I can try tonight: compare the interest on our card statement with what we earned in rewards."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 14\u201322s, comparing statement interest with rewards gives me a way to settle whether the points are worth defending when we\u2019re covering daycare and household bills."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, \u201cBut I get points\u201d sounds like a conversation I\u2019ve had, and the three readable choices let me take a guess with the sound off."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "The guess is still unresolved at 3s, and at 9s \u201cSo did it fade once the novelty wore off?\u201d gives me a second reason to stay."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 4\u201314s I get the $79 answer and see that it persists, but I still don\u2019t know whether the $25 was a one-off or recurring, which matters when the comparison is dollars per month."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "The 14\u201322s card is easy to screenshot, but it\u2019s a two-number check I can remember and it doesn\u2019t show me how to turn my own points into dollars."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The 0s \u201cBut I get points\u201d line identifies my brother immediately, and the 14\u201322s check gives me something useful to send him besides a jab."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 9\u201314s, seeing the spending and debt increases hold through month 12 is more surprising than the familiar advice not to chase points."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4s, crossing out my guess before drawing the bars lets me see how far off I was without needing the voiceover."
+   }
+  },
+  "dm": {
+   "to": "My brother, who always says \u201cbut I get points\u201d when we talk credit cards.",
+   "message": "You\u2019re gonna laugh at the first line. That interest vs. points check at 0:14 is actually worth doing when your statement comes in."
+  },
+  "end_emotion": "Mild amusement at the guy laughing when he gets the DM, though the prompt to send it feels a little forced.",
+  "sender_look": "Helpful with a little sibling teasing; I\u2019m passing along a check he can use, not confessing what\u2019s on my own statement.",
+  "total": 77.0
+ },
+ "early": {
+  "understood_at_2s": "The friend who says \u201cBut I get points\u201d is about to get tested: did $25 back leave people spending the same, $25 more a month, or $79 more?",
+  "changed_by_5s": "The $79 option lights up. I went from thinking about what I earn on a purchase to wondering whether the reward changes what I buy.",
+  "scroll_away_second": "22s, when the share prompt starts. I've already seen the result and the check; I don't need to watch someone tap Send.",
+  "question_waiting_on": "Was the $79 a real increase in what people spent overall, or did they just move purchases onto the rewards card? At 9s I also want to know whether the bump wore off.",
+  "payoff_answered": "Strong first reveal, weaker ending. I get the answer for that card and learn the bump stuck around, but the final check only tells me whether interest outweighed my rewards. It won't catch the behavior that hooked me if I pay in full.",
+  "unexplained_premises": "The Reel doesn't say whether $25 was a one-time or recurring reward, or how much of the $79 was spending moved from other cards. The persistence story gets an ending; the question of how much more people actually spent overall doesn't.",
+  "spine": {
+   "commit": "0s \u2014 The three visible choices get me to pick $25 more before the answer appears.",
+   "tension": "0\u20134s \u2014 I'm waiting to see whether a $25 perk changes spending by more than it's worth; at 9s, \u201cdid it fade?\u201d gives me a second reason to stay.",
+   "reveal": "4s \u2014 The $79 choice lights up, and the bars show the spending bump and the extra debt dwarfing the reward.",
+   "mirror": "14s \u2014 I can pull up my statement tonight and compare interest paid with the cash value of my points, though that doesn't tell me whether I bought more."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 0s, \u201cBut I get points\u201d is a spending justification I've heard from friends who earn good money and optimize their cards."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, the $25 notification and three readable guesses let me make a bet before I even turn the sound on."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 3s I still want to see which guess wins, and at 9s \u201cSo did it fade once the novelty wore off?\u201d opens a second question before I can leave."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 4\u20139s the $79 answer is concrete but limited to that card, and at 14\u201322s the $38-versus-$12 example answers whether interest ate the rewards, not whether rewards changed my spending."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "At 14\u201322s the two-row card is easy to screenshot for statement day, but the comparison is simple enough to remember and does nothing for me if my interest is already zero."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The 0s \u201cBut I get points\u201d bubble gives me a specific callback to send the friend who said those exact words while pitching the pricier hotel."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 9\u201314s, showing that the bump was still there nine months later takes this past the familiar \u201cinterest wipes out rewards\u201d warning."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 9\u201314s, the months move while the bars barely change, so I can see the persistence instead of just hearing about it."
+   }
+  },
+  "dm": {
+   "to": "The friend who pitched the pricier hotel for our group trip because he'd get points.",
+   "message": "Lmao this is you pitching the nicer hotel. Can we compare the price after points before we book?"
+  },
+  "end_emotion": "Mild amusement in the last three seconds when he laughs, though the staged send feels less funny than the opening bubble.",
+  "sender_look": "I'd look like I'm teasing him while trying to keep the trip budget honest, not confessing anything about my own card balance.",
+  "total": 74.0
+ }
+}

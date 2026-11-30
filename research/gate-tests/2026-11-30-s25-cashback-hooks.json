@@ -1,0 +1,122 @@
+{
+ "high": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Did the $25 actually make people spend more, or were they already spending more?",
+    "about_at_2s": "A bank's numbers on how much more people spent and owed after getting cash back.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What are my points costing me if I pay the balance in full?",
+    "about_at_2s": "Whether the way I use my rewards card costs me more than the points are worth.",
+    "send_to": "My friend Mike, who got me into travel points."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Would I have bought that stuff anyway, or does cash back make me swipe more?",
+    "about_at_2s": "How a small cash-back reward can make it easier to spend more than I meant to.",
+    "send_to": "My spouse, who goes through our card statement with me."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Does this guy think the bank pockets the whole $79?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   }
+  ]
+ },
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Did he spend more than $25 extra without even noticing?",
+    "about_at_2s": "Whether getting cash back made someone spend more that month.",
+    "send_to": "My spouse, who checks our grocery budget with me."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Did they really owe $191 more just from getting $25 back?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Am I spending more just because I tell myself I'm earning points?",
+    "about_at_2s": "What earning credit-card points might actually cost me.",
+    "send_to": "My sister, who puts everything on her travel card for the points."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Was that $79 just in the first month, or did people keep spending more?",
+    "about_at_2s": "A $25 cash-back reward that was linked to $79 more in monthly spending.",
+    "send_to": "My spouse, since we put groceries and kid expenses on our cash-back card."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Wait, did the bank make $79, or did he just charge $79 more?",
+    "about_at_2s": "A $25 reward versus an extra $79 a month charged to the card.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   }
+  ]
+ }
+}

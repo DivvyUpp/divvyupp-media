@@ -1,0 +1,122 @@
+{
+ "high": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "How much more would I offer for the same seats just because I could use a card?",
+    "about_at_2s": "A cash-versus-card experiment using basketball ticket bids.",
+    "send_to": "My brother, who I split NBA tickets with."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Wait, does paying my balance in full not fix this?",
+    "about_at_2s": "How paying by card can change what you're willing to spend even if you don't carry debt.",
+    "send_to": "My spouse, because we both use 'we pay it off every month' to justify putting everything on the card."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "If it's not debt, what is it? I pay in full and still don't know where half my paycheck goes.",
+    "about_at_2s": "Why the act of paying by card might make me spend more.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Did they actually test holiday shopping?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "I'm guessing card, but how does it get to double?",
+    "about_at_2s": "A test of whether paying with cash or a card changes what people will bid.",
+    "send_to": "nobody"
+   }
+  ]
+ },
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "How much more did they bid just because they were using a card?",
+    "about_at_2s": "A cash-versus-card experiment with basketball tickets.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Wait, if they weren't borrowing, why would they pay twice as much?",
+    "about_at_2s": "People bid more for the same tickets when they paid by card, even without borrowing.",
+    "send_to": "My spouse, who goes over the monthly bills with me"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Okay, what did he offer with the card?",
+    "about_at_2s": "How much more one guy would pay for tickets with a card than with $29 in cash.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Then what is it about the card that makes me spend more?",
+    "about_at_2s": "Why paying by card might make me spend more even if I pay off the balance.",
+    "send_to": "My spouse, who goes over the monthly bills with me"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Did they actually test holiday shopping, or are they taking some other study and applying it to gifts?",
+    "about_at_2s": "A claim that paying by card makes the same holiday purchase seem worth more than twice as much.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "I'm guessing card, but what were they bidding on?",
+    "about_at_2s": "A cash-versus-card comparison where one group bid more than twice as much for the same thing.",
+    "send_to": "nobody"
+   }
+  ]
+ }
+}

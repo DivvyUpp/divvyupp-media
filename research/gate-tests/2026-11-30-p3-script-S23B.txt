@@ -1,0 +1,11 @@
+SCRIPT (about 27 s, female voice, word-timed headline at the top of the screen; drawn characters)
+[0-4 s] Voice: "Same sold-out tickets. One group had to pay cash. One had to pay by card. Guess how much more the card group bid."
+On screen from frame 0 (readable muted): big question "Who bid more for the same seats? By how much?"; a ticket card "Sold-out game · 2 seats"; two drawn people, one with a cash bill ("cash only"), one with a card ("card only"); three guess pills already visible: "10% more", "a third more", "more than double".
+[4-9 s] Voice: "More than double. For the exact same seats. And the card bill was due the next day."
+On screen: "10% more" and "a third more" are struck through, "more than double" lights up orange; two bid bars draw to true scale, the card bar more than 2x the cash bar; evidence label "MIT auction · real tickets · MBA students"; chip "card bill due within a day".
+[9-14 s] Voice: "So it wasn't about borrowing. The researchers say paying by card just hurts less, so the same thing feels worth more."
+On screen: the cash person winces as the bill leaves the hand; the card person shrugs happily; a "pain of paying" meter: cash high, card low.
+[14-22 s] Voice: "So before you tap pay: write down what you'd hand over in cash. If the cart's over it, close the tab. Still want it tomorrow? Buy it then."
+On screen: a white card titled "Before you tap Pay" with three rows that tick in: "1 · My cash price: $___", "2 · Cart over it? Close the tab", "3 · Still want it tomorrow? Then buy"; next to it an online cart "$268" vs a note "cash price $200"; chip "Screenshot this".
+[22-26 s] Voice: "Send this to the friend with twelve carts open."
+On screen: a share sheet with "The friend with twelve carts open", Send is tapped; small at the bottom: "Prelec & Simester, Marketing Letters 2001 · Full study in the caption".

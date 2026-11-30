@@ -1,0 +1,11 @@
+SCRIPT A (about 26 s, female voice, word-timed headline at the top of the screen; illustrative character "her" in a drawn style)
+[0-4 s] Voice: "She said no to saving a hundred and fifty dollars a month. Then yes to five dollars a day. Same money."
+On screen from frame 0: the drawn woman (frowning) next to a white card "$150 / month" with a "No" pill; at "five dollars a day" a second card "$5 / day" pops in with a "Yes" pill and she smiles; chip "same money" and label "illustrative example".
+[~4-9 s] Voice: "A savings app offered about nine thousand new users one or the other. Five dollars a day got about four times as many people to sign up."
+On screen: a crowd of ~9,000 figures splits into two groups under "$150 / month" and "$5 / day"; two sign-up bars draw to true scale, the daily bar about 4x the monthly; label "field experiment · ~9,000 app users".
+[~10-15 s] Voice: "The catch? Daily savers quit a little faster. But three months later, more of them were still saving."
+On screen: a "1 month" chip: still in, ~75% daily vs ~85% monthly; then a "3 months" chip: the daily group's count of people still saving is the larger one.
+[~16-22 s] Voice: "So turn your savings goal into a daily number. Three hundred a month? That's ten dollars a day. Set the transfer to match."
+On screen: a white card: "Monthly goal $300" -> "Per day $10", then a phone transfer screen "Every day · $10 · to Savings" with a "Screenshot this" chip.
+[~23-26 s] Voice: "Send this to the friend who's starting next month."
+On screen: a share sheet with "The friend who's starting next month", Send is tapped; small at the bottom: "Hershfield, Shu & Benartzi, Marketing Science 2020 · Full study in the caption".

@@ -1,0 +1,277 @@
+{
+ "couple": {
+  "understood_at_2s": "I'm being asked to pick between $150 a month and $5 a day. I'd guess $5 a day gets more takers because it sounds smaller.",
+  "changed_by_5s": "Now I know the choice was tested in an app, and I'm waiting to see which option got four times the sign-ups. I'm not yet wondering what happened to those savers afterward.",
+  "scroll_away_second": "9s \u2014 the taller bar confirms my guess, and I don't yet know there's a second question worth sticking around for.",
+  "question_waiting_on": "Which option got four times the sign-ups? The Reel answers that by 9s; it doesn't give me a reason to wonder whether those people stuck with it until 10s.",
+  "payoff_answered": "Moderate. The better payoff is that more daily users were still saving at three months even though daily users were more likely to quit early. That answers how many people stuck with it, not whether they saved more money or whether we should switch our own transfer.",
+  "unexplained_premises": "The frame-0 'same money' claim only holds in a 30-day month, but the final instruction turns that shortcut into an actual daily transfer. The early drop-off is reported, not explained. The experiment's story closes on who's still saving at three months, but we never see how much either group saved.",
+  "spine": {
+   "commit": "0\u20132s \u2014 'Which one?' makes me pick the daily option before hearing the result.",
+   "tension": "10\u201312s \u2014 'Daily savers quit a little faster' puts the sign-up lead in doubt, but only after the first question is closed.",
+   "reveal": "4\u20139s \u2014 the bars show the expected winner at an unexpectedly large margin; 13\u201315s \u2014 the three-month count shows the daily group still ahead despite the earlier drop-off.",
+   "mirror": "16\u201322s \u2014 I can plug in our monthly goal and think about changing our transfer tonight."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "At 16\u201322s, the $300 goal gives us a way to start saving, but it doesn't help us figure out where our two paychecks went."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, the two cards and 'Which one?' are quick enough to make me guess, but $5 a day sounds like the obvious winner."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "The bars settle the opening question by 9s, and 'The catch?' doesn't open a new one until 10s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the three-month count gives me a real second result, but the 16\u201322s advice to set a daily transfer goes beyond what a count of active savers tells me."
+   },
+   "saveability": {
+    "pts": 1,
+    "evidence": "At 16\u201322s, 'Screenshot this' points to one worked example I can redo on a calculator, not something I'd need to find again."
+   },
+   "shareability": {
+    "pts": 1,
+    "evidence": "At 23\u201326s, 'the friend who's starting next month' doesn't bring anyone specific to mind, and sending it to my spouse could sound like I'm assigning them the savings problem."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the distinction between a higher quit rate and a larger number of people still saving is fresher than the opening idea that a smaller number feels easier."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s, the scaled bars let me see the size of the sign-up gap, and at 10\u201315s the switch from percentages to headcount helps me see why the early drop-off didn't erase it."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly annoyed in the last three seconds: I got an interesting result, and now the Reel is telling me who to send it to.",
+  "sender_look": "To my spouse, it would mostly signal that I'm worried we're not saving enough and would rather send a Reel than bring up the numbers.",
+  "total": 48.0
+ },
+ "high": {
+  "understood_at_2s": "The cards are asking me to pick which sounds easier: $150 a month or $5 a day. I get the choice immediately, but neither number makes me think this will explain why I'm behind on a $180K income.",
+  "changed_by_5s": "I now know one offer got about four times as many people to start. That's a bigger gap than I'd guess, but I'm already betting it's the $5 offer.",
+  "scroll_away_second": "9s \u2014 the taller $5/day bar confirms my guess, and nothing yet tells me there's a second result worth waiting for.",
+  "question_waiting_on": "Which offer got four times as many sign-ups? I'll wait for that, but the opening doesn't give me a reason to wonder how many people stuck with it.",
+  "payoff_answered": "Yes, but only moderately rewarding (3/5). The bar chart answers which offer won, and the better twist is that the daily group still had more active savers at three months despite higher dropout. The final instruction takes that further than the result supports: more people still saving isn't the same as each person saving more.",
+  "unexplained_premises": "The opening comparison is resolved. What's unfinished is the leap to 'Set the transfer to match': the Reel doesn't separate making the offer sound easier from actually transferring money daily, and it doesn't show how much people ended up saving. 'Same money' is also approximate: $10 every day is $310 in a 31-day month.",
+  "spine": {
+   "commit": "0s \u2014 'Which one?' gets me to pick $5/day before the bars appear.",
+   "tension": "10\u201315s \u2014 'Daily savers quit a little faster' raises the possibility that the daily group's initial lead will disappear, but this starts after I'd scroll.",
+   "reveal": "4\u20139s \u2014 the bars show that $5/day won by about 4\u00d7; 10\u201315s \u2014 the more surprising visual is that the daily group still has more savers at three months despite losing a larger share.",
+   "mirror": "16\u201322s \u2014 '$300 a month? That's ten dollars a day' lets me try the conversion on my own goal, though it doesn't check whether that transfer fits my cash flow."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "At 16\u201322s, 'Three hundred a month? That's ten dollars a day' gives me a way to start, but it doesn't help me tell whether I'm saving enough or why I keep coming up short."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, '$150 / month' versus '$5 / day' under 'Which one?' makes for a quick guess, but the smaller number is the obvious pick."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "By 9s the sign-up bars settle the opening question, and 'The catch?' doesn't arrive until about 10s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 10\u201315s the three-month display shows that more daily participants stuck around in absolute numbers, but at 16\u201322s 'Set the transfer to match' jumps from that group result to a personal prescription."
+   },
+   "saveability": {
+    "pts": 1,
+    "evidence": "At 16\u201322s the 'Screenshot this' card gives me one conversion, '$300' to '$10,' that I can remember without reopening the Reel."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 23\u201326s, 'the friend who's starting next month' gives me a category, but sending it would feel like calling someone out for procrastinating."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, 'Daily savers quit a little faster. But three months later, more of them were still saving' is fresher than the familiar trick of making a monthly cost sound smaller."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s the true-scale sign-up bars let me see the fourfold gap immediately, and at 10\u201315s the switch from retention rates to remaining headcounts shows how the daily group can lose a larger share and still end up ahead."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild irritation, not sadness: the last three seconds go from giving me a tip to nudging me to call a friend out.",
+  "sender_look": "I'd look like I was hinting that my friend keeps putting off saving, not like I'd found something that solves a specific problem for them.",
+  "total": 51.0
+ },
+ "single": {
+  "understood_at_2s": "I'm being asked which feels easier to start: $150 a month or $5 a day. I'd pick $5 a day, even though both come out of the same paycheck.",
+  "changed_by_5s": "Now I know one option got four times as many people to start, and this was an actual app offer. I still want to see which one won.",
+  "scroll_away_second": "9s. The bars answer the question I stopped for, and I don't know there's a second question coming until the catch at about 10s.",
+  "question_waiting_on": "Which offer got four times as many people to sign up? If I stay for the catch, I want to know whether the daily group's head start survives the extra quitting.",
+  "payoff_answered": "Moderate. By 9s, the bars show that $5 a day won on sign-ups. By 15s, I get a better twist: a smaller share of daily savers stuck with it, but more people in that group were still saving. The ending gives me a transfer setting, but it doesn't tell me how to pick an amount our paycheck can actually cover.",
+  "unexplained_premises": "The claim that it's the 'same money' assumes a 30-day month; a real daily transfer won't match the monthly target every month. The three-month result tells me which group had more people still saving, but not by how many or how much they saved. The experiment's story ends at three months; what's left unresolved for me is whether switching the transfer schedule helps when the monthly amount is already a stretch.",
+  "spine": {
+   "commit": "0s: The two cards and 'Which one?' make me pick $5 a day.",
+   "tension": "10s: 'Daily savers quit a little faster' puts their sign-up lead at risk. That tension starts after the opening question is already answered.",
+   "reveal": "About 14\u201315s: The three-month display shows the daily group still has more savers despite its higher early quit rate.",
+   "mirror": "16\u201322s: I can turn my own monthly target into a daily number and set a transfer, though the example assumes I've already picked a target I can afford."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201322s, 'turn your savings goal into a daily number' gives me a concrete way to start saving on one paycheck, but it doesn't help me find room for the transfer."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, '$150 / month' beside '$5 / day' and 'Which one?' lets me make a quick choice about money I could picture moving out of my own account."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The four-times claim buys my attention through the sign-up bars at 9s, but 'The catch?' doesn't give me a new reason to stay until about 10s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the daily group goes from worse one-month retention to more savers at three months, but the final display shows only which group is ahead, not by how much."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201322s, 'Screenshot this' sits on a $300-to-$10 example I can recreate in seconds rather than a check I'd come back to on payday."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 23\u201326s, 'the friend who's starting next month' is too generic to bring anyone to mind, and sending it unprompted could sound like I'm telling them to save more."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 10\u201315s, seeing the daily group lose a bigger share of savers yet still finish with more people saving is fresher than the opening daily-versus-monthly comparison."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s the scaled bars make the sign-up gap visible, and at 10\u201315s the display helps me distinguish the share who stayed from the number still saving."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild pressure, not relief: the share sheet is asking me to nudge someone else, and I'm still thinking about whether we can spare $10 every day.",
+  "sender_look": "Unprompted, I'd look like I was giving someone a budgeting nudge they didn't ask for, not passing along a tool I knew they needed.",
+  "total": 63.0
+ },
+ "parent": {
+  "understood_at_2s": "I\u2019m being asked to pick between $150 a month and $5 a day. I can make that choice against my own budget, but the opening frame doesn\u2019t tell me what I\u2019m guessing: what feels cheaper, what\u2019s easier to schedule, or what gets more people to save.",
+  "changed_by_5s": "Now I know this is about actual savings sign-ups, not a math quiz. I want to know which option got four times as many people to start.",
+  "scroll_away_second": "Around 15s. The larger daily group is still ahead at three months, so I\u2019ve gotten the answer to the last open question.",
+  "question_waiting_on": "First: which schedule got four times as many sign-ups? Then, at 10s: did the extra daily dropouts wipe out that head start?",
+  "payoff_answered": "Moderate. The bars show that daily transfers got about four times as many sign-ups, and the three-month comparison shows that more daily participants were still saving in total despite dropping out faster. That answers the hook, but it doesn\u2019t show that daily transfers help any one household stick with saving or put away more money.",
+  "unexplained_premises": "The three-month story gets an ending, but I never see how large the remaining lead is. The advice also treats $5/day and $150/month as interchangeable without saying that the math assumes a 30-day month or addressing why I should actually move money daily rather than just think of my goal in daily terms.",
+  "spine": {
+   "commit": "0\u20132s: I pick $5/day as the one that sounds easier to start, though \u201cWhich one?\u201d hasn\u2019t told me what my pick is supposed to predict.",
+   "tension": "10\u201315s: The daily group loses a larger share of savers, and I wait to see whether that erases its sign-up lead.",
+   "reveal": "Around 8s: The daily sign-up bar reaches about four times the monthly bar; at about 15s, the larger daily group is still ahead in total savers.",
+   "mirror": "16\u201322s: The $300/month \u2192 $10/day example gives me a calculation to try, but the Reel skips the check I\u2019d make tonight: whether a daily transfer fits between paydays and childcare bills."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201322s, \u201cThree hundred a month? That\u2019s ten dollars a day\u201d gives me a concrete way to look at a savings goal alongside household bills."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, the $150/month and $5/day cards give me a choice I can make instantly, but \u201cWhich one?\u201d doesn\u2019t yet say what\u2019s at stake."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The 0\u20134s claim that one option got four times as many people to start saving buys my attention until the answer at about 8s, but the next question doesn\u2019t arrive until \u201cThe catch?\u201d at 10s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the three-month visual shows that the daily group\u2019s lead survived higher dropout, but it gives me no sense of how much of that lead was left."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201322s, the \u201cScreenshot this\u201d card captures one calculation I can redo in my head, not a reference I\u2019d need when setting up a transfer."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 23\u201326s, \u201cthe friend who\u2019s starting next month\u201d gives me a generic recipient, not a specific person whose savings problem this would help solve."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the fact that daily savers quit faster yet still outnumber monthly savers at three months is fresher than the basic daily-price framing."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u201315s, the scaled sign-up bars and the switch from retention percentages to remaining headcounts help me see how a group can lose a bigger share and still have more people left."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly put off in the last three seconds: I got the point, and now I\u2019m being told whom to send it to.",
+  "sender_look": "I\u2019d risk sounding like I think someone who\u2019s been putting off saving just needs to look at the same bill in smaller pieces.",
+  "total": 59.0
+ },
+ "early": {
+  "understood_at_2s": "I see two ways to frame roughly the same savings goal and a prompt to pick one. I'd pick $5 a day: it feels like less, even with the \u2018same money\u2019 chip right there.",
+  "changed_by_5s": "My gut choice is now a testable prediction: an app actually offered the two options to new users. The hook has already told me the size of the effect, so I'm only waiting to see which option won.",
+  "scroll_away_second": "9s \u2014 once the bars confirm that $5 a day got about four times as many sign-ups, I feel like I've gotten the answer and swipe before the retention twist.",
+  "question_waiting_on": "Did the smaller-looking daily amount actually get more people to start, or did people prefer one monthly transfer?",
+  "payoff_answered": "Yes, but it's a moderate payoff. The daily bar answers the opening question by about 9s. The better twist comes around 14s: daily savers were more likely to quit, yet more people in that group were still saving at three months. The ending gives me a move I can try, but it treats reframing the goal and scheduling daily transfers as if they're the same move.",
+  "unexplained_premises": "The head start explains how the daily group could lose a higher share and still have more people saving, but the three-month frame doesn't show how many more. The ending also leaves it unclear whether thinking \u2018$10 a day\u2019 is enough or whether I need to change my transfer schedule; the comparison shown doesn't separate those two things. And \u2018same money\u2019 is exact only for a 30-day month.",
+  "spine": {
+   "commit": "0s \u2014 the \u2018Which one?\u2019 cards get me to pick $5/day before the result.",
+   "tension": "10s \u2014 \u2018Daily savers quit a little faster\u2019 raises the question of whether the sign-up lead survived, but that tension arrives after I'd swipe.",
+   "reveal": "8\u20139s \u2014 the bars show the daily option winning sign-ups; around 14s, the three-month visual shows the more surprising result that it still has more savers despite higher drop-off.",
+   "mirror": "16\u201322s \u2014 I can convert my own monthly goal to a daily number and see what that transfer would look like on my phone."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201322s, \u2018Three hundred a month? That's ten dollars a day\u2019 gives me a concrete way to think about a savings goal I might keep putting off."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, \u2018$150 / month\u2019 versus \u2018$5 / day\u2019 gets me to make a quick choice, but the \u2018same money\u2019 chip also makes the framing trick easy to spot."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "By 9s, \u2018Five dollars a day got about four times as many people to sign up\u2019 closes the opening question before \u2018The catch?\u2019 gives me another reason to stay."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, the switch from one-month retention percentages to an unquantified three-month headcount gives me a real twist without showing how much of the initial lead survived."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201322s, the \u2018Screenshot this\u2019 card shows one conversion and one transfer screen, neither of which I'd need to revisit to set up my own."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 23\u201326s, \u2018Send this to the friend who's starting next month\u2019 suggests a recipient, but I can't think of anyone who'd read it as helpful rather than an unsolicited nudge about their money."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 10\u201315s, \u2018Daily savers quit a little faster\u2019 followed by more of them still saving at three months is fresher than the familiar daily-price framing in the opener."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 4\u20139s, the true-scale bars let me see how much larger the daily sign-up result is instead of making me rely on the spoken \u2018four times.\u2019"
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Indifference in the last three seconds: I already got the tip, and watching someone tap Send doesn't give me anything else.",
+  "sender_look": "I'd feel like I was hinting that someone needs to get better at saving, not passing along something they'd be glad I thought of them for.",
+  "total": 56.0
+ }
+}

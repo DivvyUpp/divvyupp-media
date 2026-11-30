@@ -1,0 +1,277 @@
+{
+ "couple": {
+  "understood_at_2s": "Same sold-out basketball tickets, but one person can only pay cash and the other can only use a card. I see the comparison; I don't yet know what I'm supposed to guess or why it matters to our spending.",
+  "changed_by_5s": "The bid question gives me something to guess. I'd pick 'a third more,' so 'more than double' at 5 seconds actually surprises me.",
+  "scroll_away_second": "23s, as the share prompt starts. I've already seen the result and the checkout trick; there's nothing left to find out.",
+  "question_waiting_on": "How much more did the card group bid for the exact same tickets? Once I get the answer at 5s, there's no equally strong question pulling me through the rest.",
+  "payoff_answered": "The bars answer the opening question clearly, and the $200 limit against the $268 cart gives me a move I can use tonight. The payoff is weakened by the claim that paying within a day means nobody borrowed.",
+  "unexplained_premises": "At 5\u201310s, the Reel treats paying within a day as proof that nobody borrowed, but a cardholder could still carry the charge as a balance. The auction story itself finishes: I see which group bid more and by how much.",
+  "spine": {
+   "commit": "Missing in the first 3s; my first real commitment comes late in the 0\u20135s beat when the guess pills appear and I pick 'a third more.'",
+   "tension": "Late in the 0\u20135s beat: I want to see whether my guess is right, but the Reel gives me only a brief moment to sit with it.",
+   "reveal": "5s: 'More than twice as much,' backed up by the card bar visibly stretching past double the cash bar.",
+   "mirror": "16s: 'Write down what you'd pay in cash'; the $200 note next to the $268 cart makes me think of the next purchase we'd make together."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201323s, the $200 cash limit beside a $268 cart gives us a way to agree on a price before checkout instead of arguing about the charge afterward."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, 'Sold-out game \u00b7 2 tickets' and the cash-only/card-only labels create a clear contrast, but the question that makes me want to stop comes later."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The guess pills give me a reason to stay until the 5s reveal, but 'More than twice as much' closes the only question the Reel has opened."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 5\u201310s, the scaled bars deliver the promised surprise, but 'paid within a day \u00b7 no borrowing' asserts a conclusion the payment deadline doesn't establish."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201323s, 'write down what you'd pay in cash' is easy enough to remember that the 'Screenshot this' chip gives me no real reason to save it."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "The $200-versus-$268 checkout example at 16\u201323s gives me a specific reason to DM my spouse before a joint purchase, while the 'twelve carts open' prompt at 23s feels more like a dig than a useful send."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 5s, 'More than twice as much' is a surprising result for identical tickets, even if the explanation at 10\u201316s is the familiar idea that swiping feels easier than handing over cash."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, the struck-out guesses and scaled bid bars let me see how far off my 'a third more' guess was."
+   }
+  },
+  "dm": {
+   "to": "My spouse, before we buy concert tickets together",
+   "message": "Before we look at seats, let's each text what we'd pay for the pair in cash. Easier to set a cap now than with the checkout timer running."
+  },
+  "end_emotion": "Mild eye-roll in the last three seconds: the checkout trick was useful, but the twelve-carts joke feels like a forced tag.",
+  "sender_look": "With that DM, I'd look practical and willing to stick to the same rule myself, not like I'm calling my spouse the spender or airing our money fights.",
+  "total": 62.0
+ },
+ "high": {
+  "understood_at_2s": "Two tickets to a sold-out game, two bidders, different payment rules: cash only versus card only. I don't yet know why this matters to me.",
+  "changed_by_5s": "Now I have a bet to make: I'd pick 'a third more,' not 'more than double.' I want to see how far off I am.",
+  "scroll_away_second": "23s, when the share prompt starts. I've already gotten the result and the checkout rule.",
+  "question_waiting_on": "How much more did the card-only group bid for the exact same tickets?",
+  "payoff_answered": "Yes: more than twice as much, and the bars let me see the gap. It's a satisfying answer to the quiz, but the claim that nobody borrowed makes the explanation less convincing than the reveal.",
+  "unexplained_premises": "Paying the auction seller within a day doesn't establish that nobody borrowed: someone could still carry the charge on their card. The bid comparison is complete, but the reel doesn't show that reduced pain, rather than access to credit, explains the gap.",
+  "spine": {
+   "commit": "Missing by 3s; the opening gives me the setup, but I don't take a position until the guess prompt near the end of 0\u20135s.",
+   "tension": "Around 4\u20135s: I'm briefly invested in whether my guess is right, but nothing builds beyond that.",
+   "reveal": "5\u201310s: 'more than double' lights up and the card bar grows past twice the cash bar.",
+   "mirror": "16\u201323s: the $200 cash limit next to the $268 cart gives me a check I could use on my next purchase."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "The $200 limit against a $268 cart at 16\u201323s gives me a way to rein in a purchase, but the opening doesn't connect it to my problem of earning plenty and still not saving enough."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "The 'cash only' and 'card only' labels at 0s set up a clear contrast, but 'Same sold-out basketball tickets' doesn't give me a strong reason to stop within two seconds."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "'Guess how much more the card group bid' near 5s gives me a specific prediction to make and an answer I expect within seconds."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The scaled bars at 5\u201310s deliver the surprise, but 'so nobody was borrowing' asks me to accept something the one-day deadline doesn't prove."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "'Write down what you'd pay in cash' at 16\u201323s is useful but simple enough to remember without reopening the reel or taking the suggested screenshot."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "The $200-versus-$268 cart at 16\u201323s is worth sending to my brother if he's already asked me about a purchase, but the 'friend with twelve carts open' prompt at 23s sounds like unsolicited criticism."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "'More than twice as much' at 5\u201310s makes a familiar point about card spending feel fresh by putting a surprising number on bids for identical tickets."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, striking out the wrong guesses and drawing the bars to scale lets me see how badly I underestimated the gap."
+   }
+  },
+  "dm": {
+   "to": "My brother, who texted me asking whether the $280 headphones in his cart were worth it.",
+   "message": "Before you order those headphones: if you had to hand over cash, what's the most you'd pay? That seems like a better test than whether the sale looks good."
+  },
+  "end_emotion": "Mildly amused by 'twelve carts open,' then a little put off by being told who to send it to.",
+  "sender_look": "Helpful if I'm answering a purchase question my brother already asked; preachy if I send it out of the blue.",
+  "total": 63.0
+ },
+ "single": {
+  "understood_at_2s": "Two people want the same sold-out basketball tickets. One can only pay cash and one can only pay by card. I see the comparison, but I don't yet know why it matters to my budget.",
+  "changed_by_5s": "The guess pills turn a ticket story into a quick bet: I'd pick \u201ca third more,\u201d and now I want to see if I'm wrong.",
+  "scroll_away_second": "23s. The $268 cart against the $200 limit is the last thing I get out of it; I'd swipe when the share prompt starts.",
+  "question_waiting_on": "How much more did people bid for the exact same tickets when they could pay by card instead of cash?",
+  "payoff_answered": "Yes on the guess: seeing the card bar go past twice the cash bar is a real surprise. The $200 limit gives me something to try, but the \u201cno borrowing\u201d line weakens the explanation.",
+  "unexplained_premises": "At 5\u201310s, paying the auction seller within a day doesn't mean card buyers couldn't carry a balance; the Reel never explains why it rules out borrowing. The auction itself has an ending\u2014the bid gap\u2014and the cart example shows what to do.",
+  "spine": {
+   "commit": "Missing by 3s on the supplied timing: the opening frame gives me the two groups, but my first actual choice is when the guess pills appear near 5s.",
+   "tension": "Near 5s: the three guesses make me want to see how far off my estimate is, but there's no real consequence to getting it wrong.",
+   "reveal": "5\u201310s: the lower guesses are crossed out and the card bar grows to more than twice the cash bar.",
+   "mirror": "16\u201323s: the $200 sticky note against a $268 cart makes me think of the number I'd write down before my next big purchase."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201323s, the $268 cart against a $200 limit gives me a way to protect the little breathing room in our one-paycheck budget."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, \u201cSold-out game \u00b7 2 tickets\u201d and the cash-only/card-only labels set up a clear contrast, but it still looks like ticket trivia."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "By 5s, the options \u201c10% more,\u201d \u201ca third more,\u201d and \u201cmore than double\u201d get me to pick an answer and wait to see if I'm right."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 5\u201310s, the scaled bars deliver the surprise, but \u201chad to pay within a day, so nobody was borrowing\u201d doesn't establish what it claims."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201323s, \u201cwrite down what you'd pay in cash\u201d is useful but easy enough to remember without saving the Reel or its sample $200 limit."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The $200-versus-$268 cart at 16\u201323s gives me a specific trick to send the friend who texts me screenshots before buying concert tickets."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 5\u201310s, the more-than-double bid is fresher than the familiar \u201cpaying by card just hurts less\u201d explanation at 10\u201316s."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, the two bars drawing to scale let me see how badly my guess missed without doing any math."
+   }
+  },
+  "dm": {
+   "to": "My friend who texts me concert-ticket screenshots before buying.",
+   "message": "For the next presale: text me your max before you open the seat map. I'll do the same \ud83d\ude02"
+  },
+  "end_emotion": "At 24\u201327s, mild amusement at \u201ctwelve carts open,\u201d followed by a little annoyance at being told to share.",
+  "sender_look": "I'd look like a friend offering a useful trick and volunteering to try it too, not like I'm confessing that money is tight.",
+  "total": 68.0
+ },
+ "parent": {
+  "understood_at_2s": "Two people want the same sold-out basketball tickets, but one can only use cash and the other can only use a card. I don't yet know why I should care which one they use.",
+  "changed_by_5s": "The guess pills turn the setup into a bet. I'd pick 'a third more'; 'more than double' sounds like the throwaway answer.",
+  "scroll_away_second": "12s. I've already seen that the card bids were more than double, and the wincing cash character feels like an explanation of an answer I've already gotten. I wouldn't expect a checkout tip to follow.",
+  "question_waiting_on": "How much more did the card group actually bid for the same tickets?",
+  "payoff_answered": "Yes: at 5\u201310s, the bars show the card group bidding more than twice as much. That's a strong answer to the guessing game, but the practical payoff at 16\u201323s comes after I'd swipe.",
+  "unexplained_premises": "At 5\u201310s, 'the card group had to pay within a day, so nobody was borrowing' doesn't follow: a charge can go through today and still be carried as a balance. The auction result is delivered, but that alternative explanation isn't resolved.",
+  "spine": {
+   "commit": "Missing in the first 3s; I don't make a guess until the pills appear near the end of the 0\u20135s setup.",
+   "tension": "Around 4s, the three choices make me wonder whether my middle guess is too low; there's little build before the answer.",
+   "reveal": "5\u201310s: the card bar grows to more than twice the cash bar, and the middle guess gets crossed out.",
+   "mirror": "16\u201323s: the $200 sticky note against the $268 cart prompts me to set my own number before my next big purchase."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201323s, the $268 cart against a $200 limit gets at a real problem for me: deciding what can wait when childcare and bills are already spoken for."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0\u20132s, 'Sold-out game \u00b7 2 tickets' and the cash/card figures look like a ticket-buying setup, with no price gap or choice for me to react to yet."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "Near 5s, the three guess pills give me a reason to stay for the answer, but once the bars land by 10s there's no open question pulling me toward the checkout tip."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 5\u201310s, the more-than-double bar pays off my guess, but 'had to pay within a day, so nobody was borrowing' asserts something the deadline alone doesn't establish."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201323s, 'write down what you'd pay in cash' is useful, but I'd write down my own limit rather than save a screenshot of someone else's $200 example."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The $200-versus-$268 cart at 16\u201323s gives me a specific, useful joke to send my sister, who keeps texting me links to patio sets she's thinking of buying."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, seeing bids more than double for identical tickets in a real auction is more surprising than the familiar advice to spend less on a card."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, the crossed-out guesses and the two bars let me see exactly how far off my guess was."
+   }
+  },
+  "dm": {
+   "to": "My sister, who keeps texting me patio-set links",
+   "message": "Before you send me patio set #13: what's the most you'd pay for it in cash? Now look at the cart total \ud83d\ude02"
+  },
+  "end_emotion": "If I watch through, mild amusement: 'the friend with twelve carts open' makes me think of my sister, though being told to send it feels a little forced.",
+  "sender_look": "Helpful with a little sibling teasing: I'm giving her a way to make the decision, not announcing that either of us is broke.",
+  "total": 63.0
+ },
+ "early": {
+  "understood_at_2s": "Two people are after the same sold-out basketball tickets. One can only use cash and the other can only use a card. I get the comparison, but I don't know what I'm supposed to guess yet.",
+  "changed_by_5s": "Now I've picked 'a third more' and want to see if I lowballed it. That choice is what gets me to stay for the answer.",
+  "scroll_away_second": "24s \u2014 I've already seen the result and the checkout rule. The share prompt isn't going to tell me anything new.",
+  "question_waiting_on": "How much more would someone bid for the exact same tickets just because they could pay by card?",
+  "payoff_answered": "Yes. The card bar going past twice the cash bar beats my guess, and the $200 limit against a $268 cart gives me a move I could use. The reveal is strong; the explanation is weaker because the Reel treats a one-day payment deadline as proof nobody borrowed.",
+  "unexplained_premises": "At 5\u201310s, 'had to pay within a day, so nobody was borrowing' skips a step: a next-day deadline doesn't establish that nobody carried a card balance. The bid comparison itself is resolved, but the Reel doesn't establish that the gap came from how paying felt rather than access to credit.",
+  "spine": {
+   "commit": "Missing in the first 3s; I pick an answer when the guess pills appear near the end of the 0\u20135s beat.",
+   "tension": "Around 4s \u2014 the choices range from '10% more' to 'more than double,' and I'm waiting to find out how far off my guess is.",
+   "reveal": "5s \u2014 'More than twice as much'; the losing guesses are crossed out and the card bar grows past twice the cash bar.",
+   "mirror": "16s \u2014 I can name my own cash limit before a big purchase, then check the cart total against it."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 16\u201323s, the $200 note next to a $268 cart looks like a real decision I'd face when buying something for my apartment."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, 'Sold-out game \u00b7 2 tickets' and the cash-only/card-only split are easy to read, but the bid challenge that makes the setup interesting hasn't landed yet."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "Near the end of 0\u20135s, '10% more,' 'a third more,' and 'more than double' give me a specific prediction I want checked."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 5\u201310s, the card bar visibly clears double and answers the guess, but 'had to pay within a day, so nobody was borrowing' doesn't establish what it claims."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "At 16\u201323s, 'write down what you'd pay in cash' is useful, but it's a one-line rule I can remember without saving or screenshotting the $200 example."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "At 16\u201323s, the $200 limit against the $268 cart gives me a concrete tip to send my friend who's comparing couches for his new apartment."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, 'More than twice as much. Same tickets.' is a sharper surprise than the familiar 'cards make it easier to spend' takeaway."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 5\u201310s, crossing out my guess while the card bar grows past twice the cash bar lets me see how wrong I was rather than just hear the answer."
+   }
+  },
+  "dm": {
+   "to": "My friend who's furnishing his new apartment and keeps sending me couch listings.",
+   "message": "Before you reopen the couch tabs: what would you actually hand over in cash for one? Make that your max before you pick a listing."
+  },
+  "end_emotion": "In the last three seconds, I feel mildly amused by 'twelve carts open,' but the onscreen share demo feels like a prompt to leave.",
+  "sender_look": "I'd look like a friend who remembered his couch hunt and sent a useful way to narrow it down, not like I was confessing my own spending problem.",
+  "total": 69.0
+ }
+}
