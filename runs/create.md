@@ -51,8 +51,8 @@ numbers with Windsor and commits them before this run starts.
 ## 3. Postmortem
 For each Reel with a fresh `read_72h` (and, as an early signal only, yesterday's `read_d1`):
 1. Compare with its card's prediction. Verdict: **supported**, **refuted** or **inconclusive** (noise rules apply).
-2. Put the card's `gate3_score` next to the result (`VIEWER-FIRST.md` "Calibration"): did the score predict sends
-   and watch time? Then ask why, in one or two lines. Was it the bet, the script, or the execution (voice, visuals, length)?
+2. Put the card's `gate3_score`, its judge DMs and Srini's send mark next to the result (`VIEWER-FIRST.md`
+   "Calibration"): did they predict sends per 1,000 reached and watch time? Then ask why, in one or two lines. Was it the bet, the script, or the execution (voice, visuals, length)?
    Use watch time against video length to say where viewers left.
 3. Write the postmortem at the bottom of that Reel's `hypotheses/<date>.md`, and fill `verdict` and `learning` in
    `experiment-log.csv`.
@@ -60,7 +60,8 @@ For each Reel with a fresh `read_72h` (and, as an early signal only, yesterday's
 
 ## 4. Pick today's bets (rapid-test phase: up to 3 Reels a day)
 Today's Reels come from `backlog.md` and nowhere else. **Read `VIEWER-FIRST.md` first; it is binding.** Re-run
-Gate 1 on each bet as you will build it (the Stranger Test, specific answers, `reel_type` discovery or trust); a bet
+Gate 1 on each bet as you will build it (the Stranger Test, specific answers, `reel_type` discovery or trust, and the
+share brief: recipient, the exact DM, the motive); a bet
 that fails is skipped today, with one line why in the note to Srini. Take bets from the top: **proven** first, then
 **supported**; never one marked needs proof or blocked. One Reel per bet, up to 3. Where a bet's row cites a
 research brief, read that part of the brief for its numbers and sources. An idea that is in a brief but not yet in
@@ -90,9 +91,10 @@ reviewers each answer "Who would you send this to, and why?"; a script where eit
    also answers: what is this about at 2 s, what changed on screen by 5 s, and who would I send it to? Any "don't
    know" is a fail: rewrite the opening.
 2. Write the **best 2 as full scripts**.
-3. Run a **cold review** (this is **Gate 2** in `VIEWER-FIRST.md`): start a subagent that sees only the script, the
-   `--check` stills and the Stranger Test, scorecard and non-negotiable rules from `VIEWER-FIRST.md` (not the card or
-   this playbook). It scores the scorecard with evidence; below the Gate 2 bar, rewrite once, then drop. Ask it, as a scrolling viewer in the target audience: what did you understand at 2 seconds,
+3. Run a **cold review** (this is **Gate 2** in `VIEWER-FIRST.md`): start the **five audience judges** as separate
+   subagents ("Audience judges" in `VIEWER-FIRST.md`), each seeing only the script, the `--check` stills and the
+   reviewer sections of `VIEWER-FIRST.md` (not the card or this playbook). Each scores the scorecard with evidence,
+   names the second of each spine beat and writes its DM; below the Gate 2 bar, rewrite once, then drop. Ask it, as a scrolling viewer in the target audience: what did you understand at 2 seconds,
    where would you scroll away, would you share it, and why, and what they saw change on screen by 5 s. Revise. Pick one. Record the 10 hooks, the scores, the
    review and the changes in `hypotheses/<today>.md`.
 4. No trial variants until 200 followers (Trial Reels need it).
@@ -111,10 +113,11 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
    new every 0.5-1 s, first screen never empty, true-scale charts, no white-on-white pills, safe zones, consistent
    terms). Fix, then render `reels/<id>.mp4` and the designed cover `reels/<id>_cover.jpg`.
 4. **Gate 3 (`VIEWER-FIRST.md`), before queueing:** a new subagent that has seen nothing of this run gets the stills
-   at every beat, the spoken words, the caption and the cover, plus the reviewer rules in `VIEWER-FIRST.md`, and
-   scores the scorecard as a skeptical stranger. Below the publish bar: fix and re-render once, then drop the Reel.
+   at every beat, the spoken words, the caption and the cover, plus the reviewer rules in `VIEWER-FIRST.md`; run it
+   once per audience judge (five, separately). Use the median score and count the credible DMs. Below the publish bar: fix and re-render once, then drop the Reel.
    Record the full review, the score and each line's points on the card (`gate3_score`); put the score in the note
-   to Srini next to each Reel.
+   to Srini next to each Reel, with the best judge DM and the share brief's DM, and ask him to mark each Reel
+   "I'd send this" or "I wouldn't" (record his mark on the card).
 5. The cold review (step 5.3) sees these stills. Commit the composition, the words file and the voice track
    (`remotion/src/`, `remotion/public/<short>.wav`) with the video, so Srini's edits can start from them. Save each
 video as `reels/<id>.mp4`: the dashboard shows it there for Srini to review (the repo is public; Srini accepted on

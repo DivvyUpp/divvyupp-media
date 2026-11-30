@@ -35,6 +35,43 @@ answer, not illustrate what the narrator already said. Examples (illustrative wo
 | High earners struggle with money too. | You make $150K a year. So why does payday still feel like a rescue? |
 | Look at safe to spend, not your balance. | Two people, same paycheck. By the 20th one of them is short. Watch where it went. |
 
+## The experience spine (Srini, 2026-11-29)
+
+Every discovery Reel is an experience the viewer goes through, in four beats. Name each beat with its second.
+
+1. **Commit:** the viewer takes a position in the first 3 seconds: a guess, a choice, "that's me".
+2. **Tension:** something is at stake and builds: money running out, a gap growing, two people splitting apart.
+3. **Reveal:** an answer that differs from what most viewers would guess, shown, not just said.
+4. **Mirror:** the viewer applies it to themselves tonight: their own number, their own check, their own move.
+
+A Reel that only informs (no commit, no reveal) fails, however good the information.
+
+## The share brief (Srini, 2026-11-29)
+
+People send a Reel because it says something for them, not because it is good. Before scripting, every idea has a
+share brief:
+
+- **Recipient:** one specific person ("my co-parent who splits daycare with me"), not "friends".
+- **The DM:** the exact words the sender would type with it ("We'd last about a month. We should do this.").
+- **The motive:** what sending it says about the sender: they look smart, they are helping, "this is so us", or it
+  settles an argument.
+
+If nobody can write a natural DM, the idea fails Gate 1. "Interesting video" or "thought of you" is not a DM.
+
+## Audience judges (Srini, 2026-11-29)
+
+Gates 2 and 3 run five separate judges, one per persona from our audience. Each sees only the content and this
+file's reviewer sections, never the other judges' answers.
+
+1. **Two-income couple** who earn well together and still argue about where the money went.
+2. **High earner who "should have more saved"** at their income and age.
+3. **Single-income family** with one good salary that doesn't leave much saved.
+4. **Parent** juggling childcare and household bills.
+5. **Early-career professional** earning more than $100K a year within a few years of starting.
+
+Each judge scores the scorecard and writes the DM it would send (or "nobody"). A Reel passes Gates 2 and 3 when the
+median score clears the bar **and** at least two judges write a credible, specific DM.
+
 ## Scorecard (0-5 per line)
 
 | Dimension | Weight | Question |
@@ -44,7 +81,7 @@ answer, not illustrate what the narrator already said. Examples (illustrative wo
 | Retention incentive | 15 | Is there a compelling reason to keep watching after second 3? |
 | Payoff | 20 | Does the ending genuinely reward the viewer? |
 | Saveability | 10 | Is it worth coming back to? |
-| Shareability | 15 | Is there a specific person someone would send it to? |
+| Shareability | 15 | Is there a specific person someone would send it to, with a natural DM? A generic DM scores 2 at most. |
 | Originality | 5 | Is there a fresh insight or angle? |
 | Visual experience | 5 | Do the visuals help the viewer discover the answer? |
 
@@ -65,9 +102,9 @@ on saveability or shareability.**
 
 | Gate | When | Who scores | Input | Pass |
 |---|---|---|---|---|
-| 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+ |
-| 2. Script | Create step 5.3 (the cold review) | a fresh subagent | the script and the `--check` stills only | 75/100 (visual experience scored 3 by default, since nothing is animated yet) and 4/5 on stopping power, retention and payoff |
-| 3. Final | Create step 6, after render, before queueing | a fresh subagent that has seen nothing of this run | the stills at every beat, the spoken words, the caption, the cover | the publish bar above |
+| 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+; a share brief with a natural DM |
+| 2. Script | Create step 5.3 (the cold review) | the five audience judges | the script and the `--check` stills only | median 75/100 (visual experience scored 3 by default) and 4/5 on stopping power, retention and payoff; all four spine beats named with seconds; 2+ credible DMs |
+| 3. Final | Create step 6, after render, before queueing | the five audience judges, fresh, having seen nothing of this run | the stills at every beat, the spoken words, the caption, the cover | the publish bar above (median) and 2+ credible DMs |
 
 Reject weak concepts before scripting, weak scripts before rendering, and weak finished Reels before queueing.
 A Reel that fails a gate gets one rewrite; if it fails again, drop it and say so in the note to Srini. **Fewer
@@ -82,6 +119,8 @@ Do **not** give it the card, the research, the bet's reasoning, the creator's se
 > technical polish, research or the intended message; judge only what you actually experience. Name the exact second
 > you would scroll away, how strong the payoff is, and the specific person you would send it to (or say "nobody").
 > Name any premise the video sets up but never explains, and any part of the story left unfinished.
+> Name the second of each spine beat (commit, tension, reveal, mirror), or say it is missing.
+> Write the exact message you would send with this video, and to whom, or write "nobody".
 > Score every line of the scorecard with one sentence of evidence.
 
 Record the reviewer's full answer and score on the card.
@@ -104,7 +143,8 @@ Record the reviewer's full answer and score on the card.
 
 ## Calibration
 
-Every card records the gate 3 score and each line's points. The 72-hour postmortem (Create step 3) puts the score
+Every card records the share brief, the gate 3 median score, each line's points, each judge's DM and Srini's send
+mark ("I'd send this" or not). The 72-hour postmortem (Create step 3) puts the score
 next to the result (sends per 1,000 reached first, then saves, 3-second hold, average watch over length, profile
 visits). After ~14 scored Reels, the Monday review checks whether the score predicts sends and watch time, and
 proposes new weights or a new bar to Srini under "Proposed changes". Until then a high score does not mean a Reel

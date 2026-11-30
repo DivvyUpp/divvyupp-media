@@ -80,8 +80,9 @@ our own data. Until then it is a candidate bet in `backlog.md`.
    applies to DivvyUpp), and what you could not access.
 6. **Add 1–3 bets to `backlog.md`** in hypothesis-card shape (see `PLAYBOOK.md`), each citing today's brief.
    **Gate 1 (`VIEWER-FIRST.md`):** each bet's row answers the Stranger Test in one line each (why stop, why keep
-   watching, why save or who to send it to), written as the viewer's experience, not as information. A bet with a
-   vague answer is not added. Score
+   watching, why save or who to send it to), written as the viewer's experience, not as information, plus a share
+   brief (recipient, the exact DM, the motive; `VIEWER-FIRST.md`). A bet with a vague answer or no natural DM is not
+   added. Score
    each: impact (1–5, on the current bottleneck) × confidence (A=3, B=2, C=1) × ease (1–3). Re-sort the backlog by
    score. Remove bets that `learnings.md` already settles. Keep the backlog at 25 items or fewer.
 7. If a finding argues for changing the script checklist or the loop itself, add it under "Proposed changes" in
