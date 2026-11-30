@@ -6,6 +6,9 @@ these files win: the loop is changed by editing the repo, not the routine.
 Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyupp-media/<path>`.
 
 ## Ground rules (never break these)
+- **Never tell viewers to pay minimums (Srini, 2026-11-30).** Debt moves say where the EXTRA money goes ("all the extra
+  to the highest rate, clear it first, then the next"), never "pay the minimum on every card", which sounds like
+  advice to pay little.
 - **Viewer first (Srini, 2026-11-29): every Reel passes the Stranger Test and the three gates in `VIEWER-FIRST.md`**
   (idea, script, final). Since 2026-11-30 Gates 2 and 3 pass or fail on the experience grader
   (`research/experience-grader/gate.py`: script 40+, render 50+), not on the five judges' scorecard.
