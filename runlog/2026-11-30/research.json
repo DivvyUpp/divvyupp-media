@@ -1,0 +1,9 @@
+{"run": "research", "date": "2026-11-30", "attempts": [{
+  "started_at": "2026-11-30T05:57:00-05:00", "finished_at": "2026-11-30T06:02:22-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Question: s10-person broke out (1,358 reached, 19 sends, skip 35.9%) but brought ~1 follower; what turns viewers into followers? No public data on follows; series-labelled titles hit 3x+ only 1 of 29. Person-led opener now proven on our data (backlog #1). New bet #12: couples follow-up ending on a profile pointer + follow line. Pitched S42-S43 (couples studies) for Srini's send/no.",
+  "outputs": [{"label": "Research brief", "path": "research/2026-11-30.md"},
+              {"label": "Backlog", "path": "backlog.md"},
+              {"label": "Study bank (S42-S43 pitched)", "path": "research/study-bank.md"},
+              {"label": "Shorts pull", "path": "research/shorts-2026-11-30.csv"}]
+}]}
