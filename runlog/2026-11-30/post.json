@@ -34,6 +34,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post: the noon Reel (Money Line ep. 1) already posted at 11:18; two-plans waits for 16:00 and house-ladder for 21:00 (not_before)."
+    },
+    {
+      "started_at": "2026-11-30T16:57:30-05:00",
+      "finished_at": "2026-11-30T17:03:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted two-plans (5pm slot) to Instagram and YouTube Shorts via Postproxy. TikTok is paused by design, so not sent. house-ladder waits for 21:00; s29-limit is next in line after it.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-11-29-two-plans",
+          "hook": "He looks at his balance. She looks at her safe-to-spend number. By the 20th, one of them is short.",
+          "status": "posted",
+          "file": "reels/2026-11-29-two-plans-v2.mp4",
+          "permalink": "https://www.instagram.com/p/DgYbP7VhDTK"
+        }
+      ]
     }
   ]
 }
