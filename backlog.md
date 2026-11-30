@@ -62,5 +62,6 @@ These feed the same signals but aren't Reel bets, so they aren't scored.
   co-post a Reel; Instagram shows a Collab to both audiences.
 - **Set up TikTok and YouTube Shorts for DivvyUpp (backlog #13),** so every Reel can go out on all three.
 - **Try Runway for a photoreal opening shot (was backlog #25, moved here 2026-11-27):** Srini wanted to try it (2026-11-20); it needs him to sign up, so it waits here until he does. Test: a photoreal AI opening (e.g. a grocery checkout) vs the drawn presenter, skip ≤ 75%; label as AI on Instagram. [research/2026-11-20.md](research/2026-11-20.md)
+- **Tag the bio link (2026-11-30 p2, [research/2026-11-30-p2.md](research/2026-11-30-p2.md) finding 1).** Set the bio URL to `https://divvyupp.com/?utm_source=instagram&utm_medium=social&utm_content=bio`. Instagram's in-app browser often sends no referrer, so taps land as `direct` and the funnel shows 0 Instagram landings; until this is done the bridge layer can't be read.
 - **Reply to every comment.** Comments aren't one of the three named signals, but a reply gives a stranger a reason to
   come back (opinion, untested).

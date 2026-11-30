@@ -1,9 +1,53 @@
-{"run": "research", "date": "2026-11-30", "attempts": [{
-  "started_at": "2026-11-30T05:57:00-05:00", "finished_at": "2026-11-30T06:02:22-05:00",
-  "status": "ok", "trigger": "scheduled",
-  "summary": "Question: s10-person broke out (1,358 reached, 19 sends, skip 35.9%) but brought ~1 follower; what turns viewers into followers? No public data on follows; series-labelled titles hit 3x+ only 1 of 29. Person-led opener now proven on our data (backlog #1). New bet #12: couples follow-up ending on a profile pointer + follow line. Pitched S42-S43 (couples studies) for Srini's send/no.",
-  "outputs": [{"label": "Research brief", "path": "research/2026-11-30.md"},
-              {"label": "Backlog", "path": "backlog.md"},
-              {"label": "Study bank (S42-S43 pitched)", "path": "research/study-bank.md"},
-              {"label": "Shorts pull", "path": "research/shorts-2026-11-30.csv"}]
-}]}
+{
+ "run": "research",
+ "date": "2026-11-30",
+ "attempts": [
+  {
+   "started_at": "2026-11-30T05:57:00-05:00",
+   "finished_at": "2026-11-30T06:02:22-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Question: s10-person broke out (1,358 reached, 19 sends, skip 35.9%) but brought ~1 follower; what turns viewers into followers? No public data on follows; series-labelled titles hit 3x+ only 1 of 29. Person-led opener now proven on our data (backlog #1). New bet #12: couples follow-up ending on a profile pointer + follow line. Pitched S42-S43 (couples studies) for Srini's send/no.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-11-30.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank (S42-S43 pitched)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-11-30.csv"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-11-30T13:40:31-05:00",
+   "finished_at": "2026-11-30T13:43:35-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2 question: why 0 Instagram landings on divvyupp.com? Likely partly a counting gap: the site has labelled Instagram traffic only once since 11-19 (visitors land as 'direct', typical of Instagram's in-app browser), and Instagram's API no longer reports website taps. Proposed: Srini tags the bio link with UTM. No new bets (nothing met proof + Gate 1); one explore idea ('can I afford it?' demo); S12 partitioning figures found in a secondary summary.",
+   "outputs": [
+    {
+     "label": "Research brief, pass 2",
+     "path": "research/2026-11-30-p2.md"
+    },
+    {
+     "label": "Backlog (off-Reel action)",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank (S12 caveat)",
+     "path": "research/study-bank.md"
+    }
+   ]
+  }
+ ]
+}
