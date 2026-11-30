@@ -52,6 +52,18 @@ All commands from the repo root unless noted.
   needs dark text (white-on-white bug, 2026-11-29); no green (orange = spending/problem, near-black = kept/safe);
   no equations on screen; "illustrative example" label when the story is made up.
 - **Safe zones:** keep content inside y 255-1660 and out of x > 905 for y > 1150 (Instagram's UI).
+- **Polish (Srini's review of the gate-test Reels, 2026-11-29); `src/reelkit.tsx` builds these in:**
+  - **No emoji anywhere** (no house, icon or hand emoji): draw shapes in brand colours (see `House` in
+    `HouseLadder.tsx`), and show a tap as a ripple (`Tap`), not a pointing hand.
+  - **One card style:** a white card, a grey caps label and the key number in ink or orange text (`Stat`, `Box`). No
+    tinted boxes with an orange border; the only orange box is the headline highlight.
+  - **Everything sits on one grid:** left edge 70, right edge 1010 (905 below y 1150), two columns. Pills (`Chip`) sit
+    in tidy rows, left-aligned, never scattered at random positions.
+  - **Every money change is visible:** show each deduction as its own line (date, what, −amount, what's left), and
+    let the balance tick down with the "−$X" next to it (`Ledger` in `PaycheckStops.tsx`). Nothing may flash by too fast to read.
+  - **Text fits its card:** shorten or wrap labels; nothing overflows a border, including the share card.
+  - **No empty beats:** a card appears together with its first row of content, and the top row is never empty
+    during a scene change.
 - **Designed cover**, not a frame from the video: the hook plus the result in one image, inside y 300-1600 so the 3:4
   profile-grid crop keeps it.
 - **Send ending:** a share sheet with the named recipient, a cursor tap on "Send" on the last word, then the citation
