@@ -7,7 +7,8 @@ Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyu
 
 ## Ground rules (never break these)
 - **Viewer first (Srini, 2026-11-29): every Reel passes the Stranger Test and the three gates in `VIEWER-FIRST.md`**
-  (idea, script, final; publish bar 80/100 with 4/5 on stopping power, retention and payoff, and on save or send).
+  (idea, script, final). Since 2026-11-30 Gates 2 and 3 pass or fail on the experience grader
+  (`research/experience-grader/gate.py`: script 40+, render 50+), not on the five judges' scorecard.
   A Reel that fails twice is dropped, not queued. Fewer Reels that pass beat more that don't.
 - **Nothing is posted anywhere (Instagram, YouTube, TikTok) unless its queue entry has `"status": "approved"`**, set only after Srini
   watched the actual video and said yes in chat. Videos awaiting review are sent to him as files and are

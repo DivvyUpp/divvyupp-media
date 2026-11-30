@@ -9,7 +9,8 @@ if `runlog/<today>/create.json` already has an attempt; N = 1 + the number of at
   and read the newest metrics.
 - Do steps 4 to 7 as written, with these changes:
   - Read every research brief of today (`research/<today>.md`, `research/<today>-p<N>.md`).
-  - A bet or study row that failed a gate in an earlier pass today is not tried again today.
+  - A bet or study row that failed a gate in an earlier pass today is not tried again today, except ideas judged
+    only by the old five-judge Gate 2 (before 2026-11-30 ~15:00 ET): they get one try under `gate.py`.
   - Reel ids must not clash with earlier passes. Add the cards to the same `hypotheses/<today>.md` under a
     "Pass N" heading.
   - **Queue cap:** if `queue.json` already holds 6 or more unposted entries with status `approved`, or with status
@@ -17,10 +18,16 @@ if `runlog/<today>/create.json` already has an attempt; N = 1 + the number of at
     `pending_review` entries don't count: Srini never picked them, so they are not waiting for a slot.
   - Approval deadline in the note to Srini: the next Post slot (pass 2: by 4:30pm ET for the 5pm slot; pass 3: by
     9:30pm ET for the 10pm slot). Later approvals go out in the next free slot.
-  - If `OPENAI_API_KEY` is missing, skip the experience score and say so. It is not a gate.
 - Append a new attempt to `runlog/<today>/create.json` with `"pass": N`. Never overwrite an earlier attempt.
 
 ## 0. Set up
+**Pre-flight (Srini, 2026-11-30), first thing in every pass:** `python3 scripts/preflight.py --out
+runlog/<today>/preflight-create-p<N>.json`. If it exits 1 (the grader model, ElevenLabs or the YouTube key is down),
+stop: write the run log, push, and send Srini a push notification naming what failed. Never carry on with a
+substitute (no old judges for a verdict, no other voice, no guessed numbers). If `blocked_sources` is not empty,
+carry on, and put one line at the top of the note: "Blocked paper sites: <hosts>. Allow them in the cloud
+environment's network settings."
+
 `bash pipeline/setup.sh` (once per machine; it also installs `remotion/node_modules` and Remotion's headless browser). `TZ=America/New_York date +%F` gives today. Read `PLAYBOOK.md`,
 `learnings.md`, `backlog.md` and the last 3 files in `hypotheses/`. Read today's `research/<today>.md` only to quote
 one line of it to Srini (if the Research run has not written it, say so and carry on); ideas never come from it.
@@ -98,10 +105,15 @@ each from a `research/study-bank.md` row with status **gate1-pass** or **approve
 (oldest first; Create does not wait for Srini, PLAYBOOK "The gates pick the ideas"), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
 different treatment and `parent_id` set. Build to the **V2 Study Reel standard** (PLAYBOOK). One slot a day may be the
 **exploration slot** (PLAYBOOK).
-**Experience score (Srini, 2026-11-30; prediction only, not yet a pass/fail bar):** score every script at Gate 2 and
-every render at Gate 3 with `research/experience-grader/grader.py` (rubric v2, two runs, mean of `score.py`). Put the
-score and the judge's DM on the card and in the note to Srini. Prefer the higher-scoring version when rewriting. It
-does not replace the gates until Srini says so.
+**The experience grader IS Gates 2 and 3 (Srini, 2026-11-30, replaces the five-judge scorecard as pass/fail):**
+`python3 research/experience-grader/gate.py script "<on-screen text at 0 s>" <words.txt> --out <file>` at Gate 2 and
+`... gate.py render "<on-screen text at 0 s>" <words.txt> reels/<id>_cover.jpg --out <file>` at Gate 3. Exit 0 pass,
+2 borderline, 3 fail, 1 error (an error stops the pass: say so and push; never fall back to the old judges for the
+verdict). Save each `--out` file under `research/gate-tests/` and put the score, verdict and DM on the card. The
+grader rewards what makes people send a video: a specific person something happens to, a turn they didn't expect,
+stakes, a reaction, conflict; it marks you down for telling the viewer what to do. So write a study as a scene (a
+person, the moment, the reveal, someone's reaction), not as an explanation, and use the output's `weakest` items to
+aim the one rewrite.
 **Hook A/B (Srini, 2026-11-30):** one slot a day may be a hook variant B of an earlier Reel (PLAYBOOK "Hook A/B
 pairs as main posts"): same body, new first ~3 s and cover, posted 20+ h after A. Prefer bodies that got sends but a
 high skip rate. A variant B does not need a new study row.
@@ -127,10 +139,10 @@ reviewers each answer "Who would you send this to, and why?"; a script where eit
    also answers: what is this about at 2 s, what changed on screen by 5 s, and who would I send it to? Any "don't
    know" is a fail: rewrite the opening.
 2. Write the **best 2 as full scripts**.
-3. Run a **cold review** (this is **Gate 2** in `VIEWER-FIRST.md`): start the **five audience judges** as separate
-   subagents ("Audience judges" in `VIEWER-FIRST.md`), each seeing only the script, the `--check` stills and the
-   reviewer sections of `VIEWER-FIRST.md` (not the card or this playbook). Each scores the scorecard with evidence,
-   names the second of each spine beat and writes its DM; below the Gate 2 bar, rewrite once, then drop. Ask it, as a scrolling viewer in the target audience: what did you understand at 2 seconds,
+3. **Gate 2:** run `gate.py script` on both scripts (above). Below the bar, rewrite once aimed at `weakest`, then
+   drop; borderline after the rewrite goes to Srini. Then a **cold review** (advice only, not pass/fail): the five
+   audience judges as separate subagents ("Audience judges" in `VIEWER-FIRST.md`), each seeing only the script, the
+   `--check` stills and the reviewer sections of `VIEWER-FIRST.md`. Ask each, as a scrolling viewer in the target audience: what did you understand at 2 seconds,
    where would you scroll away, would you share it, and why, and what they saw change on screen by 5 s. Revise. Pick one. Record the 10 hooks, the scores, the
    review and the changes in `hypotheses/<today>.md`.
 4. No trial variants until 200 followers (Trial Reels need it).
@@ -148,10 +160,11 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
 3. `npx tsc -p .`, then a still at every beat; look at every still against the house rules in the README (something
    new every 0.5-1 s, first screen never empty, true-scale charts, no white-on-white pills, safe zones, consistent
    terms). Fix, then render `reels/<id>.mp4` and the designed cover `reels/<id>_cover.jpg`.
-4. **Gate 3 (`VIEWER-FIRST.md`), before queueing:** a new subagent that has seen nothing of this run gets the stills
-   at every beat, the spoken words, the caption and the cover, plus the reviewer rules in `VIEWER-FIRST.md`; run it
-   once per audience judge (five, separately). Use the median score and count the credible DMs. Below the publish bar: fix and re-render once, then drop the Reel.
-   Record the full review, the score and each line's points on the card (`gate3_score`); put the score in the note
+4. **Gate 3, before queueing:** run `gate.py render` on the finished Reel (spoken words + cover). Below the bar: fix
+   (usually the cover and the first frame) and re-render once, then drop; borderline goes to Srini. A fresh subagent
+   also checks every still against the house rules and every number against the study row (a wrong number or a
+   broken frame fails the Reel whatever its score). Record the gate output on the card (`gate3_score` = the
+   combined score); put the score in the note
    to Srini next to each Reel, with the best judge DM and the share brief's DM, and ask him to mark each Reel
    "I'd send this" or "I wouldn't" (record his mark on the card).
 5. The cold review (step 5.3) sees these stills. Commit the composition, the words file and the voice track

@@ -68,3 +68,23 @@ have permission for this action` with a valid Facebook Login token (EAA…, all 
 v24.0 and v27.0). It needs Advanced Access, which requires registering the business as a Meta **Tech Provider**
 (irreversible) plus App Review. Declined, as was paid scraping (against Instagram's terms). The grader stays on the
 YouTube bank; our own posted Reels (real sends) are the Instagram test set, checked weekly in the Monday review.
+
+## Gate bars (Srini, 2026-11-30: the grader is now Gates 2 and 3)
+`gate.py` runs rubric v2 twice and averages. Pass rates on the whole labelled bank (dev + test, 333 Shorts):
+
+| Script score at least | Breakouts pass | Middle pass | Flops pass |
+|---|---|---|---|
+| 33 (borderline) | 57% | 45% | 25% |
+| **40 (pass)** | **46%** | 35% | **18%** |
+| 50 | 34% | 22% | 13% |
+
+| Combined (score + 4 x visual_hook) at least | Breakouts pass | Middle pass | Flops pass |
+|---|---|---|---|
+| 43 (borderline) | 58% | 43% | 24% |
+| 45 | 55% | 43% | 19% |
+| **50 (pass)** | **45%** | 36% | **18%** |
+| 60 | 35% | 26% | 11% |
+
+So a pass is about 2.5 times as likely for a breakout as for a flop. It is not a promise: most passing Reels still
+won't break out. Known miss on our own Reels: s10-person, our one breakout so far, scored 22.9 (a fail). Watch the
+Monday check (Create step 1.4); if our own results disagree as n grows, propose new bars to Srini.

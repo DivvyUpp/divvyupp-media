@@ -91,8 +91,10 @@ file's reviewer sections, never the other judges' answers.
 4. **Parent** juggling childcare and household bills.
 5. **Early-career professional** earning more than $100K a year within a few years of starting.
 
-Each judge scores the scorecard and writes the DM it would send (or "nobody"). A Reel passes Gates 2 and 3 when the
-median score clears the bar **and** at least two judges write a credible, specific DM.
+Each judge scores the scorecard and writes the DM it would send (or "nobody"). **Since 2026-11-30 (Srini) the judges
+advise; they do not decide.** Their scores did not predict our real results (`research/gate-tests/calibration-2026-11-30.md`).
+Gates 2 and 3 pass or fail on the experience grader (`research/experience-grader/gate.py`), which was tested on 333
+labelled Shorts. The judges' notes (where they'd scroll away, what they understood at 2 s) aim the rewrite.
 
 ## Scorecard (0-5 per line)
 
@@ -110,7 +112,7 @@ median score clears the bar **and** at least two judges write a credible, specif
 **Score = sum of weight x (points / 5), out of 100.** Score each line with one sentence of evidence from the
 actual script or video (the exact line, the exact second). A score without evidence counts as 0.
 
-**Publish bar: 80/100, AND at least 4/5 on scroll-stopping power, retention incentive and payoff, AND at least 4/5
+**Old publish bar (advice only since 2026-11-30): 80/100, AND at least 4/5 on scroll-stopping power, retention incentive and payoff, AND at least 4/5
 on saveability or shareability.**
 
 ## Two kinds of Reel
@@ -125,8 +127,8 @@ on saveability or shareability.**
 | Gate | When | Who scores | Input | Pass |
 |---|---|---|---|---|
 | 1. Idea | Research step 6 (adding a bet) and Create step 4 (picking it) | the run itself | the bet in one paragraph | Stranger Test answers 1, 2 and 3-or-4 are specific; relevance 4+; a share brief with a natural DM, a high-energy ending emotion (never sad) and a sender's look |
-| 2. Script | Create step 5.3 (the cold review) | the five audience judges | the script and the `--check` stills only | median 75/100 (visual experience scored 3 by default) and 4/5 on stopping power, retention and payoff; all four spine beats named with seconds; 2+ credible DMs |
-| 3. Final | Create step 6, after render, before queueing | the five audience judges, fresh, having seen nothing of this run | the stills at every beat, the spoken words, the caption, the cover | the publish bar above (median) and 2+ credible DMs |
+| 2. Script | Create step 5.3 | `gate.py script` (experience grader, rubric v2, two reads); the five judges advise | the opening text and every spoken word | experience score 40+ (33-39 borderline: Srini decides); one rewrite, then drop |
+| 3. Final | Create step 6, after render, before queueing | `gate.py render` (experience grader + cover image); a fresh subagent checks house rules and numbers | the spoken words and the cover | combined score 50+ (43-49 borderline), no broken frame, every number matches the study row |
 
 Reject weak concepts before scripting, weak scripts before rendering, and weak finished Reels before queueing.
 A Reel that fails a gate gets one rewrite; if it fails again, drop it and say so in the note to Srini. **Fewer

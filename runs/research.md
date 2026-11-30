@@ -7,6 +7,13 @@ Do not anchor on any one creator, framework or tool. A method earns its place in
 our own data. Until then it is a candidate bet in `backlog.md`.
 
 ## Steps
+**Pre-flight (Srini, 2026-11-30), first thing in every pass:** `python3 scripts/preflight.py --out
+runlog/<today>/preflight-research-p<N>.json`. If it exits 1 (the grader model, ElevenLabs or the YouTube key is down),
+stop: write the run log, push, and send Srini a push notification naming what failed. Never carry on with a
+substitute (no old judges for a verdict, no other voice, no guessed numbers). If `blocked_sources` is not empty,
+carry on, and put one line at the top of the note: "Blocked paper sites: <hosts>. Allow them in the cloud
+environment's network settings."
+
 1. Read `PLAYBOOK.md` (goal, loop, noise rules), `learnings.md`, `backlog.md`, the last 7 files in `research/`
    (so you don't repeat yourself), and the last 3 files in `hypotheses/` (what just won or lost).
 2. **Pick today's question** from the current bottleneck. Work down the funnel: if 3-second hold is the problem,
@@ -25,8 +32,12 @@ our own data. Until then it is a candidate bet in `backlog.md`.
      stronger than the source, the caveat (lab vs field, one company, observational), and one concrete move a viewer
      can copy today. Prefer surprising results with a fun or concrete move; skip advice everyone already knows.
      **Gate 1 decides, not Srini (Srini, 2026-11-30):** run Gate 1 (`VIEWER-FIRST.md`: the Stranger Test and the
-     share brief) on each new pitch, and on every older row still **pitched** (oldest first, up to 10 a pass). Set
-     the status to **gate1-pass** or **gate1-fail**, with one line why. Rows Srini marked **declined** or **hold**
+     share brief) on each new pitch, and on every older row still **pitched** or **blocked-source** (oldest first, up
+     to 10 a pass). Set the status to **gate1-pass** or **gate1-fail**, with one line why. **If you can't open the
+     source to check its numbers because the host is blocked or down, the status is `blocked-source (<host>)`, never
+     gate1-fail:** a blocked site says nothing about the idea. Later passes retry those rows first. Search-result
+     excerpts of the paper's own abstract count as the source; a blog's retelling does not. Rows marked gate1-fail
+     on 2026-11-30 because a source couldn't be opened are set back to blocked-source. Rows Srini marked **declined** or **hold**
      stay as they are. Do not ask Srini to mark rows.
    - **Gump (Srini signed up 2026-11-28; MCP connector "Gump", if the routine has it):** its library of 50K+ view
      TikTok/Instagram videos. Free tools only unless Srini OKs spending: `search_library` / `top_hooks` /
