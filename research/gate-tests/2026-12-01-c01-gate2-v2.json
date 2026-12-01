@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 21.4,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The last step surprised me. What do you think of splitting bills this way?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about the job she turned down got me thinking. What do you make of that?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The last step surprised me. What do you think of splitting bills this way?"
+  },
+  {
+   "to": "my partner",
+   "message": "The part about the job she turned down got me thinking. What do you make of that?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 4.5
+}
