@@ -1123,7 +1123,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1143,7 +1143,11 @@
     "tiktok_id": "not-sent:instagram-only-repost",
     "youtube_id": "not-sent:instagram-only-repost",
     "not_before": "17:00",
-    "approved_note": "Srini 2026-12-01 15:00 ET: \"Approve all five\" (rehooked)."
+    "approved_note": "Srini 2026-12-01 15:00 ET: \"Approve all five\" (rehooked).",
+    "instagram_postproxy_id": "J5to75R",
+    "instagram_url": "https://www.instagram.com/p/DgbHQVBJjJs",
+    "instagram_id": "DgbHQVBJjJs",
+    "posted_at": "2026-12-01T18:03:20-05:00"
   },
   {
     "kind": "main",
