@@ -12,3 +12,9 @@ S38 round-ups (queued)  guess: round-ups save little; a fixed transfer beats the
 S32 reach (queued)      guess: having the item in front of you makes people pay more (medium)                                     RIGHT -> held
 
 Note: in 6 of 8 the reader named the paper itself (e.g. Prelec & Simester, Haggag & Paci, Gathergood et al.).
+
+S30A re-test, two more fresh readers (same opening, same frame description):
+  reader 2: "$14.80 and $15.20 tip about the same; the driver gets more from whoever sees the bigger default" (low)
+  reader 3: "the cheaper ride can get the bigger tip; defaults anchor people more than judgment" (low)
+  Verdict: no reader got who tips more, but all three named the twist (the preset buttons set the tip). Strict
+  reading of rule 9 (the twist counts): FAIL. S12, S23, S30 set to gate1-fail "guessable".
