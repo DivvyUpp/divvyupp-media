@@ -13,11 +13,11 @@ import {Box, Frost, sp, timing, T, Word, GRID, autoGroups} from './reelkit';
 import wordsJson from './words_c01.json';
 
 const RAW = wordsJson as Word[];
-// Money shown as figures in the headline. [first word, last word, shown as]; checked against words_c01.json (v5 mix).
-const SPANS: [number, number, string][] = [[2, 2, '50/50'], [41, 42, '$7,000.'], [46, 47, '$3,500.'], [50, 51, '$6,000.'], [56, 57, '$4,000.'],
-  [60, 61, '$500.'], [65, 68, '$10,500.'], [72, 73, '$7,000'], [75, 75, '2/3'], [78, 79, '$3,500'], [81, 81, '1/3.'], [87, 87, '2/3'], [89, 90, '$6,000'],
-  [92, 93, '$4,000.'], [94, 94, '1/3'], [96, 97, '$2,000.'], [100, 101, '$3,000'], [103, 104, '$1,500.'], [116, 117, '$5,000,'], [131, 132, '$1,500'],
-  [138, 138, '$750,'], [148, 149, '$2,250.'], [152, 153, '$1,000,'], [155, 156, '$1,000'], [163, 163, '$250']];
+// Money shown as figures in the headline. [first word, last word, shown as]; checked against words_c01.json (v7 mix).
+const SPANS: [number, number, string][] = [[2, 2, '50/50'], [46, 47, '$7,000.'], [51, 52, '$3,500.'], [55, 56, '$6,000.'], [61, 62, '$4,000.'],
+  [65, 66, '$500.'], [70, 73, '$10,500.'], [77, 78, '$7,000'], [80, 80, '2/3'], [83, 84, '$3,500'], [86, 86, '1/3.'], [92, 92, '2/3'], [94, 95, '$6,000'],
+  [97, 98, '$4,000.'], [99, 99, '1/3'], [101, 102, '$2,000.'], [105, 106, '$3,000'], [108, 109, '$1,500.'], [121, 122, '$5,000,'], [143, 144, '$1,500'],
+  [150, 150, '$750,'], [167, 168, '$2,250.'], [171, 172, '$1,000,'], [174, 175, '$1,000'], [182, 182, '$250']];
 const W: Word[] = (() => {
   const out: Word[] = [];
   for (let i = 0; i < RAW.length; i++) {
@@ -29,7 +29,7 @@ const W: Word[] = (() => {
 })();
 const {at, end} = timing(RAW);
 export const END_C01 = end + 60;   // hold the finished formula 2 extra seconds for a screenshot
-const S2 = at(14) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(105) - 6, S6 = at(123) - 6, S7 = at(143) - 6;
+const S2 = at(14) - 6, S3 = at(43) - 6, S4 = at(67) - 6, S5 = at(110) - 6, S6 = at(128) - 6, S7 = at(162) - 6;
 // Spoken lines break at sentence ends and commas (polish pass: no lone "and" at the end of a line), at most 8 words.
 const GROUPS: [number, number][] = (() => {
   // A line ends at . ? ! (a colon stays inside the line), at a comma once it has 3+ words, or at 8 words, but never
@@ -115,8 +115,12 @@ const ROWS: [string, string, string?][] = [
   ['Split the bills', 'He $4,000 · She $2,000', '2/3 of $6,000 · 1/3 of $6,000'],
   ['Share the sacrifice', 'He adds $750 to her money', 'half of the $1,500 she gave up · example rule'],
 ];
-const Row: React.FC<{n: number; label: string; value?: string; sub?: string; p: number; hot?: boolean; first?: boolean; q?: number; s?: number; tight?: boolean}> =
-  ({n, label, value, sub, p, hot, first, q = 0, s = 1, tight}) => (
+const FairTag: React.FC<{o?: number}> = ({o = 1}) => (
+  <span style={{display: 'inline-block', marginLeft: 12, fontSize: 24, fontWeight: 700, color: WHITE, background: C.orange, borderRadius: 999, padding: '3px 14px',
+    verticalAlign: 'middle', opacity: o, transform: `scale(${0.8 + 0.2 * o})`}}>makes it fair</span>
+);
+const Row: React.FC<{n: number; label: string; value?: string; sub?: string; p: number; hot?: boolean; first?: boolean; q?: number; s?: number; tight?: boolean; fair?: number; hint?: number}> =
+  ({n, label, value, sub, p, hot, first, q = 0, s = 1, tight, fair = 0, hint = 0}) => (
   <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 20, padding: tight ? '11px 0' : '15px 0', minHeight: tight ? 78 : 96, boxSizing: 'border-box',
     borderTop: first ? 'none' : `2px solid ${DIV}`, opacity: s, transform: `translateX(${(1 - s) * 50}px)`}}>
     {hot && <div style={{position: 'absolute', left: -26, top: 10, bottom: 10, width: 6, borderRadius: 3, background: C.orange}}/>}
@@ -124,16 +128,16 @@ const Row: React.FC<{n: number; label: string; value?: string; sub?: string; p: 
       border: p > 0.5 ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 24, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
     <div style={{flex: 1, minWidth: 0}}>
       {p > 0 ? <>
-        <div style={{fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{label}</div>
+        <div style={{fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{label}{fair > 0 && <FairTag o={Math.min(fair, 1)}/>}</div>
         {p >= 1 && value && <div style={{fontSize: tight ? 36 : 40, fontWeight: 600, color: C.orange, letterSpacing: -0.6, lineHeight: 1.15}}>{value}</div>}
         {p >= 1 && sub && <div style={{fontSize: 26, fontWeight: 500, color: GREY, marginTop: 2}}>{sub}</div>}
-      </> : <div style={{fontSize: 32, fontWeight: 600, color: SOFT}}>Step {n}</div>}
+      </> : <div style={{fontSize: 32, fontWeight: 600, color: SOFT}}>Step {n}{hint > 0 && <span style={{color: C.orange, opacity: Math.min(hint, 1)}}> · the step that makes it fair</span>}</div>}
     </div>
     {q > 0 && <div style={{width: 54, height: 54, borderRadius: 27, background: C.orange, color: WHITE, fontSize: 34, fontWeight: 700,
       display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${q})`}}>?</div>}
   </div>
 );
-const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: number; result?: number; compact?: boolean}> = ({fills, slots = [1, 1, 1, 1], q4 = 0, hot = -1, result = 0, compact}) => {
+const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: number; result?: number; compact?: boolean; fair4?: number; hint4?: number}> = ({fills, slots = [1, 1, 1, 1], q4 = 0, hot = -1, result = 0, compact, fair4 = 0, hint4 = 0}) => {
   const tight = result > 0 || !!compact;   // the finished card adds the monthly plan, so its rows sit a little closer
   return (
   <Box w={CW} style={{padding: tight ? '20px 26px 18px' : '26px 26px 20px'}}>
@@ -141,7 +145,7 @@ const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: n
     {ROWS.map(([k, v, sub], i) => {
       const p = Math.min(fills[i] ?? 0, 1);
       return <Row key={k} n={i + 1} label={k} value={v} sub={sub} p={p} hot={hot === i} first={i === 0} s={Math.min(slots[i] ?? 1, 1)} tight={tight}
-        q={i === 3 && p === 0 ? q4 : 0}/>;
+        q={i === 3 && p === 0 ? q4 : 0} fair={i === 3 ? fair4 : 0} hint={i === 3 ? hint4 : 0}/>;
     })}
     {result > 0 && <div style={{marginTop: 10, padding: '14px 20px 14px', borderRadius: 20, background: C.ink, color: WHITE, opacity: Math.min(result * 1.6, 1)}}>
       <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
@@ -174,7 +178,7 @@ const RuleCard: React.FC = () => (
       <div style={{fontSize: 44, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>The Fair Split Formula</div>
       <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>your numbers</div>
     </div>
-    {RULES.map(([k, v, sub], i) => <Row key={k} n={i + 1} label={k} value={v} sub={sub} p={1} first={i === 0} tight/>)}
+    {RULES.map(([k, v, sub], i) => <Row key={k} n={i + 1} label={k} value={v} sub={sub} p={1} first={i === 0} tight fair={i === 3 ? 1 : 0}/>)}
     <div style={{marginTop: 10, padding: '16px 20px 16px', borderRadius: 20, background: C.ink, color: WHITE}}>
       <div style={{fontSize: 30, fontWeight: 600}}>With what's left, each of you:</div>
       <div style={{display: 'flex', marginTop: 10, borderTop: `2px solid ${DARK_LINE}`, paddingTop: 10}}>
@@ -228,11 +232,12 @@ const Promise: React.FC = () => {
   const f = useCurrentFrame();
   const card = sp(f, S2 + 2, soft);
   const slots = [0, 1, 2, 3].map(i => sp(f, at(16) + i * 4, soft));
-  // (no '?' on step 4: nothing in the voice explains it; Srini, 2026-12-01)
+  // 'That's what step four fixes.' points at step 4 (Srini, 2026-12-01): the empty slot lights up and says why it matters
+  const hint = sp(f, ln(38), soft), hot4 = f >= ln(38);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(card * 1.4, 1), transform: `translateY(${(1 - Math.min(card, 1)) * 120}px)`}}>
-        <Formula fills={[0, 0, 0, 0]} slots={slots}/>
+        <Formula fills={[0, 0, 0, 0]} slots={slots} hint4={hint} hot={hot4 ? 3 : -1}/>
       </div>
       <Pair y={1440} h={340} him="neutral" her="confused" from={S2 + 4}/>
     </AbsoluteFill>
@@ -262,9 +267,9 @@ const Person$: React.FC<{who: string; pay: number; left: number; pIn: number; pB
 };
 const Numbers: React.FC = () => {
   const f = useCurrentFrame();
-  const a = sp(f, ln(38), soft), b = sp(f, ln(43), soft);
-  const bills = interpolate(f, [ln(48), ln(48) + 12], [0, 1], {...CL, easing: ease});
-  const lh = sp(f, ln(56), bounce), ls = sp(f, ln(60), bounce);
+  const a = sp(f, ln(43), soft), b = sp(f, ln(48), soft);
+  const bills = interpolate(f, [ln(53), ln(53) + 12], [0, 1], {...CL, easing: ease});
+  const lh = sp(f, ln(61), bounce), ls = sp(f, ln(65), bounce);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650}}>
@@ -277,7 +282,7 @@ const Numbers: React.FC = () => {
           <Person$ who="She" pay={3500} left={500} pIn={b} pBill={bills} pLeft={ls} alarm/>
         </Box>
       </div>
-      <Pair y={1330} h={340} him={f >= ln(56) ? 'happy' : 'neutral'} her={f >= ln(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(60)}/>
+      <Pair y={1330} h={340} him={f >= ln(61) ? 'happy' : 'neutral'} her={f >= ln(65) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(65)}/>
     </AbsoluteFill>
   );
 };
@@ -295,13 +300,13 @@ const Keeps: React.FC<{p: number; he: number; she: number}> = ({p, he, she}) => 
 const Steps: React.FC = () => {
   const f = useCurrentFrame();
   const show = (k: number) => (f >= k ? 1 : 0);
-  const hot = f >= at(98) ? -1 : f >= at(82) ? 2 : f >= at(69) ? 1 : f >= at(62) ? 0 : -1;
-  const keeps = sp(f, ln(98), bounce);
+  const hot = f >= at(103) ? -1 : f >= at(87) ? 2 : f >= at(74) ? 1 : f >= at(67) ? 0 : -1;
+  const keeps = sp(f, ln(103), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(65)), show(ln(75)), show(ln(92)), 0]} hot={hot}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(70)), show(ln(80)), show(ln(97)), 0]} hot={hot} hint4={1}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1266}}><Keeps p={keeps} he={3000} she={1500}/></div>
-      <Pair y={1430} h={300} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
+      <Pair y={1430} h={300} him="neutral" her={f >= at(108) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(108)}/>
     </AbsoluteFill>
   );
 };
@@ -318,7 +323,7 @@ const Job: React.FC<{p: number; t: string; v: string; sub: string; dim?: boolean
 );
 const Rehook: React.FC = () => {
   const f = useCurrentFrame();
-  const job = sp(f, at(112), soft), pay = sp(f, ln(116), bounce), no = sp(f, at(117) + 6, bounce), fam = sp(f, at(119), bounce), now = sp(f, S5 + 4, soft);
+  const job = sp(f, at(117), soft), pay = sp(f, ln(121), bounce), no = sp(f, at(122) + 6, bounce), fam = sp(f, at(124), bounce), now = sp(f, S5 + 4, soft);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 660, width: CW, display: 'flex', gap: 24}}>
@@ -338,10 +343,10 @@ const Rehook: React.FC = () => {
 // ---------------- scene 6: step 4: she gave up $1,500 a month; he covers half, $750 to her money ----------------
 const Share: React.FC = () => {
   const f = useCurrentFrame();
-  const gap = sp(f, ln(131), bounce), half = interpolate(f, [ln(135), ln(135) + 14], [0, 1], {...CL, easing: ease}), move = sp(f, ln(138), bounce);
+  const gap = sp(f, ln(143), bounce), half = interpolate(f, [ln(147), ln(147) + 14], [0, 1], {...CL, easing: ease}), move = sp(f, ln(150), bounce), yours = sp(f, ln(155), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(138) ? 1 : f >= ln(125) ? 0.6 : 0]} hot={3} compact/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(150) ? 1 : f >= ln(128) ? 0.6 : 0]} hot={3} compact fair4={sp(f, ln(131), bounce)}/></div>
       <div style={{position: 'absolute', left: GRID.l, top: 1262, width: CW}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
           <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>$5,000 − $3,500</div>
@@ -355,6 +360,11 @@ const Share: React.FC = () => {
             <span style={{fontSize: 26, fontWeight: 500, color: GREY, alignSelf: 'flex-end'}}>example rule</span>
           </div>
         </div>
+        <div style={{marginTop: 18, background: WHITE, borderRadius: 22, padding: '14px 22px', boxShadow: SHADOW, opacity: Math.min(yours * 1.6, 1),
+          transform: `translateY(${(1 - Math.min(yours, 1)) * 24}px)`}}>
+          <div style={{fontSize: 30, fontWeight: 700, color: C.ink}}>Yours will look different.</div>
+          <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>A career move, a raise, unpaid work at home. Talk it through.</div>
+        </div>
       </div>
     </AbsoluteFill>
   );
@@ -364,16 +374,16 @@ const Share: React.FC = () => {
 const Final: React.FC = () => {
   const f = useCurrentFrame();
   // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
-  const k = f >= ln(148) ? 1 : 0;
-  const flip = sp(f, ln(148), bounce);
-  const result = f >= ln(150) + 1 ? sp(f, ln(150) + 1, bounce) : 0, tryIt = sp(f, ln(167) + 6, bounce);
-  const keepsOut = interpolate(f, [ln(150) - 6, ln(150)], [1, 0], CL);
+  const k = f >= ln(167) ? 1 : 0;
+  const flip = sp(f, ln(167), bounce);
+  const result = f >= ln(169) + 1 ? sp(f, ln(169) + 1, bounce) : 0, tryIt = sp(f, ln(186) + 6, bounce);
+  const keepsOut = interpolate(f, [ln(169) - 6, ln(169)], [1, 0], CL);
   // as 'Try this together' starts, the worked example gives way to the rule people apply to their own numbers; held to the end
-  const exOut = interpolate(f, [ln(167) - 4, ln(167) + 2], [0, 1], CL);   // the example leaves first...
-  const rule = interpolate(f, [ln(167) + 2, ln(167) + 10], [0, 1], {...CL, easing: ease});   // ...then the rule arrives: never both
+  const exOut = interpolate(f, [ln(186) - 4, ln(186) + 2], [0, 1], CL);   // the example leaves first...
+  const rule = interpolate(f, [ln(186) + 2, ln(186) + 10], [0, 1], {...CL, easing: ease});   // ...then the rule arrives: never both
   return (
     <AbsoluteFill>
-      {exOut < 1 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: 1 - exOut}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>}
+      {exOut < 1 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: 1 - exOut}}><Formula fills={[1, 1, 1, 1]} result={result} fair4={1}/></div>}
       {rule > 0 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: rule, transform: `translateY(${(1 - rule) * 24}px)`}}><RuleCard/></div>}
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: KEEPS_FINAL_Y, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: PILL_Y, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Send this to your partner" size={34}/></div>
@@ -384,17 +394,17 @@ const Final: React.FC = () => {
 const SFX: [string, number, number][] = ([
   ['whoosh', 12, 0.35], ['pop', at(2), 0.3], ['thud', at(7), 0.4],
   ['whoosh', S2, 0.45], ['pop', at(16), 0.25], ['pop', at(31), 0.4],
-  ['whoosh', S3, 0.45], ['pop', at(38), 0.3], ['pop', at(43), 0.3], ['thud', at(48), 0.35], ['pop', at(56), 0.3], ['thud', at(60), 0.5],
-  ['whoosh', S4, 0.45], ['pop', at(65), 0.35], ['pop', at(75), 0.35], ['pop', at(92), 0.35], ['pop', at(98), 0.3],
-  ['whoosh', S5, 0.45], ['pop', at(112), 0.3], ['thud', at(117) + 6, 0.4], ['pop', at(119), 0.3],
-  ['whoosh', S6, 0.45], ['pop', at(125), 0.4], ['pop', at(131), 0.35], ['pop', at(138), 0.4],
-  ['whoosh', S7, 0.4], ['thud', ln(148), 0.45], ['pop', ln(150), 0.4], ['pop', ln(167), 0.35],
+  ['whoosh', S3, 0.45], ['pop', at(43), 0.3], ['pop', at(48), 0.3], ['thud', at(53), 0.35], ['pop', at(61), 0.3], ['thud', at(65), 0.5],
+  ['whoosh', S4, 0.45], ['pop', at(70), 0.35], ['pop', at(80), 0.35], ['pop', at(97), 0.35], ['pop', at(103), 0.3],
+  ['whoosh', S5, 0.45], ['pop', at(117), 0.3], ['thud', at(122) + 6, 0.4], ['pop', at(124), 0.3],
+  ['whoosh', S6, 0.45], ['pop', at(137), 0.4], ['pop', at(143), 0.35], ['pop', at(150), 0.4],
+  ['whoosh', S7, 0.4], ['thud', ln(167), 0.45], ['pop', ln(169), 0.4], ['pop', ln(186), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 // The 'illustrative numbers' label belongs to the worked example; it leaves when the card becomes the general rule.
 const TopLabel: React.FC = () => {
   const f = useCurrentFrame();
-  const o = interpolate(f, [ln(167) - 4, ln(167) + 4], [1, 0], CL);
+  const o = interpolate(f, [ln(186) - 4, ln(186) + 4], [1, 0], CL);
   return <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 28, fontWeight: 800, color: GREY, letterSpacing: 1.2, opacity: o}}>ILLUSTRATIVE NUMBERS · TAKE-HOME PAY</div>;
 };
 
