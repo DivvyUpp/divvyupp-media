@@ -147,7 +147,7 @@ const Hook: React.FC = () => {
           <div style={{position: 'absolute', left: 468, top: -10, width: 4, height: 210 * cut, background: C.orange, borderRadius: 2, opacity: 1 - apart}}/>
         </div>
       </div>
-      <Pair y={1080} h={440} him="happy" her={f >= at(7) ? 'worried' : 'neutral'} changedAt={at(7)}/>
+      <Pair y={1080} h={440} him="happy" her={f >= at(7) ? 'sad' : 'neutral'} changedAt={at(7)}/>
       <div style={{position: 'absolute', left: 0, right: 0, top: 1560, display: 'flex', justifyContent: 'center'}}><Tag p={fair} t="Fair?" orange size={46}/></div>
     </AbsoluteFill>
   );
@@ -260,7 +260,7 @@ const Rehook: React.FC = () => {
         <div style={{flex: 1, display: 'flex', justifyContent: 'center'}}><Tag p={no} t="Turned down" size={34}/></div>
         <div style={{flex: 1, display: 'flex', justifyContent: 'center'}}><Tag p={fam} t="Close to family" orange size={34}/></div>
       </div>
-      <div style={{position: 'absolute', left: 600, top: 1150}}><Person who="her" mood="worried" h={540} from={S5 + 2}/></div>
+      <div style={{position: 'absolute', left: 600, top: 1150}}><Person who="her" mood="confused" h={540} from={S5 + 2}/></div>
       <div style={{position: 'absolute', left: 130, top: 1250}}><Person who="him" mood="neutral" h={440} from={S5 + 6}/></div>
     </AbsoluteFill>
   );
@@ -294,17 +294,17 @@ const Share: React.FC = () => {
 // ---------------- scene 7: each keeps $2,250; the finished formula, held for a screenshot ----------------
 const Final: React.FC = () => {
   const f = useCurrentFrame();
-  const k = interpolate(f, [at(131), at(136) + 6], [0, 1], {...CL, easing: ease});
-  const result = sp(f, at(136) + 9, bounce), line = sp(f, at(141), soft), tryIt = sp(f, at(138), bounce);
-  const keepsOut = interpolate(f, [at(136) + 2, at(136) + 8], [1, 0], CL);
+  const k = f >= at(136) ? 1 : 0;   // the amounts switch in one step on "twenty-two fifty": no count-up
+  const flip = sp(f, at(136), bounce);
+  const result = sp(f, at(138) + 2, bounce), line = sp(f, at(141), soft), tryIt = sp(f, at(138), bounce);
+  const keepsOut = interpolate(f, [at(138) - 2, at(138) + 4], [1, 0], CL);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>
-      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1430, opacity: keepsOut}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
+      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1430, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 1490, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Try this together · send it to your partner" size={36}/></div>
       <div style={{position: 'absolute', left: GRID.l, right: GRID.l, top: 1600, textAlign: 'center', opacity: Math.min(line * 1.5, 1)}}>
-        <div style={{fontSize: 40, fontWeight: 800, letterSpacing: -0.5, lineHeight: 1.2, color: C.ink}}>Equal payments don't always mean <span style={{color: C.orange}}>equal sacrifices.</span></div>
-        <div style={{fontSize: 26, fontWeight: 800, color: GREY, marginTop: 18}}>Illustrative numbers, monthly take-home pay. "Covers half" is an example rule.</div>
+        <div style={{fontSize: 32, fontWeight: 800, color: GREY, lineHeight: 1.3}}>Illustrative numbers, monthly take-home pay.<br/>"Covers half" is an example rule: pick yours together.</div>
       </div>
     </AbsoluteFill>
   );
