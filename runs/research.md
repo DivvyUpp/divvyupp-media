@@ -30,7 +30,10 @@ environment's network settings."
      `research/study-bank.md` with status **pitched**. Each needs a primary source (journal paper, NBER/working
      paper, J-PAL/regulator report): who was studied and how many, what they did, the measured result worded no
      stronger than the source, the caveat (lab vs field, one company, observational), and one concrete move a viewer
-     can copy today. Prefer surprising results with a fun or concrete move; skip advice everyone already knows.
+     can copy today, and **the pair** (Contrast-pair format, PLAYBOOK; Srini, 2026-11-30): two people the viewer knows
+     who make the two different choices the study compares, in one line ("She pays the rent. He pays the
+     groceries."). A study that can't be told as such a pair fails Gate 1. Prefer surprising results with a fun or
+     concrete move; skip advice everyone already knows.
      **Gate 1 decides, not Srini (Srini, 2026-11-30):** run Gate 1 (`VIEWER-FIRST.md`: the Stranger Test and the
      share brief) on each new pitch, and on every older row still **pitched** or **blocked-source** (oldest first, up
      to 10 a pass). Set the status to **gate1-pass** or **gate1-fail**, with one line why. **If you can't open the

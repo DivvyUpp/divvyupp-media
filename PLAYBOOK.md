@@ -318,6 +318,26 @@ His earlier verdicts still guide the judges: surprising, data-backed, with a fun
 advice everyone knows, or a fact with no clear "so what do I do", = no. Hot takes without a study behind them don't
 pass. Rows he marked **declined** or **hold** stay out.
 
+### Contrast-pair format (Srini, 2026-11-30; binding for every Reel; supersedes V2 and the other format rules where they differ)
+Why: of our 35 Reels, only two passed 1,000 views: "She pays the rent. He pays the groceries." (1,725) and "He looks
+at his balance. She looks at her safe-to-spend." (1,360). Both skipped under 36%; every other Reel skipped 45% or
+more and stalled at 225 views or fewer. The same joint-account study with text-led openings got 131, 131 and 683.
+Shares decide the next wave: the couples Reel got 20 (easy to send to a partner), the balance Reel 1 to 3. Data:
+`hypotheses/2026-11-30.md`. Read skip rate first in every postmortem; under 36% is the bar.
+1. **Two-person contrast opening.** One sentence names two people and the two different choices they make with the
+   same money or the same moment. Frame 0 shows both people and both outcomes, readable with the sound off. A
+   single person or a text-led opening fails.
+2. **A pair the viewer knows**: partners, roommates, siblings, friends, coworkers, so the viewer has someone to send
+   it to. The send line names that person.
+3. **Rehook (Srini, 2026-11-30).** Viewers leave in seconds 2 to 12. By second 5, one spoken line opens a question
+   that only the ending answers ("but the part that decides it comes last"); near the middle, a second line renews
+   it. The ending pays off exactly what the rehook promised. A rehook the ending doesn't deliver fails the Reel; no
+   fake urgency.
+4. **25 to 30 s, every Reel.** Result first, no setup block, and the last frame loops back into the first.
+5. **Adult US money cues in frame 0** (rent, paycheck, card bill, daycare) so Instagram tests it with 25 to 44 year
+   olds. Few numbers on screen.
+6. **No named series** and no "He vs She" label (Srini, 2026-11-30).
+
 ### V2 Study Reel standard (Srini approved 2026-11-28; supersedes the older Study Reel rules below where they differ)
 Why: every Reel stalls in Instagram's first test batch (~120–150 views), and the retention curves
 (`research/2026-11-27-retention.md`) drop exactly where the screen goes empty or static (the "tip #N" bridge, the

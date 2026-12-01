@@ -98,8 +98,10 @@ that fails is skipped today, with one line why in the note to Srini. Take bets f
 **supported**; never one marked needs proof or blocked. One Reel per bet, up to 3. Where a bet's row cites a
 research brief, read that part of the brief for its numbers and sources. An idea that is in a brief but not yet in
 the backlog isn't ready: leave it. If fewer than 3 bets qualify, make fewer and say why. Each Reel has its own card in
-`hypotheses/<today>.md`; the variable is the format, the control is the median of our last 5 Reels. Lengths 23–30 s for Study
-Reels (V2), others 30–50 s unless the card says otherwise.
+`hypotheses/<today>.md`; the variable is the format, the control is the median of our last 5 Reels. **Every Reel follows the
+Contrast-pair format (PLAYBOOK; Srini, 2026-11-30):** a two-person contrast opening with both outcomes in frame 0, a
+pair the viewer can send it to, a rehook by 5 s and near the middle that the ending pays off, and 25–30 s. A bet
+that can't be told as two people making two different choices is skipped today, with one line why.
 **Until ~1,000 followers, build at least 2 of the day's Reels as Study Reels** (PLAYBOOK "Study Reel format"),
 each from a `research/study-bank.md` row with status **gate1-pass** or **approved**: a row with no `built` date yet
 (oldest first; Create does not wait for Srini, PLAYBOOK "The gates pick the ideas"), or a **follow-up** on a built row whose Reel was at least "promising" (PLAYBOOK "Topic families"), with a
@@ -134,11 +136,13 @@ reviewers each answer "Who would you send this to, and why?"; a script where eit
    SCROLL with the question it raises. Keep a hook only if both stop. What stops viewers so far: a moment they're in,
    or something they can check against themselves tonight (`research/hook-review-2026-11-20.md`). Score each against the script checklist in `PLAYBOOK.md`. Drop any
    that repeat the last 5 Reels.
+   Every candidate is a two-person contrast in one sentence (Contrast-pair item 1); any other shape is dropped.
    Then build the **V2 opening** (PLAYBOOK checklist item 11): one sentence and one visual that make sense muted, the
    first reveal by 5 s, worded from `research/pain-language.md` where it has a fitting phrase. Each persona reviewer
    also answers: what is this about at 2 s, what changed on screen by 5 s, and who would I send it to? Any "don't
    know" is a fail: rewrite the opening.
-2. Write the **best 2 as full scripts**.
+2. Write the **best 2 as full scripts**, 25–30 s. Mark the two rehook lines (by 5 s and near the middle) and the
+   ending line that pays them off; if the ending doesn't deliver what the rehook promised, rewrite.
 3. **Gate 2:** run `gate.py script` on both scripts (above). Below the bar, rewrite once aimed at `weakest`, then
    drop; borderline after the rewrite goes to Srini. Then a **cold review** (advice only, not pass/fail): the five
    audience judges as separate subagents ("Audience judges" in `VIEWER-FIRST.md`), each seeing only the script, the
@@ -162,8 +166,9 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
    terms). Fix, then render `reels/<id>.mp4` and the designed cover `reels/<id>_cover.jpg`.
 4. **Gate 3, before queueing:** run `gate.py render` on the finished Reel (spoken words + cover). Below the bar: fix
    (usually the cover and the first frame) and re-render once, then drop; borderline goes to Srini. A fresh subagent
-   also checks every still against the house rules and every number against the study row (a wrong number or a
-   broken frame fails the Reel whatever its score). Record the gate output on the card (`gate3_score` = the
+   also checks every still against the house rules, every number against the study row, and the Contrast-pair rules
+   (two-person opening with both outcomes in frame 0, a pair the viewer can send it to, both rehooks paid off by the
+   ending, 25–30 s). A wrong number, a broken frame or a missed Contrast-pair rule fails the Reel whatever its score. Record the gate output on the card (`gate3_score` = the
    combined score); put the score in the note
    to Srini next to each Reel, with the best judge DM and the share brief's DM, and ask him to mark each Reel
    "I'd send this" or "I wouldn't" (record his mark on the card).
