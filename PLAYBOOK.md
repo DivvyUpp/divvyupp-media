@@ -324,9 +324,10 @@ at his balance. She looks at her safe-to-spend." (1,360). Both skipped under 36%
 more and stalled at 225 views or fewer. The same joint-account study with text-led openings got 131, 131 and 683.
 Shares decide the next wave: the couples Reel got 20 (easy to send to a partner), the balance Reel 1 to 3. Data:
 `hypotheses/2026-11-30.md`. Read skip rate first in every postmortem; under 36% is the bar.
-1. **Two-person contrast opening.** One sentence names two people and the two different choices they make with the
-   same money or the same moment. Frame 0 shows both people and both outcomes, readable with the sound off. A
-   single person or a text-led opening fails.
+1. **Two-person contrast opening that hides the ending (Srini, 2026-11-30).** One sentence names two people in the
+   same money or the same moment and asks a question the viewer will likely guess wrong ("Same rent. Same payday.
+   He makes more. On the first, one of them can't pay."). Frame 0 shows both people and the stakes, readable with
+   the sound off, but never who wins. A single person or a text-led opening fails.
 2. **A pair the viewer knows**: partners, roommates, siblings, friends, coworkers, so the viewer has someone to send
    it to. The send line names that person.
 3. **Rehook (Srini, 2026-11-30).** Viewers leave in seconds 2 to 12. By second 5, one spoken line opens a question
@@ -337,6 +338,29 @@ Shares decide the next wave: the couples Reel got 20 (easy to send to a partner)
 5. **Adult US money cues in frame 0** (rent, paycheck, card bill, daycare) so Instagram tests it with 25 to 44 year
    olds. Few numbers on screen.
 6. **No named series** and no "He vs She" label (Srini, 2026-11-30).
+7. **A payoff people must send (Srini, 2026-11-30).** The couples Reel got 20 shares; the balance Reel got 1 to 3.
+   - **The send helps the sender:** a suggestion ("let's try this"), a "this is us", or something useful for the
+     person. Never "you're doing it wrong": "send this to the friend who says they're fine" is an insult, and few
+     people send it.
+   - **The ending surprises.** Guess test: a reader who sees only the opening guesses the ending. A right guess fails.
+   - **Big, specific stakes**, ideally between the two people (she covers him, again), not a small dollar gap.
+   - **Proof behind it** (a study, or a number the viewer can check tonight), so the sender doesn't sound preachy.
+   - **Both people can act on it together**, so the send starts it.
+   Target: 10 shares per 1,000 reached (couples Reel 13.7; balance Reel about 1 to 2.5).
+
+**Beat template (25 to 30 s, about 70 words; example: "Same rent. Same payday.", illustrative)**
+
+| Time | Beat | Example spoken line | Job |
+|---|---|---|---|
+| 0-5 s | Opening | "Same rent. Same payday. He makes more. On the first, one of them can't pay." | Two people, same stakes, a question most viewers guess wrong. Frame 0: both people, both paychecks, "$250 short" with a "?". |
+| 5-7 s | Rehook 1 | "And it's not who you think." | The obvious answer is wrong: stay. |
+| 7-13 s | Middle | "Payday. He sees two thousand and feels fine. Dinner out. New jacket. She moves her rent half first. Eleven hundred, gone." | The two choices side by side, something new every 1 to 2 s. |
+| 13-15 s | Rehook 2 | "One of these ends in a fight." | Raise the stakes through the middle, where viewers leave. |
+| 15-21 s | Payoff | "She pays. He's two-fifty short. She covers him. Again." | The twist plus the stakes between the two people. |
+| 21-25 s | The move | "It's not what you make. It's what you move first." | One thing to do, in one line. |
+| 25-27 s | Send line, loop | "Send this to whoever you split rent with." | The send is a suggestion. The last frame cuts back to frame 0. |
+
+In a Study Reel the payoff is the study's result with a short evidence label, and the move is the study's move.
 
 ### V2 Study Reel standard (Srini approved 2026-11-28; supersedes the older Study Reel rules below where they differ)
 Why: every Reel stalls in Instagram's first test batch (~120–150 views), and the retention curves

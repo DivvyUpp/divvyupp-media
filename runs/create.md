@@ -99,8 +99,8 @@ that fails is skipped today, with one line why in the note to Srini. Take bets f
 research brief, read that part of the brief for its numbers and sources. An idea that is in a brief but not yet in
 the backlog isn't ready: leave it. If fewer than 3 bets qualify, make fewer and say why. Each Reel has its own card in
 `hypotheses/<today>.md`; the variable is the format, the control is the median of our last 5 Reels. **Every Reel follows the
-Contrast-pair format (PLAYBOOK; Srini, 2026-11-30):** a two-person contrast opening with both outcomes in frame 0, a
-pair the viewer can send it to, a rehook by 5 s and near the middle that the ending pays off, and 25–30 s. A bet
+Contrast-pair format (PLAYBOOK; Srini, 2026-11-30):** a two-person contrast opening that hides who wins (frame 0 shows the
+stakes, never the answer), the beat template, a payoff people must send (PLAYBOOK item 7), a pair the viewer can send it to, a rehook by 5 s and near the middle that the ending pays off, and 25–30 s. A bet
 that can't be told as two people making two different choices is skipped today, with one line why.
 **Until ~1,000 followers, build at least 2 of the day's Reels as Study Reels** (PLAYBOOK "Study Reel format"),
 each from a `research/study-bank.md` row with status **gate1-pass** or **approved**: a row with no `built` date yet
@@ -167,8 +167,11 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
 4. **Gate 3, before queueing:** run `gate.py render` on the finished Reel (spoken words + cover). Below the bar: fix
    (usually the cover and the first frame) and re-render once, then drop; borderline goes to Srini. A fresh subagent
    also checks every still against the house rules, every number against the study row, and the Contrast-pair rules
-   (two-person opening with both outcomes in frame 0, a pair the viewer can send it to, both rehooks paid off by the
-   ending, 25–30 s). A wrong number, a broken frame or a missed Contrast-pair rule fails the Reel whatever its score. Record the gate output on the card (`gate3_score` = the
+   (two-person opening whose frame 0 shows the stakes but not who wins, a pair the viewer can send it to, both
+   rehooks paid off by the ending, a send line that is a suggestion and never an insult, 25–30 s). It also runs the
+   **guess test**: it sees only the opening line and frame 0, guesses the ending, and a right guess fails the Reel.
+   And it picks which payoff it would rather send, this one or the couples Reel's (`hooks/2026-11-29-s10-person.json`);
+   losing is a fail. A wrong number, a broken frame or a missed Contrast-pair rule fails the Reel whatever its score. Record the gate output on the card (`gate3_score` = the
    combined score); put the score in the note
    to Srini next to each Reel, with the best judge DM and the share brief's DM, and ask him to mark each Reel
    "I'd send this" or "I wouldn't" (record his mark on the card).
