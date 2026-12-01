@@ -1006,7 +1006,8 @@
   "first_comment": "📄 The study: Gross & Souleles, \"Do Liquidity Constraints and Interest Rates Matter for Consumer Behavior?\" Quarterly Journal of Economics, 2002; Bord, Kovacs & Moran, Federal Reserve FEDS working paper, 2025\nhttps://www.nber.org/papers/w8314",
   "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
   "approved_note": "Srini 2026-11-30 in chat: \"The S29 limit one is pretty good... approve that\"",
-  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: debt rises even for people far from the limit (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: debt rises even for people far from the limit (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it.",
+  "replaced_by": "2026-12-01-a29-real-limit"
  },
  {
   "kind": "main",
@@ -1028,7 +1029,8 @@
   "gate3_score": 70.6,
   "revision_note": "Srini 2026-11-30: busier opening; ending no longer says \"minimums on both\" (voice re-recorded). Gate 3 re-run: 70.6 pass.",
   "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
-  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: people split the payment and ignore the rates (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: people split the payment and ignore the rates (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it.",
+  "replaced_by": "2026-12-01-a35-pay-order"
  },
  {
   "kind": "main",
@@ -1048,7 +1050,8 @@
   "first_comment": "📄 The study: Consumer Financial Protection Bureau, \"Consumer Savings App Strategies and Savings Outcomes,\" 2022\nhttps://www.consumerfinance.gov/data-research/research-reports/consumer-savings-app-strategies-and-savings-outcomes/",
   "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
   "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
-  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: round-ups save little; a fixed transfer beats them (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: round-ups save little; a fixed transfer beats them (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it.",
+  "replaced_by": "2026-12-01-a38-payday-save"
  },
  {
   "kind": "main",
@@ -1068,7 +1071,8 @@
   "first_comment": "📄 The study: Bushong, King, Camerer & Rangel, \"Pavlovian Processes in Consumer Choice,\" American Economic Review, 2010\nhttps://www.aeaweb.org/articles?id=10.1257/aer.100.4.1556",
   "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
   "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
-  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: having the item in front of you makes people pay more (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: having the item in front of you makes people pay more (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it.",
+  "replaced_by": "2026-12-01-a32-put-back"
  },
  {
   "kind": "main",
@@ -1105,5 +1109,69 @@
   "gate3_score": 39.8,
   "playbook_score_video": 86,
   "approved_note": "Srini approved 2026-12-01 ~03:00 ET in chat: 'approve the current reel with the fair split... add that to the 9 am slot tomorrow morning' (read as the next 9 am: 2026-12-01 09:00 ET). The Post routine's 9am slot fires at 08:57 ET, so no not_before (09:00 would have pushed it to 11:57)."
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-12-01.md",
+  "id": "2026-12-01-a35-pay-order",
+  "file": "reels/2026-12-01-a35-pay-order.mp4",
+  "cover": "reels/2026-12-01-a35-pay-order_cover.jpg",
+  "spec": "hooks/2026-12-01-a35-pay-order.json",
+  "lane": "exploit",
+  "hook": "Two credit cards and $500 extra. How you split it decides how much interest you pay. (Artifact rebuild of S35, Srini 2026-12-01)",
+  "caption": "Two credit cards and $500 extra. How you split it decides how much interest you pay.\n\nThe Pay-Down Order:\n1. Pay every minimum, on time.\n2. Send every extra dollar to the highest interest rate (APR) first.\n3. When a card hits zero, roll its whole payment to the next one.\n\nThe study: 1.4 million UK cardholders sent on average only about half (51.5%) of their extra payments to the higher-rate card, even with rates about 6 points apart. (Bank records, an observation, not an experiment.)\n\nThe math (illustrative): two cards, $4,000 each, at 29% and 18%, $500 a month. Split evenly: about $1,721 in interest over 20 months. Highest rate first: about $1,468 over 19 months. About $250 kept, and done a month sooner.\n\nCheck both rates tonight. Send this to whoever pays the card bills.\n\nStudy: Gathergood, Mahoney, Stewart & Weber, American Economic Review, 2019. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#creditcards #debtfree #personalfinance #moneytips #couplesandmoney",
+  "tiktok_caption": "Two credit cards and $500 extra. How you split it decides how much interest you pay.\n\nThe Pay-Down Order:\n1. Pay every minimum, on time.\n2. Send every extra dollar to the highest interest rate (APR) first.\n3. When a card hits zero, roll its whole payment to the next one.\n\nThe study: 1.4 million UK cardholders sent on average only about half (51.5%) of their extra payments to the higher-rate card, even with rates about 6 points apart. (Bank records, an observation, not an experiment.)\n\nThe math (illustrative): two cards, $4,000 each, at 29% and 18%, $500 a month. Split evenly: about $1,721 in interest over 20 months. Highest rate first: about $1,468 over 19 months. About $250 kept, and done a month sooner.\n\nCheck both rates tonight. Send this to whoever pays the card bills.\n\nStudy: Gathergood, Mahoney, Stewart & Weber, American Economic Review, 2019. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#creditcards #debtfree #personalfinance #moneytips #couplesandmoney",
+  "replaces": "2026-11-30-s35-twocards"
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-12-01.md",
+  "id": "2026-12-01-a29-real-limit",
+  "file": "reels/2026-12-01-a29-real-limit.mp4",
+  "cover": "reels/2026-12-01-a29-real-limit_cover.jpg",
+  "spec": "hooks/2026-12-01-a29-real-limit.json",
+  "lane": "exploit",
+  "hook": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right? (Artifact rebuild of S29, Srini 2026-12-01)",
+  "caption": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right?\n\nThe study: in US card accounts, debt went up right away after a limit increase, about 10 to 14 cents for every new dollar of limit on average, and not just for people near their limit. On a $2,000 increase, that's about $200 to $280 more debt. (1990s card data, an average effect.)\n\nYour Real Limit:\n1. Your real limit is what you can pay off in full each month.\n2. Set a balance alert at that number.\n3. Say no to the next increase, or ask the card to stop offering them.\n\nSend this to the friend who says \"I never go near my limit.\"\n\nStudy: Gross & Souleles, Quarterly Journal of Economics, 2002. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#creditcards #creditlimit #personalfinance #moneytips #debt",
+  "tiktok_caption": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right?\n\nThe study: in US card accounts, debt went up right away after a limit increase, about 10 to 14 cents for every new dollar of limit on average, and not just for people near their limit. On a $2,000 increase, that's about $200 to $280 more debt. (1990s card data, an average effect.)\n\nYour Real Limit:\n1. Your real limit is what you can pay off in full each month.\n2. Set a balance alert at that number.\n3. Say no to the next increase, or ask the card to stop offering them.\n\nSend this to the friend who says \"I never go near my limit.\"\n\nStudy: Gross & Souleles, Quarterly Journal of Economics, 2002. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#creditcards #creditlimit #personalfinance #moneytips #debt",
+  "replaces": "2026-11-30-s29-limit"
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-12-01.md",
+  "id": "2026-12-01-a38-payday-save",
+  "file": "reels/2026-12-01-a38-payday-save.mp4",
+  "cover": "reels/2026-12-01-a38-payday-save_cover.jpg",
+  "spec": "hooks/2026-12-01-a38-payday-save.json",
+  "lane": "exploit",
+  "hook": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot. (Artifact rebuild of S38, Srini 2026-12-01)",
+  "caption": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot.\n\nIn one savings app (CFPB, 127,243 savings goals): round-ups averaged $1.40 each, about 58 a month, around $81. Fixed transfers averaged $32.57, about 5 a month, around $163. Goals with a fixed transfer were linked to 1.5 to 3.5 times bigger savings growth in a year. (One app, an association, not an experiment.)\n\nThe Payday Save:\n1. Keep the round-ups. They're a bonus.\n2. Add one fixed transfer every payday.\n3. Start with what your round-ups already save, and raise it with every raise. (Our tip.)\n\nCheck what your round-ups saved last month. Send this to the friend who says \"my app saves for me.\"\n\nSource: CFPB, Consumer Savings App Strategies and Savings Outcomes, 2022. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#savingmoney #savings #personalfinance #moneytips #budgeting",
+  "tiktok_caption": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot.\n\nIn one savings app (CFPB, 127,243 savings goals): round-ups averaged $1.40 each, about 58 a month, around $81. Fixed transfers averaged $32.57, about 5 a month, around $163. Goals with a fixed transfer were linked to 1.5 to 3.5 times bigger savings growth in a year. (One app, an association, not an experiment.)\n\nThe Payday Save:\n1. Keep the round-ups. They're a bonus.\n2. Add one fixed transfer every payday.\n3. Start with what your round-ups already save, and raise it with every raise. (Our tip.)\n\nCheck what your round-ups saved last month. Send this to the friend who says \"my app saves for me.\"\n\nSource: CFPB, Consumer Savings App Strategies and Savings Outcomes, 2022. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#savingmoney #savings #personalfinance #moneytips #budgeting",
+  "replaces": "2026-11-30-s38-roundups"
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-12-01.md",
+  "id": "2026-12-01-a32-put-back",
+  "file": "reels/2026-12-01-a32-put-back.mp4",
+  "cover": "reels/2026-12-01-a32-put-back_cover.jpg",
+  "spec": "hooks/2026-12-01-a32-put-back.json",
+  "lane": "exploit",
+  "hook": "You'd skip that candy bar online. At the register, it's already in your hand. Why? (Artifact rebuild of S32, Srini 2026-12-01)",
+  "caption": "You'd skip that candy bar online. At the register, it's already in your hand. Why?\n\nA Caltech lab study: students bid real money on snacks. Shown the name: 68 cents. A photo: 71 cents. The real snack in front of them: $1.13, about two-thirds more than the name. In a second test, behind clear plastic (in sight, out of reach): 81 cents, against $1.14 within reach. It's the reach, not the look. (Lab study, students, snacks.)\n\nThe Put-It-Back Rule (our rule, built on the study):\n1. Put it back.\n2. Step back, out of reach.\n3. Still want it a minute later? Buy it.\n\nSend this to the friend who always grabs one more thing at the register.\n\nStudy: Bushong, King, Camerer & Rangel, American Economic Review, 2010. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#impulsebuying #spending #personalfinance #moneytips #savingmoney",
+  "tiktok_caption": "You'd skip that candy bar online. At the register, it's already in your hand. Why?\n\nA Caltech lab study: students bid real money on snacks. Shown the name: 68 cents. A photo: 71 cents. The real snack in front of them: $1.13, about two-thirds more than the name. In a second test, behind clear plastic (in sight, out of reach): 81 cents, against $1.14 within reach. It's the reach, not the look. (Lab study, students, snacks.)\n\nThe Put-It-Back Rule (our rule, built on the study):\n1. Put it back.\n2. Step back, out of reach.\n3. Still want it a minute later? Buy it.\n\nSend this to the friend who always grabs one more thing at the register.\n\nStudy: Bushong, King, Camerer & Rangel, American Economic Review, 2010. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#impulsebuying #spending #personalfinance #moneytips #savingmoney",
+  "replaces": "2026-11-30-s32-reach"
  }
 ]

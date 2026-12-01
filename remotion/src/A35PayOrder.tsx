@@ -1,0 +1,140 @@
+// Artifact Reel A35 (2026-12-01-a35-pay-order): S35 rebuilt in the artifact format (Srini, 2026-12-01).
+// Study: Gathergood, Mahoney, Stewart & Weber, AER 2019 (NBER w24161; NBER Digest Feb 2018): 1.4M UK cardholders sent on
+// average about 51.5% of extra payments to the higher-rate card; the rates differed by 6.3 points on average.
+// Calculation (illustrative): $4,000 at 29% and $4,000 at 18%, $500 a month, monthly interest: split evenly $1,721 over
+// 20 months; highest rate first ($25 minimum on the other) $1,468 over 19 months.
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
+import {Background} from './kit';
+import {Frost, Headline} from './reelkit';
+import wordsJson from './words_a35.json';
+import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, WHITE, GREY,
+  bounce, soft, sp, useCurrentFrame, interpolate, CL, C, fontFamily, GRID, Word} from './artifactkit';
+
+const RAW = wordsJson as Word[];
+const W = makeWords(RAW, [[6, 8, '$500'], [42, 45, '1.4 million'], [95, 96, '$4,000'], [99, 99, '29%'], [101, 102, '18%,'], [103, 104, '$500'],
+  [111, 114, '$1,721'], [120, 122, '$1,468.'], [124, 127, '$250']]);
+const GROUPS = makeLines(W);
+const HL = makeHL(W, ['$500', 'interest', 'three-step', 'wrong.', '1.4 million', 'minimum,', 'highest', 'half', '$1,721', '$1,468.', '$250', 'sooner.', 'roll', 'rates']);
+const {at, ln, end} = clock(RAW);
+export const END_A35 = end + 60;
+const S2 = at(22) - 6, S3 = at(49) - 6, S4 = at(88) - 6, S5 = at(134) - 6, S6 = at(149) - 6;
+
+const ROWS: RowSpec[] = [
+  {label: 'Minimums', value: 'Pay every minimum, on time'},
+  {label: 'Every extra dollar', value: 'To the highest rate (APR) first'},
+  {label: 'Card paid off?', value: 'Roll its whole payment to the next'},
+];
+const TITLE = 'The Pay-Down Order';
+
+const CardPic: React.FC<{name: string; apr: string; dark?: boolean}> = ({name, apr, dark}) => (
+  <div style={{flex: 1, height: 250, borderRadius: 26, background: dark ? C.ink : '#E4DCD2', color: dark ? WHITE : C.ink, padding: '22px 26px', boxSizing: 'border-box',
+    boxShadow: '0 14px 34px rgba(60,30,10,0.16)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between'}}><span style={{fontSize: 28, fontWeight: 700}}>{name}</span>
+      <span style={{width: 54, height: 40, borderRadius: 8, background: dark ? '#D9B36A' : '#C9B58E'}}/></div>
+    <div><div style={{fontSize: 26, fontWeight: 600, opacity: 0.75}}>interest rate</div><div style={{fontSize: 72, fontWeight: 700, letterSpacing: -2}}>{apr}</div></div>
+  </div>
+);
+const Hook: React.FC = () => {
+  const f = useCurrentFrame();
+  const extra = sp(f, 12, soft), q = sp(f, ln(14), bounce);
+  return (
+    <AbsoluteFill>
+      <At y={650}><div style={{display: 'flex', gap: 24}}><CardPic name="Card A" apr="29%" dark/><CardPic name="Card B" apr="18%"/></div></At>
+      <Center y={935}><div style={{opacity: Math.min(extra * 1.5, 1), background: WHITE, borderRadius: 24, padding: '14px 30px', boxShadow: '0 14px 34px rgba(60,30,10,0.13)',
+        fontSize: 40, fontWeight: 700, color: C.ink}}>This month: <span style={{color: C.orange}}>$500 extra</span></div></Center>
+      <Center y={1050}><Tag p={q} t="How do you split it?" orange/></Center>
+      <One who="him" mood={f >= ln(14) ? 'confused' : 'neutral'} y={1180} h={420} changedAt={ln(14)}/>
+    </AbsoluteFill>
+  );
+};
+const Promise: React.FC = () => {
+  const f = useCurrentFrame();
+  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + i * 4, soft)), hint = sp(f, ln(36), soft), chip = sp(f, ln(42), bounce);
+  return (
+    <AbsoluteFill>
+      <At y={650} p={card}><Formula title={TITLE} rows={ROWS} fills={[0, 0, 0]} slots={slots} hot={f >= ln(36) ? 1 : -1} hints={[undefined, 'most people get this wrong']} hintO={[0, hint]}/></At>
+      <Center y={1120}><Tag p={chip} t="UK bank records · 1.4 million cardholders" size={30}/></Center>
+      <One who="him" mood="neutral" y={1250} h={380} from={S2 + 4}/>
+    </AbsoluteFill>
+  );
+};
+const Steps: React.FC = () => {
+  const f = useCurrentFrame();
+  const r1 = f >= ln(51) ? 1 : 0, r2 = f >= ln(61) ? 1 : 0, study = sp(f, ln(73), soft), apart = sp(f, ln(85), bounce);
+  return (
+    <AbsoluteFill>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[r1, r2, 0]} hot={f >= ln(59) ? 1 : 0} tight hints={[undefined, 'most people get this wrong']} hintO={[0, 1]}/></At>
+      <At y={1050} p={study}><BarsCard head="In the study" sub="UK bank records · 1.4 million cardholders · on average" max={100}
+        bars={[{label: 'Sent to the higher-rate card', text: 'about half', v: 51.5, p: study}, {label: 'The cheapest choice', text: 'all of it', v: 100, p: study, hot: true}]}
+        foot="even with rates about 6 points apart" footP={apart}/></At>
+    </AbsoluteFill>
+  );
+};
+const Calc: React.FC = () => {
+  const f = useCurrentFrame();
+  const head = sp(f, S4 + 4, soft), a = sp(f, ln(111), soft), b = sp(f, ln(120), soft), kept = sp(f, ln(124), bounce);
+  return (
+    <AbsoluteFill>
+      <At y={650} p={head}><BarsCard head="Two cards, $4,000 each" sub="29% and 18% · paying $500 a month in total · illustrative" max={1800}
+        bars={[{label: 'Split evenly', text: '$1,721 interest', v: 1721, p: a}, {label: 'Highest rate first', text: '$1,468', v: 1468, p: b, hot: true}]}
+        foot="About $250 kept, and done a month sooner" footP={kept}/></At>
+      <One who="him" mood={f >= ln(124) ? 'happy' : 'neutral'} y={1200} h={400} from={S4 + 6} changedAt={ln(124)}/>
+    </AbsoluteFill>
+  );
+};
+const Step3: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(136) ? 1 : 0]} hot={2}/></At>
+      <One who="him" mood="happy" y={1200} h={400} from={S5 + 6}/>
+    </AbsoluteFill>
+  );
+};
+const End: React.FC = () => {
+  const f = useCurrentFrame();
+  const strip = sp(f, ln(149), soft), pill = sp(f, ln(153), bounce);
+  return (
+    <AbsoluteFill>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any two cards"><Strip title="Tonight: check the rate on each card" p={strip}/></Formula></At>
+      <Center y={1250}><Tag p={pill} t="Send this to whoever pays the card bills" size={34}/></Center>
+      <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="him" mood="happy" y={1200} h={400}/></div>
+    </AbsoluteFill>
+  );
+};
+
+const SFX: [string, number, number][] = ([
+  ['pop', 12, 0.3], ['thud', ln(14), 0.4], ['whoosh', S2, 0.4], ['pop', ln(36), 0.35], ['pop', ln(42), 0.3],
+  ['whoosh', S3, 0.4], ['pop', ln(51), 0.35], ['pop', ln(61), 0.35], ['pop', ln(73), 0.3],
+  ['whoosh', S4, 0.4], ['pop', ln(111), 0.3], ['pop', ln(120), 0.35], ['thud', ln(124), 0.45],
+  ['whoosh', S5, 0.4], ['pop', ln(136), 0.4], ['whoosh', S6, 0.35], ['pop', ln(153), 0.4],
+] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
+
+export const A35PayOrder: React.FC = () => (
+  <AbsoluteFill style={{fontFamily}}>
+    <Background/>
+    <Scene from={0} to={S2} first><Hook/></Scene>
+    <Scene from={S2} to={S3}><Promise/></Scene>
+    <Scene from={S3} to={S4}><Steps/></Scene>
+    <Scene from={S4} to={S5}><Calc/></Scene>
+    <Scene from={S5} to={S6} keep><Step3/></Scene>
+    <Scene from={S6} to={END_A35} last cut><End/></Scene>
+    <Frost/>
+    <Headline W={W} groups={GROUPS} hl={HL}/>
+    <Audio src={staticFile('a35.wav')}/>
+    {SFX.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}
+  </AbsoluteFill>
+);
+
+export const A35Cover: React.FC = () => (
+  <AbsoluteFill style={{fontFamily}}>
+    <Background/>
+    <div style={{position: 'absolute', top: 270, width: '100%', textAlign: 'center', fontWeight: 800, fontSize: 78, lineHeight: 1.14, letterSpacing: -1.5, color: C.ink}}>
+      <div>Two cards. <span style={{color: C.orange}}>$500</span> extra.</div><div>Where does it go?</div>
+    </div>
+    <div style={{position: 'absolute', left: GRID.l, width: CW, top: 560, display: 'flex', gap: 24}}><CardPic name="Card A" apr="29%" dark/><CardPic name="Card B" apr="18%"/></div>
+    <div style={{position: 'absolute', left: GRID.l, width: CW, top: 860, textAlign: 'center', fontSize: 34, fontWeight: 600, color: GREY}}>The pay-down order, with the math inside</div>
+    <One who="him" mood="confused" y={1000} h={600}/>
+  </AbsoluteFill>
+);

@@ -15,6 +15,10 @@ import {S38Roundups, S38RoundupsCover, END_S38R} from './S38Roundups';
 import {S32Reach, S32ReachCover, END_S32R} from './S32Reach';
 import {S42Gap, S42GapCover, END_S42G} from './S42Gap';
 import {C01FairSplit, C01FairSplitCover, END_C01} from './C01FairSplit';
+import {A35PayOrder, A35Cover, END_A35} from './A35PayOrder';
+import {A29RealLimit, A29Cover, END_A29} from './A29RealLimit';
+import {A38PaydaySave, A38Cover, END_A38} from './A38PaydaySave';
+import {A32PutBack, A32Cover, END_A32} from './A32PutBack';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -47,4 +51,12 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S42GapCover" component={S42GapCover} durationInFrames={1} {...V}/>
   <Composition id="C01FairSplit" component={C01FairSplit} durationInFrames={END_C01} {...V}/>
   <Composition id="C01FairSplitCover" component={C01FairSplitCover} durationInFrames={1} {...V}/>
+  <Composition id="A35PayOrder" component={A35PayOrder} durationInFrames={END_A35} {...V}/>
+  <Composition id="A35Cover" component={A35Cover} durationInFrames={1} {...V}/>
+  <Composition id="A29RealLimit" component={A29RealLimit} durationInFrames={END_A29} {...V}/>
+  <Composition id="A29Cover" component={A29Cover} durationInFrames={1} {...V}/>
+  <Composition id="A38PaydaySave" component={A38PaydaySave} durationInFrames={END_A38} {...V}/>
+  <Composition id="A38Cover" component={A38Cover} durationInFrames={1} {...V}/>
+  <Composition id="A32PutBack" component={A32PutBack} durationInFrames={END_A32} {...V}/>
+  <Composition id="A32Cover" component={A32Cover} durationInFrames={1} {...V}/>
 </>);

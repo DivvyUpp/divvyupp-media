@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-01-a38-payday-save",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Artifact rebuild of S38 (Srini 2026-12-01). CFPB 2022, Consumer Savings App Strategies and Savings Outcomes (127,243 goals, one app, Qapital): round-ups $1.40 each, about 58 a month (about $81); fixed rules $32.57 each, about 5 a month (about $163); fixed rules associated with a 1.5-3.5x larger increase in the most saved within a year. Association, not an experiment. Step 3 is our tip.",
+ "scenes": [
+  {
+   "text": "Your app rounds up every coffee and saves the change. Fifty-eight little saves a month. It feels like a lot."
+  },
+  {
+   "text": "Here's a three-step setup that keeps your round-ups and actually grows your savings."
+  },
+  {
+   "text": "Step two is where the real money is."
+  },
+  {
+   "text": "A US consumer watchdog looked at a hundred twenty-seven thousand savings goals in one app. Round-ups averaged a dollar forty each, about fifty-eight a month: around eighty-one dollars."
+  },
+  {
+   "text": "Fixed transfers averaged thirty-two fifty-seven, about five times a month: around a hundred sixty-three dollars."
+  },
+  {
+   "text": "Step one: keep the round-ups. They're a bonus."
+  },
+  {
+   "text": "Step two: add one fixed transfer every payday. Goals with one were linked to one and a half to three and a half times bigger savings growth."
+  },
+  {
+   "text": "But how much should it be?"
+  },
+  {
+   "text": "Step three: start with what your round-ups already save, and raise it with every raise."
+  },
+  {
+   "text": "[warm] Send this to the friend who says, my app saves for me."
+  }
+ ]
+}
