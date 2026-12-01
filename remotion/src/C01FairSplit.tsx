@@ -290,8 +290,9 @@ const Share: React.FC = () => {
 // ---------------- scene 7: each keeps $2,250; the finished formula, held for a screenshot ----------------
 const Final: React.FC = () => {
   const f = useCurrentFrame();
-  const k = f >= at(143) ? 1 : 0;   // the amounts switch in one step on "twenty-two fifty": no count-up
-  const flip = sp(f, at(143), bounce);
+  // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
+  const k = f >= at(138) - 2 ? 1 : 0;
+  const flip = sp(f, at(138) - 2, bounce);
   const result = sp(f, at(145) + 2, bounce), line = sp(f, at(148), soft), tryIt = sp(f, at(145), bounce);
   const keepsOut = interpolate(f, [at(145) - 2, at(145) + 4], [1, 0], CL);
   return (
