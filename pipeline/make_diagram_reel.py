@@ -928,8 +928,19 @@ def take(spec, tmp):
     lead_in = min(words[0][1], voice_onset(audio))
     if lead_in > 0.05: cuts.append((0.0, lead_in - 0.04))
     if gap:
+        # Never start a cut while the word is still sounding: ElevenLabs can mark a soft ending ("shares.") as over
+        # ~0.1-0.2 s early, and cutting from its timestamp clipped "shares" (C01, 2026-12-01). Walk the cut start
+        # forward to the first quiet 10 ms frame (same quiet test the mixer uses), and skip the cut if no room is left.
+        hop = int(0.01 * SR)
+        env = np.sqrt(np.array([np.mean(audio[i:i + hop] ** 2) for i in range(0, len(audio) - hop, hop)]) + 1e-12)
+        quiet = env < 0.06 * np.percentile(env, 95)
         for (_, _, e0), (_, s1, _) in zip(words, words[1:]):
-            if s1 - e0 > gap: cuts.append((e0 + gap / 2, s1 - gap / 2))
+            if s1 - e0 <= gap: continue
+            c0, c1 = e0 + gap / 2, s1 - gap / 2
+            k = int(c0 / 0.01)
+            while k < len(quiet) and k * 0.01 < c1 and not quiet[k]: k += 1
+            c0 = max(c0, k * 0.01 + 0.03)
+            if c1 - c0 > 0.02: cuts.append((c0, c1))
     def remap(x): return x - sum(min(max(x - c0, 0), c1 - c0) for c0, c1 in cuts)
     keep, prev = [], 0.0
     for c0, c1 in cuts: keep.append(audio[int(prev * SR):int(c0 * SR)]); prev = c1
