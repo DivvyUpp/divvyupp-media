@@ -59,6 +59,20 @@
           "path": "runlog/2026-12-01/preflight-create-p2.json"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-01T16:32:00-05:00",
+      "finished_at": "2026-12-01T16:34:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Queue full: 6 unposted entries (C01-r2, A35-r2, A38, A32 approved; C25 and S44 pending review), so nothing was built this pass, per the queue cap in runs/create.md. Research pass 3 added no new bets or gate1-pass study rows.",
+      "outputs": [
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-01/preflight-create-p3.json"
+        }
+      ]
     }
   ]
 }

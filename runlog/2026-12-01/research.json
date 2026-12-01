@@ -61,6 +61,32 @@
           "path": "runlog/2026-12-01/preflight-research-p2.json"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-01T16:28:00-05:00",
+      "finished_at": "2026-12-01T16:33:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Question: do study results where the conventional or 'obvious' choice won survive the blind guess test, and do unproven backlog items #16, #17, #18, #20 find accounts? 0 of 4 new pitches pass (S68 wedding guests, S69 retail therapy, S70 cash on hand, S71 luxury car commute); no Kill-pass item gained accounts; couple money conflict (#2) re-confirmed at 3 orgs on the 90-day pull. No new bets.",
+      "outputs": [
+        {
+          "label": "Research brief, pass 3",
+          "path": "research/2026-12-01-p3.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-01/preflight-research-p3.json"
+        }
+      ]
     }
   ]
 }
