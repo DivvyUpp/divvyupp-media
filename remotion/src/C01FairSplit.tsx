@@ -13,10 +13,11 @@ import {Box, Frost, sp, timing, T, Word, GRID, autoGroups} from './reelkit';
 import wordsJson from './words_c01.json';
 
 const RAW = wordsJson as Word[];
-// Money shown as figures in the headline. [first word, last word, shown as]; checked against words_c01.json (v3 mix).
+// Money shown as figures in the headline. [first word, last word, shown as]; checked against words_c01.json (v4 mix).
 const SPANS: [number, number, string][] = [[2, 2, '50/50'], [41, 42, '$7,000.'], [46, 47, '$3,500.'], [50, 51, '$6,000.'], [56, 57, '$4,000.'],
-  [60, 61, '$500.'], [65, 68, '$10,500.'], [72, 73, '$7,000'], [77, 78, '67%.'], [79, 80, '$3,500'], [82, 82, '33%.'], [88, 89, '$4,000'], [91, 92, '$2,000.'],
-  [95, 96, '$3,000'], [98, 99, '$1,500.'], [111, 112, '$5,000,'], [126, 127, '$1,500'], [133, 133, '$750,'], [143, 144, '$2,250.']];
+  [60, 61, '$500.'], [65, 68, '$10,500.'], [72, 73, '$7,000'], [75, 75, '2/3'], [78, 79, '$3,500'], [81, 81, '1/3.'], [87, 87, '2/3'], [89, 90, '$6,000'],
+  [92, 93, '$4,000.'], [94, 94, '1/3'], [96, 97, '$2,000.'], [100, 101, '$3,000'], [103, 104, '$1,500.'], [116, 117, '$5,000,'], [131, 132, '$1,500'],
+  [138, 138, '$750,'], [148, 149, '$2,250.']];
 const W: Word[] = (() => {
   const out: Word[] = [];
   for (let i = 0; i < RAW.length; i++) {
@@ -28,10 +29,10 @@ const W: Word[] = (() => {
 })();
 const {at, end} = timing(RAW);
 export const END_C01 = end + 60;   // hold the finished formula 2 extra seconds for a screenshot
-const S2 = at(14) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(100) - 6, S6 = at(118) - 6, S7 = at(138) - 6;
+const S2 = at(14) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(105) - 6, S6 = at(123) - 6, S7 = at(143) - 6;
 const GROUPS = autoGroups(W);
 const KEY = new Set(['50/50', 'unfair', 'four-step', 'fairly,', 'twice', 'income', '$7,000.', '$3,500.', '$6,000.', '$4,000.', '$500.', '$10,500.',
-  '67%.', '33%.', '$4,000', '$2,000.', '$3,000', '$1,500.', '$5,000,', 'family?', 'sacrifice.', '$1,500', 'half.', '$750,', '$2,250.', 'sacrifices.']);
+  '2/3', '1/3.', '1/3', '$6,000', '$2,000.', '$3,000', '$1,500.', '$5,000,', 'family?', 'sacrifice.', '$1,500', 'half.', '$750,', '$2,250.', 'sacrifices.']);
 const WHITE = '#FFFFFF', ROW = '#F6F2ED', GREY = C.grey;
 const SHADOW = '0 14px 34px rgba(60,30,10,0.13), 0 2px 6px rgba(60,30,10,0.06)';
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
@@ -81,8 +82,8 @@ const Pair: React.FC<{y: number; h: number; him: Mood; her: Mood; from?: number;
 // ---------------- the artifact: The Fair Split Formula ----------------
 const ROWS: [string, string, string?][] = [
   ['Combine take-home pay', '$10,500'],
-  ['Income shares', 'He 67% · She 33%', '$7,000 ÷ $10,500 · $3,500 ÷ $10,500'],
-  ['Split the bills', 'He $4,000 · She $2,000'],
+  ['Income shares', 'He 2/3 · She 1/3', '$7,000 of $10,500 · $3,500 of $10,500'],
+  ['Split the bills', 'He $4,000 · She $2,000', '2/3 of $6,000 · 1/3 of $6,000'],
   ['Share the sacrifice', 'He adds $750 to her money'],
 ];
 const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: number; result?: number}> = ({fills, slots = [1, 1, 1, 1], q4 = 0, hot = -1, result = 0}) => (
@@ -99,7 +100,7 @@ const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: n
             {p > 0 ? <>
               <div style={{fontSize: 34, fontWeight: 800, color: C.ink}}>{k}</div>
               <div style={{fontSize: 44, fontWeight: 800, color: C.orange, letterSpacing: -1, marginTop: 2}}>{v}</div>
-              {sub && <div style={{fontSize: 29, fontWeight: 800, color: GREY, marginTop: 2}}>{sub}</div>}
+              {sub && <div style={{fontSize: 31, fontWeight: 800, color: GREY, marginTop: 2}}>{sub}</div>}
             </> : <div style={{fontSize: 36, fontWeight: 800, color: '#B5B5B5'}}>Step {i + 1}</div>}
           </div>
           {i === 3 && q4 > 0 && p === 0 && <div style={{width: 64, height: 64, borderRadius: 32, background: C.orange, color: WHITE, fontSize: 40, fontWeight: 800,
@@ -222,13 +223,13 @@ const Keeps: React.FC<{p: number; he: number; she: number}> = ({p, he, she}) => 
 const Steps: React.FC = () => {
   const f = useCurrentFrame();
   const show = (k: number) => (f >= k ? 1 : 0);
-  const hot = f >= at(93) ? -1 : f >= at(83) ? 2 : f >= at(69) ? 1 : f >= at(62) ? 0 : -1;
-  const keeps = sp(f, at(93), bounce);
+  const hot = f >= at(98) ? -1 : f >= at(82) ? 2 : f >= at(69) ? 1 : f >= at(62) ? 0 : -1;
+  const keeps = sp(f, at(98), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(at(65)), show(at(77)), show(at(88)), 0]} q4={1} hot={hot}/></div>
-      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1425}}><Keeps p={keeps} he={3000} she={1500}/></div>
-      <Pair y={1610} h={260} him="neutral" her={f >= at(98) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(98)}/>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(at(65)), show(at(75)), show(at(92)), 0]} q4={1} hot={hot}/></div>
+      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1465}}><Keeps p={keeps} he={3000} she={1500}/></div>
+      <Pair y={1640} h={240} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
     </AbsoluteFill>
   );
 };
@@ -245,7 +246,7 @@ const Job: React.FC<{p: number; t: string; v: string; sub: string; dim?: boolean
 );
 const Rehook: React.FC = () => {
   const f = useCurrentFrame();
-  const job = sp(f, at(107), soft), pay = sp(f, at(111), bounce), no = sp(f, at(112) + 6, bounce), fam = sp(f, at(114), bounce), now = sp(f, S5 + 4, soft);
+  const job = sp(f, at(112), soft), pay = sp(f, at(116), bounce), no = sp(f, at(117) + 6, bounce), fam = sp(f, at(119), bounce), now = sp(f, S5 + 4, soft);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 660, width: 940, display: 'flex', gap: 24}}>
@@ -265,11 +266,11 @@ const Rehook: React.FC = () => {
 // ---------------- scene 6: step 4: she gave up $1,500 a month; he covers half, $750 to her money ----------------
 const Share: React.FC = () => {
   const f = useCurrentFrame();
-  const gap = sp(f, at(126), bounce), half = interpolate(f, [at(130), at(132) + 8], [0, 1], {...CL, easing: ease}), move = sp(f, at(133), bounce);
+  const gap = sp(f, at(131), bounce), half = interpolate(f, [at(135), at(137) + 8], [0, 1], {...CL, easing: ease}), move = sp(f, at(138), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= at(120) ? 1 : 0]} q4={1} hot={3}/></div>
-      <div style={{position: 'absolute', left: GRID.l, top: 1430, width: 940}}>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= at(125) ? 1 : 0]} q4={1} hot={3}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 1470, width: 940}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
           <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>$5,000 − $3,500</div>
           <div style={{fontSize: 52, fontWeight: 800, color: C.ink, letterSpacing: -1.5}}>$1,500 a month given up</div>
@@ -291,16 +292,16 @@ const Share: React.FC = () => {
 const Final: React.FC = () => {
   const f = useCurrentFrame();
   // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
-  const k = f >= at(138) - 2 ? 1 : 0;
-  const flip = sp(f, at(138) - 2, bounce);
-  const result = sp(f, at(145) + 2, bounce), line = sp(f, at(148), soft), tryIt = sp(f, at(145), bounce);
-  const keepsOut = interpolate(f, [at(145) - 2, at(145) + 4], [1, 0], CL);
+  const k = f >= at(143) - 2 ? 1 : 0;
+  const flip = sp(f, at(143) - 2, bounce);
+  const result = sp(f, at(150) + 2, bounce), line = sp(f, at(153), soft), tryIt = sp(f, at(150), bounce);
+  const keepsOut = interpolate(f, [at(150) - 2, at(150) + 4], [1, 0], CL);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>
-      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1425, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 1555, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Try this together · send it to your partner" size={36}/></div>
-      <div style={{position: 'absolute', left: GRID.l, right: GRID.l, top: 1665, textAlign: 'center', opacity: Math.min(line * 1.5, 1)}}>
+      <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1465, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1595, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Try this together · send it to your partner" size={36}/></div>
+      <div style={{position: 'absolute', left: GRID.l, right: GRID.l, top: 1700, textAlign: 'center', opacity: Math.min(line * 1.5, 1)}}>
         <div style={{fontSize: 32, fontWeight: 800, color: GREY, lineHeight: 1.3}}>Illustrative numbers, monthly take-home pay.<br/>"Covers half" is an example rule: pick yours together.</div>
       </div>
     </AbsoluteFill>
@@ -311,10 +312,10 @@ const SFX: [string, number, number][] = ([
   ['whoosh', 12, 0.35], ['pop', at(2), 0.3], ['thud', at(7), 0.4],
   ['whoosh', S2, 0.45], ['pop', at(16), 0.25], ['pop', at(31), 0.4],
   ['whoosh', S3, 0.45], ['pop', at(38), 0.3], ['pop', at(43), 0.3], ['thud', at(48), 0.35], ['pop', at(56), 0.3], ['thud', at(60), 0.5],
-  ['whoosh', S4, 0.45], ['pop', at(65), 0.35], ['pop', at(77), 0.35], ['pop', at(88), 0.35], ['pop', at(93), 0.3],
-  ['whoosh', S5, 0.45], ['pop', at(107), 0.3], ['thud', at(112) + 6, 0.4], ['pop', at(114), 0.3],
-  ['whoosh', S6, 0.45], ['pop', at(120), 0.4], ['pop', at(126), 0.35], ['pop', at(133), 0.4],
-  ['whoosh', S7, 0.4], ['thud', at(143) + 8, 0.45], ['pop', at(145), 0.4],
+  ['whoosh', S4, 0.45], ['pop', at(65), 0.35], ['pop', at(75), 0.35], ['pop', at(92), 0.35], ['pop', at(98), 0.3],
+  ['whoosh', S5, 0.45], ['pop', at(112), 0.3], ['thud', at(117) + 6, 0.4], ['pop', at(119), 0.3],
+  ['whoosh', S6, 0.45], ['pop', at(125), 0.4], ['pop', at(131), 0.35], ['pop', at(138), 0.4],
+  ['whoosh', S7, 0.4], ['thud', at(148) + 8, 0.45], ['pop', at(150), 0.4],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const C01FairSplit: React.FC = () => (
