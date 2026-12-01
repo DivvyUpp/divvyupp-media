@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 25.8,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about turning down a better-paying job got me thinking. Wanna see what the math would look like for us?"
+   },
+   "visual_hook": 4
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about the job she turned down got me thinking. Wanna see what this would look like with our bills?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.5,
+ "combined": 39.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The part about turning down a better-paying job got me thinking. Wanna see what the math would look like for us?"
+  },
+  {
+   "to": "my partner",
+   "message": "The part about the job she turned down got me thinking. Wanna see what this would look like with our bills?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "stakes"
+ ],
+ "instruction": 4.0
+}
