@@ -27,6 +27,32 @@
           "permalink": "https://www.instagram.com/p/DgaJOXGzSiY"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-01T11:58:17-05:00",
+      "finished_at": "2026-12-01T12:01:43-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted A35 Pay-Down Order (noon slot) to Instagram and YouTube Shorts via Postproxy. TikTok is paused by design, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-a35-pay-order",
+          "hook": "Two credit cards and $500 extra. How you split it decides how much interest you pay.",
+          "status": "posted",
+          "file": "reels/2026-12-01-a35-pay-order.mp4",
+          "permalink": "https://www.instagram.com/p/DgadtYXOQNG"
+        }
+      ]
     }
   ]
 }
