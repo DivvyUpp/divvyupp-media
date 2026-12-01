@@ -1,0 +1,43 @@
+{
+ "required": {
+  "grader_model": {
+   "ok": true,
+   "detail": "{\"ok\": true}"
+  },
+  "elevenlabs": {
+   "ok": true,
+   "detail": 200
+  },
+  "youtube_api_key": {
+   "ok": true,
+   "detail": "set"
+  }
+ },
+ "sources": {
+  "www.nber.org": true,
+  "papers.ssrn.com": true,
+  "www.russellsage.org": true,
+  "econpapers.repec.org": true,
+  "ideas.repec.org": true,
+  "www.federalreserve.gov": true,
+  "www.consumerfinance.gov": true,
+  "pubsonline.informs.org": true,
+  "academic.oup.com": true,
+  "www.sciencedirect.com": true,
+  "onlinelibrary.wiley.com": true,
+  "journals.sagepub.com": true,
+  "www.aeaweb.org": false,
+  "doi.org": true,
+  "www.povertyactionlab.org": true,
+  "www.hbs.edu": true,
+  "faculty.wharton.upenn.edu": true,
+  "anderson-review.ucla.edu": true,
+  "static1.squarespace.com": true,
+  "osf.io": true,
+  "arxiv.org": true
+ },
+ "blocked_sources": [
+  "www.aeaweb.org"
+ ],
+ "ok": true
+}

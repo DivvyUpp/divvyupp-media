@@ -1,50 +1,64 @@
 {
- "run": "create",
- "date": "2026-12-01",
- "attempts": [
-  {
-   "pass": 1,
-   "started_at": "2026-12-01T06:29:00-05:00",
-   "finished_at": "2026-12-01T07:13:52-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Postmortems: s15-chores refuted, paycheck-jar refuted (0 sends each), s16-tuesday inconclusive (91 reached, 11 sends/1k, 70% skip). Built 2 Reels for review: C25 guilt-free formula (content-playbook concept 25, built as written; gate.py failed it, Gate 2 12.9/30.0, Gate 3 15.4; fresh check 88/100) and S44 two sisters ($75K happiness myth; Gate 2 55.7, Gate 3 60.5). S45 dropped at Gate 2 (32.8).",
-   "outputs": [
+  "run": "create",
+  "date": "2026-12-01",
+  "attempts": [
     {
-     "label": "Hypotheses",
-     "path": "hypotheses/2026-12-01.md"
+      "pass": 1,
+      "started_at": "2026-12-01T06:29:00-05:00",
+      "finished_at": "2026-12-01T07:13:52-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Postmortems: s15-chores refuted, paycheck-jar refuted (0 sends each), s16-tuesday inconclusive (91 reached, 11 sends/1k, 70% skip). Built 2 Reels for review: C25 guilt-free formula (content-playbook concept 25, built as written; gate.py failed it, Gate 2 12.9/30.0, Gate 3 15.4; fresh check 88/100) and S44 two sisters ($75K happiness myth; Gate 2 55.7, Gate 3 60.5). S45 dropped at Gate 2 (32.8).",
+      "outputs": [
+        {
+          "label": "Hypotheses",
+          "path": "hypotheses/2026-12-01.md"
+        },
+        {
+          "label": "Postmortems",
+          "path": "hypotheses/2026-11-28.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-01/preflight-create-p1.json"
+        },
+        {
+          "label": "Funnel 2026-11-30",
+          "path": "funnel/custom-2026-11-30_2026-11-30.json"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-c25-guilt-free",
+          "hook": "Make good money, and still feel guilty every time you spend it? You're probably missing one number.",
+          "status": "pending_review",
+          "file": "reels/2026-12-01-c25-guilt-free.mp4"
+        },
+        {
+          "id": "2026-12-01-s44-sisters",
+          "hook": "Two sisters at Thanksgiving. One makes $90K and won't ask for a raise: money stops making you happier at $75K.",
+          "status": "pending_review",
+          "file": "reels/2026-12-01-s44-sisters.mp4"
+        }
+      ]
     },
     {
-     "label": "Postmortems",
-     "path": "hypotheses/2026-11-28.md"
-    },
-    {
-     "label": "Study bank",
-     "path": "research/study-bank.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-01/preflight-create-p1.json"
-    },
-    {
-     "label": "Funnel 2026-11-30",
-     "path": "funnel/custom-2026-11-30_2026-11-30.json"
+      "pass": 2,
+      "started_at": "2026-12-01T11:33:30-05:00",
+      "finished_at": "2026-12-01T11:33:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Queue full: 6 unposted entries (A35, A29, A38, A32 approved; C25 and S44 pending review from pass 1), so nothing was built this pass, per the queue cap in runs/create.md. Research pass 2 added no new bets or gate1-pass study rows.",
+      "outputs": [
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-01/preflight-create-p2.json"
+        }
+      ]
     }
-   ],
-   "reels": [
-    {
-     "id": "2026-12-01-c25-guilt-free",
-     "hook": "Make good money, and still feel guilty every time you spend it? You're probably missing one number.",
-     "status": "pending_review",
-     "file": "reels/2026-12-01-c25-guilt-free.mp4"
-    },
-    {
-     "id": "2026-12-01-s44-sisters",
-     "hook": "Two sisters at Thanksgiving. One makes $90K and won't ask for a raise: money stops making you happier at $75K.",
-     "status": "pending_review",
-     "file": "reels/2026-12-01-s44-sisters.mp4"
-    }
-   ]
-  }
- ]
+  ]
 }
