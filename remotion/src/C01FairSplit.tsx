@@ -46,7 +46,7 @@ const soft = {damping: 15, stiffness: 140, mass: 0.8};
 // Instagram safe zone (PLAYBOOK checklist 10): below y 1150 nothing right of x 905, nothing below y 1660. Cards are
 // 835 wide (x 70-905) so the like/comment/share rail never covers a number.
 const CW = GRID.rSafe - GRID.l;
-const PILL_Y = 1588;   // measured: the finished card ends at y 1571; the pill (about 66 px) ends by 1654, above the 1660 caption line
+const PILL_Y = 1480;   // measured: the rule card (shown with the pill) ends at y 1444; the pill ends near 1546, well above the 1660 caption line
 const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 type Mood = 'happy' | 'neutral' | 'sad' | 'worried' | 'confused';
 
@@ -137,6 +137,42 @@ const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: n
   </Box>
   );
 };
+
+// ---------------- the card people keep: the same formula as a rule for their own numbers (Srini, 2026-12-01) ----------------
+const RULES: [string, string, string?][] = [
+  ['Combine', 'Add up both take-home pays'],
+  ['Income shares', 'Your take-home ÷ the combined total'],
+  ['Split the bills', 'Your share × the shared bills'],
+  ['Share the sacrifice', 'Account for what one of you gave up', 'a career move, a raise, unpaid work at home'],
+];
+const RuleCard: React.FC = () => (
+  <Box w={CW} style={{padding: '22px 26px 22px'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+      <div style={{fontSize: 46, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>The Fair Split Formula</div>
+      <div style={{fontSize: 28, fontWeight: 800, color: GREY}}>your numbers</div>
+    </div>
+    {RULES.map(([k, v, sub], i) => (
+      <div key={k} style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 10, padding: '10px 18px', borderRadius: 20, background: ROW, minHeight: 92, boxSizing: 'border-box'}}>
+        <div style={{width: 56, height: 56, borderRadius: 28, flexShrink: 0, background: C.ink, color: WHITE, fontSize: 30, fontWeight: 800,
+          display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{i + 1}</div>
+        <div style={{flex: 1, minWidth: 0}}>
+          <div style={{fontSize: 30, fontWeight: 800, color: C.ink}}>{k}</div>
+          <div style={{fontSize: 36, fontWeight: 800, color: C.orange, letterSpacing: -0.6, lineHeight: 1.15}}>{v}</div>
+          {sub && <div style={{fontSize: 28, fontWeight: 800, color: GREY}}>{sub}</div>}
+        </div>
+      </div>))}
+    <div style={{marginTop: 12, padding: '14px 20px 16px', borderRadius: 20, background: C.ink, color: WHITE}}>
+      <div style={{fontSize: 34, fontWeight: 800}}>With what's left, each of you:</div>
+      <div style={{display: 'flex', gap: 10, marginTop: 10}}>
+        {([['1', 'Save first', 'toward a shared goal'], ['2', 'Living costs', 'groceries, gas'], ['3', 'Fun money', 'no questions asked']] as [string, string, string][]).map(([n, a, sub]) => (
+          <div key={a} style={{flex: 1, background: 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '10px 12px'}}>
+            <div style={{fontSize: 36, fontWeight: 800, color: n === '1' ? C.orange : WHITE, letterSpacing: -0.5}}>{a}</div>
+            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{sub}</div>
+          </div>))}
+      </div>
+    </div>
+  </Box>
+);
 
 // ---------------- scene 1: the 50/50 bill splits in two and the halves slide apart ----------------
 const Half: React.FC<{side: -1 | 1; who: string; apart: number}> = ({side, who, apart}) => (
@@ -317,11 +353,15 @@ const Final: React.FC = () => {
   // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
   const k = f >= ln(148) ? 1 : 0;
   const flip = sp(f, ln(148), bounce);
-  const result = f >= ln(150) + 1 ? sp(f, ln(150) + 1, bounce) : 0, tryIt = sp(f, ln(167), bounce);
+  const result = f >= ln(150) + 1 ? sp(f, ln(150) + 1, bounce) : 0, tryIt = sp(f, ln(167) + 6, bounce);
   const keepsOut = interpolate(f, [ln(150) - 6, ln(150)], [1, 0], CL);
+  // as 'Try this together' starts, the worked example gives way to the rule people apply to their own numbers; held to the end
+  const exOut = interpolate(f, [ln(167) - 4, ln(167) + 2], [0, 1], CL);   // the example leaves first...
+  const rule = interpolate(f, [ln(167) + 2, ln(167) + 10], [0, 1], {...CL, easing: ease});   // ...then the rule arrives: never both
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>
+      {exOut < 1 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: 1 - exOut}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>}
+      {rule > 0 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: rule, transform: `translateY(${(1 - rule) * 24}px)`}}><RuleCard/></div>}
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1440, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: PILL_Y, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Send this to your partner" size={34}/></div>
     </AbsoluteFill>
@@ -338,6 +378,13 @@ const SFX: [string, number, number][] = ([
   ['whoosh', S7, 0.4], ['thud', ln(148), 0.45], ['pop', ln(150), 0.4], ['pop', ln(167), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
+// The 'illustrative numbers' label belongs to the worked example; it leaves when the card becomes the general rule.
+const TopLabel: React.FC = () => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [ln(167) - 4, ln(167) + 4], [1, 0], CL);
+  return <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 28, fontWeight: 800, color: GREY, letterSpacing: 1.2, opacity: o}}>ILLUSTRATIVE NUMBERS · TAKE-HOME PAY</div>;
+};
+
 export const C01FairSplit: React.FC = () => (
   <AbsoluteFill style={{fontFamily}}>
     <Background/>
@@ -350,7 +397,7 @@ export const C01FairSplit: React.FC = () => (
     <Scene from={S7} to={END_C01} last><Final/></Scene>
     <Frost/>
     <Line/>
-    <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 28, fontWeight: 800, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE NUMBERS · TAKE-HOME PAY</div>
+    <TopLabel/>
     <Audio src={staticFile('c01.wav')}/>
     {SFX.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}
   </AbsoluteFill>
