@@ -905,6 +905,8 @@ class Timing:
         if e.get("instant"): return self.fade(e, t)
         return ease((t - self.t_in(e)) / 0.35) * self.fade(e, t) if t >= self.t_in(e) else 0.0
 
+EDITS = []   # (kind, at s, length s, loudest level around it / loud 95th pct): the last take's edits, for checks
+
 def voice_onset(audio, win=0.01, rel=0.08):
     """Seconds where speech starts: the first 10 ms window louder than 8% of the loudest window in the first 2 s."""
     n = int(win * SR); head = audio[:int(2 * SR)]
@@ -927,25 +929,55 @@ def take(spec, tmp):
     # the first word can land ~0.2 s late, and trusting it cut "Couples" to "ples" (2026-11-28).
     lead_in = min(words[0][1], voice_onset(audio))
     if lead_in > 0.05: cuts.append((0.0, lead_in - 0.04))
+    # Edits (cuts) only where the take is truly silent (C01, 2026-12-01: "chopped up"). ElevenLabs' word times and a
+    # loose quiet test both treat soft consonants ("sh", "s", "f") as silence, so a cut there chops the word. A cut
+    # now needs the WHOLE span plus 50 ms on each side under a strict level (2% of the loud 95th percentile), and
+    # every join gets a 10 ms crossfade. Each edit is logged with the loudest level around it (EDITS, for checks).
+    hop = int(0.01 * SR)
+    env = np.sqrt(np.array([np.mean(audio[i:i + hop] ** 2) for i in range(0, len(audio) - hop, hop)]) + 1e-12)
+    loud = np.percentile(env, 95)
+    def silent(t0, t1, rel=0.02):
+        k0, k1 = max(0, int(t0 / 0.01)), min(len(env), int(np.ceil(t1 / 0.01)))
+        return k1 > k0 and env[k0:k1].max() < rel * loud
     if gap:
-        # Never start a cut while the word is still sounding: ElevenLabs can mark a soft ending ("shares.") as over
-        # ~0.1-0.2 s early, and cutting from its timestamp clipped "shares" (C01, 2026-12-01). Walk the cut start
-        # forward to the first quiet 10 ms frame (same quiet test the mixer uses), and skip the cut if no room is left.
-        hop = int(0.01 * SR)
-        env = np.sqrt(np.array([np.mean(audio[i:i + hop] ** 2) for i in range(0, len(audio) - hop, hop)]) + 1e-12)
-        quiet = env < 0.06 * np.percentile(env, 95)
         for (_, _, e0), (_, s1, _) in zip(words, words[1:]):
             if s1 - e0 <= gap: continue
-            c0, c1 = e0 + gap / 2, s1 - gap / 2
-            k = int(c0 / 0.01)
-            while k < len(quiet) and k * 0.01 < c1 and not quiet[k]: k += 1
-            c0 = max(c0, k * 0.01 + 0.03)
-            if c1 - c0 > 0.02: cuts.append((c0, c1))
+            # the longest strictly silent run inside the pause
+            k0, k1 = int(e0 / 0.01), int(s1 / 0.01); best, run = None, None
+            for k in range(k0, k1):
+                if env[k] < 0.02 * loud:
+                    run = run if run is not None else k
+                    if best is None or (k - run) > (best[1] - best[0]): best = (run, k)
+                else: run = None
+            if not best: continue
+            r0, r1 = best[0] * 0.01 + 0.05, best[1] * 0.01 - 0.05          # 50 ms margin inside the silence
+            keep_sil = gap - ((r0 - e0) + (s1 - r1))                       # silence the pause still needs
+            c0, c1 = r0 + max(0.0, keep_sil) / 2, r1 - max(0.0, keep_sil) / 2
+            if c1 - c0 > 0.04 and silent(c0 - 0.05, c1 + 0.05): cuts.append((c0, c1))
     def remap(x): return x - sum(min(max(x - c0, 0), c1 - c0) for c0, c1 in cuts)
-    keep, prev = [], 0.0
-    for c0, c1 in cuts: keep.append(audio[int(prev * SR):int(c0 * SR)]); prev = c1
-    keep.append(audio[int(prev * SR):]); audio = np.concatenate(keep)
+    XF = int(0.01 * SR); out, prev = audio[:0], 0.0
+    global EDITS
+    EDITS = []
+    for c0, c1 in cuts:
+        seg = audio[int(prev * SR):int(c0 * SR)]
+        if len(out) >= XF and len(seg) >= XF:                              # 10 ms crossfade at each join
+            ramp = np.linspace(0, 1, XF); seg = seg.copy(); seg[:XF] = out[-XF:] * (1 - ramp) + seg[:XF] * ramp; out = out[:-XF]
+        out = np.concatenate([out, seg]); prev = c1
+        EDITS.append(("cut", round(c0, 3), round(c1 - c0, 3), round(float(env[max(0, int(c0 / 0.01) - 5):int(c1 / 0.01) + 5].max() / loud), 4)))
+    tail = audio[int(prev * SR):]
+    if len(out) >= XF and len(tail) >= XF:
+        ramp = np.linspace(0, 1, XF); tail = tail.copy(); tail[:XF] = out[-XF:] * (1 - ramp) + tail[:XF] * ramp; out = out[:-XF]
+    audio = np.concatenate([out, tail])
     words = [(w, remap(a), remap(b)) for w, a, b in words]
+    # One speed for the whole take when every scene shares it: a single stretch, no seams between scenes.
+    speeds = {sc.get("speed", spec.get("speed", 1.0)) for sc in spec["scenes"]}
+    if len(speeds) == 1 and not any(sc.get("gap_before") for sc in spec["scenes"]):
+        sp = speeds.pop()
+        if sp != 1.0:
+            p_in, p_out = os.path.join(tmp, "all.wav"), os.path.join(tmp, "allx.wav"); sf.write(p_in, audio, SR)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", p_in, "-filter:a", f"atempo={sp}", p_out], check=True)
+            audio, _ = sf.read(p_out); words = [(w, a / sp, b / sp) for w, a, b in words]
+        return audio, [(w, a + LEAD, b + LEAD) for w, a, b in words], counts
     # per-scene speed: split at the midpoint of each scene boundary pause, stretch each piece
     bounds, i = [0.0], 0
     for n in counts[:-1]:

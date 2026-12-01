@@ -12,17 +12,27 @@ tmp = f"pipeline/.cache/tmp_{oid}"; os.makedirs(tmp, exist_ok=True)
 audio, words, counts = D.take(spec, tmp)
 SR = D.SR; L = D.LEAD
 hop = int(0.01 * SR); env = np.sqrt(np.array([np.mean(audio[i:i + hop] ** 2) for i in range(0, len(audio) - hop, hop)]) + 1e-12)
-quiet = env < 0.06 * np.percentile(env, 95)
-def silence_before(t):
-    k = int(t / 0.01) - 1; n = 0
-    while k >= 0 and quiet[k]: n += 1; k -= 1
-    return n * 0.01
+# Pause floors go ONLY into true silence (C01, 2026-12-01: "chopped up"): a soft consonant ("sh" in "shares") reads as
+# quiet under a loose test, and a pause inserted there splits the word. The strict test is 2% of the loud 95th
+# percentile; the insert sits in the middle of the longest strictly silent run (>= 80 ms) between the two words.
+strict = env < 0.02 * np.percentile(env, 95)
+def silent_run(t0, t1):
+    k0, k1 = max(0, int(t0 / 0.01)), min(len(strict), int(t1 / 0.01)); best, run = None, None
+    for k in range(k0, k1):
+        if strict[k]:
+            run = run if run is not None else k
+            if best is None or k - run > best[1] - best[0]: best = (run, k)
+        else: run = None
+    return best
 ins = []
 for (w0, a0, e0), (w1, a1, e1) in zip(words, words[1:]):
     need = END_P if w0[-1] in ".?!" else COMMA_P if w0[-1] in ",:;" else 0
     if not need: continue
-    real = silence_before(a1 - L)
-    if real < need: ins.append((a1 - L - real / 2, need - real))
+    run = silent_run(e0 - L, a1 - L)
+    if not run or run[1] - run[0] < 8: continue                 # no true silence here: leave the take as it is
+    real = (run[1] - run[0]) * 0.01
+    if real < need: ins.append(((run[0] + run[1]) / 2 * 0.01, need - real))
+D.EDITS += [("insert", round(t, 3), round(d, 3), 0.0) for t, d in ins]
 pieces, prev = [], 0
 for t, d in ins:
     i = int(t * SR); pieces += [audio[prev:i], np.zeros(int(d * SR))]; prev = i
@@ -38,5 +48,7 @@ fade = int(1.0 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
 sf.write(f"remotion/public/{oid}.wav", mix, SR)
 json.dump([{"w": w, "s": round(a, 3), "e": round(b, 3)} for w, a, b in words], open(f"remotion/src/words_{oid}.json", "w"))
 print("total", round(total, 1), "padded", len(ins))
+bad = [e for e in D.EDITS if e[0] == 'cut' and e[3] > 0.05]
+print('edits', len(D.EDITS), 'cuts near sound:', bad)
 for i, (w, a, b) in enumerate(words): print(i, w, round(a, 2), end=" | ")
 print()
