@@ -58,6 +58,9 @@ const soft = {damping: 15, stiffness: 140, mass: 0.8};
 // Instagram safe zone (PLAYBOOK checklist 10): below y 1150 nothing right of x 905, nothing below y 1660. Cards are
 // 835 wide (x 70-905) so the like/comment/share rail never covers a number.
 const CW = GRID.rSafe - GRID.l;
+// The final scene's card shows all four rows (step 4 with its working), so it is taller than in the steps scene;
+// the $2,250 boxes sit under it (measured, Srini 2026-12-01: they overlapped the card).
+const KEEPS_FINAL_Y = 1320;   // the card ends at y 1295 here
 const PILL_Y = 1372;   // measured (polish pass): the rule card ends at y 1342; the pill sits 30 px below it, well above the 1660 caption line
 const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 type Mood = 'happy' | 'neutral' | 'sad' | 'worried' | 'confused';
@@ -225,12 +228,11 @@ const Promise: React.FC = () => {
   const f = useCurrentFrame();
   const card = sp(f, S2 + 2, soft);
   const slots = [0, 1, 2, 3].map(i => sp(f, at(16) + i * 4, soft));
-  const q4 = sp(f, at(31), bounce);
-  const pulse = 1 + 0.08 * Math.max(0, Math.sin((f - at(31)) / 5)) * (f >= at(31) ? 1 : 0);
+  // (no '?' on step 4: nothing in the voice explains it; Srini, 2026-12-01)
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(card * 1.4, 1), transform: `translateY(${(1 - Math.min(card, 1)) * 120}px)`}}>
-        <Formula fills={[0, 0, 0, 0]} slots={slots} q4={Math.min(q4, 1) * pulse}/>
+        <Formula fills={[0, 0, 0, 0]} slots={slots}/>
       </div>
       <Pair y={1440} h={340} him="neutral" her="confused" from={S2 + 4}/>
     </AbsoluteFill>
@@ -297,7 +299,7 @@ const Steps: React.FC = () => {
   const keeps = sp(f, ln(98), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(65)), show(ln(75)), show(ln(92)), 0]} q4={1} hot={hot}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(65)), show(ln(75)), show(ln(92)), 0]} hot={hot}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1266}}><Keeps p={keeps} he={3000} she={1500}/></div>
       <Pair y={1430} h={300} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
     </AbsoluteFill>
@@ -339,7 +341,7 @@ const Share: React.FC = () => {
   const gap = sp(f, ln(131), bounce), half = interpolate(f, [ln(135), ln(135) + 14], [0, 1], {...CL, easing: ease}), move = sp(f, ln(138), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(138) ? 1 : f >= ln(125) ? 0.6 : 0]} q4={1} hot={3} compact/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(138) ? 1 : f >= ln(125) ? 0.6 : 0]} hot={3} compact/></div>
       <div style={{position: 'absolute', left: GRID.l, top: 1262, width: CW}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
           <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>$5,000 − $3,500</div>
@@ -373,7 +375,7 @@ const Final: React.FC = () => {
     <AbsoluteFill>
       {exOut < 1 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: 1 - exOut}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>}
       {rule > 0 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: rule, transform: `translateY(${(1 - rule) * 24}px)`}}><RuleCard/></div>}
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1266, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: KEEPS_FINAL_Y, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: PILL_Y, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Send this to your partner" size={34}/></div>
     </AbsoluteFill>
   );
