@@ -131,6 +131,11 @@ approved row is left, say so in the note to Srini and build no Study Reel in thi
 reviewers each answer "Who would you send this to, and why?"; a script where either can't name someone is rewritten.
 
 ## 5. Script workshop
+**Artifact format first (Srini, 2026-12-01).** Pick the next unbuilt concept from `content-playbook.md` (its
+recommended order: 01, 25, 16, 05, 21, 20, 12, 19, 24, 18), build it as written, and follow PLAYBOOK "Artifact format":
+timing guide about 40-43 s, spoken promise, artifact card built up step by step and held for a screenshot, guess test
+recorded but not a gate. Steps 5.1-5.2 below (hook candidates, two-person contrast, 25-30 s) apply only to
+Contrast-pair Reels.
 1. For each Reel, write **6–8 hook candidates** that follow the format's pattern, then a **hook review**: two
    subagents, each in a different viewer persona from the target audience, see only the lines and mark each STOP or
    SCROLL with the question it raises. Keep a hook only if both stop. What stops viewers so far: a moment they're in,

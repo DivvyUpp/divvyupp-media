@@ -318,6 +318,22 @@ His earlier verdicts still guide the judges: surprising, data-backed, with a fun
 advice everyone knows, or a fact with no clear "so what do I do", = no. Hot takes without a study behind them don't
 pass. Rows he marked **declined** or **hold** stay out.
 
+### Artifact format (Srini, 2026-12-01; the default for new Reels; supersedes the Contrast-pair format where they differ)
+Build from `content-playbook.md`: 25 concepts, each a hook, a spoken promise, an open loop, progressive value, a final
+rehook, a concrete artifact (formula, checklist, conversation card, stress test, decision framework) and a share
+trigger. Gate 3 adds the playbook's quality score v2 (85/100 and all five mandatory gates) via a fresh subagent.
+Srini's decisions, 2026-12-01:
+1. **Build the concepts as written. Don't pre-optimize** before they are tested.
+2. **Length: follow the playbook's timing guide** (about 40-43 s, adapted to the story). The Contrast-pair 25-30 s
+   rule does not apply to this format. Test it, then decide from retention data.
+3. **The payoff must stand on its own:** an artifact worth saving or sending, useful without the Reel. New or
+   counterintuitive is a plus, not a must. The blind guess test (Contrast-pair rule 9) is **not a gate** for this
+   format; record a guess as information only.
+4. **Two-person openings only where they fit the pillar** (couples and family). Pillars such as "your first $100K"
+   or "six figures, still broke" speak to one person.
+5. Still binding: claims carry their own sample (Contrast-pair rule 10); calculations are re-checked before
+   building; examples are labelled illustrative; the artifact never depends on downloading DivvyUpp.
+
 ### Contrast-pair format (Srini, 2026-11-30; binding for every Reel; supersedes V2 and the other format rules where they differ)
 Why: of our 35 Reels, only two passed 1,000 views: "She pays the rent. He pays the groceries." (1,725) and "He looks
 at his balance. She looks at her safe-to-spend." (1,360). Both skipped under 36%; every other Reel skipped 45% or
