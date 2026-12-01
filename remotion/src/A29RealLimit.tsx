@@ -7,16 +7,16 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a29.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, Stat, RowSpec, CW, SHADOW, ROW, WHITE, GREY,
+import {makeWords, makeLines, makeHL, clock, Duo, Say, Scene, Tag, Center, At, One, Formula, Strip, Stat, RowSpec, CW, SHADOW, ROW, WHITE, GREY,
   bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
-const W = makeWords(RAW, [[8, 10, '$2,000.'], [47, 47, '1990s'], [57, 60, '10–14¢'], [76, 78, '$2,000,'], [80, 85, '$200–$280']]);
+const W = makeWords(RAW, [[18, 20, '$2,000.'], [51, 51, '1990s'], [61, 64, '10–14¢'], [80, 82, '$2,000,'], [84, 89, '$200–$280']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['$2,000.', 'Right?', 'three-step', 'protects', '10–14¢', 'not', '$200–$280', 'real', 'full', 'alert', '1990s', 'no.', 'keep']);
+const HL = makeHL(W, ['"Relax.', 'limit."', '$2,000.', 'Right?', 'three-step', 'protects', '10–14¢', 'not', '$200–$280', 'real', 'full', 'alert', '1990s', 'no.', 'keep']);
 const {at, ln, end} = clock(RAW);
 export const END_A29 = end + 60;
-const S2 = at(22) - 6, S3 = at(40) - 6, S4 = at(91) - 6, S5 = at(115) - 6, S6 = at(135) - 6;
+const S2 = at(26) - 6, S3 = at(44) - 6, S4 = at(95) - 6, S5 = at(119) - 6, S6 = at(139) - 6;
 
 const ROWS: RowSpec[] = [
   {label: 'Your real limit', value: 'What you can pay off in full each month'},
@@ -33,41 +33,43 @@ const Phone: React.FC<{p: number}> = ({p}) => (
       <div style={{fontSize: 40, fontWeight: 700, color: C.ink, lineHeight: 1.15}}>Good news! Your credit limit went up <span style={{color: C.orange}}>$2,000</span>.</div></div>
   </div>
 );
-// opening (polish pass 2): the notification drops in with a ping, then the limit bar grows by +$2,000
+// opening (rehook, Srini 2026-12-01): two people and her line first; then the notification and the limit bar grows +$2,000
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const drop = Math.min(sp(f, -4, bounce), 1.08), ping = interpolate(f, [4, 26], [0, 1], CL);
-  const grow = interpolate(f, [ln(8), ln(8) + 18], [0, 1], {...CL, easing: ease});
+  const m = interpolate(f, [ln(12), ln(12) + 14], [0, 1], {...CL, easing: ease});
+  const say = sp(f, -4, bounce);
+  const drop = Math.min(sp(f, ln(13), bounce), 1.08), ping = interpolate(f, [ln(13) + 4, ln(13) + 26], [0, 1], CL);
+  const bar = sp(f, ln(15), soft), grow = interpolate(f, [ln(18), ln(18) + 18], [0, 1], {...CL, easing: ease});
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 650 + (1 - drop) * -180, opacity: Math.min(drop * 1.6, 1)}}>
+      <Say p={say} o={1 - m} who="her" text="“Relax. I never go near my limit.”" y={650}/>
+      {f >= ln(12) && <div style={{position: 'absolute', left: GRID.l, width: CW, top: 650 + (1 - drop) * -180, opacity: Math.min(drop * 1.6, 1)}}>
         <div style={{position: 'absolute', left: 38, top: 38, width: 76, height: 76, borderRadius: 38, border: `4px solid ${C.orange}`, opacity: 1 - ping, transform: `scale(${1 + ping * 1.4})`}}/>
-        <Phone p={1}/></div>
-      <At y={905}><Float amp={4} period={90}><div style={{background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
+        <Phone p={1}/></div>}
+      <At y={905} p={bar}><Float amp={4} period={90}><div style={{background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}><span style={{fontSize: 30, fontWeight: 600, color: GREY}}>Credit limit</span>
           <span style={{fontSize: 40, fontWeight: 700, color: C.orange, opacity: grow}}>+$2,000</span></div>
         <div style={{display: 'flex', height: 36, marginTop: 12, borderRadius: 12, overflow: 'hidden', background: ROW}}>
           <div style={{width: '62%', background: C.ink}}/><div style={{width: `${30 * grow}%`, background: C.orange}}/></div>
       </div></Float></At>
-      <Center y={1120}><Tag p={sp(f, ln(11), bounce)} t="“I never go near my limit.”" size={34}/></Center>
-      <Center y={1210}><Tag p={sp(f, ln(21), bounce)} t="So it doesn't matter?" orange/></Center>
-      <One who="her" mood={f >= ln(11) ? 'happy' : 'neutral'} y={1330} h={330} changedAt={ln(11)}/>
+      <Center y={1150}><Tag p={sp(f, ln(21), bounce)} t="So it doesn't matter?" orange/></Center>
+      <Duo m={m} him={f >= ln(25) ? 'confused' : 'neutral'} her="happy" changedAt={ln(25)} y1={1290} h1={340}/>
     </AbsoluteFill>
   );
 };
 const Promise: React.FC = () => {
   const f = useCurrentFrame();
-  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + i * 4, soft)), hint = sp(f, ln(31), soft);
+  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + i * 4, soft)), hint = sp(f, ln(35), soft);
   return (
     <AbsoluteFill>
-      <At y={650} p={card}><Formula title={TITLE} rows={ROWS} fills={[0, 0, 0]} slots={slots} hot={f >= ln(31) ? 2 : -1} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, hint]}/></At>
+      <At y={650} p={card}><Formula title={TITLE} rows={ROWS} fills={[0, 0, 0]} slots={slots} hot={f >= ln(35) ? 2 : -1} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, hint]}/></At>
       <One who="her" mood="neutral" y={1200} h={400} from={S2 + 4}/>
     </AbsoluteFill>
   );
 };
 const Study: React.FC = () => {
   const f = useCurrentFrame();
-  const a = sp(f, S3 + 4, soft), b = sp(f, ln(57), soft), c = sp(f, ln(67), bounce), d = sp(f, ln(80), soft);
+  const a = sp(f, S3 + 4, soft), b = sp(f, ln(61), soft), c = sp(f, ln(71), bounce), d = sp(f, ln(84), soft);
   return (
     <AbsoluteFill>
       <At y={650} p={a}><div style={{background: WHITE, borderRadius: 26, padding: '24px 30px', boxShadow: SHADOW}}>
@@ -83,7 +85,7 @@ const Steps: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[f >= ln(93) ? 1 : 0, f >= ln(108) ? 1 : 0, 0]} hot={f >= ln(106) ? 1 : 0}
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[f >= ln(97) ? 1 : 0, f >= ln(112) ? 1 : 0, 0]} hot={f >= ln(110) ? 1 : 0}
         hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, 1]}/></At>
       <One who="her" mood="neutral" y={1200} h={400} from={S4 + 6}/>
     </AbsoluteFill>
@@ -93,8 +95,8 @@ const Step3: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(122) ? 1 : 0]} hot={2} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, 1]}/></At>
-      <One who="her" mood={f >= ln(122) ? 'happy' : 'worried'} y={1325} h={325} from={S5 + 6} changedAt={ln(122)}/>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(126) ? 1 : 0]} hot={2} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, 1]}/></At>
+      <One who="her" mood={f >= ln(126) ? 'happy' : 'worried'} y={1325} h={325} from={S5 + 6} changedAt={ln(126)}/>
     </AbsoluteFill>
   );
 };
@@ -103,17 +105,17 @@ const End: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any card"><Strip title="Tonight: find your real limit and set the alert" p={sp(f, S6 + 4, soft)}/>
-        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(135), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></div></Formula></At>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(139), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1325} h={325}/></div>
     </AbsoluteFill>
   );
 };
 
 const SFX: [string, number, number][] = ([
-  ['pop', 2, 0.35], ['pop', ln(11), 0.3], ['thud', ln(21), 0.4], ['whoosh', S2, 0.4], ['pop', ln(31), 0.35],
-  ['whoosh', S3, 0.4], ['pop', ln(57), 0.35], ['pop', ln(67), 0.3], ['thud', ln(80), 0.45],
-  ['whoosh', S4, 0.4], ['pop', ln(93), 0.35], ['pop', ln(108), 0.35], ['whoosh', S5, 0.4], ['pop', ln(122), 0.4],
-  ['whoosh', S6, 0.35], ['pop', ln(135), 0.4],
+  ['pop', 2, 0.35], ['whoosh', ln(12), 0.3], ['pop', ln(13), 0.35], ['pop', ln(18), 0.3], ['thud', ln(21), 0.4], ['whoosh', S2, 0.4], ['pop', ln(35), 0.35],
+  ['whoosh', S3, 0.4], ['pop', ln(61), 0.35], ['pop', ln(71), 0.3], ['thud', ln(84), 0.45],
+  ['whoosh', S4, 0.4], ['pop', ln(97), 0.35], ['pop', ln(112), 0.35], ['whoosh', S5, 0.4], ['pop', ln(126), 0.4],
+  ['whoosh', S6, 0.35], ['pop', ln(139), 0.4],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const A29RealLimit: React.FC = () => (

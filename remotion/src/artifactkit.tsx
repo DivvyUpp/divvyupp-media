@@ -81,6 +81,24 @@ export const Pair: React.FC<{y: number; h: number; him: Mood; her: Mood; from?: 
 export const One: React.FC<{who: 'him' | 'her'; mood: Mood; y: number; h: number; x?: number; from?: number; changedAt?: number}> = ({who, mood, y, h, x, from = 0, changedAt}) => (
   <div style={{position: 'absolute', left: x ?? 540 - h * 600 / 810 / 2, top: y}}><Person who={who} mood={mood} h={h} from={from} changedAt={changedAt}/></div>
 );
+// Two-person opening (rehook, Srini 2026-12-01): the hits open on two people and one everyday line. The pair starts
+// big in the middle (m = 0) and moves down to make room for the scene's card (m = 1).
+export const Duo: React.FC<{m?: number; him: Mood; her: Mood; changedAt?: number; y0?: number; h0?: number; y1?: number; h1?: number}> =
+  ({m = 0, him, her, changedAt, y0 = 860, h0 = 470, y1 = 1280, h1 = 350}) => (
+  <Pair y={y0 + (y1 - y0) * m} h={h0 + (h1 - h0) * m} him={him} her={her} changedAt={changedAt}/>
+);
+// A spoken line in a bubble above one of the two: his on the left (ink), hers on the right (white).
+export const Say: React.FC<{p: number; who: 'him' | 'her'; text: string; y: number; o?: number; size?: number; orange?: boolean}> = ({p, who, text, y, o = 1, size = 44, orange}) => {
+  const left = who === 'him';
+  return (
+    <div style={{position: 'absolute', top: y, left: GRID.l, width: CW, display: 'flex', justifyContent: left ? 'flex-start' : 'flex-end', opacity: Math.min(p * 1.6, 1) * o,
+      transform: `translateY(${(1 - Math.min(p, 1)) * 40}px) scale(${0.85 + 0.15 * Math.min(p, 1.05)})`, transformOrigin: left ? 'left bottom' : 'right bottom'}}>
+      <div style={{maxWidth: 700, fontFamily, fontWeight: 800, fontSize: size, lineHeight: 1.2, letterSpacing: -0.5, padding: '22px 32px', borderRadius: 34,
+        borderBottomLeftRadius: left ? 8 : 34, borderBottomRightRadius: left ? 34 : 8, background: orange ? C.orange : left ? C.ink : WHITE, color: orange || left ? WHITE : C.ink,
+        boxShadow: SHADOW}}>{text}</div>
+    </div>
+  );
+};
 export const TopLabel: React.FC<{t: string; out?: number}> = ({t, out = 99999}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [out - 4, out + 4], [1, 0], CL);

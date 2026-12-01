@@ -1,37 +1,37 @@
 {
- "id": "2026-12-01-a35-pay-order",
- "format": "remotion",
- "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
- "speed": 1.2,
- "max_gap": 0.4,
- "note": "Artifact rebuild of S35 (Srini 2026-12-01). Gathergood, Mahoney, Stewart & Weber, AER 2019: 1.4M UK cardholders sent on average about 51.5% of extra payments to the higher-rate card; rates differed by 6.3 points on average (NBER Digest Feb 2018). Calculation (illustrative): $4,000 at 29% and $4,000 at 18%, $500 a month total, monthly interest; even split $1,721.05 over 20 months, highest rate first ($25 minimum on the other) $1,467.87 over 19 months.",
- "scenes": [
-  {
-   "text": "You have two credit cards and five hundred dollars extra this month. How you split it decides how much interest you pay."
-  },
-  {
-   "text": "Here's a three-step rule to pay down two cards for less."
-  },
-  {
-   "text": "Most people get step two wrong. A study of one point four million cardholders shows how."
-  },
-  {
-   "text": "Step one: pay every minimum, so nothing is ever late."
-  },
-  {
-   "text": "Step two: send every extra dollar to the highest rate. In the study, people sent only about half of it there, even when the rates were six points apart."
-  },
-  {
-   "text": "Is that a big deal? Two cards, four thousand each, at twenty-nine and eighteen percent, five hundred a month. Split evenly, they pay seventeen hundred twenty-one dollars in interest. Highest rate first, fourteen hundred sixty-eight."
-  },
-  {
-   "text": "About two hundred fifty dollars kept, and done a month sooner."
-  },
-  {
-   "text": "Step three: when a card hits zero, roll its whole payment to the next one."
-  },
-  {
-   "text": "[warm] Check both rates tonight. Send this to whoever pays the card bills."
-  }
- ]
+  "id": "2026-12-01-a35-pay-order",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Artifact rebuild of S35 (Srini 2026-12-01). Gathergood, Mahoney, Stewart & Weber, AER 2019: 1.4M UK cardholders sent on average about 51.5% of extra payments to the higher-rate card; rates differed by 6.3 points on average (NBER Digest Feb 2018). Calculation (illustrative): $4,000 at 29% and $4,000 at 18%, $500 a month total, monthly interest; even split $1,721.05 over 20 months, highest rate first ($25 minimum on the other) $1,467.87 over 19 months. Rehook (Srini 2026-12-01, skip-rate lesson): scene 1 is now a two-person moment, voiced with a tag; was: \"You have two credit cards and five hundred dollars extra this month. How you split it decides how much interest you pay.\". Everything after scene 1 unchanged.",
+  "scenes": [
+    {
+      "text": "[curious] \"Half on each card,\" he says. She's not so sure. Two cards, five hundred dollars extra. How you split it decides how much interest you pay."
+    },
+    {
+      "text": "Here's a three-step rule to pay down two cards for less."
+    },
+    {
+      "text": "Most people get step two wrong. A study of one point four million cardholders shows how."
+    },
+    {
+      "text": "Step one: pay every minimum, so nothing is ever late."
+    },
+    {
+      "text": "Step two: send every extra dollar to the highest rate. In the study, people sent only about half of it there, even when the rates were six points apart."
+    },
+    {
+      "text": "Is that a big deal? Two cards, four thousand each, at twenty-nine and eighteen percent, five hundred a month. Split evenly, they pay seventeen hundred twenty-one dollars in interest. Highest rate first, fourteen hundred sixty-eight."
+    },
+    {
+      "text": "About two hundred fifty dollars kept, and done a month sooner."
+    },
+    {
+      "text": "Step three: when a card hits zero, roll its whole payment to the next one."
+    },
+    {
+      "text": "[warm] Check both rates tonight. Send this to whoever pays the card bills."
+    }
+  ]
 }

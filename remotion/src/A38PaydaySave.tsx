@@ -7,17 +7,17 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a38.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, SHADOW, WHITE, GREY,
+import {makeWords, makeLines, makeHL, clock, Duo, Say, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, SHADOW, WHITE, GREY,
   bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
-const W = makeWords(RAW, [[10, 10, '58'], [47, 50, '127,000'], [58, 60, '$1.40'], [63, 63, '58'], [67, 68, '$81.'], [72, 73, '$32.57,'],
-  [80, 83, '$163.'], [106, 115, '1.5–3.5×']]);
+const W = makeWords(RAW, [[13, 13, '58'], [50, 53, '127,000'], [61, 63, '$1.40'], [66, 66, '58'], [70, 71, '$81.'], [75, 76, '$32.57,'],
+  [83, 86, '$163.'], [109, 118, '1.5–3.5×']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['58', 'lot.', 'three-step', 'real', '127,000', '$1.40', '$81.', '$32.57,', '$163.', 'keep', 'fixed', 'payday.', '1.5–3.5×', 'much', 'raise.']);
+const HL = makeHL(W, ['saves', '58', 'lot.', 'three-step', 'real', '127,000', '$1.40', '$81.', '$32.57,', '$163.', 'keep', 'fixed', 'payday.', '1.5–3.5×', 'much', 'raise.']);
 const {at, ln, end} = clock(RAW);
 export const END_A38 = end + 60;
-const S2 = at(20) - 6, S3 = at(41) - 6, S4 = at(84) - 6, S5 = at(119) - 6, S6 = at(140) - 6;
+const S2 = at(23) - 6, S3 = at(44) - 6, S4 = at(87) - 6, S5 = at(122) - 6, S6 = at(143) - 6;
 
 const ROWS: RowSpec[] = [
   {label: 'Round-ups', value: "Keep them. They're a bonus"},
@@ -31,44 +31,48 @@ const Dots: React.FC<{n: number}> = ({n}) => (
     {Array.from({length: 58}, (_, i) => <div key={i} style={{width: 34, height: 34, borderRadius: 17, background: i < n ? C.orange : '#EEE7DF'}}/>)}
   </div>
 );
-// opening (polish pass 2): the month's round-ups pop in one by one and the counter runs; small "+$1.40" saves float up
+// opening (rehook, Srini 2026-12-01): two people and her line first; then the month's round-ups pop in one by one and the
+// counter runs; small "+$1.40" saves float up
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const n = Math.min(58, 18 + Math.floor(Math.max(0, f) * 1.4));
+  const m = interpolate(f, [ln(8), ln(8) + 14], [0, 1], {...CL, easing: ease});
+  const say = sp(f, -4, bounce), card = sp(f, ln(8), soft);
+  const n = f < ln(8) ? 18 : Math.min(58, 18 + Math.floor((f - ln(8)) * 1.4));
   const rise = (k: number) => { const t = ((f + k * 17) % 50) / 50; return {o: Math.sin(t * Math.PI), y: -t * 70}; };
   return (
     <AbsoluteFill>
-      <At y={660}><Float amp={4} period={90}><div style={{position: 'relative', background: WHITE, borderRadius: 28, padding: '26px 30px', boxShadow: SHADOW}}>
+      <Say p={say} o={1 - m} who="her" text="“My app saves for me.”" y={650}/>
+      <At y={660} p={card}><Float amp={4} period={90}><div style={{position: 'relative', background: WHITE, borderRadius: 28, padding: '26px 30px', boxShadow: SHADOW}}>
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
           <span style={{fontSize: 32, fontWeight: 700, color: GREY}}>Round-ups this month</span><span style={{fontSize: 64, fontWeight: 700, color: C.ink}}>{n}</span></div>
         <Dots n={n}/>
-        {n < 58 && [0, 1].map(k => { const r = rise(k); return (
+        {f >= ln(8) && n < 58 && [0, 1].map(k => { const r = rise(k); return (
           <div key={k} style={{position: 'absolute', right: 30 + k * 150, top: -40 + r.y, opacity: r.o, fontSize: 30, fontWeight: 700, color: WHITE, background: C.orange,
             borderRadius: 999, padding: '6px 16px', boxShadow: '0 8px 18px rgba(60,30,10,0.16)'}}>+$1.40</div>); })}
       </div></Float></At>
-      <Center y={1130}><Tag p={sp(f, ln(15), bounce)} t="Feels like a lot" orange/></Center>
-      <One who="her" mood="happy" y={1260} h={380}/>
+      <Center y={1140}><Tag p={sp(f, ln(18), bounce)} t="Feels like a lot" orange/></Center>
+      <Duo m={m} him="neutral" her="happy" y1={1300} h1={340}/>
     </AbsoluteFill>
   );
 };
 const Promise: React.FC = () => {
   const f = useCurrentFrame();
-  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + i * 4, soft)), hint = sp(f, ln(33), soft);
+  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + i * 4, soft)), hint = sp(f, ln(36), soft);
   return (
     <AbsoluteFill>
-      <At y={650} p={card}><Formula title={TITLE} rows={ROWS} fills={[0, 0, 0]} slots={slots} hot={f >= ln(33) ? 1 : -1} hints={[undefined, 'where the real money is']} hintO={[0, hint]}/></At>
+      <At y={650} p={card}><Formula title={TITLE} rows={ROWS} fills={[0, 0, 0]} slots={slots} hot={f >= ln(36) ? 1 : -1} hints={[undefined, 'where the real money is']} hintO={[0, hint]}/></At>
       <One who="her" mood="neutral" y={1200} h={400} from={S2 + 4}/>
     </AbsoluteFill>
   );
 };
 const Study: React.FC = () => {
   const f = useCurrentFrame();
-  const head = sp(f, ln(41), soft), a = sp(f, ln(56), soft), b = sp(f, ln(69), soft);
+  const head = sp(f, ln(44), soft), a = sp(f, ln(59), soft), b = sp(f, ln(72), soft);
   return (
     <AbsoluteFill>
       <At y={650} p={head}><BarsCard head="In one savings app" sub="CFPB · 127,243 savings goals · a link, not a test" max={170}
         bars={[{label: 'Round-ups: $1.40 × ~58', text: '≈ $81 a month', v: 81, p: a}, {label: 'Fixed: $32.57 × ~5', text: '≈ $163 a month', v: 163, p: b, hot: true}]}/></At>
-      <One who="her" mood={f >= ln(80) ? 'confused' : 'neutral'} y={1190} h={400} from={S3 + 6} changedAt={ln(80)}/>
+      <One who="her" mood={f >= ln(83) ? 'confused' : 'neutral'} y={1190} h={400} from={S3 + 6} changedAt={ln(83)}/>
     </AbsoluteFill>
   );
 };
@@ -76,7 +80,7 @@ const Steps: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[f >= ln(86) ? 1 : 0, f >= ln(94) ? 1 : 0, 0]} hot={f >= ln(92) ? 1 : 0}
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[f >= ln(89) ? 1 : 0, f >= ln(97) ? 1 : 0, 0]} hot={f >= ln(95) ? 1 : 0}
         hints={[undefined, 'where the real money is']} hintO={[0, 1]}/></At>
       <One who="her" mood="neutral" y={1220} h={380} from={S4 + 6}/>
     </AbsoluteFill>
@@ -86,9 +90,9 @@ const Step3: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(127) ? 1 : 0]} hot={2}/></At>
-      <div style={{opacity: interpolate(f, [ln(127) - 4, ln(127) + 2], [1, 0], CL)}}><Center y={1230}><Tag p={sp(f, ln(119), bounce)} t="But how much?" orange size={34}/></Center></div>
-      <One who="her" mood={f >= ln(127) ? 'happy' : 'confused'} y={1300} h={340} from={S5 + 6} changedAt={ln(127)}/>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(130) ? 1 : 0]} hot={2}/></At>
+      <div style={{opacity: interpolate(f, [ln(130) - 4, ln(130) + 2], [1, 0], CL)}}><Center y={1230}><Tag p={sp(f, ln(122), bounce)} t="But how much?" orange size={34}/></Center></div>
+      <One who="her" mood={f >= ln(130) ? 'happy' : 'confused'} y={1300} h={340} from={S5 + 6} changedAt={ln(130)}/>
     </AbsoluteFill>
   );
 };
@@ -97,16 +101,16 @@ const End: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any savings app"><Strip title="Tonight: check what your round-ups saved last month" p={sp(f, S6 + 4, soft)}/>
-        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(140), bounce)} t="Send this to the friend whose app saves for them" size={30}/></div></Formula></At>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(143), bounce)} t="Send this to the friend whose app saves for them" size={30}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1300} h={340}/></div>
     </AbsoluteFill>
   );
 };
 
 const SFX: [string, number, number][] = ([
-  ['pop', ln(15), 0.35], ['whoosh', S2, 0.4], ['pop', ln(33), 0.35], ['whoosh', S3, 0.4], ['pop', ln(56), 0.35], ['thud', ln(69), 0.45],
-  ['whoosh', S4, 0.4], ['pop', ln(86), 0.35], ['pop', ln(94), 0.35], ['whoosh', S5, 0.4], ['thud', ln(119), 0.4], ['pop', ln(127), 0.4],
-  ['whoosh', S6, 0.35], ['pop', ln(140), 0.4],
+  ['pop', 2, 0.3], ['whoosh', ln(8), 0.3], ['pop', ln(18), 0.35], ['whoosh', S2, 0.4], ['pop', ln(36), 0.35], ['whoosh', S3, 0.4], ['pop', ln(59), 0.35], ['thud', ln(72), 0.45],
+  ['whoosh', S4, 0.4], ['pop', ln(89), 0.35], ['pop', ln(97), 0.35], ['whoosh', S5, 0.4], ['thud', ln(122), 0.4], ['pop', ln(130), 0.4],
+  ['whoosh', S6, 0.35], ['pop', ln(143), 0.4],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const A38PaydaySave: React.FC = () => (
