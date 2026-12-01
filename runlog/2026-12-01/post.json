@@ -53,6 +53,13 @@
           "permalink": "https://www.instagram.com/p/DgadtYXOQNG"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-01T14:58:49-05:00",
+      "finished_at": "2026-12-01T14:59:06-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post in the 3pm slot: the next approved Reels have later not_before times (A29 Real Limit 17:00 ET, A38 Payday Save 20:00 ET)."
     }
   ]
 }
