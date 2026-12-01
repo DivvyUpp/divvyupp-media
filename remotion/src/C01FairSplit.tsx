@@ -107,7 +107,7 @@ const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: n
           <div style={{flex: 1, minWidth: 0}}>
             {p > 0 ? <>
               <div style={{fontSize: 34, fontWeight: 800, color: C.ink}}>{k}</div>
-              <div style={{fontSize: 44, fontWeight: 800, color: C.orange, letterSpacing: -1, marginTop: 2}}>{v}</div>
+              {p >= 1 && <div style={{fontSize: 44, fontWeight: 800, color: C.orange, letterSpacing: -1, marginTop: 2}}>{v}</div>}
               {sub && <div style={{fontSize: 31, fontWeight: 800, color: GREY, marginTop: 2}}>{sub}</div>}
             </> : <div style={{fontSize: 36, fontWeight: 800, color: '#B5B5B5'}}>Step {i + 1}</div>}
           </div>
@@ -120,12 +120,13 @@ const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: n
       <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
         <span style={{fontSize: 38, fontWeight: 800}}>Each keeps</span><span style={{fontSize: 54, fontWeight: 800, color: C.orange, letterSpacing: -1.5}}>$2,250</span>
       </div>
+      <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8', marginTop: -2}}>after bills · He $3,000 − $750 · She $1,500 + $750</div>
       <div style={{display: 'flex', gap: 12, marginTop: 10}}>
         {([['Saves', '$1,000', 'shared goal'], ['Living costs', '$1,000', 'groceries, gas'], ['Fun money', '$250', 'no questions']] as [string, string, string][]).map(([a, v, sub]) => (
           <div key={a} style={{flex: 1, background: 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '10px 14px'}}>
-            <div style={{fontSize: 27, fontWeight: 800, color: '#D9D1C8'}}>{a}</div>
+            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{a}</div>
             <div style={{fontSize: 46, fontWeight: 800, color: WHITE, letterSpacing: -1}}>{v}</div>
-            <div style={{fontSize: 26, fontWeight: 800, color: '#D9D1C8'}}>{sub}</div>
+            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{sub}</div>
           </div>))}
       </div>
     </div>}
@@ -287,7 +288,7 @@ const Share: React.FC = () => {
   const gap = sp(f, ln(131), bounce), half = interpolate(f, [ln(135), ln(135) + 14], [0, 1], {...CL, easing: ease}), move = sp(f, ln(138), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(125) ? 1 : 0]} q4={1} hot={3}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(138) ? 1 : f >= ln(125) ? 0.6 : 0]} q4={1} hot={3}/></div>
       <div style={{position: 'absolute', left: GRID.l, top: 1470, width: 940}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
           <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>$5,000 − $3,500</div>
@@ -312,13 +313,13 @@ const Final: React.FC = () => {
   // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
   const k = f >= ln(148) ? 1 : 0;
   const flip = sp(f, ln(148), bounce);
-  const result = sp(f, ln(150), bounce), line = sp(f, ln(170), soft), tryIt = sp(f, ln(167), bounce);
-  const keepsOut = interpolate(f, [ln(150) - 4, ln(150) + 2], [1, 0], CL);
+  const result = f >= ln(150) + 1 ? sp(f, ln(150) + 1, bounce) : 0, line = sp(f, ln(170), soft), tryIt = sp(f, ln(167), bounce);
+  const keepsOut = interpolate(f, [ln(150) - 6, ln(150)], [1, 0], CL);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1465, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 1685, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Try this together · send it to your partner" size={36}/></div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1685, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Send this to your partner" size={38}/></div>
       <div style={{position: 'absolute', left: GRID.l, right: GRID.l, top: 1775, textAlign: 'center', opacity: Math.min(line * 1.5, 1)}}>
         <div style={{fontSize: 32, fontWeight: 800, color: GREY, lineHeight: 1.3}}>Illustrative numbers, monthly take-home pay.<br/>"Covers half" is an example rule: pick yours together.</div>
       </div>
