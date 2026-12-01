@@ -60,6 +60,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post in the 3pm slot: the next approved Reels have later not_before times (A29 Real Limit 17:00 ET, A38 Payday Save 20:00 ET)."
+    },
+    {
+      "started_at": "2026-12-01T15:06:50-05:00",
+      "finished_at": "2026-12-01T15:12:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted A29 Your Real Limit (3pm slot, per Srini's 'post now' change) to Instagram and YouTube Shorts via Postproxy. TikTok is paused by design, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-a29-real-limit",
+          "hook": "\"Relax. I never go near my limit.\"",
+          "status": "posted",
+          "file": "reels/2026-12-01-a29-real-limit.mp4",
+          "permalink": "https://www.instagram.com/p/DgazViLN_Km"
+        }
+      ]
     }
   ]
 }
