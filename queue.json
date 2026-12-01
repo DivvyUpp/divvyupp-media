@@ -1097,7 +1097,7 @@
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "posted",
   "post_date": "2026-12-01",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-12-01.md",
@@ -1112,7 +1112,14 @@
   "gate2_score": 21.4,
   "gate3_score": 39.8,
   "playbook_score_video": 86,
-  "approved_note": "Srini approved 2026-12-01 ~03:00 ET in chat: 'approve the current reel with the fair split... add that to the 9 am slot tomorrow morning' (read as the next 9 am: 2026-12-01 09:00 ET). The Post routine's 9am slot fires at 08:57 ET, so no not_before (09:00 would have pushed it to 11:57)."
+  "approved_note": "Srini approved 2026-12-01 ~03:00 ET in chat: 'approve the current reel with the fair split... add that to the 9 am slot tomorrow morning' (read as the next 9 am: 2026-12-01 09:00 ET). The Post routine's 9am slot fires at 08:57 ET, so no not_before (09:00 would have pushed it to 11:57).",
+  "instagram_postproxy_id": "54tJaBy",
+  "instagram_url": "https://www.instagram.com/p/DgaJOXGzSiY",
+  "instagram_id": "DgaJOXGzSiY",
+  "posted_at": "2026-12-01T09:01:33-05:00",
+  "youtube_postproxy_id": "eVto9eq",
+  "youtube_url": "https://www.youtube.com/watch?v=yEKyT9YF_L0",
+  "youtube_id": "yEKyT9YF_L0"
  },
  {
   "kind": "main",

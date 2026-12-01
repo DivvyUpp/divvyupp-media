@@ -1,0 +1,32 @@
+{
+  "run": "post",
+  "date": "2026-12-01",
+  "attempts": [
+    {
+      "started_at": "2026-12-01T08:58:30-05:00",
+      "finished_at": "2026-12-01T09:05:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted C01 Fair Split (9am slot) to Instagram and YouTube Shorts via Postproxy. TikTok is paused by design, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-c01-fair-split",
+          "hook": "Splitting everything 50/50 might be the most unfair thing you do in your marriage.",
+          "status": "posted",
+          "file": "reels/2026-12-01-c01-fair-split.mp4",
+          "permalink": "https://www.instagram.com/p/DgaJOXGzSiY"
+        }
+      ]
+    }
+  ]
+}
