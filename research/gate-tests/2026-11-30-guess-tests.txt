@@ -1,0 +1,14 @@
+Blind guess tests, 2026-11-30 (PLAYBOOK Contrast-pair rule 9). One fresh reader per opening; it saw only the opening
+line and frame 0 (or a description of it), never the script, the result or the study name.
+
+S12 envelopes   "Two families... One family splits it into two envelopes. Who saves more?"   guess: two envelopes save more (low)        RIGHT -> fail
+S23 tickets     "...She'll pay cash. He'll pay by card... Who bids more?"                     guess: card bids about double (high)        RIGHT -> fail
+S30A tips       "Same cab. Her ride is $14.80. His is $15.20. Different tip screens. Who leaves the driver more?"
+                                                                                               guess: the percent screen tips less (low)   WRONG -> pass
+S30B tips       "...Which rider is more likely to tip nothing at all?"                         guess: the percent rider (medium)           RIGHT -> fail
+S29 limit (queued)      guess: debt rises even for people far from the limit (medium)                                              RIGHT -> held
+S35 two cards (queued)  guess: people split the payment and ignore the rates (medium)                                              RIGHT -> held
+S38 round-ups (queued)  guess: round-ups save little; a fixed transfer beats them (medium)                                         RIGHT -> held
+S32 reach (queued)      guess: having the item in front of you makes people pay more (medium)                                     RIGHT -> held
+
+Note: in 6 of 8 the reader named the paper itself (e.g. Prelec & Simester, Haggag & Paci, Gathergood et al.).

@@ -990,7 +990,7 @@
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "held",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1005,11 +1005,12 @@
   "topic_family": "S29",
   "first_comment": "📄 The study: Gross & Souleles, \"Do Liquidity Constraints and Interest Rates Matter for Consumer Behavior?\" Quarterly Journal of Economics, 2002; Bord, Kovacs & Moran, Federal Reserve FEDS working paper, 2025\nhttps://www.nber.org/papers/w8314",
   "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
-  "approved_note": "Srini 2026-11-30 in chat: \"The S29 limit one is pretty good... approve that\""
+  "approved_note": "Srini 2026-11-30 in chat: \"The S29 limit one is pretty good... approve that\"",
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: debt rises even for people far from the limit (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "held",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1026,11 +1027,12 @@
   "note": "Create pass 4 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 4. Waiting for Srini's review.",
   "gate3_score": 70.6,
   "revision_note": "Srini 2026-11-30: busier opening; ending no longer says \"minimums on both\" (voice re-recorded). Gate 3 re-run: 70.6 pass.",
-  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: people split the payment and ignore the rates (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "held",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1045,11 +1047,12 @@
   "topic_family": "S38",
   "first_comment": "📄 The study: Consumer Financial Protection Bureau, \"Consumer Savings App Strategies and Savings Outcomes,\" 2022\nhttps://www.consumerfinance.gov/data-research/research-reports/consumer-savings-app-strategies-and-savings-outcomes/",
   "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
-  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: round-ups save little; a fixed transfer beats them (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
  },
  {
   "kind": "main",
-  "status": "approved",
+  "status": "held",
   "post_date": "2026-11-30",
   "format": "remotion",
   "hypothesis": "hypotheses/2026-11-30.md",
@@ -1064,7 +1067,8 @@
   "topic_family": "S32",
   "first_comment": "📄 The study: Bushong, King, Camerer & Rangel, \"Pavlovian Processes in Consumer Choice,\" American Economic Review, 2010\nhttps://www.aeaweb.org/articles?id=10.1257/aer.100.4.1556",
   "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
-  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
+  "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\"",
+  "held_reason": "Guess test 2026-11-30 (PLAYBOOK Contrast-pair rule 9, never overridden): a blind reader given only the opening line and frame 0 guessed the ending: having the item in front of you makes people pay more (medium). Built before the rule; Srini approved it earlier. Held so the Post run skips it."
  },
  {
   "kind": "main",
