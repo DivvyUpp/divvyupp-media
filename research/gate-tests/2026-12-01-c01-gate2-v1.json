@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 17.1,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The $500 part got me. Want to run this with our numbers?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try this with our numbers? I hadn't thought about how much we each have left after bills."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The $500 part got me. Want to run this with our numbers?"
+  },
+  {
+   "to": "my partner",
+   "message": "Could we try this with our numbers? I hadn't thought about how much we each have left after bills."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

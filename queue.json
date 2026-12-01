@@ -1086,5 +1086,23 @@
   "tiktok_caption": "She saves every dollar. He spends every dollar. Who starts the money fights?\n\nResearchers surveyed 1,209 married people. People tended to marry someone with the opposite feeling about spending (a small effect: the authors call it \"not enormous\"). The further apart a couple was on a 1-to-11 saver-to-spender scale, the more they disagreed about handling money, and that disagreement went with a less happy marriage. Once the researchers accounted for those money disagreements, the gap itself had no remaining link to how happy the marriage was. Caveat: surveys of fairly well-off couples, so it's a link, not proof. There is no \"safe\" gap size in the study. The couple and the $180 charge are an example.\n\nTry it: pick one number together. Under it, no questions. Over it, ask first. ($100 is just an example. This is our tip, not something the study tested.)\n\nStudy: Rick, Small & Finkel, \"Fatal (Fiscal) Attraction: Spendthrifts and Tightwads in Marriage,\" Journal of Marketing Research, 2011.\n\nSend this to your partner. What's our number?\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #couplesandmoney #moneytips #relationships #research",
   "gate3_score": 53.5,
   "drop_reason": "Fresh check 2026-11-30: '1,209 married people' was the two-study total (the disagreement result is from Study 2, 851); the hook asked 'who starts the fights', which the paper lists as future research; 33 s. Corrected v9 passed Gate 2 (41.5) but a blind reader guessed the ending ('neither partner, it's the gap'). Srini: drop; the guess test is never overridden."
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-12-01.md",
+  "id": "2026-12-01-c01-fair-split",
+  "file": "reels/2026-12-01-c01-fair-split.mp4",
+  "cover": "reels/2026-12-01-c01-fair-split_cover.jpg",
+  "spec": "hooks/2026-12-01-c01-fair-split.json",
+  "lane": "explore",
+  "hook": "Splitting everything 50/50 might be the most unfair thing you do in your marriage. (Artifact format, content-playbook concept 01, built as written; 49 s)",
+  "caption": "Splitting everything 50/50 might be the most unfair thing you do in your marriage.\n\nThe Fair Split Formula (illustrative numbers, monthly take-home pay):\n1. Combine take-home pay: $7,000 + $3,500 = $10,500\n2. Work out income shares: 67% / 33%\n3. Split shared bills by those shares: $6,000 becomes $4,000 / $2,000\n4. Agree on personal spending and savings, and count the unpaid work (like raising kids) too.\n\nSplit 50/50, he keeps $4,000 and she keeps $500. Split by income, he keeps $3,000 and she keeps $1,500.\n\nTry this together. Equal payments don't always mean equal sacrifices.\n\nSave this for your next money talk, and send it to your partner.\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesandmoney #personalfinance #moneytips #marriage #budgeting",
+  "tiktok_caption": "Splitting everything 50/50 might be the most unfair thing you do in your marriage.\n\nThe Fair Split Formula (illustrative numbers, monthly take-home pay):\n1. Combine take-home pay: $7,000 + $3,500 = $10,500\n2. Work out income shares: 67% / 33%\n3. Split shared bills by those shares: $6,000 becomes $4,000 / $2,000\n4. Agree on personal spending and savings, and count the unpaid work (like raising kids) too.\n\nSplit 50/50, he keeps $4,000 and she keeps $500. Split by income, he keeps $3,000 and she keeps $1,500.\n\nTry this together. Equal payments don't always mean equal sacrifices.\n\nSave this for your next money talk, and send it to your partner.\nDivvyUpp is free while we're in beta: divvyupp.com\n\n#couplesandmoney #personalfinance #moneytips #marriage #budgeting",
+  "gate2_score": 17.1,
+  "gate3_score": 32.5,
+  "playbook_score": 68
  }
 ]
