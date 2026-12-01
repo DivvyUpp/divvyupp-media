@@ -1,40 +1,40 @@
 {
- "id": "2026-12-01-a32-put-back",
- "format": "remotion",
- "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
- "speed": 1.2,
- "max_gap": 0.4,
- "note": "Artifact rebuild of S32 (Srini 2026-12-01). Bushong, King, Camerer & Rangel, AER 2010 (Caltech PDF): 57 students bid 68c (name), 71c (photo), 113c (real item in front of them), 'increased by 61 percent'; follow-up with 30 students: real item behind clear plexiglass 81c vs 114c within reach and 70c photo. Lab study, students, snacks. The three steps are our rule, not tested. Fresh-check fixes: no invented $2 / 'never'; 'the one a Caltech study points to'; 'about two-thirds more than the name' (68c to $1.13 = +66%) instead of the paper's 61% (a different baseline); 'Our rule.' before the steps. Re-check fix: 'It's mostly the reach, not the look.' (the extra mostly vanished behind plastic: 81c vs 114c in reach, 70c photo).",
- "scenes": [
-  {
-   "text": "You'd skip that candy bar online. At the register, it's already in your hand. Why?"
-  },
-  {
-   "text": "Here's a three-step rule for anything you grab on impulse."
-  },
-  {
-   "text": "Step two is the one a Caltech study points to."
-  },
-  {
-   "text": "Students bid real money on snacks. Shown the name, they bid sixty-eight cents. A photo, seventy-one. The real snack right in front of them: a dollar thirteen. About two-thirds more than the name."
-  },
-  {
-   "text": "Then, in a second test, the snack sat behind clear plastic. Still in sight, just out of reach. Bids fell to eighty-one cents, against a dollar fourteen within reach."
-  },
-  {
-   "text": "It's mostly the reach, not the look."
-  },
-  {
-   "text": "Our rule. Step one: put it back."
-  },
-  {
-   "text": "Step two: step back, out of reach."
-  },
-  {
-   "text": "Step three: still want it a minute later? Buy it."
-  },
-  {
-   "text": "[warm] Send this to the friend who always grabs one more thing at the register."
-  }
- ]
+  "id": "2026-12-01-a32-put-back",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Artifact rebuild of S32 (Srini 2026-12-01). Bushong, King, Camerer & Rangel, AER 2010 (Caltech PDF): 57 students bid 68c (name), 71c (photo), 113c (real item in front of them), 'increased by 61 percent'; follow-up with 30 students: real item behind clear plexiglass 81c vs 114c within reach and 70c photo. Lab study, students, snacks. The three steps are our rule, not tested. Fresh-check fixes: no invented $2 / 'never'; 'the one a Caltech study points to'; 'about two-thirds more than the name' (68c to $1.13 = +66%) instead of the paper's 61% (a different baseline); 'Our rule.' before the steps. Re-check fix: 'It's mostly the reach, not the look.' (the extra mostly vanished behind plastic: 81c vs 114c in reach, 70c photo). Srini 2026-12-01: $1.13 then $1.14 read as inconsistent; second test now says 'over a dollar' (its within-reach group bid $1.14), so one dollar figure on screen.",
+  "scenes": [
+    {
+      "text": "You'd skip that candy bar online. At the register, it's already in your hand. Why?"
+    },
+    {
+      "text": "Here's a three-step rule for anything you grab on impulse."
+    },
+    {
+      "text": "Step two is the one a Caltech study points to."
+    },
+    {
+      "text": "Students bid real money on snacks. Shown the name, they bid sixty-eight cents. A photo, seventy-one. The real snack right in front of them: a dollar thirteen. About two-thirds more than the name."
+    },
+    {
+      "text": "Then, in a second test, the snack sat behind clear plastic. Still in sight, just out of reach. Bids fell to eighty-one cents. Within reach, they stayed over a dollar."
+    },
+    {
+      "text": "It's mostly the reach, not the look."
+    },
+    {
+      "text": "Our rule. Step one: put it back."
+    },
+    {
+      "text": "Step two: step back, out of reach."
+    },
+    {
+      "text": "Step three: still want it a minute later? Buy it."
+    },
+    {
+      "text": "[warm] Send this to the friend who always grabs one more thing at the register."
+    }
+  ]
 }

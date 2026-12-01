@@ -87,7 +87,7 @@ const Step3: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(127) ? 1 : 0]} hot={2}/></At>
-      <Center y={1210}><Tag p={sp(f, ln(119), bounce)} t="But how much?" orange size={34}/></Center>
+      <div style={{opacity: interpolate(f, [ln(127) - 4, ln(127) + 2], [1, 0], CL)}}><Center y={1230}><Tag p={sp(f, ln(119), bounce)} t="But how much?" orange size={34}/></Center></div>
       <One who="her" mood={f >= ln(127) ? 'happy' : 'confused'} y={1300} h={340} from={S5 + 6} changedAt={ln(127)}/>
     </AbsoluteFill>
   );
