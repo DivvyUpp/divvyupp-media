@@ -13,15 +13,15 @@ import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formul
 const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[8, 10, '$2,000.'], [47, 47, '1990s'], [57, 60, '10–14¢'], [76, 78, '$2,000,'], [80, 85, '$200–$280']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['$2,000.', 'Right?', 'three-step', 'protects', '10–14¢', 'not', '$200–$280', 'real', 'full', 'alert', '1990s', 'no']);
+const HL = makeHL(W, ['$2,000.', 'Right?', 'three-step', 'protects', '10–14¢', 'not', '$200–$280', 'real', 'full', 'alert', '1990s', 'no.', 'keep']);
 const {at, ln, end} = clock(RAW);
 export const END_A29 = end + 60;
-const S2 = at(22) - 6, S3 = at(40) - 6, S4 = at(91) - 6, S5 = at(115) - 6, S6 = at(131) - 6;
+const S2 = at(22) - 6, S3 = at(40) - 6, S4 = at(91) - 6, S5 = at(115) - 6, S6 = at(135) - 6;
 
 const ROWS: RowSpec[] = [
   {label: 'Your real limit', value: 'What you can pay off in full each month'},
   {label: 'Alert', value: 'Set a balance alert at that number'},
-  {label: 'Limit increases', value: 'Say no, or ask them to stop offering'},
+  {label: 'Limit increase offered?', value: 'Say no, or keep it with the alert at your real limit'},
 ];
 const TITLE = 'Your Real Limit';
 
@@ -93,8 +93,8 @@ const Step3: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(117) ? 1 : 0]} hot={2} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, 1]}/></At>
-      <One who="her" mood={f >= ln(117) ? 'happy' : 'worried'} y={1230} h={380} from={S5 + 6} changedAt={ln(117)}/>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, f >= ln(122) ? 1 : 0]} hot={2} hints={[undefined, undefined, 'the one that protects you']} hintO={[0, 0, 1]}/></At>
+      <One who="her" mood={f >= ln(122) ? 'happy' : 'worried'} y={1325} h={325} from={S5 + 6} changedAt={ln(122)}/>
     </AbsoluteFill>
   );
 };
@@ -103,8 +103,8 @@ const End: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any card"><Strip title="Tonight: find your real limit and set the alert" p={sp(f, S6 + 4, soft)}/>
-        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(131), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></div></Formula></At>
-      <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1230} h={380}/></div>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(135), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></div></Formula></At>
+      <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1325} h={325}/></div>
     </AbsoluteFill>
   );
 };
@@ -112,8 +112,8 @@ const End: React.FC = () => {
 const SFX: [string, number, number][] = ([
   ['pop', 2, 0.35], ['pop', ln(11), 0.3], ['thud', ln(21), 0.4], ['whoosh', S2, 0.4], ['pop', ln(31), 0.35],
   ['whoosh', S3, 0.4], ['pop', ln(57), 0.35], ['pop', ln(67), 0.3], ['thud', ln(80), 0.45],
-  ['whoosh', S4, 0.4], ['pop', ln(93), 0.35], ['pop', ln(108), 0.35], ['whoosh', S5, 0.4], ['pop', ln(117), 0.4],
-  ['whoosh', S6, 0.35], ['pop', ln(131), 0.4],
+  ['whoosh', S4, 0.4], ['pop', ln(93), 0.35], ['pop', ln(108), 0.35], ['whoosh', S5, 0.4], ['pop', ln(122), 0.4],
+  ['whoosh', S6, 0.35], ['pop', ln(135), 0.4],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const A29RealLimit: React.FC = () => (

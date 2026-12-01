@@ -1,37 +1,37 @@
 {
- "id": "2026-12-01-a29-real-limit",
- "format": "remotion",
- "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
- "speed": 1.2,
- "max_gap": 0.4,
- "note": "Artifact rebuild of S29 (Srini 2026-12-01). Gross & Souleles, QJE 2002 (NBER w8314 abstract): after credit-limit increases debt rose immediately; on average 10-14 cents per extra dollar of limit, largest near the limit but significant well below it. US card accounts, 1990s, average effect. $2,000 x 10-14% = $200-$280 (illustrative). Fresh-check fixes: says 'in the nineteen-nineties'; removed 'But the bank will keep raising the limit' (no basis in the source).",
- "scenes": [
-  {
-   "text": "Your bank just raised your credit limit by two thousand dollars. You never go near your limit, so it doesn't matter. Right?"
-  },
-  {
-   "text": "Here's a three-step rule for your next limit increase."
-  },
-  {
-   "text": "Step three is the one that actually protects you."
-  },
-  {
-   "text": "Researchers tracked US card accounts in the nineteen-nineties after limit increases. Debt went up right away: about ten to fourteen cents for every new dollar of limit, and not just for people near their limit."
-  },
-  {
-   "text": "On two thousand dollars, that's two hundred to two hundred eighty more in debt, on average."
-  },
-  {
-   "text": "Step one: your real limit is what you can pay off in full each month."
-  },
-  {
-   "text": "Step two: set a balance alert at that number."
-  },
-  {
-   "text": "Step three: say no to the next increase, or ask the card to stop offering them."
-  },
-  {
-   "text": "[warm] Send this to the friend who says, I never go near my limit."
-  }
- ]
+  "id": "2026-12-01-a29-real-limit",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Artifact rebuild of S29 (Srini 2026-12-01). Gross & Souleles, QJE 2002 (NBER w8314 abstract): after credit-limit increases debt rose immediately; on average 10-14 cents per extra dollar of limit, largest near the limit but significant well below it. US card accounts, 1990s, average effect. $2,000 x 10-14% = $200-$280 (illustrative). Fresh-check fixes: says 'in the nineteen-nineties'; removed 'But the bank will keep raising the limit' (no basis in the source). Srini 2026-12-01: step 3 now allows keeping the increase when steps 1 and 2 hold (alert at your real limit).",
+  "scenes": [
+    {
+      "text": "Your bank just raised your credit limit by two thousand dollars. You never go near your limit, so it doesn't matter. Right?"
+    },
+    {
+      "text": "Here's a three-step rule for your next limit increase."
+    },
+    {
+      "text": "Step three is the one that actually protects you."
+    },
+    {
+      "text": "Researchers tracked US card accounts in the nineteen-nineties after limit increases. Debt went up right away: about ten to fourteen cents for every new dollar of limit, and not just for people near their limit."
+    },
+    {
+      "text": "On two thousand dollars, that's two hundred to two hundred eighty more in debt, on average."
+    },
+    {
+      "text": "Step one: your real limit is what you can pay off in full each month."
+    },
+    {
+      "text": "Step two: set a balance alert at that number."
+    },
+    {
+      "text": "Step three: when the next increase comes, say no. Or keep it, if your alert stays at your real limit."
+    },
+    {
+      "text": "[warm] Send this to the friend who says, I never go near my limit."
+    }
+  ]
 }
