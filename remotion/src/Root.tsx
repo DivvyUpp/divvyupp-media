@@ -1,4 +1,6 @@
 import React from 'react';
+import {C25GuiltFree, C25Cover, END_C25} from './C25GuiltFree';
+import {S44Sisters, S44Cover, END_S44} from './S44Sisters';
 import {Composition} from 'remotion';
 import {S10Person, END_S10P, S10Cover} from './S10Person';
 import {S17Ostrich, END_S17O, S17Cover} from './S17Ostrich';
@@ -59,4 +61,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="A38Cover" component={A38Cover} durationInFrames={1} {...V}/>
   <Composition id="A32PutBack" component={A32PutBack} durationInFrames={END_A32} {...V}/>
   <Composition id="A32Cover" component={A32Cover} durationInFrames={1} {...V}/>
+  <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>
+  <Composition id="C25Cover" component={C25Cover} durationInFrames={1} {...V}/>
+  <Composition id="S44Sisters" component={S44Sisters} durationInFrames={END_S44} {...V}/>
+  <Composition id="S44Cover" component={S44Cover} durationInFrames={1} {...V}/>
 </>);

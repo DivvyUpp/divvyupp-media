@@ -128,7 +128,7 @@ export const Strip: React.FC<{title: string; cells?: [string, string][]; p?: num
     <div style={{fontSize: 32, fontWeight: 600, lineHeight: 1.25}}>{title}</div>
     {cells && <div style={{display: 'flex', marginTop: 10, borderTop: `2px solid ${DARK_LINE}`, paddingTop: 10}}>
       {cells.map(([a, sub], i) => (
-        <div key={a} style={{flex: 1, paddingLeft: i ? 16 : 0, borderLeft: i ? `2px solid ${DARK_LINE}` : 'none', marginLeft: i ? 16 : 0}}>
+        <div key={i} style={{flex: 1, paddingLeft: i ? 16 : 0, borderLeft: i ? `2px solid ${DARK_LINE}` : 'none', marginLeft: i ? 16 : 0}}>
           <div style={{fontSize: 34, fontWeight: 700, color: i === 0 && firstOrange ? C.orange : WHITE, letterSpacing: -0.5, lineHeight: 1.15}}>{a}</div>
           <div style={{fontSize: 28, fontWeight: 500, color: DARK_SUB}}>{sub}</div>
         </div>))}

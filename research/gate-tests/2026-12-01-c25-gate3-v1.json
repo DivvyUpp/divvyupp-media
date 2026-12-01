@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 11.4,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try this on payday? I like the bit about setting aside car and holiday money before we figure out what we can spend."
+   },
+   "visual_hook": 1
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The car repair and vacation part is what we always forget. Wanna try this on payday?"
+   },
+   "visual_hook": 1
+  }
+ ],
+ "visual_hook": 1.0,
+ "combined": 15.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try this on payday? I like the bit about setting aside car and holiday money before we figure out what we can spend."
+  },
+  {
+   "to": "my partner",
+   "message": "The car repair and vacation part is what we always forget. Wanna try this on payday?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 5.0
+}

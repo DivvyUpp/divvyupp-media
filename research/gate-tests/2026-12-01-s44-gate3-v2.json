@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who quotes the $75K rule",
+    "message": "Remember that $75K thing we talked about? The guy behind it co-wrote the follow-up. I did not see that coming."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always quotes the $75K rule",
+    "message": "Wait, the guy behind the $75K thing co-wrote the study that found it doesn't hold for most people?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 60.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who quotes the $75K rule",
+   "message": "Remember that $75K thing we talked about? The guy behind it co-wrote the follow-up. I did not see that coming."
+  },
+  {
+   "to": "My friend who always quotes the $75K rule",
+   "message": "Wait, the guy behind the $75K thing co-wrote the study that found it doesn't hold for most people?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

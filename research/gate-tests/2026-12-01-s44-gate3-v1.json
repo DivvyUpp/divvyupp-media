@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's been putting off asking for a raise",
+    "message": "Wait, the guy behind the $75K thing co-wrote the study that walked it back? Also, did you ever book that raise chat?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always brings up the $75K rule",
+    "message": "Remember that $75K thing we talked about? The guy behind it co-wrote the follow-up. That part got me."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 63.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's been putting off asking for a raise",
+   "message": "Wait, the guy behind the $75K thing co-wrote the study that walked it back? Also, did you ever book that raise chat?"
+  },
+  {
+   "to": "My friend who always brings up the $75K rule",
+   "message": "Remember that $75K thing we talked about? The guy behind it co-wrote the follow-up. That part got me."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 30.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about counting holiday travel and car repairs before figuring out what’s left actually makes sense. Want to try this on payday?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about Christmas, flights, and car repairs got me. Want to see what those actually cost us last year?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The part about counting holiday travel and car repairs before figuring out what’s left actually makes sense. Want to try this on payday?"
+  },
+  {
+   "to": "my partner",
+   "message": "The part about Christmas, flights, and car repairs got me. Want to see what those actually cost us last year?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}

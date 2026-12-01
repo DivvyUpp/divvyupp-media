@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 32.8,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A coworker I trust who's been wondering if they're underpaid",
+    "message": "Made me think of our pay convo. The bit about deciding what you'd do with the number before you look was actually useful."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "a work friend who's been wondering if they're underpaid",
+    "message": "This made me think of our pay convo. The bit about deciding what you'd do with the number before looking is actually useful."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A coworker I trust who's been wondering if they're underpaid",
+   "message": "Made me think of our pay convo. The bit about deciding what you'd do with the number before you look was actually useful."
+  },
+  {
+   "to": "a work friend who's been wondering if they're underpaid",
+   "message": "This made me think of our pay convo. The bit about deciding what you'd do with the number before looking is actually useful."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 2.0
+}

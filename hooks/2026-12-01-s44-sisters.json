@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-01-s44-sisters",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Study bank S44: Killingsworth, Kahneman & Mellers (2023), PNAS 120(10) e2208661120. 33,391 employed US adults, experience sampling. Happiness rises with log income past $100k for most; rises faster above $100k for the happiest 30%; flattens ~$100k only for the least happy ~15-20%. Correlational. Sisters scene is illustrative. Spoken caveat moved on screen as an evidence label (correlational; each extra dollar counts less).",
+ "scenes": [
+  {
+   "text": "Two sisters at Thanksgiving. One makes ninety thousand. She just decided not to ask for a raise. Her reason? Money stops making you happier at seventy-five K."
+  },
+  {
+   "text": "Her sister makes two-fifty, and pulls up a study. Here's what it says, and the one thing to do about your next raise."
+  },
+  {
+   "text": "And the twist is who wrote it."
+  },
+  {
+   "text": "Thirty-three thousand working Americans got pinged on their phones at random moments. How do you feel, right now?"
+  },
+  {
+   "text": "For most of them, happiness kept rising past a hundred thousand. No plateau. For the happiest thirty percent, it rose even faster."
+  },
+  {
+   "text": "The only ones who flattened out? The least happy, about fifteen to twenty percent. For them, more money stopped helping around a hundred K."
+  },
+  {
+   "text": "And who co-wrote it? Daniel Kahneman. The man behind the seventy-five K claim."
+  },
+  {
+   "text": "The ninety K sister goes quiet. Then she opens her calendar."
+  },
+  {
+   "text": "So tonight, write down the raise you've been putting off, and the date you'll ask."
+  },
+  {
+   "text": "[warm] Send this to the friend who says money can't buy happiness past seventy-five K."
+  }
+ ]
+}

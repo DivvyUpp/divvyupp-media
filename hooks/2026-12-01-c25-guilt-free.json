@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-01-c25-guilt-free",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Content-playbook concept 25 (calc, illustrative), built as written (Srini 2026-12-01). $8,000 - $4,500 - $1,500 - $800 = $1,200/month; x12/52 = $276.92/week; x12/365 = $39.45/day. Step 4 = a year of irregular costs / 12 ($9,600 / 12).",
+ "scenes": [
+  {
+   "text": "Make good money, and still feel guilty every time you spend it? You're probably missing one number."
+  },
+  {
+   "text": "Here's a four-step formula for what you can spend without touching your bills, your savings or your future."
+  },
+  {
+   "text": "And don't stop at step three. That's where most people spend money that already has a job."
+  },
+  {
+   "text": "Step one, your take-home pay. Say eight thousand dollars a month."
+  },
+  {
+   "text": "Step two, subtract the essentials. Rent, bills, groceries. Forty-five hundred."
+  },
+  {
+   "text": "Step three, subtract savings and goals. Fifteen hundred."
+  },
+  {
+   "text": "So you have two thousand to spend? Not yet."
+  },
+  {
+   "text": "What about Christmas? The vacation? The car repair you know is coming?"
+  },
+  {
+   "text": "Step four, add up a year of those, and divide by twelve. Here, eight hundred a month."
+  },
+  {
+   "text": "That leaves twelve hundred a month. About two seventy-seven a week. About thirty-nine dollars a day, and you can spend it guilt-free."
+  },
+  {
+   "text": "[warm] Screenshot this for payday. Then work out yours with your partner, and enjoy what you've worked for."
+  }
+ ]
+}

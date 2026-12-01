@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 22.9,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A coworker who checks the salary spreadsheet",
+    "message": "Made me think of our salary spreadsheet. Apparently finding out you're ahead doesn't make you any happier."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a coworker I've talked about pay with",
+    "message": "The part about deciding what you'd do with the number before looking is actually pretty useful."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A coworker who checks the salary spreadsheet",
+   "message": "Made me think of our salary spreadsheet. Apparently finding out you're ahead doesn't make you any happier."
+  },
+  {
+   "to": "a coworker I've talked about pay with",
+   "message": "The part about deciding what you'd do with the number before looking is actually pretty useful."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 2.5
+}
