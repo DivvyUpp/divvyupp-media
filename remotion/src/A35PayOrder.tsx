@@ -114,10 +114,10 @@ const Step3: React.FC = () => {
 };
 const End: React.FC = () => {
   const f = useCurrentFrame();
-  const strip = sp(f, ln(153), soft), pill = sp(f, ln(157), bounce);
+  const strip = sp(f, ln(153), soft), pill = sp(f, ln(166), bounce);
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any two cards"><Strip title="Tonight: check the rate on each card" p={strip}/>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any cards"><Strip title="Tonight: is every extra dollar going to your highest rate?" p={strip}/>
         <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={pill} t="Send this to whoever pays the card bills" size={34}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="him" mood="happy" y={1200} h={400}/></div>
     </AbsoluteFill>
@@ -128,7 +128,7 @@ const SFX: [string, number, number][] = ([
   ['pop', 2, 0.3], ['pop', ln(6), 0.3], ['whoosh', ln(10), 0.3], ['pop', ln(12), 0.3], ['thud', ln(18), 0.4], ['whoosh', S2, 0.4], ['pop', ln(40), 0.35], ['pop', ln(46), 0.3],
   ['whoosh', S3, 0.4], ['pop', ln(55), 0.35], ['pop', ln(65), 0.35], ['pop', ln(77), 0.3],
   ['whoosh', S4, 0.4], ['pop', ln(115), 0.3], ['pop', ln(124), 0.35], ['thud', ln(128), 0.45],
-  ['whoosh', S5, 0.4], ['pop', ln(140), 0.4], ['whoosh', S6, 0.35], ['pop', ln(157), 0.4],
+  ['whoosh', S5, 0.4], ['pop', ln(140), 0.4], ['whoosh', S6, 0.35], ['pop', ln(166), 0.4],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const A35PayOrder: React.FC = () => (

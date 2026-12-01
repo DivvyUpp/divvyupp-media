@@ -4,7 +4,7 @@
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
   "speed": 1.2,
   "max_gap": 0.4,
-  "note": "Artifact rebuild of S38 (Srini 2026-12-01). CFPB 2022, Consumer Savings App Strategies and Savings Outcomes (127,243 goals, one app, Qapital): round-ups $1.40 each, about 58 a month (about $81); fixed rules $32.57 each, about 5 a month (about $163); fixed rules associated with a 1.5-3.5x larger increase in the most saved within a year. Association, not an experiment. Step 3 is our tip. Rehook (Srini 2026-12-01, skip-rate lesson): scene 1 is now a two-person moment, voiced with a tag; was: \"Your app rounds up every coffee and saves the change. Fifty-eight little saves a month. It feels like a lot.\". Everything after scene 1 unchanged.",
+  "note": "Artifact rebuild of S38 (Srini 2026-12-01). CFPB 2022, Consumer Savings App Strategies and Savings Outcomes (127,243 goals, one app, Qapital): round-ups $1.40 each, about 58 a month (about $81); fixed rules $32.57 each, about 5 a month (about $163); fixed rules associated with a 1.5-3.5x larger increase in the most saved within a year. Association, not an experiment. Step 3 is our tip. Rehook (Srini 2026-12-01, skip-rate lesson): scene 1 is now a two-person moment, voiced with a tag; was: \"Your app rounds up every coffee and saves the change. Fifty-eight little saves a month. It feels like a lot.\". Everything after scene 1 unchanged. Edit (Srini 2026-12-01): \"Goals with one were linked\" -> \"Goals with one fixed transfer were linked\".",
   "scenes": [
     {
       "text": "[playful] \"My app saves for me,\" she tells him. It rounds up every coffee. Fifty-eight little saves a month. It feels like a lot."
@@ -25,7 +25,7 @@
       "text": "Step one: keep the round-ups. They're a bonus."
     },
     {
-      "text": "Step two: add one fixed transfer every payday. Goals with one were linked to one and a half to three and a half times bigger savings growth."
+      "text": "Step two: add one fixed transfer every payday. Goals with one fixed transfer were linked to one and a half to three and a half times bigger savings growth."
     },
     {
       "text": "But how much should it be?"
