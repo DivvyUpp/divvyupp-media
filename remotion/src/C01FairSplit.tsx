@@ -30,7 +30,19 @@ const W: Word[] = (() => {
 const {at, end} = timing(RAW);
 export const END_C01 = end + 60;   // hold the finished formula 2 extra seconds for a screenshot
 const S2 = at(14) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(105) - 6, S6 = at(123) - 6, S7 = at(143) - 6;
-const GROUPS = autoGroups(W);
+// Spoken lines break at sentence ends and commas (polish pass: no lone "and" at the end of a line), at most 8 words.
+const GROUPS: [number, number][] = (() => {
+  // A line ends at . ? ! (a colon stays inside the line), at a comma once it has 3+ words, or at 8 words, but never
+  // leaving fewer than 3 words of the sentence for the next line.
+  const g: [number, number][] = []; let a = 0;
+  const left = (i: number) => { let n = 0; for (let j = i + 1; j < W.length; j++) { n++; if (/[.?!]$/.test(W[j].w)) break; } return n; };
+  W.forEach((w, i) => {
+    const n = i - a + 1, end = /[.?!]$/.test(w.w), comma = /,$/.test(w.w);
+    if (i === W.length - 1 || end || (comma && n >= 3 && left(i) >= 3) || (n >= 8 && left(i) >= 3)) { g.push([a, i]); a = i + 1; }
+  });
+  return g;
+})();
+void autoGroups;
 // Lines appear whole, so anything a line states goes on screen when that line appears, not when the word is spoken.
 const ln = (i: number) => {
   const t = RAW[i].s, k = W.findIndex(w => w.s <= t + 1e-6 && t <= w.e + 1e-6);
@@ -46,7 +58,7 @@ const soft = {damping: 15, stiffness: 140, mass: 0.8};
 // Instagram safe zone (PLAYBOOK checklist 10): below y 1150 nothing right of x 905, nothing below y 1660. Cards are
 // 835 wide (x 70-905) so the like/comment/share rail never covers a number.
 const CW = GRID.rSafe - GRID.l;
-const PILL_Y = 1480;   // measured: the rule card (shown with the pill) ends at y 1444; the pill ends near 1546, well above the 1660 caption line
+const PILL_Y = 1372;   // measured (polish pass): the rule card ends at y 1342; the pill sits 30 px below it, well above the 1660 caption line
 const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 type Mood = 'happy' | 'neutral' | 'sad' | 'worried' | 'confused';
 
@@ -90,47 +102,55 @@ const Pair: React.FC<{y: number; h: number; him: Mood; her: Mood; from?: number;
 );
 
 // ---------------- the artifact: The Fair Split Formula ----------------
+// Polish pass (Srini, 2026-12-01: "the table ends up looking really crowded"): one quiet hierarchy, a small grey
+// label, the value in orange at a lighter weight (600), the working in light grey (500), thin dividers instead of
+// filled row boxes, a slim orange edge for the row being explained.
+const DIV = '#EEE7DF', SOFT = '#B9B0A6', DARK_SUB = '#CFC6BC', DARK_LINE = 'rgba(255,255,255,0.16)';
 const ROWS: [string, string, string?][] = [
   ['Combine take-home pay', '$10,500'],
   ['Income shares', 'He 2/3 · She 1/3', '$7,000 of $10,500 · $3,500 of $10,500'],
   ['Split the bills', 'He $4,000 · She $2,000', '2/3 of $6,000 · 1/3 of $6,000'],
   ['Share the sacrifice', 'He adds $750 to her money', 'half of the $1,500 she gave up · example rule'],
 ];
+const Row: React.FC<{n: number; label: string; value?: string; sub?: string; p: number; hot?: boolean; first?: boolean; q?: number; s?: number; tight?: boolean}> =
+  ({n, label, value, sub, p, hot, first, q = 0, s = 1, tight}) => (
+  <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 20, padding: tight ? '11px 0' : '15px 0', minHeight: tight ? 78 : 96, boxSizing: 'border-box',
+    borderTop: first ? 'none' : `2px solid ${DIV}`, opacity: s, transform: `translateX(${(1 - s) * 50}px)`}}>
+    {hot && <div style={{position: 'absolute', left: -26, top: 10, bottom: 10, width: 6, borderRadius: 3, background: C.orange}}/>}
+    <div style={{width: 46, height: 46, borderRadius: 23, flexShrink: 0, background: p > 0.5 ? (hot ? C.orange : C.ink) : WHITE, color: p > 0.5 ? WHITE : SOFT,
+      border: p > 0.5 ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 24, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
+    <div style={{flex: 1, minWidth: 0}}>
+      {p > 0 ? <>
+        <div style={{fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{label}</div>
+        {p >= 1 && value && <div style={{fontSize: tight ? 36 : 40, fontWeight: 600, color: C.orange, letterSpacing: -0.6, lineHeight: 1.15}}>{value}</div>}
+        {p >= 1 && sub && <div style={{fontSize: 26, fontWeight: 500, color: GREY, marginTop: 2}}>{sub}</div>}
+      </> : <div style={{fontSize: 32, fontWeight: 600, color: SOFT}}>Step {n}</div>}
+    </div>
+    {q > 0 && <div style={{width: 54, height: 54, borderRadius: 27, background: C.orange, color: WHITE, fontSize: 34, fontWeight: 700,
+      display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${q})`}}>?</div>}
+  </div>
+);
 const Formula: React.FC<{fills: number[]; slots?: number[]; q4?: number; hot?: number; result?: number; compact?: boolean}> = ({fills, slots = [1, 1, 1, 1], q4 = 0, hot = -1, result = 0, compact}) => {
   const tight = result > 0 || !!compact;   // the finished card adds the monthly plan, so its rows sit a little closer
   return (
-  <Box w={CW} style={{padding: tight ? '20px 26px 20px' : '26px 28px 24px'}}>
-    <div style={{fontSize: tight ? 44 : 48, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>The Fair Split Formula</div>
+  <Box w={CW} style={{padding: tight ? '20px 26px 18px' : '26px 26px 20px'}}>
+    <div style={{fontSize: tight ? 42 : 46, fontWeight: 800, color: C.ink, letterSpacing: -1.2, marginBottom: 4}}>The Fair Split Formula</div>
     {ROWS.map(([k, v, sub], i) => {
-      const p = Math.min(fills[i] ?? 0, 1), s = Math.min(slots[i] ?? 1, 1);
-      return (
-        <div key={k} style={{display: 'flex', alignItems: 'center', gap: 22, marginTop: tight ? 8 : 12, padding: tight ? '7px 18px' : '12px 18px', borderRadius: 20, minHeight: tight ? 84 : 108,
-          boxSizing: 'border-box', background: ROW, border: `3px solid ${hot === i ? C.orange : 'transparent'}`, opacity: s, transform: `translateX(${(1 - s) * 60}px)`}}>
-          <div style={{width: 58, height: 58, borderRadius: 29, flexShrink: 0, background: p > 0.5 ? C.ink : WHITE, color: p > 0.5 ? WHITE : GREY,
-            border: `3px solid ${p > 0.5 ? C.ink : C.muted}`, fontSize: 30, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{i + 1}</div>
-          <div style={{flex: 1, minWidth: 0}}>
-            {p > 0 ? <>
-              <div style={{fontSize: tight ? 30 : 33, fontWeight: 800, color: C.ink}}>{k}</div>
-              {p >= 1 && <div style={{fontSize: tight ? 38 : 42, fontWeight: 800, color: C.orange, letterSpacing: -1, marginTop: 0}}>{v}</div>}
-              {sub && <div style={{fontSize: 28, fontWeight: 800, color: GREY, marginTop: 0}}>{sub}</div>}
-            </> : <div style={{fontSize: 36, fontWeight: 800, color: '#B5B5B5'}}>Step {i + 1}</div>}
-          </div>
-          {i === 3 && q4 > 0 && p === 0 && <div style={{width: 64, height: 64, borderRadius: 32, background: C.orange, color: WHITE, fontSize: 40, fontWeight: 800,
-            display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${q4})`}}>?</div>}
-        </div>
-      );
+      const p = Math.min(fills[i] ?? 0, 1);
+      return <Row key={k} n={i + 1} label={k} value={v} sub={sub} p={p} hot={hot === i} first={i === 0} s={Math.min(slots[i] ?? 1, 1)} tight={tight}
+        q={i === 3 && p === 0 ? q4 : 0}/>;
     })}
-    {result > 0 && <div style={{marginTop: 10, padding: '12px 20px 14px', borderRadius: 20, background: C.ink, color: WHITE, opacity: Math.min(result * 1.6, 1)}}>
-      <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
-        <span style={{fontSize: 36, fontWeight: 800}}>Each keeps</span><span style={{fontSize: 50, fontWeight: 800, color: C.orange, letterSpacing: -1.5}}>$2,250</span>
+    {result > 0 && <div style={{marginTop: 10, padding: '14px 20px 14px', borderRadius: 20, background: C.ink, color: WHITE, opacity: Math.min(result * 1.6, 1)}}>
+      <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+        <span style={{fontSize: 32, fontWeight: 600}}>Each keeps</span><span style={{fontSize: 46, fontWeight: 700, color: C.orange, letterSpacing: -1.2}}>$2,250</span>
       </div>
-      <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8', marginTop: -2}}>after bills · He $3,000 − $750 · She $1,500 + $750</div>
-      <div style={{display: 'flex', gap: 10, marginTop: 8}}>
-        {([['Saves', '$1,000', 'shared goal'], ['Living costs', '$1,000', 'groceries, gas'], ['Fun money', '$250', 'no questions']] as [string, string, string][]).map(([a, v, sub]) => (
-          <div key={a} style={{flex: 1, background: 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '8px 12px'}}>
-            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{a}</div>
-            <div style={{fontSize: 42, fontWeight: 800, color: WHITE, letterSpacing: -1}}>{v}</div>
-            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{sub}</div>
+      <div style={{fontSize: 26, fontWeight: 500, color: DARK_SUB}}>after bills · He $3,000 − $750 · She $1,500 + $750</div>
+      <div style={{display: 'flex', marginTop: 10, borderTop: `2px solid ${DARK_LINE}`, paddingTop: 10}}>
+        {([['Saves', '$1,000', 'shared goal'], ['Living costs', '$1,000', 'groceries, gas'], ['Fun money', '$250', 'no questions']] as [string, string, string][]).map(([a, v, sub], i) => (
+          <div key={a} style={{flex: 1, paddingLeft: i ? 16 : 0, borderLeft: i ? `2px solid ${DARK_LINE}` : 'none', marginLeft: i ? 16 : 0}}>
+            <div style={{fontSize: 26, fontWeight: 600, color: DARK_SUB}}>{a}</div>
+            <div style={{fontSize: 40, fontWeight: 700, color: WHITE, letterSpacing: -1}}>{v}</div>
+            <div style={{fontSize: 26, fontWeight: 500, color: DARK_SUB}}>{sub}</div>
           </div>))}
       </div>
     </div>}
@@ -146,28 +166,19 @@ const RULES: [string, string, string?][] = [
   ['Share the sacrifice', 'Account for what one of you gave up', 'a career move, a raise, unpaid work at home'],
 ];
 const RuleCard: React.FC = () => (
-  <Box w={CW} style={{padding: '22px 26px 22px'}}>
-    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-      <div style={{fontSize: 46, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>The Fair Split Formula</div>
-      <div style={{fontSize: 28, fontWeight: 800, color: GREY}}>your numbers</div>
+  <Box w={CW} style={{padding: '24px 26px 20px'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 4}}>
+      <div style={{fontSize: 44, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>The Fair Split Formula</div>
+      <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>your numbers</div>
     </div>
-    {RULES.map(([k, v, sub], i) => (
-      <div key={k} style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 10, padding: '10px 18px', borderRadius: 20, background: ROW, minHeight: 92, boxSizing: 'border-box'}}>
-        <div style={{width: 56, height: 56, borderRadius: 28, flexShrink: 0, background: C.ink, color: WHITE, fontSize: 30, fontWeight: 800,
-          display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{i + 1}</div>
-        <div style={{flex: 1, minWidth: 0}}>
-          <div style={{fontSize: 30, fontWeight: 800, color: C.ink}}>{k}</div>
-          <div style={{fontSize: 36, fontWeight: 800, color: C.orange, letterSpacing: -0.6, lineHeight: 1.15}}>{v}</div>
-          {sub && <div style={{fontSize: 28, fontWeight: 800, color: GREY}}>{sub}</div>}
-        </div>
-      </div>))}
-    <div style={{marginTop: 12, padding: '14px 20px 16px', borderRadius: 20, background: C.ink, color: WHITE}}>
-      <div style={{fontSize: 34, fontWeight: 800}}>With what's left, each of you:</div>
-      <div style={{display: 'flex', gap: 10, marginTop: 10}}>
-        {([['1', 'Save first', 'toward a shared goal'], ['2', 'Living costs', 'groceries, gas'], ['3', 'Fun money', 'no questions asked']] as [string, string, string][]).map(([n, a, sub]) => (
-          <div key={a} style={{flex: 1, background: 'rgba(255,255,255,0.1)', borderRadius: 16, padding: '10px 12px'}}>
-            <div style={{fontSize: 36, fontWeight: 800, color: n === '1' ? C.orange : WHITE, letterSpacing: -0.5}}>{a}</div>
-            <div style={{fontSize: 28, fontWeight: 800, color: '#D9D1C8'}}>{sub}</div>
+    {RULES.map(([k, v, sub], i) => <Row key={k} n={i + 1} label={k} value={v} sub={sub} p={1} first={i === 0} tight/>)}
+    <div style={{marginTop: 10, padding: '16px 20px 16px', borderRadius: 20, background: C.ink, color: WHITE}}>
+      <div style={{fontSize: 30, fontWeight: 600}}>With what's left, each of you:</div>
+      <div style={{display: 'flex', marginTop: 10, borderTop: `2px solid ${DARK_LINE}`, paddingTop: 10}}>
+        {([['Save first', 'shared goal'], ['Living costs', 'groceries, gas'], ['Fun money', 'no questions']] as [string, string][]).map(([a, sub], i) => (
+          <div key={a} style={{flex: 1, paddingLeft: i ? 16 : 0, borderLeft: i ? `2px solid ${DARK_LINE}` : 'none', marginLeft: i ? 16 : 0}}>
+            <div style={{fontSize: 34, fontWeight: 700, color: i === 0 ? C.orange : WHITE, letterSpacing: -0.5}}>{a}</div>
+            <div style={{fontSize: 26, fontWeight: 500, color: DARK_SUB}}>{sub}</div>
           </div>))}
       </div>
     </div>
@@ -179,8 +190,8 @@ const Half: React.FC<{side: -1 | 1; who: string; apart: number}> = ({side, who, 
   <div style={{position: 'absolute', top: 0, [side < 0 ? 'left' : 'right']: 0, width: CW / 2 - 12, transform: `translateX(${side * apart * 14}px) rotate(${side * apart * 2.5}deg)`,
     transformOrigin: side < 0 ? 'right bottom' : 'left bottom'}}>
     <div style={{background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
-      <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>{who}</div>
-      <div style={{fontSize: 74, fontWeight: 800, letterSpacing: -2, color: C.ink}}>$3,000</div>
+      <div style={{fontSize: 28, fontWeight: 600, color: GREY}}>{who}</div>
+      <div style={{fontSize: 72, fontWeight: 700, letterSpacing: -2, color: C.ink}}>$3,000</div>
     </div>
   </div>
 );
@@ -194,7 +205,7 @@ const Hook: React.FC = () => {
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, width: CW}}>
         <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
-          <div style={{fontSize: 36, fontWeight: 800, color: C.ink}}>Shared bills a month: <span style={{color: C.orange}}>$6,000</span><div style={{fontSize: 28, color: GREY}}>rent, utilities, insurance</div></div>
+          <div style={{fontSize: 36, fontWeight: 800, color: C.ink, letterSpacing: -0.5}}>Shared bills: <span style={{color: C.orange}}>$6,000</span> a month<div style={{fontSize: 26, fontWeight: 500, color: GREY, letterSpacing: 0}}>rent, utilities, insurance</div></div>
           <Tag p={tag} t="50/50" size={34}/>
         </div>
         <div style={{position: 'relative', height: 190, marginTop: 22, transform: `translateY(${float * apart}px)`}}>
@@ -227,23 +238,22 @@ const Promise: React.FC = () => {
 };
 
 // ---------------- scene 3: take-home, bills split evenly, what's left ----------------
-const Column: React.FC<{who: string; pay: number; left: number; pIn: number; pBill: number; pLeft: number; alarm?: boolean}> = ({who, pay, left, pIn, pBill, pLeft, alarm}) => {
-  const H = 380, scale = H / 7000, billH = 3000 * scale * pBill;
+// Polish pass: a two-line header, one horizontal bar per person (bills, then what's kept), and "keeps" set apart.
+const BAR = CW - 52;
+const Person$: React.FC<{who: string; pay: number; left: number; pIn: number; pBill: number; pLeft: number; alarm?: boolean}> = ({who, pay, left, pIn, pBill, pLeft, alarm}) => {
+  const full = BAR * pay / 7000, bill = BAR * 3000 / 7000;
   return (
-    <div style={{width: 375, opacity: Math.min(pIn * 1.5, 1), transform: `translateY(${(1 - Math.min(pIn, 1)) * 60}px)`}}>
-      <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>{who} takes home</div>
-      <div style={{fontSize: 54, fontWeight: 800, letterSpacing: -1.5}}>{usd(pay)}</div>
-      <div style={{position: 'relative', height: H, marginTop: 12, display: 'flex', alignItems: 'flex-end'}}>
-        <div style={{position: 'relative', width: 120, height: pay * scale, borderRadius: 18, background: ROW, overflow: 'hidden', flexShrink: 0}}>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: billH, background: C.muted}}/>
-          <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: Math.max(0, pay * scale - billH), background: alarm ? C.orange : C.ink}}/>
-        </div>
-        <div style={{marginLeft: 18, paddingBottom: 6}}>
-          <div style={{fontSize: 30, fontWeight: 800, color: GREY, opacity: pBill, whiteSpace: 'nowrap'}}>−$3,000 bills</div>
-          <div style={{fontSize: 30, fontWeight: 800, color: GREY, marginTop: 10, opacity: Math.min(pLeft * 1.6, 1)}}>keeps</div>
-          <div style={{fontSize: 60, fontWeight: 800, letterSpacing: -2, color: alarm ? C.orange : C.ink, opacity: Math.min(pLeft * 1.6, 1),
-            transform: `scale(${0.8 + 0.2 * Math.min(pLeft, 1.05)})`, transformOrigin: 'left center'}}>{usd(left)}</div>
-        </div>
+    <div style={{opacity: Math.min(pIn * 1.5, 1), transform: `translateY(${(1 - Math.min(pIn, 1)) * 40}px)`}}>
+      <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end'}}>
+        <div><div style={{fontSize: 26, fontWeight: 600, color: GREY}}>{who} takes home</div>
+          <div style={{fontSize: 44, fontWeight: 700, letterSpacing: -1, color: C.ink}}>{usd(pay)}</div></div>
+        <div style={{textAlign: 'right', opacity: Math.min(pLeft * 1.6, 1), transform: `scale(${0.85 + 0.15 * Math.min(pLeft, 1.05)})`, transformOrigin: 'right bottom'}}>
+          <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>keeps</div>
+          <div style={{fontSize: 52, fontWeight: 700, letterSpacing: -1.5, color: alarm ? C.orange : C.ink}}>{usd(left)}</div></div>
+      </div>
+      <div style={{position: 'relative', height: 44, marginTop: 10, width: full * Math.min(pIn * 1.2, 1), borderRadius: 14, background: alarm ? C.orange : C.ink, overflow: 'hidden'}}>
+        <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: bill * pBill, background: C.muted, display: 'flex', alignItems: 'center', paddingLeft: 14,
+          boxSizing: 'border-box', fontSize: 26, fontWeight: 600, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>{pBill > 0.6 ? '$3,000 bills' : ''}</div>
       </div>
     </div>
   );
@@ -256,15 +266,16 @@ const Numbers: React.FC = () => {
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650}}>
-        <Box w={CW} style={{padding: '26px 28px 22px'}}>
-          <div style={{fontSize: 34, fontWeight: 800}}>Bills <span style={{color: C.orange}}>$6,000</span>, split evenly <span style={{fontSize: 28, color: GREY}}>· rent, utilities, insurance</span></div>
-          <div style={{display: 'flex', gap: 30, marginTop: 18}}>
-            <Column who="He" pay={7000} left={4000} pIn={a} pBill={bills} pLeft={lh}/>
-            <Column who="She" pay={3500} left={500} pIn={b} pBill={bills} pLeft={ls} alarm/>
-          </div>
+        <Box w={CW} style={{padding: '24px 26px 26px'}}>
+          <div style={{fontSize: 36, fontWeight: 800, letterSpacing: -0.5}}>Bills: <span style={{color: C.orange}}>$6,000</span> a month, split evenly</div>
+          <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>rent, utilities, insurance · $3,000 each</div>
+          <div style={{height: 2, background: DIV, margin: '18px 0 18px'}}/>
+          <Person$ who="He" pay={7000} left={4000} pIn={a} pBill={bills} pLeft={lh}/>
+          <div style={{height: 26}}/>
+          <Person$ who="She" pay={3500} left={500} pIn={b} pBill={bills} pLeft={ls} alarm/>
         </Box>
       </div>
-      <Pair y={1440} h={340} him={f >= ln(56) ? 'happy' : 'neutral'} her={f >= ln(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(60)}/>
+      <Pair y={1330} h={340} him={f >= ln(56) ? 'happy' : 'neutral'} her={f >= ln(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(60)}/>
     </AbsoluteFill>
   );
 };
@@ -274,8 +285,8 @@ const Keeps: React.FC<{p: number; he: number; she: number}> = ({p, he, she}) => 
   <div style={{display: 'flex', gap: 20, opacity: Math.min(p * 1.6, 1), transform: `translateY(${(1 - Math.min(p, 1)) * 40}px)`}}>
     {([['He keeps', he], ['She keeps', she]] as [string, number][]).map(([a, v]) => (
       <div key={a} style={{flex: 1, background: WHITE, borderRadius: 24, padding: '14px 24px', boxShadow: SHADOW}}>
-        <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>{a}</div>
-        <div style={{fontSize: 56, fontWeight: 800, letterSpacing: -1.5, color: C.ink}}>{usd(v)}</div>
+        <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>{a}</div>
+        <div style={{fontSize: 52, fontWeight: 700, letterSpacing: -1.5, color: C.ink}}>{usd(v)}</div>
       </div>))}
   </div>
 );
@@ -287,8 +298,8 @@ const Steps: React.FC = () => {
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(65)), show(ln(75)), show(ln(92)), 0]} q4={1} hot={hot}/></div>
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1440}}><Keeps p={keeps} he={3000} she={1500}/></div>
-      <Pair y={1640} h={240} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1266}}><Keeps p={keeps} he={3000} she={1500}/></div>
+      <Pair y={1430} h={300} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
     </AbsoluteFill>
   );
 };
@@ -297,9 +308,9 @@ const Steps: React.FC = () => {
 const Job: React.FC<{p: number; t: string; v: string; sub: string; dim?: boolean; children?: React.ReactNode}> = ({p, t, v, sub, dim, children}) => (
   <div style={{position: 'relative', flex: 1, background: WHITE, borderRadius: 26, padding: '20px 24px', boxShadow: SHADOW, opacity: Math.min(p * 1.5, 1) * (dim ? 0.6 : 1),
     transform: `translateY(${(1 - Math.min(p, 1)) * 50}px)`}}>
-    <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>{t}</div>
-    <div style={{fontSize: 66, fontWeight: 800, letterSpacing: -2, color: C.ink, marginTop: 4}}>{v}</div>
-    <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>{sub}</div>
+    <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>{t}</div>
+    <div style={{fontSize: 64, fontWeight: 700, letterSpacing: -2, color: C.ink, marginTop: 2}}>{v}</div>
+    <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>{sub}</div>
     {children}
   </div>
 );
@@ -329,17 +340,17 @@ const Share: React.FC = () => {
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(138) ? 1 : f >= ln(125) ? 0.6 : 0]} q4={1} hot={3} compact/></div>
-      <div style={{position: 'absolute', left: GRID.l, top: 1345, width: CW}}>
+      <div style={{position: 'absolute', left: GRID.l, top: 1262, width: CW}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
-          <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>$5,000 − $3,500</div>
-          <div style={{fontSize: 52, fontWeight: 800, color: C.ink, letterSpacing: -1.5}}>$1,500 a month given up</div>
+          <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>$5,000 − $3,500</div>
+          <div style={{fontSize: 46, fontWeight: 700, color: C.ink, letterSpacing: -1.2}}>$1,500 a month given up</div>
           <div style={{position: 'relative', height: 26, marginTop: 14, borderRadius: 13, background: ROW, overflow: 'hidden'}}>
             <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${50 * half}%`, background: C.orange}}/>
             <div style={{position: 'absolute', left: 'calc(50% - 2px)', top: 0, bottom: 0, width: 4, background: C.ink, opacity: half}}/>
           </div>
           <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 10, opacity: Math.min(move * 1.6, 1)}}>
-            <span style={{fontSize: 36, fontWeight: 800, color: C.orange}}>He covers half: $750</span>
-            <span style={{fontSize: 28, fontWeight: 800, color: GREY, alignSelf: 'flex-end'}}>example rule</span>
+            <span style={{fontSize: 34, fontWeight: 600, color: C.orange}}>He covers half: $750</span>
+            <span style={{fontSize: 26, fontWeight: 500, color: GREY, alignSelf: 'flex-end'}}>example rule</span>
           </div>
         </div>
       </div>
@@ -362,7 +373,7 @@ const Final: React.FC = () => {
     <AbsoluteFill>
       {exOut < 1 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: 1 - exOut}}><Formula fills={[1, 1, 1, 1]} result={result}/></div>}
       {rule > 0 && <div style={{position: 'absolute', left: GRID.l, top: 640, opacity: rule, transform: `translateY(${(1 - rule) * 24}px)`}}><RuleCard/></div>}
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1440, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1266, opacity: keepsOut, transform: `scale(${k ? 1 + 0.04 * Math.sin(Math.min(flip, 1) * Math.PI) : 1})`}}><Keeps p={1} he={3000 - 750 * k} she={1500 + 750 * k}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: PILL_Y, display: 'flex', justifyContent: 'center'}}><Tag p={tryIt} t="Send this to your partner" size={34}/></div>
     </AbsoluteFill>
   );

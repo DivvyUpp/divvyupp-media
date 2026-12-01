@@ -8,7 +8,7 @@ export const fontFamily = 'Plus Jakarta Sans';
 if (typeof document !== 'undefined' && !(window as unknown as {__djFonts?: boolean}).__djFonts) {
   (window as unknown as {__djFonts?: boolean}).__djFonts = true;
   const handle = delayRender('Loading Plus Jakarta Sans');
-  Promise.all([700, 800].map(w => new FontFace(fontFamily, `url(${staticFile(`fonts/plus-jakarta-sans-latin-${w}-normal.woff2`)}) format('woff2')`,
+  Promise.all([500, 600, 700, 800].map(w => new FontFace(fontFamily, `url(${staticFile(`fonts/plus-jakarta-sans-latin-${w}-normal.woff2`)}) format('woff2')`,
     {weight: String(w)}).load().then(face => document.fonts.add(face))))
     .then(() => continueRender(handle))
     .catch(err => { console.error(err); continueRender(handle); });
