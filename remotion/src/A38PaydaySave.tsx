@@ -7,8 +7,8 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a38.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, WHITE, GREY,
-  bounce, soft, sp, useCurrentFrame, interpolate, CL, C, fontFamily, GRID, Word} from './artifactkit';
+import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, SHADOW, WHITE, GREY,
+  bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[10, 10, '58'], [47, 50, '127,000'], [58, 60, '$1.40'], [63, 63, '58'], [67, 68, '$81.'], [72, 73, '$32.57,'],
@@ -31,18 +31,23 @@ const Dots: React.FC<{n: number}> = ({n}) => (
     {Array.from({length: 58}, (_, i) => <div key={i} style={{width: 34, height: 34, borderRadius: 17, background: i < n ? C.orange : '#EEE7DF'}}/>)}
   </div>
 );
+// opening (polish pass 2): the month's round-ups pop in one by one and the counter runs; small "+$1.40" saves float up
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const n = 58;   // frame 0 shows the full month; the dots pulse once on 'Fifty-eight'
-  const pulse = 1 + 0.04 * Math.max(0, Math.sin(Math.min(1, Math.max(0, (f - ln(10)) / 12)) * Math.PI));
+  const n = Math.min(58, 18 + Math.floor(Math.max(0, f) * 1.4));
+  const rise = (k: number) => { const t = ((f + k * 17) % 50) / 50; return {o: Math.sin(t * Math.PI), y: -t * 70}; };
   return (
     <AbsoluteFill>
-      <At y={660}><div style={{background: WHITE, borderRadius: 28, padding: '22px 26px', boxShadow: '0 14px 34px rgba(60,30,10,0.13)'}}>
+      <At y={660}><Float amp={4} period={90}><div style={{position: 'relative', background: WHITE, borderRadius: 28, padding: '26px 30px', boxShadow: SHADOW}}>
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-          <span style={{fontSize: 30, fontWeight: 700, color: GREY}}>Round-ups this month</span><span style={{fontSize: 56, fontWeight: 700, color: C.ink}}>{n}</span></div>
-        <div style={{transform: `scale(${pulse})`, transformOrigin: 'left center'}}><Dots n={n}/></div></div></At>
-      <Center y={1080}><Tag p={sp(f, ln(15), bounce)} t="Feels like a lot" orange/></Center>
-      <One who="her" mood="happy" y={1200} h={410}/>
+          <span style={{fontSize: 32, fontWeight: 700, color: GREY}}>Round-ups this month</span><span style={{fontSize: 64, fontWeight: 700, color: C.ink}}>{n}</span></div>
+        <Dots n={n}/>
+        {n < 58 && [0, 1].map(k => { const r = rise(k); return (
+          <div key={k} style={{position: 'absolute', right: 30 + k * 150, top: -40 + r.y, opacity: r.o, fontSize: 30, fontWeight: 700, color: WHITE, background: C.orange,
+            borderRadius: 999, padding: '6px 16px', boxShadow: '0 8px 18px rgba(60,30,10,0.16)'}}>+$1.40</div>); })}
+      </div></Float></At>
+      <Center y={1130}><Tag p={sp(f, ln(15), bounce)} t="Feels like a lot" orange/></Center>
+      <One who="her" mood="happy" y={1260} h={380}/>
     </AbsoluteFill>
   );
 };
@@ -62,7 +67,7 @@ const Study: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={650} p={head}><BarsCard head="In one savings app" sub="CFPB · 127,243 savings goals · a link, not a test" max={170}
-        bars={[{label: 'Round-ups: $1.40 × about 58', text: '≈ $81 a month', v: 81, p: a}, {label: 'Fixed transfers: $32.57 × about 5', text: '≈ $163 a month', v: 163, p: b, hot: true}]}/></At>
+        bars={[{label: 'Round-ups: $1.40 × ~58', text: '≈ $81 a month', v: 81, p: a}, {label: 'Fixed: $32.57 × ~5', text: '≈ $163 a month', v: 163, p: b, hot: true}]}/></At>
       <One who="her" mood={f >= ln(80) ? 'confused' : 'neutral'} y={1190} h={400} from={S3 + 6} changedAt={ln(80)}/>
     </AbsoluteFill>
   );
@@ -91,8 +96,8 @@ const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any savings app"><Strip title="Tonight: check what your round-ups saved last month" p={sp(f, S6 + 4, soft)}/></Formula></At>
-      <Center y={1330}><Tag p={sp(f, ln(140), bounce)} t="Send this to the friend whose app saves for them" size={30}/></Center>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any savings app"><Strip title="Tonight: check what your round-ups saved last month" p={sp(f, S6 + 4, soft)}/>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(140), bounce)} t="Send this to the friend whose app saves for them" size={30}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1300} h={340}/></div>
     </AbsoluteFill>
   );

@@ -95,27 +95,27 @@ const PillTag: React.FC<{t: string; o?: number}> = ({t, o = 1}) => (
 );
 export const Row: React.FC<{n: number; r: RowSpec; p: number; hot?: boolean; first?: boolean; s?: number; tight?: boolean; tag?: string; tagO?: number; hint?: string; hintO?: number}> =
   ({n, r, p, hot, first, s = 1, tight, tag, tagO = 1, hint, hintO = 0}) => (
-  <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 20, padding: tight ? '11px 0' : '15px 0', minHeight: tight ? 78 : 96, boxSizing: 'border-box',
+  <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 22, padding: tight ? '12px 0' : '18px 0', minHeight: tight ? 88 : 120, boxSizing: 'border-box',
     borderTop: first ? 'none' : `2px solid ${DIV}`, opacity: s, transform: `translateX(${(1 - s) * 50}px)`}}>
     {hot && <div style={{position: 'absolute', left: -26, top: 10, bottom: 10, width: 6, borderRadius: 3, background: C.orange}}/>}
-    <div style={{width: 46, height: 46, borderRadius: 23, flexShrink: 0, background: p > 0.5 ? (hot ? C.orange : C.ink) : WHITE, color: p > 0.5 ? WHITE : SOFT,
-      border: p > 0.5 ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 24, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
+    <div style={{width: 52, height: 52, borderRadius: 26, flexShrink: 0, background: p > 0.5 ? (hot ? C.orange : C.ink) : WHITE, color: p > 0.5 ? WHITE : SOFT,
+      border: p > 0.5 ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 26, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
     <div style={{flex: 1, minWidth: 0}}>
       {p > 0 ? <>
-        <div style={{fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{r.label}{tag && tagO > 0 && <PillTag t={tag} o={Math.min(tagO, 1)}/>}</div>
-        {p >= 1 && <div style={{fontSize: tight ? 36 : 40, fontWeight: 600, color: C.orange, letterSpacing: -0.6, lineHeight: 1.15}}>{r.value}</div>}
-        {p >= 1 && r.sub && <div style={{fontSize: 28, fontWeight: 500, color: GREY, marginTop: 2}}>{r.sub}</div>}
-      </> : <div style={{fontSize: 32, fontWeight: 600, color: SOFT}}>Step {n}{hint && hintO > 0 && <span style={{color: C.orange, opacity: Math.min(hintO, 1)}}> · {hint}</span>}</div>}
+        <div style={{fontSize: tight ? 27 : 30, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{r.label}{tag && tagO > 0 && <PillTag t={tag} o={Math.min(tagO, 1)}/>}</div>
+        {p >= 1 && <div style={{fontSize: tight ? 38 : 46, fontWeight: 600, color: C.orange, letterSpacing: -0.8, lineHeight: 1.12}}>{r.value}</div>}
+        {p >= 1 && r.sub && <div style={{fontSize: tight ? 28 : 30, fontWeight: 500, color: GREY, marginTop: 2}}>{r.sub}</div>}
+      </> : <div style={{fontSize: tight ? 32 : 38, fontWeight: 600, color: SOFT}}>Step {n}{hint && hintO > 0 && <span style={{color: C.orange, opacity: Math.min(hintO, 1)}}> · {hint}</span>}</div>}
     </div>
   </div>
 );
 export const Formula: React.FC<{title: string; rows: RowSpec[]; fills: number[]; slots?: number[]; hot?: number; tight?: boolean; side?: string;
   tags?: (string | undefined)[]; tagO?: number[]; hints?: (string | undefined)[]; hintO?: number[]; children?: React.ReactNode}> =
   ({title, rows, fills, slots, hot = -1, tight, side, tags = [], tagO = [], hints = [], hintO = [], children}) => (
-  <Box w={CW} style={{padding: tight ? '20px 26px 18px' : '26px 26px 20px'}}>
-    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 4}}>
-      <div style={{fontSize: tight ? 42 : 46, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>{title}</div>
-      {side && <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>{side}</div>}
+  <Box w={CW} style={{padding: tight ? '22px 28px 20px' : '30px 30px 24px'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 6}}>
+      <div style={{fontSize: tight ? 44 : 52, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>{title}</div>
+      {side && <div style={{fontSize: 28, fontWeight: 600, color: GREY}}>{side}</div>}
     </div>
     {rows.map((r, i) => <Row key={r.label} n={i + 1} r={r} p={Math.min(fills[i] ?? 0, 1)} hot={hot === i} first={i === 0} s={Math.min(slots?.[i] ?? 1, 1)} tight={tight}
       tag={tags[i]} tagO={tagO[i] ?? 1} hint={hints[i]} hintO={hintO[i] ?? 0}/>)}
@@ -125,12 +125,12 @@ export const Formula: React.FC<{title: string; rows: RowSpec[]; fills: number[];
 // the black strip at the foot of a card (the plan, or "check tonight")
 export const Strip: React.FC<{title: string; cells?: [string, string][]; p?: number; firstOrange?: boolean}> = ({title, cells, p = 1, firstOrange = true}) => (
   <div style={{marginTop: 10, padding: '14px 20px 16px', borderRadius: 20, background: C.ink, color: WHITE, opacity: Math.min(p * 1.6, 1)}}>
-    <div style={{fontSize: 30, fontWeight: 600}}>{title}</div>
+    <div style={{fontSize: 32, fontWeight: 600, lineHeight: 1.25}}>{title}</div>
     {cells && <div style={{display: 'flex', marginTop: 10, borderTop: `2px solid ${DARK_LINE}`, paddingTop: 10}}>
       {cells.map(([a, sub], i) => (
         <div key={a} style={{flex: 1, paddingLeft: i ? 16 : 0, borderLeft: i ? `2px solid ${DARK_LINE}` : 'none', marginLeft: i ? 16 : 0}}>
-          <div style={{fontSize: 32, fontWeight: 700, color: i === 0 && firstOrange ? C.orange : WHITE, letterSpacing: -0.5, lineHeight: 1.15}}>{a}</div>
-          <div style={{fontSize: 26, fontWeight: 500, color: DARK_SUB}}>{sub}</div>
+          <div style={{fontSize: 34, fontWeight: 700, color: i === 0 && firstOrange ? C.orange : WHITE, letterSpacing: -0.5, lineHeight: 1.15}}>{a}</div>
+          <div style={{fontSize: 28, fontWeight: 500, color: DARK_SUB}}>{sub}</div>
         </div>))}
     </div>}
   </div>
@@ -139,29 +139,30 @@ export const Strip: React.FC<{title: string; cells?: [string, string][]; p?: num
 // ---------------- evidence: a white panel with labelled bars ----------------
 export type Bar = {label: string; text: string; v: number; p: number; hot?: boolean};
 export const BarsCard: React.FC<{head: string; sub?: string; bars: Bar[]; max: number; foot?: string; footP?: number}> = ({head, sub, bars, max, foot, footP = 0}) => (
-  <Box w={CW} style={{padding: '24px 26px 24px'}}>
-    <div style={{fontSize: 34, fontWeight: 800, letterSpacing: -0.5, color: C.ink}}>{head}</div>
-    {sub && <div style={{fontSize: 28, fontWeight: 500, color: GREY}}>{sub}</div>}
-    <div style={{height: 2, background: DIV, margin: '16px 0 6px'}}/>
+  <Box w={CW} style={{padding: '30px 30px 30px'}}>
+    <div style={{fontSize: 42, fontWeight: 800, letterSpacing: -0.8, color: C.ink, lineHeight: 1.15}}>{head}</div>
+    {sub && <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 4}}>{sub}</div>}
+    <div style={{height: 2, background: DIV, margin: '20px 0 8px'}}/>
     {bars.map((b, i) => (
-      <div key={b.label} style={{marginTop: i ? 16 : 8}}>
-        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-          <span style={{fontSize: 28, fontWeight: 600, color: GREY}}>{b.label}</span>
-          <span style={{fontSize: 44, fontWeight: 700, letterSpacing: -1, color: b.hot ? C.orange : C.ink, opacity: Math.min(b.p * 1.6, 1)}}>{b.text}</span>
+      <div key={b.label} style={{marginTop: i ? 24 : 10}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 16}}>
+          <span style={{flex: 1, fontSize: 32, fontWeight: 600, color: GREY, lineHeight: 1.2}}>{b.label}</span>
+          <span style={{whiteSpace: 'nowrap', fontSize: 52, fontWeight: 700, letterSpacing: -1, color: b.hot ? C.orange : C.ink, opacity: Math.min(b.p * 1.6, 1)}}>{b.text}</span>
         </div>
-        <div style={{height: 26, marginTop: 6, borderRadius: 10, background: ROW, overflow: 'hidden'}}>
+        <div style={{height: 36, marginTop: 8, borderRadius: 12, background: ROW, overflow: 'hidden'}}>
           <div style={{height: '100%', width: `${(b.v / max) * 100 * Math.min(b.p, 1)}%`, borderRadius: 10, background: b.hot ? C.orange : C.ink}}/>
         </div>
       </div>))}
-    {foot && <div style={{marginTop: 16, fontSize: 30, fontWeight: 700, color: C.ink, opacity: Math.min(footP * 1.6, 1)}}>{foot}</div>}
+    {foot && <div style={{marginTop: 24, padding: '16px 20px', borderRadius: 18, background: C.ink, color: WHITE, fontSize: 34, fontWeight: 700, opacity: Math.min(footP * 1.6, 1),
+      transform: `scale(${0.92 + 0.08 * Math.min(footP, 1)})`, transformOrigin: 'left center'}}>{foot}</div>}
   </Box>
 );
 // a plain white panel with a small grey line, a big value and an optional sub line
-export const Stat: React.FC<{label: string; value: string; sub?: string; orange?: boolean; big?: number}> = ({label, value, sub, orange, big = 56}) => (
-  <div style={{flex: 1, background: WHITE, borderRadius: 24, padding: '16px 24px', boxShadow: SHADOW}}>
-    <div style={{fontSize: 26, fontWeight: 600, color: GREY}}>{label}</div>
+export const Stat: React.FC<{label: string; value: string; sub?: string; orange?: boolean; big?: number}> = ({label, value, sub, orange, big = 64}) => (
+  <div style={{flex: 1, background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
+    <div style={{fontSize: 30, fontWeight: 600, color: GREY, lineHeight: 1.2}}>{label}</div>
     <div style={{fontSize: big, fontWeight: 700, letterSpacing: -1.5, color: orange ? C.orange : C.ink, lineHeight: 1.1}}>{value}</div>
-    {sub && <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>{sub}</div>}
+    {sub && <div style={{fontSize: 30, fontWeight: 500, color: GREY}}>{sub}</div>}
   </div>
 );
 export const Note: React.FC<{title: string; sub?: string; p: number}> = ({title, sub, p}) => (
@@ -170,5 +171,10 @@ export const Note: React.FC<{title: string; sub?: string; p: number}> = ({title,
     {sub && <div style={{fontSize: 26, fontWeight: 500, color: GREY}}>{sub}</div>}
   </div>
 );
+// gentle drift so a panel is never perfectly still (polish pass 2: "pretty static")
+export const Float: React.FC<{amp?: number; period?: number; phase?: number; children: React.ReactNode}> = ({amp = 6, period = 70, phase = 0, children}) => {
+  const f = useCurrentFrame();
+  return <div style={{transform: `translateY(${Math.sin((f + phase) / period * 2 * Math.PI) * amp}px)`}}>{children}</div>;
+};
 export {sp, T, useCurrentFrame, interpolate, CL, ease, C, fontFamily, GRID};
 export type {Word};

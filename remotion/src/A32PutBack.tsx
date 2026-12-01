@@ -7,8 +7,8 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a32.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, Stat, RowSpec, CW, GREY,
-  bounce, soft, sp, useCurrentFrame, interpolate, CL, C, fontFamily, GRID, Word} from './artifactkit';
+import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, Stat, RowSpec, CW, WHITE, GREY,
+  bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[46, 47, '68¢.'], [50, 50, '71¢.'], [59, 61, '$1.13.'], [63, 63, '⅔'], [89, 90, '81¢,'], [92, 94, '$1.14']]);
@@ -25,16 +25,24 @@ const ROWS: RowSpec[] = [
 ];
 const TITLE = 'The Put-It-Back Rule';
 
+// opening (polish pass 2): the candy bar you'd skip online flies into your hand at the register
+const Candy: React.FC = () => (
+  <div style={{width: 210, height: 86, borderRadius: 16, background: C.orange, color: WHITE, display: 'flex', alignItems: 'center', justifyContent: 'center',
+    fontSize: 30, fontWeight: 800, letterSpacing: 2, boxShadow: '0 10px 24px rgba(60,30,10,0.18)'}}>CANDY</div>
+);
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
+  const t = interpolate(f, [ln(6), ln(6) + 20], [0, 1], {...CL, easing: ease});
+  const x = -215 + 430 * t, y = -Math.sin(t * Math.PI) * 120;
   return (
     <AbsoluteFill>
       <At y={660}><div style={{display: 'flex', gap: 20}}>
-        <Stat label="Online" value="You'd skip it" sub="the same candy bar" big={50}/>
-        <div style={{flex: 1, opacity: Math.min(sp(f, ln(6), soft) * 1.5, 1)}}><Stat label="At the register" value="In your hand" sub="already" orange big={50}/></div>
+        <Float amp={5} period={80}><div style={{width: (CW - 20) / 2}}><Stat label="Online" value="You'd skip it" sub="the same candy bar" big={50}/></div></Float>
+        <Float amp={5} period={80} phase={40}><div style={{width: (CW - 20) / 2}}><Stat label="At the register" value="In your hand" sub="already" orange big={50}/></div></Float>
       </div></At>
-      <Center y={960}><Tag p={sp(f, ln(14), bounce)} t="Why?" orange size={44}/></Center>
-      <One who="him" mood={f >= ln(14) ? 'confused' : 'happy'} y={1100} h={460} changedAt={ln(14)}/>
+      <div style={{position: 'absolute', left: 540 - 105 + x, top: 900 + y, transform: `rotate(${-8 + 16 * t}deg)`}}><Candy/></div>
+      <Center y={1080}><Tag p={sp(f, ln(14), bounce)} t="Why?" orange size={44}/></Center>
+      <One who="him" mood={f >= ln(14) ? 'confused' : 'happy'} y={1220} h={420} changedAt={ln(14)}/>
     </AbsoluteFill>
   );
 };
@@ -87,8 +95,8 @@ const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any checkout"><Strip title="Caltech lab study: 68¢ for the name, $1.13 for the snack in front of them. Our rule, built on it." p={sp(f, S6 + 4, soft)}/></Formula></At>
-      <Center y={1250}><Tag p={sp(f, ln(128), bounce)} t="Send this to the friend who grabs one more thing" size={30}/></Center>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any checkout"><Strip title="Caltech lab study: 68¢ for the name, $1.13 for the snack in front of them. Our rule, built on it." p={sp(f, S6 + 4, soft)}/>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(128), bounce)} t="Send this to the friend who grabs one more thing" size={30}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="him" mood="happy" y={1230} h={380}/></div>
     </AbsoluteFill>
   );

@@ -8,8 +8,8 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a35.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, WHITE, GREY,
-  bounce, soft, sp, useCurrentFrame, interpolate, CL, C, fontFamily, GRID, Word} from './artifactkit';
+import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, BarsCard, RowSpec, CW, DARK_SUB, WHITE, GREY,
+  bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[6, 8, '$500'], [42, 45, '1.4 million'], [95, 96, '$4,000'], [99, 99, '29%'], [101, 102, '18%,'], [103, 104, '$500'],
@@ -35,16 +35,31 @@ const CardPic: React.FC<{name: string; apr: string; dark?: boolean}> = ({name, a
     <div><div style={{fontSize: 26, fontWeight: 600, opacity: 0.75}}>interest rate</div><div style={{fontSize: 72, fontWeight: 700, letterSpacing: -2}}>{apr}</div></div>
   </div>
 );
+// opening (polish pass 2): the two cards swing in, the $500 coin drops, and on "split" it splits toward both cards
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const extra = sp(f, 12, soft), q = sp(f, ln(14), bounce);
+  const inA = Math.min(sp(f, -5, soft), 1), inB = Math.min(sp(f, -1, soft), 1);
+  const coin = sp(f, 8, bounce), q = sp(f, ln(14), bounce);
+  const split = interpolate(f, [ln(14), ln(14) + 16], [0, 1], {...CL, easing: ease});
+  const half = (side: -1 | 1) => (
+    <div style={{position: 'absolute', left: CW / 2 - 90 + side * 230 * split, top: 0, width: 180, textAlign: 'center', opacity: split}}>
+      <div style={{display: 'inline-block', background: C.orange, color: WHITE, borderRadius: 999, padding: '10px 26px', fontSize: 40, fontWeight: 700}}>$250</div>
+    </div>
+  );
   return (
     <AbsoluteFill>
-      <At y={650}><div style={{display: 'flex', gap: 24}}><CardPic name="Card A" apr="29%" dark/><CardPic name="Card B" apr="18%"/></div></At>
-      <Center y={935}><div style={{opacity: Math.min(extra * 1.5, 1), background: WHITE, borderRadius: 24, padding: '14px 30px', boxShadow: '0 14px 34px rgba(60,30,10,0.13)',
-        fontSize: 40, fontWeight: 700, color: C.ink}}>This month: <span style={{color: C.orange}}>$500 extra</span></div></Center>
-      <Center y={1050}><Tag p={q} t="How do you split it?" orange/></Center>
-      <One who="him" mood={f >= ln(14) ? 'confused' : 'neutral'} y={1180} h={420} changedAt={ln(14)}/>
+      <At y={650}><div style={{display: 'flex', gap: 24}}>
+        <div style={{flex: 1, transform: `translateX(${(1 - inA) * -260}px) rotate(${-2 - 6 * (1 - inA)}deg)`}}><Float amp={6} period={84}><CardPic name="Card A" apr="29%" dark/></Float></div>
+        <div style={{flex: 1, transform: `translateX(${(1 - inB) * 260}px) rotate(${2 + 6 * (1 - inB)}deg)`}}><Float amp={6} period={84} phase={40}><CardPic name="Card B" apr="18%"/></Float></div>
+      </div></At>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 950, height: 170}}>
+        <div style={{position: 'absolute', left: CW / 2 - 85, top: (1 - Math.min(coin, 1)) * -120, width: 170, height: 170, borderRadius: 85, background: C.ink, color: WHITE,
+          display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: Math.min(coin * 1.6, 1) * (1 - split), transform: `scale(${0.8 + 0.2 * Math.min(coin, 1.1)})`}}>
+          <div style={{fontSize: 48, fontWeight: 700, color: C.orange}}>$500</div><div style={{fontSize: 26, fontWeight: 600, color: DARK_SUB}}>extra</div></div>
+        {half(-1)}{half(1)}
+      </div>
+      <Center y={1150}><Tag p={q} t="How do you split it?" orange/></Center>
+      <One who="him" mood={f >= ln(14) ? 'confused' : 'neutral'} y={1290} h={360} changedAt={ln(14)}/>
     </AbsoluteFill>
   );
 };
@@ -97,8 +112,8 @@ const End: React.FC = () => {
   const strip = sp(f, ln(149), soft), pill = sp(f, ln(153), bounce);
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any two cards"><Strip title="Tonight: check the rate on each card" p={strip}/></Formula></At>
-      <Center y={1250}><Tag p={pill} t="Send this to whoever pays the card bills" size={34}/></Center>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any two cards"><Strip title="Tonight: check the rate on each card" p={strip}/>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={pill} t="Send this to whoever pays the card bills" size={34}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="him" mood="happy" y={1200} h={400}/></div>
     </AbsoluteFill>
   );

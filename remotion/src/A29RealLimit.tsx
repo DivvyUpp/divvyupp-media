@@ -7,8 +7,8 @@ import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
 import {Frost, Headline} from './reelkit';
 import wordsJson from './words_a29.json';
-import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, Stat, RowSpec, CW, WHITE, GREY,
-  bounce, soft, sp, useCurrentFrame, interpolate, CL, C, fontFamily, GRID, Word} from './artifactkit';
+import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, One, Formula, Strip, Stat, RowSpec, CW, SHADOW, ROW, WHITE, GREY,
+  bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
 
 const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[8, 10, '$2,000.'], [47, 47, '1990s'], [57, 60, '10–14¢'], [76, 78, '$2,000,'], [80, 85, '$200–$280']]);
@@ -33,15 +33,25 @@ const Phone: React.FC<{p: number}> = ({p}) => (
       <div style={{fontSize: 40, fontWeight: 700, color: C.ink, lineHeight: 1.15}}>Good news! Your credit limit went up <span style={{color: C.orange}}>$2,000</span>.</div></div>
   </div>
 );
+// opening (polish pass 2): the notification drops in with a ping, then the limit bar grows by +$2,000
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const q = sp(f, ln(21), bounce);
+  const drop = Math.min(sp(f, -4, bounce), 1.08), ping = interpolate(f, [4, 26], [0, 1], CL);
+  const grow = interpolate(f, [ln(8), ln(8) + 18], [0, 1], {...CL, easing: ease});
   return (
     <AbsoluteFill>
-      <At y={660}><Phone p={sp(f, 2, soft)}/></At>
-      <Center y={960}><Tag p={sp(f, ln(11), bounce)} t="“I never go near my limit.”" size={34}/></Center>
-      <Center y={1060}><Tag p={q} t="So it doesn't matter?" orange/></Center>
-      <One who="her" mood={f >= ln(11) ? 'happy' : 'neutral'} y={1190} h={420} changedAt={ln(11)}/>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 650 + (1 - drop) * -180, opacity: Math.min(drop * 1.6, 1)}}>
+        <div style={{position: 'absolute', left: 38, top: 38, width: 76, height: 76, borderRadius: 38, border: `4px solid ${C.orange}`, opacity: 1 - ping, transform: `scale(${1 + ping * 1.4})`}}/>
+        <Phone p={1}/></div>
+      <At y={905}><Float amp={4} period={90}><div style={{background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}><span style={{fontSize: 30, fontWeight: 600, color: GREY}}>Credit limit</span>
+          <span style={{fontSize: 40, fontWeight: 700, color: C.orange, opacity: grow}}>+$2,000</span></div>
+        <div style={{display: 'flex', height: 36, marginTop: 12, borderRadius: 12, overflow: 'hidden', background: ROW}}>
+          <div style={{width: '62%', background: C.ink}}/><div style={{width: `${30 * grow}%`, background: C.orange}}/></div>
+      </div></Float></At>
+      <Center y={1120}><Tag p={sp(f, ln(11), bounce)} t="“I never go near my limit.”" size={34}/></Center>
+      <Center y={1210}><Tag p={sp(f, ln(21), bounce)} t="So it doesn't matter?" orange/></Center>
+      <One who="her" mood={f >= ln(11) ? 'happy' : 'neutral'} y={1330} h={330} changedAt={ln(11)}/>
     </AbsoluteFill>
   );
 };
@@ -60,10 +70,12 @@ const Study: React.FC = () => {
   const a = sp(f, S3 + 4, soft), b = sp(f, ln(57), soft), c = sp(f, ln(67), bounce), d = sp(f, ln(80), soft);
   return (
     <AbsoluteFill>
-      <At y={650} p={a}><div style={{fontSize: 30, fontWeight: 700, color: GREY}}>US card accounts · 1990s · on average</div></At>
-      <At y={705} p={b}><Stat label="After a limit increase, debt went up right away" value="+10–14¢" sub="for every new $1 of limit" big={72}/></At>
-      <Center y={1000}><Tag p={c} t="not just for people near their limit" size={32}/></Center>
-      <At y={1100} p={d}><div style={{display: 'flex', gap: 20}}><Stat label="On a +$2,000 limit" value="+$200–$280" sub="more debt, on average · illustrative" orange/></div></At>
+      <At y={650} p={a}><div style={{background: WHITE, borderRadius: 26, padding: '24px 30px', boxShadow: SHADOW}}>
+        <div style={{fontSize: 42, fontWeight: 800, letterSpacing: -0.8, color: C.ink}}>What happened after a limit increase</div>
+        <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 4}}>US card accounts · 1990s · on average</div></div></At>
+      <At y={860} p={b}><Stat label="Debt went up right away" value="+10–14¢" sub="for every new $1 of limit" big={72}/></At>
+      <Center y={1100}><Tag p={c} t="not just for people near their limit" size={32}/></Center>
+      <At y={1190} p={d}><div style={{display: 'flex', gap: 20}}><Stat label="On a +$2,000 limit" value="+$200–$280" sub="more debt, on average · illustrative" orange/></div></At>
     </AbsoluteFill>
   );
 };
@@ -90,8 +102,8 @@ const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any card"><Strip title="Tonight: find your real limit and set the alert" p={sp(f, S6 + 4, soft)}/></Formula></At>
-      <Center y={1250}><Tag p={sp(f, ln(131), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></Center>
+      <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1]} side="any card"><Strip title="Tonight: find your real limit and set the alert" p={sp(f, S6 + 4, soft)}/>
+        <div style={{display: 'flex', justifyContent: 'center', marginTop: 22}}><Tag p={sp(f, ln(131), bounce)} t="Send this to the friend who never goes near their limit" size={30}/></div></Formula></At>
       <div style={{opacity: interpolate(f, [S6, S6 + 8], [1, 0], CL)}}><One who="her" mood="happy" y={1230} h={380}/></div>
     </AbsoluteFill>
   );
