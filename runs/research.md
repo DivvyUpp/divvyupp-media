@@ -35,7 +35,7 @@ environment's network settings."
      groceries."). A study that can't be told as such a pair fails Gate 1. **Guess test at Gate 1 (Srini, 2026-11-30;
      never overridden):** give a fresh subagent only the pair and the planned opening line (no study name, no
      result) and ask it to guess the ending. If it names the result's direction or twist, the row is gate1-fail
-     "guessable" (PLAYBOOK Contrast-pair rule 9); write its guess on the row. Prefer surprising results with a fun or
+     "guessable" (PLAYBOOK Contrast-pair rule 9); write its guess on the row. **What passes (pass 6, 2026-12-01: 2 of 31):** reversals of a famous claim the reader also believes (the $75K happiness plateau) and "the effect everyone expects was absent" results. Readers know the nudge literature and guess "defaults/anchoring/comparison/visibility/windfalls get spent" results. Search four areas each pass (spending; couples and family; debt, saving and investing; income, happiness and overturned advice); see `research/2026-12-01-counterintuitive-pass.md`. Prefer surprising results with a fun or
      concrete move; skip advice everyone already knows.
      **Gate 1 decides, not Srini (Srini, 2026-11-30):** run Gate 1 (`VIEWER-FIRST.md`: the Stranger Test and the
      share brief) on each new pitch, and on every older row still **pitched** or **blocked-source** (oldest first, up
