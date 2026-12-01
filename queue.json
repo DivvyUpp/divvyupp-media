@@ -1104,7 +1104,6 @@
   "gate2_score": 21.4,
   "gate3_score": 39.8,
   "playbook_score_video": 86,
-  "not_before": "09:00",
-  "approved_note": "Srini approved 2026-12-01 ~03:00 ET in chat: 'approve the current reel with the fair split... add that to the 9 am slot tomorrow morning' (read as the next 9 am: 2026-12-01 09:00 ET)."
+  "approved_note": "Srini approved 2026-12-01 ~03:00 ET in chat: 'approve the current reel with the fair split... add that to the 9 am slot tomorrow morning' (read as the next 9 am: 2026-12-01 09:00 ET). The Post routine's 9am slot fires at 08:57 ET, so no not_before (09:00 would have pushed it to 11:57)."
  }
 ]
