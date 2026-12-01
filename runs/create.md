@@ -169,6 +169,11 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
 3. `npx tsc -p .`, then a still at every beat; look at every still against the house rules in the README (something
    new every 0.5-1 s, first screen never empty, true-scale charts, no white-on-white pills, safe zones, consistent
    terms). Fix, then render `reels/<id>.mp4` and the designed cover `reels/<id>_cover.jpg`.
+3a. **Voice check (Srini, 2026-12-01: "weird audio glitches in the mid"):** speed the voice only with the hook's
+   `speed` (house voice: 1.32 for a brisk read); never run `atempo` on the mixed track afterwards: it time-stretches the
+   music bed and makes it warble. Then transcribe `remotion/public/<short>.wav` (OpenAI `whisper-1`, word timestamps)
+   and diff it against the script; a garbled or missing word (C01's first take turned "twenty-two fifty" into
+   "6,000") means a new take, not a render.
 3b. **Safe-zone check (Srini, 2026-12-01: "the table looks like it's gonna extend into the Chrome"):** run
    `python3 scripts/zone_check.py reels/<id>.mp4 --every 0.5 --out runlog/<today>/<id>-zones.png` (needs Pillow). It
    fails if any panel sits in Instagram's covered zones (PLAYBOOK checklist 10: top 255 px, below y 1660, right rail
