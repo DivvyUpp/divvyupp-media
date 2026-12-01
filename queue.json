@@ -1065,5 +1065,21 @@
   "first_comment": "📄 The study: Bushong, King, Camerer & Rangel, \"Pavlovian Processes in Consumer Choice,\" American Economic Review, 2010\nhttps://www.aeaweb.org/articles?id=10.1257/aer.100.4.1556",
   "note": "Create pass 5 (2026-11-30). Gates: see hypotheses/2026-11-30.md Pass 5. Waiting for Srini's review.",
   "approved_note": "Srini 2026-11-30 ~17:18 ET in chat: \"all the 4 queued videos look good, approve them for posting in the next slots\""
+ },
+ {
+  "kind": "main",
+  "status": "pending_review",
+  "post_date": "2026-12-01",
+  "format": "remotion",
+  "hypothesis": "hypotheses/2026-11-30.md",
+  "id": "2026-11-30-s42-gap",
+  "file": "reels/2026-11-30-s42-gap.mp4",
+  "cover": "reels/2026-11-30-s42-gap_cover.jpg",
+  "spec": "hooks/2026-11-30-s42-gap.json",
+  "lane": "exploit",
+  "hook": "She saves every dollar. He spends every dollar. Who starts the money fights? (Study Reel S42, first Contrast-pair format Reel)",
+  "caption": "She saves every dollar. He spends every dollar. Who starts the money fights?\n\nIn surveys that included 1,209 married people, savers and spenders tended to marry each other. And the bigger the gap between a couple's scores on a saver-to-spender scale, the more they disagreed about money, which went with a less happy marriage. Caveat: surveys, so it predicts, it doesn't prove, and the researchers say these marriages are not doomed. The couple and the $180 charge are an example.\n\nTry it: tonight, each of you rate yourself from 1 (saver) to 10 (spender). Then talk about the gap, not about who's wrong. (The 1 to 10 is our simple version of the researchers' quiz.)\n\nStudy: Rick, Small & Finkel, \"Fatal (Fiscal) Attraction: Spendthrifts and Tightwads in Marriage,\" Journal of Marketing Research, 2011. Link in the comments.\n\nSend this to your partner. Which one are you?\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #couplesandmoney #moneytips #relationships #research",
+  "tiktok_caption": "She saves every dollar. He spends every dollar. Who starts the money fights?\n\nIn surveys that included 1,209 married people, savers and spenders tended to marry each other. And the bigger the gap between a couple's scores on a saver-to-spender scale, the more they disagreed about money, which went with a less happy marriage. Caveat: surveys, so it predicts, it doesn't prove, and the researchers say these marriages are not doomed. The couple and the $180 charge are an example.\n\nTry it: tonight, each of you rate yourself from 1 (saver) to 10 (spender). Then talk about the gap, not about who's wrong. (The 1 to 10 is our simple version of the researchers' quiz.)\n\nStudy: Rick, Small & Finkel, \"Fatal (Fiscal) Attraction: Spendthrifts and Tightwads in Marriage,\" Journal of Marketing Research, 2011.\n\nSend this to your partner. Which one are you?\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #couplesandmoney #moneytips #relationships #research",
+  "gate3_score": 54.9
  }
 ]

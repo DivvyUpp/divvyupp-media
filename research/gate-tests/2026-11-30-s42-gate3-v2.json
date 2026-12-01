@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Lol okay, what number would you give yourself? I think I’m a 7 on the saver side."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Lol what number would you give me? I’ll guess yours too."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 54.9,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Lol okay, what number would you give yourself? I think I’m a 7 on the saver side."
+  },
+  {
+   "to": "my partner",
+   "message": "Lol what number would you give me? I’ll guess yours too."
+  }
+ ],
+ "weakest": [
+  "story",
+  "stakes",
+  "turn"
+ ],
+ "instruction": 2.0
+}

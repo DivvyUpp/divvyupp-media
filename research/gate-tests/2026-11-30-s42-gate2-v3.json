@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, where would you put us on the saver–spender scale? I’ll tell you my numbers after 😂"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "What number would you give me? I'll tell you mine first 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Okay, where would you put us on the saver–spender scale? I’ll tell you my numbers after 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "What number would you give me? I'll tell you mine first 😂"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}
