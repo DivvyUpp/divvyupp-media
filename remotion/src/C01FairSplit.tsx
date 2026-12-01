@@ -31,6 +31,12 @@ const {at, end} = timing(RAW);
 export const END_C01 = end + 60;   // hold the finished formula 2 extra seconds for a screenshot
 const S2 = at(14) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(105) - 6, S6 = at(123) - 6, S7 = at(143) - 6;
 const GROUPS = autoGroups(W);
+// Lines appear whole, so anything a line states goes on screen when that line appears, not when the word is spoken.
+const ln = (i: number) => {
+  const t = RAW[i].s, k = W.findIndex(w => w.s <= t + 1e-6 && t <= w.e + 1e-6);
+  const g = GROUPS.find(([a, b]) => a <= k && k <= b);
+  return g ? T(W[g[0]].s) - 2 : at(i);
+};
 const KEY = new Set(['50/50', 'unfair', 'four-step', 'fairly,', 'twice', 'income', '$7,000.', '$3,500.', '$6,000.', '$4,000.', '$500.', '$10,500.',
   '2/3', '1/3.', '1/3', '$6,000', '$2,000.', '$3,000', '$1,500.', '$5,000,', 'family?', 'sacrifice.', '$1,500', 'half.', '$750,', '$2,250.', 'sacrifices.']);
 const WHITE = '#FFFFFF', ROW = '#F6F2ED', GREY = C.grey;
@@ -62,10 +68,10 @@ const Line: React.FC = () => {
 };
 const Scene: React.FC<{from: number; to: number; children: React.ReactNode; first?: boolean; last?: boolean}> = ({from, to, children, first, last}) => {
   const f = useCurrentFrame();
-  if (f < from + 4 || f > to + 6) return first && f < to ? <AbsoluteFill>{children}</AbsoluteFill> : null;
-  // the outgoing scene leaves (to-2 .. to+5) before the next one arrives (from+6 .. from+14): never two cards at once
-  const i = first ? 1 : interpolate(f, [from + 6, from + 14], [0, 1], {...CL, easing: ease});
-  const o = last ? 0 : interpolate(f, [to - 2, to + 5], [0, 1], {...CL, easing: Easing.in(Easing.cubic)});
+  if (f < from + 2 || f > to + 2) return first && f < to ? <AbsoluteFill>{children}</AbsoluteFill> : null;
+  // the outgoing scene leaves (to-4 .. to+2) as the next one arrives (from+2 .. from+9): no two cards at once, no blank gap
+  const i = first ? 1 : interpolate(f, [from + 2, from + 9], [0, 1], {...CL, easing: ease});
+  const o = last ? 0 : interpolate(f, [to - 4, to + 2], [0, 1], {...CL, easing: Easing.in(Easing.cubic)});
   return <AbsoluteFill style={{opacity: i * (1 - o), transform: `translateY(${(1 - i) * 60 - o * 60}px)`}}>{children}</AbsoluteFill>;
 };
 const Tag: React.FC<{p: number; t: string; orange?: boolean; size?: number}> = ({p, t, orange, size = 38}) => (
@@ -191,9 +197,9 @@ const Column: React.FC<{who: string; pay: number; left: number; pIn: number; pBi
 };
 const Numbers: React.FC = () => {
   const f = useCurrentFrame();
-  const a = sp(f, at(38), soft), b = sp(f, at(43), soft);
-  const bills = interpolate(f, [at(48), at(51) + 8], [0, 1], {...CL, easing: ease});
-  const lh = sp(f, at(56), bounce), ls = sp(f, at(60), bounce);
+  const a = sp(f, ln(38), soft), b = sp(f, ln(43), soft);
+  const bills = interpolate(f, [ln(48), ln(48) + 12], [0, 1], {...CL, easing: ease});
+  const lh = sp(f, ln(56), bounce), ls = sp(f, ln(60), bounce);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650}}>
@@ -205,7 +211,7 @@ const Numbers: React.FC = () => {
           </div>
         </Box>
       </div>
-      <Pair y={1440} h={340} him={f >= at(56) ? 'happy' : 'neutral'} her={f >= at(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={at(60)}/>
+      <Pair y={1440} h={340} him={f >= ln(56) ? 'happy' : 'neutral'} her={f >= ln(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(60)}/>
     </AbsoluteFill>
   );
 };
@@ -224,10 +230,10 @@ const Steps: React.FC = () => {
   const f = useCurrentFrame();
   const show = (k: number) => (f >= k ? 1 : 0);
   const hot = f >= at(98) ? -1 : f >= at(82) ? 2 : f >= at(69) ? 1 : f >= at(62) ? 0 : -1;
-  const keeps = sp(f, at(98), bounce);
+  const keeps = sp(f, ln(98), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(at(65)), show(at(75)), show(at(92)), 0]} q4={1} hot={hot}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[show(ln(65)), show(ln(75)), show(ln(92)), 0]} q4={1} hot={hot}/></div>
       <div style={{position: 'absolute', left: GRID.l, width: 940, top: 1465}}><Keeps p={keeps} he={3000} she={1500}/></div>
       <Pair y={1640} h={240} him="neutral" her={f >= at(103) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={at(103)}/>
     </AbsoluteFill>
@@ -246,7 +252,7 @@ const Job: React.FC<{p: number; t: string; v: string; sub: string; dim?: boolean
 );
 const Rehook: React.FC = () => {
   const f = useCurrentFrame();
-  const job = sp(f, at(112), soft), pay = sp(f, at(116), bounce), no = sp(f, at(117) + 6, bounce), fam = sp(f, at(119), bounce), now = sp(f, S5 + 4, soft);
+  const job = sp(f, at(112), soft), pay = sp(f, ln(116), bounce), no = sp(f, at(117) + 6, bounce), fam = sp(f, at(119), bounce), now = sp(f, S5 + 4, soft);
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 660, width: 940, display: 'flex', gap: 24}}>
@@ -266,10 +272,10 @@ const Rehook: React.FC = () => {
 // ---------------- scene 6: step 4: she gave up $1,500 a month; he covers half, $750 to her money ----------------
 const Share: React.FC = () => {
   const f = useCurrentFrame();
-  const gap = sp(f, at(131), bounce), half = interpolate(f, [at(135), at(137) + 8], [0, 1], {...CL, easing: ease}), move = sp(f, at(138), bounce);
+  const gap = sp(f, ln(131), bounce), half = interpolate(f, [ln(135), ln(135) + 14], [0, 1], {...CL, easing: ease}), move = sp(f, ln(138), bounce);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= at(125) ? 1 : 0]} q4={1} hot={3}/></div>
+      <div style={{position: 'absolute', left: GRID.l, top: 640}}><Formula fills={[1, 1, 1, f >= ln(125) ? 1 : 0]} q4={1} hot={3}/></div>
       <div style={{position: 'absolute', left: GRID.l, top: 1470, width: 940}}>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 26px', boxShadow: SHADOW, opacity: Math.min(gap * 1.6, 1)}}>
           <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>$5,000 − $3,500</div>
@@ -292,9 +298,9 @@ const Share: React.FC = () => {
 const Final: React.FC = () => {
   const f = useCurrentFrame();
   // the amounts switch in one step when the line "Now each of them keeps $2,250" appears (it shows whole): no count-up
-  const k = f >= at(143) - 2 ? 1 : 0;
-  const flip = sp(f, at(143) - 2, bounce);
-  const result = sp(f, at(150) + 2, bounce), line = sp(f, at(153), soft), tryIt = sp(f, at(150), bounce);
+  const k = f >= ln(148) ? 1 : 0;
+  const flip = sp(f, ln(148), bounce);
+  const result = sp(f, at(150) + 2, bounce), line = sp(f, at(153), soft), tryIt = sp(f, ln(150), bounce);
   const keepsOut = interpolate(f, [at(150) - 2, at(150) + 4], [1, 0], CL);
   return (
     <AbsoluteFill>
