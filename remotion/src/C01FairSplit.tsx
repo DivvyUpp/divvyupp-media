@@ -39,8 +39,8 @@ const soft = {damping: 15, stiffness: 140, mass: 0.8};
 // ---------------- the artifact: The Fair Split Formula (filled step by step) ----------------
 const ROWS: [string, string][] = [
   ['Combine take-home pay', '$10,500'],
-  ['Income shares', '67% / 33%'],
-  ['Split the bills', '$4,000 / $2,000'],
+  ['Income shares', 'He 67% · She 33%'],
+  ['Split the bills', 'He $4,000 · She $2,000'],
   ['Agree on personal spending and savings', 'count the unpaid work'],
 ];
 const Formula: React.FC<{fills: number[]; q4?: number; hot?: number; dim?: number}> = ({fills, q4 = 0, hot = -1, dim = 0}) => (
@@ -60,7 +60,7 @@ const Formula: React.FC<{fills: number[]; q4?: number; hot?: number; dim?: numbe
             <div style={{fontSize: i === 3 ? 31 : 34, fontWeight: 800, color: p > 0.05 ? C.ink : C.grey, opacity: 0.35 + 0.65 * p, lineHeight: 1.15}}>{p > 0.05 ? k : 'Step ' + (i + 1)}</div>
             {i === 3 && <div style={{fontSize: 30, fontWeight: 800, color: C.orange, opacity: p, marginTop: 2}}>{v}</div>}
           </div>
-          {i < 3 && <div style={{fontSize: 40, fontWeight: 800, color: C.orange, letterSpacing: -1, whiteSpace: 'nowrap', opacity: p,
+          {i < 3 && <div style={{fontSize: i === 0 ? 40 : 34, fontWeight: 800, color: C.orange, letterSpacing: -1, whiteSpace: 'nowrap', opacity: p,
             transform: `translateY(${(1 - p) * 20}px)`}}>{v}</div>}
           {i === 3 && q4 > 0 && p < 0.5 && <div style={{width: 60, height: 60, borderRadius: 30, background: C.ink, color: '#fff', fontSize: 38, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${q4})`}}>?</div>}
