@@ -1139,7 +1139,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "approved",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1155,7 +1155,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "approved",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1171,7 +1171,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "approved",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
