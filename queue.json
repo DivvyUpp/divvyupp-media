@@ -1146,7 +1146,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "held",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1158,11 +1158,12 @@
     "hook": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right? (Artifact rebuild of S29, Srini 2026-12-01)",
     "caption": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right?\n\nThe study: in US card accounts, debt went up right away after a limit increase, about 10 to 14 cents for every new dollar of limit on average, and not just for people near their limit. On a $2,000 increase, that's about $200 to $280 more debt. (1990s card data, an average effect.)\n\nYour Real Limit:\n1. Your real limit is what you can pay off in full each month.\n2. Set a balance alert at that number.\n3. When the next increase comes, say no. Or keep it, if your balance alert stays at your real limit.\n\nSend this to the friend who says \"I never go near my limit.\"\n\nStudy: Gross & Souleles, Quarterly Journal of Economics, 2002. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#creditcards #creditlimit #personalfinance #moneytips #debt",
     "tiktok_caption": "Your bank just raised your credit limit by $2,000. You never go near your limit, so it doesn't matter. Right?\n\nThe study: in US card accounts, debt went up right away after a limit increase, about 10 to 14 cents for every new dollar of limit on average, and not just for people near their limit. On a $2,000 increase, that's about $200 to $280 more debt. (1990s card data, an average effect.)\n\nYour Real Limit:\n1. Your real limit is what you can pay off in full each month.\n2. Set a balance alert at that number.\n3. When the next increase comes, say no. Or keep it, if your balance alert stays at your real limit.\n\nSend this to the friend who says \"I never go near my limit.\"\n\nStudy: Gross & Souleles, Quarterly Journal of Economics, 2002. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#creditcards #creditlimit #personalfinance #moneytips #debt",
-    "replaces": "2026-11-30-s29-limit"
+    "replaces": "2026-11-30-s29-limit",
+    "hold_reason": "Srini 2026-12-01 14:05 ET: hold to rebuild the first 3 seconds with a two-person opening (hits had skip rate <40%; number/claim openings stalled)."
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "held",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1174,11 +1175,12 @@
     "hook": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot. (Artifact rebuild of S38, Srini 2026-12-01)",
     "caption": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot.\n\nIn one savings app (CFPB, 127,243 savings goals): round-ups averaged $1.40 each, about 58 a month, around $81. Fixed transfers averaged $32.57, about 5 a month, around $163. Goals with a fixed transfer were linked to 1.5 to 3.5 times bigger savings growth in a year. (One app, an association, not an experiment.)\n\nThe Payday Save:\n1. Keep the round-ups. They're a bonus.\n2. Add one fixed transfer every payday.\n3. Start with what your round-ups already save, and raise it with every raise. (Our tip.)\n\nCheck what your round-ups saved last month. Send this to the friend who says \"my app saves for me.\"\n\nSource: CFPB, Consumer Savings App Strategies and Savings Outcomes, 2022. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#savingmoney #savings #personalfinance #moneytips #budgeting",
     "tiktok_caption": "Your app rounds up every coffee. 58 little saves a month. It feels like a lot.\n\nIn one savings app (CFPB, 127,243 savings goals): round-ups averaged $1.40 each, about 58 a month, around $81. Fixed transfers averaged $32.57, about 5 a month, around $163. Goals with a fixed transfer were linked to 1.5 to 3.5 times bigger savings growth in a year. (One app, an association, not an experiment.)\n\nThe Payday Save:\n1. Keep the round-ups. They're a bonus.\n2. Add one fixed transfer every payday.\n3. Start with what your round-ups already save, and raise it with every raise. (Our tip.)\n\nCheck what your round-ups saved last month. Send this to the friend who says \"my app saves for me.\"\n\nSource: CFPB, Consumer Savings App Strategies and Savings Outcomes, 2022. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#savingmoney #savings #personalfinance #moneytips #budgeting",
-    "replaces": "2026-11-30-s38-roundups"
+    "replaces": "2026-11-30-s38-roundups",
+    "hold_reason": "Srini 2026-12-01 14:05 ET: hold to rebuild the first 3 seconds with a two-person opening (hits had skip rate <40%; number/claim openings stalled)."
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "held",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1190,7 +1192,8 @@
     "hook": "You'd skip that candy bar online. At the register, it's already in your hand. Why? (Artifact rebuild of S32, Srini 2026-12-01)",
     "caption": "You'd skip that candy bar online. At the register, it's already in your hand. Why?\n\nA Caltech lab study: students bid real money on snacks. Shown the name: 68 cents. A photo: 71 cents. The real snack in front of them: $1.13, about two-thirds more than the name. In a second test, behind clear plastic (in sight, out of reach): 81 cents. Within reach, bids stayed over a dollar. It's mostly the reach, not the look. (Lab study, students, snacks.)\n\nThe Put-It-Back Rule (our rule, built on the study):\n1. Put it back.\n2. Step back, out of reach.\n3. Still want it a minute later? Buy it.\n\nSend this to the friend who always grabs one more thing at the register.\n\nStudy: Bushong, King, Camerer & Rangel, American Economic Review, 2010. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#impulsebuying #spending #personalfinance #moneytips #savingmoney",
     "tiktok_caption": "You'd skip that candy bar online. At the register, it's already in your hand. Why?\n\nA Caltech lab study: students bid real money on snacks. Shown the name: 68 cents. A photo: 71 cents. The real snack in front of them: $1.13, about two-thirds more than the name. In a second test, behind clear plastic (in sight, out of reach): 81 cents. Within reach, bids stayed over a dollar. It's mostly the reach, not the look. (Lab study, students, snacks.)\n\nThe Put-It-Back Rule (our rule, built on the study):\n1. Put it back.\n2. Step back, out of reach.\n3. Still want it a minute later? Buy it.\n\nSend this to the friend who always grabs one more thing at the register.\n\nStudy: Bushong, King, Camerer & Rangel, American Economic Review, 2010. \n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#impulsebuying #spending #personalfinance #moneytips #savingmoney",
-    "replaces": "2026-11-30-s32-reach"
+    "replaces": "2026-11-30-s32-reach",
+    "hold_reason": "Srini 2026-12-01 14:05 ET: hold to rebuild the first 3 seconds with a two-person opening (hits had skip rate <40%; number/claim openings stalled)."
   },
   {
     "kind": "main",
