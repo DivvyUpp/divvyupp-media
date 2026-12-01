@@ -1,5 +1,6 @@
 // Study Reel S42 (2026-11-30-s42-gap): first Reel in the Contrast-pair format (Srini, 2026-11-30): two-person opening that
-// hides the answer, rehook by 5 s and near the middle. v6 (Srini 2026-11-30): payoff = the fights, not the gap (the paper: the gap's link
+// hides the answer, rehook by 5 s and near the middle. v8: the gap is named 'Spender-Saver Gap' (Srini's word, labelled
+// as ours); payoff = holding agreement on money equal, the gap had no link to marital well-being (Table 1). v6 (Srini 2026-11-30): payoff = the fights, not the gap (the paper: the gap's link
 // to marital well-being runs through disagreement about handling finances; no threshold); move = a number the couple picks (our tip).
 // Study: Rick, Small & Finkel, "Fatal (Fiscal) Attraction: Spendthrifts and Tightwads in Marriage", Journal of Marketing
 // Research 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger
@@ -15,9 +16,9 @@ import wordsJson from './words_s42g.json';
 const W = (wordsJson as Word[]).map(w => (w.w === 'hundred-eighty-dollar' ? {...w, w: '$180'} : w));
 const {at, end} = timing(W);
 export const END_S42G = end;
-const S2 = at(13) - 6, S3 = at(21) - 6, S4 = at(30) - 6, S5 = at(43) - 6, S6 = at(56) - 6, S7 = at(68) - 6, LOOP = END_S42G - 14;
+const S2 = at(13) - 6, S3 = at(21) - 6, S4 = at(30) - 6, S5 = at(45) - 6, S6 = at(60) - 6, S7 = at(72) - 6, LOOP = END_S42G - 14;
 const GROUPS = autoGroups(W);
-const HL = new Set([1, 5, 11, 12, 14, 15, 20, 22, 29, 32, 35, 36, 40, 42, 45, 46, 50, 51, 53, 54, 58, 60, 64, 66, 67, 72, 75]);
+const HL = new Set([1, 5, 11, 12, 14, 15, 20, 22, 29, 32, 37, 38, 42, 44, 48, 49, 51, 55, 56, 59, 62, 64, 68, 70, 71, 76, 79]);
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
 const soft = {damping: 15, stiffness: 140, mass: 0.8};
 
@@ -125,12 +126,12 @@ const Charge: React.FC = () => {
   );
 };
 
-// ---------------- scene 4: 1,209 married people: the further apart, the more they argued about money ----------------
+// ---------------- scene 4: 1,209 married people: the bigger the Spender-Saver Gap, the more they argued about money ----------------
 const Apart: React.FC = () => {
   const f = useCurrentFrame();
-  const card = sp(f, S4 + 2, soft), label = sp(f, at(40), bounce);
-  const gap = interpolate(f, [at(34), at(36) + 10], [0.15, 1], {...CL, easing: ease});
-  const bolts = Math.round(interpolate(f, [at(37), at(42) + 4], [1, 5], CL));
+  const card = sp(f, S4 + 2, soft), label = sp(f, at(42), bounce), name = sp(f, at(37) - 2, bounce);
+  const gap = interpolate(f, [at(35), at(38) + 10], [0.15, 1], {...CL, easing: ease});
+  const bolts = Math.round(interpolate(f, [at(39), at(44) + 4], [1, 5], CL));
   const X = (v: number) => 40 + (v - 1) * 86;   // 1..11 scale across the card
   const her = 6 - 4 * gap, him = 6 + 4 * gap;
   return (
@@ -138,7 +139,7 @@ const Apart: React.FC = () => {
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(card * 1.4, 1), transform: `translateY(${(1 - card) * 160}px)`}}>
         <Box w={940} style={{padding: '26px 30px'}}>
           <div style={{display: 'flex', justifyContent: 'space-between'}}><Cap t="1,209 married people · 1 to 11" c={C.orange}/><Cap t="surveys"/></div>
-          <div style={{position: 'relative', height: 150, marginTop: 14}}>
+          <div style={{position: 'relative', height: 250, marginTop: 14}}>
             <div style={{position: 'absolute', left: 40, right: 40, top: 70, height: 12, borderRadius: 6, background: C.line}}/>
             <div style={{position: 'absolute', left: X(her), width: X(him) - X(her), top: 64, height: 24, borderRadius: 12, background: C.tint, border: `3px solid ${C.orange}`}}/>
             {[[her, 'her', C.orange], [him, 'him', C.ink]].map(([v, t, col]) => (
@@ -146,7 +147,13 @@ const Apart: React.FC = () => {
                 <div style={{fontSize: 26, fontWeight: 800, color: col as string}}>{t}</div>
                 <div style={{width: 40, height: 40, borderRadius: 20, background: col as string, margin: '6px auto 0', border: '5px solid #fff', boxShadow: '0 4px 10px rgba(0,0,0,0.2)'}}/>
               </div>))}
-            <div style={{position: 'absolute', left: 0, right: 0, top: 104, display: 'flex', justifyContent: 'space-between', fontSize: 26, fontWeight: 800}}>
+            <div style={{position: 'absolute', left: X(her), width: X(him) - X(her), top: 98, height: 22, borderLeft: `4px solid ${C.orange}`, borderRight: `4px solid ${C.orange}`,
+              borderBottom: `4px solid ${C.orange}`, borderRadius: '0 0 10px 10px', opacity: Math.min(name * 1.6, 1)}}/>
+            <div style={{position: 'absolute', left: 0, right: 0, top: 132, textAlign: 'center', opacity: Math.min(name * 1.6, 1), transform: `scale(${0.8 + 0.2 * Math.min(name, 1.05)})`}}>
+              <span style={{fontSize: 40, fontWeight: 800, color: C.orange, letterSpacing: -0.5}}>The Spender-Saver Gap</span>
+              <span style={{fontSize: 26, fontWeight: 800, color: C.grey, marginLeft: 14}}>our name for it</span>
+            </div>
+            <div style={{position: 'absolute', left: 0, right: 0, top: 204, display: 'flex', justifyContent: 'space-between', fontSize: 26, fontWeight: 800}}>
               <span style={{color: C.orange}}>1 · SAVER</span><span>SPENDER · 11</span></div>
           </div>
           <div style={{display: 'flex', alignItems: 'center', gap: 22, marginTop: 10, padding: '12px 22px', borderRadius: 20, background: '#F6F2ED', minHeight: 80}}>
@@ -156,13 +163,13 @@ const Apart: React.FC = () => {
         </Box>
         <div style={{marginTop: 20, position: 'relative', height: 70}}><Chip p={label} t="a link in surveys, not proof" x={0} y={0} size={34}/></div>
       </div>
-      <div style={{position: 'absolute', left: 300 - 250 * gap, top: 1250}}><Person who="her" mood={f >= at(40) ? 'frustrated' : 'neutral'} h={380} from={S4 + 4} changedAt={at(40)}/></div>
-      <div style={{position: 'absolute', left: 340 + 250 * gap, top: 1250}}><Person who="him" mood={f >= at(40) ? 'frustrated' : 'neutral'} h={380} from={S4 + 8} changedAt={at(40)}/></div>
+      <div style={{position: 'absolute', left: 300 - 250 * gap, top: 1340}}><Person who="her" mood={f >= at(42) ? 'frustrated' : 'neutral'} h={380} from={S4 + 4} changedAt={at(42)}/></div>
+      <div style={{position: 'absolute', left: 340 + 250 * gap, top: 1340}}><Person who="him" mood={f >= at(42) ? 'frustrated' : 'neutral'} h={380} from={S4 + 8} changedAt={at(42)}/></div>
     </AbsoluteFill>
   );
 };
 
-// ---------------- scene 5: the payoff: the gap wasn't what hurt the marriage; the fights about money were ----------------
+// ---------------- scene 5: the payoff: couples who still agreed on money? the gap made no difference to the marriage ----------------
 const Node: React.FC<{t: string; sub: string; hot?: boolean; dim?: boolean; p: number}> = ({t, sub, hot, dim, p}) => (
   <div style={{opacity: Math.min(p * 1.6, 1) * (dim ? 0.45 : 1), transform: `scale(${0.85 + 0.15 * Math.min(p, 1.05)})`, transformOrigin: 'left center'}}>
     <Box w={520} style={{padding: '18px 26px', border: hot ? `4px solid ${C.orange}` : '4px solid transparent'}}>
@@ -172,34 +179,34 @@ const Node: React.FC<{t: string; sub: string; hot?: boolean; dim?: boolean; p: n
 );
 const Payoff: React.FC = () => {
   const f = useCurrentFrame();
-  const n1 = sp(f, S5 + 3, bounce), n3 = sp(f, at(48), bounce), n2 = sp(f, at(52), bounce);
-  const direct = interpolate(f, [at(45), at(48) + 4], [0, 1], {...CL, easing: ease});
-  const strike = interpolate(f, [at(46), at(46) + 8], [0, 1], {...CL, easing: ease});
-  const chain = interpolate(f, [at(52), at(55) + 6], [0, 1], {...CL, easing: ease});
-  const hedge = sp(f, at(55), bounce);
-  const hot = f >= at(52);
+  const n1 = sp(f, S5 + 3, bounce), n3 = sp(f, S5 + 8, bounce), n2 = sp(f, at(49), bounce);
+  const direct = interpolate(f, [S5 + 6, at(47)], [0, 1], {...CL, easing: ease});
+  const strike = interpolate(f, [at(55), at(55) + 8], [0, 1], {...CL, easing: ease});
+  const chain = interpolate(f, [at(49), at(51) + 6], [0, 1], {...CL, easing: ease});
+  const hedge = sp(f, at(57), bounce);
+  const hot = f >= at(49), calm = f >= at(55);
   const Y1 = 0, Y2 = 210, Y3 = 420;   // node tops inside the column
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, width: 940, height: 560}}>
-        <div style={{position: 'absolute', left: 0, top: Y1}}><Node p={n1} t="The gap" sub="saver vs spender" dim={hot}/></div>
-        <div style={{position: 'absolute', left: 0, top: Y2}}><Node p={n2} t="Money arguments" sub="how to handle money" hot={hot}/></div>
-        <div style={{position: 'absolute', left: 0, top: Y3}}><Node p={n3} t="Less happy marriage" sub="what it predicts" hot={hot}/></div>
+        <div style={{position: 'absolute', left: 0, top: Y1}}><Node p={n1} t="Spender-Saver Gap" sub="how far apart" dim={hot}/></div>
+        <div style={{position: 'absolute', left: 0, top: Y2}}><Node p={n2} t="Agree on money" sub="how to handle it" hot={hot}/></div>
+        <div style={{position: 'absolute', left: 0, top: Y3}}><Node p={n3} t="Happy marriage" sub="what it predicts" hot={hot}/></div>
         <svg width={940} height={600} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
           {/* direct line: gap -> marriage, then struck through */}
           <path d="M 540 60 C 760 60, 760 480, 540 480" fill="none" stroke={C.grey} strokeWidth={6} strokeLinecap="round" pathLength={1}
             strokeDasharray={1} strokeDashoffset={1 - direct} opacity={1 - 0.5 * strike}/>
           <g opacity={strike}><line x1={668} y1={232} x2={748} y2={312} stroke={C.ink} strokeWidth={12} strokeLinecap="round"/>
             <line x1={748} y1={232} x2={668} y2={312} stroke={C.ink} strokeWidth={12} strokeLinecap="round"/></g>
-          {/* the real path: gap -> fights -> marriage */}
+          {/* the path the study found: gap -> agreement on money -> marriage */}
           <path d="M 120 112 L 120 205" stroke={C.orange} strokeWidth={8} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - Math.min(chain * 2, 1)}/>
           <path d="M 120 322 L 120 415" stroke={C.orange} strokeWidth={8} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - Math.max(0, chain * 2 - 1)}/>
         </svg>
-        <div style={{position: 'absolute', left: 780, top: 236, fontSize: 30, fontWeight: 800, color: C.grey, opacity: strike, width: 210, lineHeight: 1.15}}>not on its own</div>
+        <div style={{position: 'absolute', left: 780, top: 236, fontSize: 30, fontWeight: 800, color: C.grey, opacity: strike, width: 210, lineHeight: 1.15}}>no difference if they agree</div>
       </div>
       <Chip p={hedge} t="linked in surveys, not proof" x={GRID.l} y={1220} size={34}/>
-      <div style={{position: 'absolute', left: 150, top: 1320}}><Person who="her" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 6} changedAt={at(52)}/></div>
-      <div style={{position: 'absolute', left: 440, top: 1320}}><Person who="him" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 9} changedAt={at(52)}/></div>
+      <div style={{position: 'absolute', left: 150, top: 1320}}><Person who="her" mood={calm ? 'happy' : 'confused'} h={300} from={S5 + 6} changedAt={at(55)}/></div>
+      <div style={{position: 'absolute', left: 440, top: 1320}}><Person who="him" mood={calm ? 'happy' : 'confused'} h={300} from={S5 + 9} changedAt={at(55)}/></div>
     </AbsoluteFill>
   );
 };
@@ -207,9 +214,9 @@ const Payoff: React.FC = () => {
 // ---------------- scene 6: the move: pick one number together; under it no questions, over it ask first ----------------
 const Move: React.FC = () => {
   const f = useCurrentFrame();
-  const card = sp(f, S6 + 2, soft), line = sp(f, at(57), bounce);
-  const under = interpolate(f, [at(60), at(60) + 8], [0, 1], CL), over = interpolate(f, [at(64), at(64) + 8], [0, 1], CL);
-  const drop = sp(f, at(66) - 6, {damping: 12, stiffness: 160, mass: 0.7}), stamp = sp(f, at(67), bounce);
+  const card = sp(f, S6 + 2, soft), line = sp(f, at(61), bounce);
+  const under = interpolate(f, [at(64), at(64) + 8], [0, 1], CL), over = interpolate(f, [at(68), at(68) + 8], [0, 1], CL);
+  const drop = sp(f, at(70) - 6, {damping: 12, stiffness: 160, mass: 0.7}), stamp = sp(f, at(71), bounce);
   const X = (v: number) => 30 + v / 250 * 820;
   return (
     <AbsoluteFill>
@@ -232,8 +239,8 @@ const Move: React.FC = () => {
         </Box>
       </div>
       <Chip p={stamp} t="$180? He'd have asked first." x={GRID.l} y={1110} orange size={36}/>
-      <div style={{position: 'absolute', left: 140, top: 1240}}><Person who="her" mood={f >= at(67) ? 'happy' : 'neutral'} h={400} from={S6 + 4} changedAt={at(67)}/></div>
-      <div style={{position: 'absolute', left: 560, top: 1240}}><Person who="him" mood={f >= at(67) ? 'happy' : 'neutral'} h={400} from={S6 + 8} changedAt={at(67)}/></div>
+      <div style={{position: 'absolute', left: 140, top: 1240}}><Person who="her" mood={f >= at(71) ? 'happy' : 'neutral'} h={400} from={S6 + 4} changedAt={at(71)}/></div>
+      <div style={{position: 'absolute', left: 560, top: 1240}}><Person who="him" mood={f >= at(71) ? 'happy' : 'neutral'} h={400} from={S6 + 8} changedAt={at(71)}/></div>
     </AbsoluteFill>
   );
 };
@@ -241,10 +248,10 @@ const Move: React.FC = () => {
 // ---------------- scene 7: send it to your partner ----------------
 const Send: React.FC = () => {
   const f = useCurrentFrame();
-  const cite = sp(f, at(73));
+  const cite = sp(f, at(77));
   return (
     <AbsoluteFill>
-      <ShareSheet start={S7 + 2} tap={at(72) + 4} title="What's our number?" sub="under it, no questions; over it, ask first" thumbTop="our number" thumbBottom="$___"
+      <ShareSheet start={S7 + 2} tap={at(76) + 4} title="What's our number?" sub="under it, no questions; over it, ask first" thumbTop="our number" thumbBottom="$___"
         who="Your partner" whoSub="pick it together tonight" initials="YP"/>
       <div style={{position: 'absolute', left: GRID.l, top: 1180, fontFamily, opacity: cite}}>
         <div style={{fontSize: 28, fontWeight: 800, color: C.grey}}>Rick, Small & Finkel</div>
@@ -260,10 +267,10 @@ const SFX: [string, number, number][] = ([
   ['pop', at(5), 0.25], ['pop', at(6), 0.25], ['pop', at(7), 0.25], ['thud', at(8), 0.4],
   ['whoosh', S2, 0.45], ['pop', at(14), 0.35], ['whoosh', at(17) - 2, 0.35],
   ['whoosh', S3, 0.45], ['thud', S3 + 3, 0.5], ['pop', at(24) - 2, 0.35], ['pop', at(26) - 2, 0.35],
-  ['whoosh', S4, 0.45], ['pop', at(34), 0.3], ['thud', at(40), 0.4],
-  ['whoosh', S5, 0.45], ['pop', at(45), 0.3], ['thud', at(46), 0.45], ['pop', at(48), 0.3], ['thud', at(52), 0.5],
-  ['whoosh', S6, 0.45], ['pop', at(57), 0.3], ['pop', at(60), 0.3], ['pop', at(64), 0.3], ['thud', at(66), 0.45], ['pop', at(67), 0.35],
-  ['whoosh', S7, 0.45], ['pop', at(72) + 4, 0.5], ['whoosh', LOOP, 0.35],
+  ['whoosh', S4, 0.45], ['pop', at(35), 0.3], ['pop', at(37), 0.35], ['thud', at(42), 0.4],
+  ['whoosh', S5, 0.45], ['pop', S5 + 8, 0.3], ['pop', at(49), 0.35], ['thud', at(55), 0.5],
+  ['whoosh', S6, 0.45], ['pop', at(61), 0.3], ['pop', at(64), 0.3], ['pop', at(68), 0.3], ['thud', at(70), 0.45], ['pop', at(71), 0.35],
+  ['whoosh', S7, 0.45], ['pop', at(76) + 4, 0.5], ['whoosh', LOOP, 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const S42Gap: React.FC = () => (

@@ -351,6 +351,19 @@ Shares decide the next wave: the couples Reel got 20 (easy to send to a partner)
    tonight ("pick one number together: under it, no questions; over it, ask first"). "Measure the gap" is not a move.
    If the study gives no threshold, never invent one and present it as the study's: give a clearly labelled tip
    ("our tip, not the study"). Read the paper itself before building; a press summary is not the source.
+9. **The guess test is never overridden (Srini, 2026-11-30).** A right guess drops the Reel or the study. Nobody
+   overrides it, Srini included, and a guessable result is never rescued by rewording the hook to hide it.
+   - **Who guesses:** a fresh subagent that has never seen the script, the result or the study name. It gets only
+     the opening line (and frame 0 once one exists) plus "it is about a real study and ends with a suggestion".
+   - **What counts as right:** the guess names the reveal's direction or twist ("card payers bid more", "it's the
+     gap, not either person"). It need not get the number. Medium or high confidence on a right guess is a fail;
+     a right guess at low confidence is a fail too.
+   - **When it runs:** at Gate 1 on the pair and the planned opening (Research), again on the final opening line
+     before the voice is made (Create), and at Gate 3 on the opening line plus frame 0. Record each guess and
+     verdict on the study row or the card.
+10. **Every claim carries its own sample (S42 lesson, 2026-11-30).** A spoken or on-screen number is the sample
+   behind that exact claim, not the paper's total (S42 said "1,209 married people" for a result from 851). The hook
+   never asks a question the paper says it can't answer: read its limits and future-research section first.
 
 **Beat template (25 to 30 s, about 70 words; example: "Same rent. Same payday.", illustrative)**
 

@@ -169,7 +169,9 @@ nothing. No Runway in this run (Srini, 2026-11-21): use only images in the repo 
    also checks every still against the house rules, every number against the study row, and the Contrast-pair rules
    (two-person opening whose frame 0 shows the stakes but not who wins, a pair the viewer can send it to, both
    rehooks paid off by the ending, a send line that is a suggestion and never an insult, 25–30 s). It also runs the
-   **guess test**: it sees only the opening line and frame 0, guesses the ending, and a right guess fails the Reel.
+   **guess test**: a second fresh subagent that has never seen the script sees only the opening line and frame 0,
+   guesses the ending, and a right guess fails the Reel. Run the same test on the final opening line before making
+   the voice. Never overridden, by anyone (PLAYBOOK Contrast-pair rule 9).
    And it picks which payoff it would rather send, this one or the couples Reel's (`hooks/2026-11-29-s10-person.json`);
    losing is a fail. A wrong number, a broken frame or a missed Contrast-pair rule fails the Reel whatever its score. Record the gate output on the card (`gate3_score` = the
    combined score); put the score in the note

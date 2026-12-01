@@ -4,7 +4,7 @@
  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
  "speed": 1.2,
  "max_gap": 0.3,
- "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. REBUILD v6 (Srini 2026-11-30: payoff unclear, 'what is the gap, is there a threshold?'): paper read; no threshold in the study; the gap's link to marital well-being runs through money arguments (Financial Harmony mediates). Payoff = the fights, not the gap; move = a number the couple picks together (our tip, labelled). Track sped up 1.1x after mixing. v7 (fresh check FAIL on causal wording): 'wasn't what hurt / the fights were' -> 'the gap alone didn't predict an unhappy marriage; the money arguments did' (matches the paper: controlling for disagreement about finances, the gap had no remaining link); small labels enlarged.",
+ "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. REBUILD v6 (Srini 2026-11-30: payoff unclear, 'what is the gap, is there a threshold?'): paper read; no threshold in the study; the gap's link to marital well-being runs through money arguments (Financial Harmony mediates). Payoff = the fights, not the gap; move = a number the couple picks together (our tip, labelled). Track sped up 1.1x after mixing. v7 (fresh check FAIL on causal wording): 'wasn't what hurt / the fights were' -> 'the gap alone didn't predict an unhappy marriage; the money arguments did' (matches the paper: controlling for disagreement about finances, the gap had no remaining link); small labels enlarged. v8 (Srini 2026-11-30: name the gap; basis of 'the gap alone didn't predict'): the paper never tested the gap's direct link to marital well-being (it skipped that step on purpose, Shrout & Bolger), so 'alone didn't predict' overclaimed. What it found: holding agreement on 'handling family finances' equal, the gap had no significant link to marital well-being (Table 1; weaker in the couples sample, Table 2). New payoff: 'Couples who still agreed on money? The gap made no difference.' Named the gap 'Spender-Saver Gap' (Srini's word; labelled on screen as our name, not the study's). Gate 2: 'The gap made no difference.' 38.5 borderline; '... to the marriage.' 40.0 pass (kept: names the stakes).",
  "scenes": [
   {
    "text": "She saves every dollar. He spends every dollar. Who starts the money fights?"
@@ -16,13 +16,13 @@
    "text": "A hundred-eighty-dollar charge. \"What's this?\" \"It was on sale!\""
   },
   {
-   "text": "Twelve hundred married people. The further apart, the more they argued about money."
+   "text": "Twelve hundred married people. The bigger the spender-saver gap, the more they argued about money."
   },
   {
-   "text": "But the gap alone didn't predict an unhappy marriage."
+   "text": "But couples who still agreed on money?"
   },
   {
-   "text": "The money arguments did."
+   "text": "The gap made no difference to the marriage."
   },
   {
    "text": "Pick one number together. Under it, no questions. Over it, ask first."

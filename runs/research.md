@@ -32,7 +32,10 @@ environment's network settings."
      stronger than the source, the caveat (lab vs field, one company, observational), and one concrete move a viewer
      can copy today, and **the pair** (Contrast-pair format, PLAYBOOK; Srini, 2026-11-30): two people the viewer knows
      who make the two different choices the study compares, in one line ("She pays the rent. He pays the
-     groceries."). A study that can't be told as such a pair fails Gate 1. Prefer surprising results with a fun or
+     groceries."). A study that can't be told as such a pair fails Gate 1. **Guess test at Gate 1 (Srini, 2026-11-30;
+     never overridden):** give a fresh subagent only the pair and the planned opening line (no study name, no
+     result) and ask it to guess the ending. If it names the result's direction or twist, the row is gate1-fail
+     "guessable" (PLAYBOOK Contrast-pair rule 9); write its guess on the row. Prefer surprising results with a fun or
      concrete move; skip advice everyone already knows.
      **Gate 1 decides, not Srini (Srini, 2026-11-30):** run Gate 1 (`VIEWER-FIRST.md`: the Stranger Test and the
      share brief) on each new pitch, and on every older row still **pitched** or **blocked-source** (oldest first, up
