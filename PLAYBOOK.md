@@ -347,6 +347,10 @@ Shares decide the next wave: the couples Reel got 20 (easy to send to a partner)
    - **Proof behind it** (a study, or a number the viewer can check tonight), so the sender doesn't sound preachy.
    - **Both people can act on it together**, so the send starts it.
    Target: 10 shares per 1,000 reached (couples Reel 13.7; balance Reel about 1 to 2.5).
+8. **The payoff ends in something concrete (Srini, 2026-11-30).** A number, a cutoff or a yes/no the viewer can act on
+   tonight ("pick one number together: under it, no questions; over it, ask first"). "Measure the gap" is not a move.
+   If the study gives no threshold, never invent one and present it as the study's: give a clearly labelled tip
+   ("our tip, not the study"). Read the paper itself before building; a press summary is not the source.
 
 **Beat template (25 to 30 s, about 70 words; example: "Same rent. Same payday.", illustrative)**
 

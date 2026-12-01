@@ -4,31 +4,31 @@
  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
  "speed": 1.2,
  "max_gap": 0.3,
- "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. v3 cut to 25-30 s after the first take ran 44 s. v4: 'It was on sale!' reaction added (Gate 2 40.0 pass). v5: 'Twelve hundred married people' moved to an on-screen label and 'Don't pick a side' cut for length; track sped up 1.1x after mixing.",
+ "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. REBUILD v6 (Srini 2026-11-30: payoff unclear, 'what is the gap, is there a threshold?'): paper read; no threshold in the study; the gap's link to marital well-being runs through money arguments (Financial Harmony mediates). Payoff = the fights, not the gap; move = a number the couple picks together (our tip, labelled). Track sped up 1.1x after mixing.",
  "scenes": [
   {
    "text": "She saves every dollar. He spends every dollar. Who starts the money fights?"
   },
   {
-   "text": "Most people blame him. Wait for the study."
+   "text": "You'd blame him, right? Wait for the study."
   },
   {
    "text": "A hundred-eighty-dollar charge. \"What's this?\" \"It was on sale!\""
   },
   {
-   "text": "Savers kept marrying spenders."
+   "text": "Twelve hundred married people. The further apart, the more they argued about money."
   },
   {
-   "text": "And one kind of couple fought the most."
+   "text": "But the gap wasn't what hurt the marriage."
   },
   {
-   "text": "The furthest apart. Bigger gap, more money fights, less happy marriage."
+   "text": "The fights about money were."
   },
   {
-   "text": "Tonight, each of you: saver or spender, one to ten."
+   "text": "Pick one number together. Under it, no questions. Over it, ask first."
   },
   {
-   "text": "[warm] Send this to your partner. Which one are you?"
+   "text": "[warm] Send this to your partner. What's our number?"
   }
  ]
 }

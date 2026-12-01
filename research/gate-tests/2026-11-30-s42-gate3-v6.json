@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The spending limit idea actually sounds useful. What number would feel fair to both of us?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I kinda like the cutoff idea. What number would feel right for us?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 53.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The spending limit idea actually sounds useful. What number would feel fair to both of us?"
+  },
+  {
+   "to": "my partner",
+   "message": "I kinda like the cutoff idea. What number would feel right for us?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "stakes",
+  "turn"
+ ],
+ "instruction": 2.0
+}
