@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-01",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-01T05:58:05-05:00",
+   "finished_at": "2026-12-01T06:17:34-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Question: what gets finance Reels saved and sent once they hold viewers. A numbered list of rules is proven on views at 4 watchlist accounts (3.8-9.1x); the 'multiply your take-home by 0.X' formula is the most-copied budgeting Reel in Gump (7 accounts, no baseline). New backlog #9: build content-playbook concept 25 (guilt-free spending formula). Study bank: 0 of 5 new pitches (S59-S63) pass the guess test; S36's source opened, its £75/week figure isn't in the paper (row corrected), and it was guessed too.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-01.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-01.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-01/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
