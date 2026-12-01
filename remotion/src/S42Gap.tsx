@@ -17,7 +17,7 @@ const {at, end} = timing(W);
 export const END_S42G = end;
 const S2 = at(13) - 6, S3 = at(21) - 6, S4 = at(30) - 6, S5 = at(43) - 6, S6 = at(56) - 6, S7 = at(68) - 6, LOOP = END_S42G - 14;
 const GROUPS = autoGroups(W);
-const HL = new Set([1, 5, 11, 12, 14, 15, 20, 22, 29, 32, 35, 36, 40, 42, 45, 46, 50, 52, 54, 58, 60, 64, 66, 67, 72, 75]);
+const HL = new Set([1, 5, 11, 12, 14, 15, 20, 22, 29, 32, 35, 36, 40, 42, 45, 46, 50, 51, 53, 54, 58, 60, 64, 66, 67, 72, 75]);
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
 const soft = {damping: 15, stiffness: 140, mass: 0.8};
 
@@ -91,10 +91,10 @@ const Blame: React.FC = () => {
         <Box w={330} style={{padding: '14px 22px'}}><Cap t="Suspect"/><div style={{fontSize: 40, fontWeight: 800, marginTop: 2}}>The spender</div></Box>
       </div>
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(folder * 1.4, 1), transform: `translate(${shake}px, ${(1 - folder) * 160}px) rotate(${shake * 0.4}deg)`}}>
-        <Box w={600} style={{padding: '26px 30px', position: 'relative'}}>
+        <Box w={700} style={{padding: '26px 30px', position: 'relative'}}>
           <Cap t="The study" c={C.orange}/>
           <div style={{fontSize: 48, fontWeight: 800, letterSpacing: -1, marginTop: 8}}>1,209 married people</div>
-          <div style={{fontSize: 30, fontWeight: 700, color: C.grey, marginTop: 4}}>Where do money fights come from?</div>
+          <div style={{fontSize: 30, fontWeight: 700, color: C.grey, marginTop: 4}}>What goes with money fights?</div>
           <div style={{position: 'absolute', right: 26, top: 22, width: 76, height: 76, borderRadius: 38, background: C.ink, color: '#fff', fontSize: 46, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>?</div>
         </Box>
@@ -154,7 +154,7 @@ const Apart: React.FC = () => {
             <div style={{display: 'flex', gap: 10}}>{Array.from({length: bolts}, (_, i) => <Bolt key={i} size={56}/>)}</div>
           </div>
         </Box>
-        <div style={{marginTop: 20, position: 'relative', height: 70}}><Chip p={label} t="a link in surveys, not proof" x={0} y={0} size={28}/></div>
+        <div style={{marginTop: 20, position: 'relative', height: 70}}><Chip p={label} t="a link in surveys, not proof" x={0} y={0} size={34}/></div>
       </div>
       <div style={{position: 'absolute', left: 300 - 250 * gap, top: 1250}}><Person who="her" mood={f >= at(40) ? 'frustrated' : 'neutral'} h={380} from={S4 + 4} changedAt={at(40)}/></div>
       <div style={{position: 'absolute', left: 340 + 250 * gap, top: 1250}}><Person who="him" mood={f >= at(40) ? 'frustrated' : 'neutral'} h={380} from={S4 + 8} changedAt={at(40)}/></div>
@@ -176,14 +176,15 @@ const Payoff: React.FC = () => {
   const direct = interpolate(f, [at(45), at(48) + 4], [0, 1], {...CL, easing: ease});
   const strike = interpolate(f, [at(46), at(46) + 8], [0, 1], {...CL, easing: ease});
   const chain = interpolate(f, [at(52), at(55) + 6], [0, 1], {...CL, easing: ease});
+  const hedge = sp(f, at(55), bounce);
   const hot = f >= at(52);
   const Y1 = 0, Y2 = 210, Y3 = 420;   // node tops inside the column
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, width: 940, height: 560}}>
         <div style={{position: 'absolute', left: 0, top: Y1}}><Node p={n1} t="The gap" sub="saver vs spender" dim={hot}/></div>
-        <div style={{position: 'absolute', left: 0, top: Y2}}><Node p={n2} t="Money fights" sub="what you argue about" hot={hot}/></div>
-        <div style={{position: 'absolute', left: 0, top: Y3}}><Node p={n3} t="Less happy marriage" sub="the damage" hot={hot}/></div>
+        <div style={{position: 'absolute', left: 0, top: Y2}}><Node p={n2} t="Money arguments" sub="how to handle money" hot={hot}/></div>
+        <div style={{position: 'absolute', left: 0, top: Y3}}><Node p={n3} t="Less happy marriage" sub="what it predicts" hot={hot}/></div>
         <svg width={940} height={600} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
           {/* direct line: gap -> marriage, then struck through */}
           <path d="M 540 60 C 760 60, 760 480, 540 480" fill="none" stroke={C.grey} strokeWidth={6} strokeLinecap="round" pathLength={1}
@@ -194,10 +195,11 @@ const Payoff: React.FC = () => {
           <path d="M 120 112 L 120 205" stroke={C.orange} strokeWidth={8} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - Math.min(chain * 2, 1)}/>
           <path d="M 120 322 L 120 415" stroke={C.orange} strokeWidth={8} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - Math.max(0, chain * 2 - 1)}/>
         </svg>
-        <div style={{position: 'absolute', left: 780, top: 236, fontSize: 28, fontWeight: 800, color: C.grey, opacity: strike, width: 160, lineHeight: 1.15}}>not directly</div>
+        <div style={{position: 'absolute', left: 780, top: 236, fontSize: 30, fontWeight: 800, color: C.grey, opacity: strike, width: 210, lineHeight: 1.15}}>not on its own</div>
       </div>
-      <div style={{position: 'absolute', left: 150, top: 1250}}><Person who="her" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 6} changedAt={at(52)}/></div>
-      <div style={{position: 'absolute', left: 440, top: 1250}}><Person who="him" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 9} changedAt={at(52)}/></div>
+      <Chip p={hedge} t="linked in surveys, not proof" x={GRID.l} y={1220} size={34}/>
+      <div style={{position: 'absolute', left: 150, top: 1320}}><Person who="her" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 6} changedAt={at(52)}/></div>
+      <div style={{position: 'absolute', left: 440, top: 1320}}><Person who="him" mood={hot ? 'sad' : 'confused'} h={300} from={S5 + 9} changedAt={at(52)}/></div>
     </AbsoluteFill>
   );
 };
@@ -213,7 +215,7 @@ const Move: React.FC = () => {
     <AbsoluteFill>
       <div style={{position: 'absolute', left: GRID.l, top: 650, opacity: Math.min(card * 1.4, 1), transform: `translateY(${(1 - card) * 160}px)`}}>
         <Box w={940} style={{padding: '26px 30px'}}>
-          <div style={{display: 'flex', justifyContent: 'space-between'}}><Cap t="Your number · pick it together" c={C.orange}/><Cap t="our tip, not the study"/></div>
+          <div style={{display: 'flex', justifyContent: 'space-between'}}><Cap t="Your number · pick it together" c={C.orange}/><span style={{fontSize: 28, fontWeight: 800, color: C.ink}}>Our tip, not the study</span></div>
           <div style={{position: 'relative', height: 300, marginTop: 14}}>
             <div style={{position: 'absolute', left: X(0), width: X(100) - X(0), top: 150, height: 90, borderRadius: '18px 0 0 18px', background: '#EEF3EC', opacity: under,
               display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 32, fontWeight: 800, color: '#3E6B3A'}}>no questions</div>
@@ -226,7 +228,7 @@ const Move: React.FC = () => {
               <span style={{display: 'inline-block', fontFamily, fontWeight: 800, fontSize: 34, background: C.ink, color: '#fff', borderRadius: 999, padding: '10px 24px', whiteSpace: 'nowrap'}}>Sneakers $180</span>
             </div>
           </div>
-          <div style={{fontSize: 24, fontWeight: 800, color: C.grey}}>$100 is an example. Pick yours.</div>
+          <div style={{fontSize: 32, fontWeight: 800, color: C.grey}}>$100 is an example. Pick yours.</div>
         </Box>
       </div>
       <Chip p={stamp} t="$180? He'd have asked first." x={GRID.l} y={1110} orange size={36}/>
@@ -277,7 +279,7 @@ export const S42Gap: React.FC = () => (
     <Scene from={LOOP} to={END_S42G} last><Hook/></Scene>
     <Frost/>
     <Headline W={W} groups={GROUPS} hl={HL}/>
-    <div style={{position: 'absolute', left: GRID.l, top: 584, fontFamily, fontSize: 26, fontWeight: 800, color: C.grey, letterSpacing: 1.2}}>ILLUSTRATIVE COUPLE · REAL STUDY</div>
+    <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 30, fontWeight: 800, color: C.grey, letterSpacing: 1.2}}>ILLUSTRATIVE COUPLE · REAL STUDY</div>
     <Audio src={staticFile('s42g.wav')}/>
     {SFX.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}
   </AbsoluteFill>

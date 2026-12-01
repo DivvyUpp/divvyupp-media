@@ -4,7 +4,7 @@
  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
  "speed": 1.2,
  "max_gap": 0.3,
- "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. REBUILD v6 (Srini 2026-11-30: payoff unclear, 'what is the gap, is there a threshold?'): paper read; no threshold in the study; the gap's link to marital well-being runs through money arguments (Financial Harmony mediates). Payoff = the fights, not the gap; move = a number the couple picks together (our tip, labelled). Track sped up 1.1x after mixing.",
+ "note": "S42, first Reel in the Contrast-pair format (Srini, 2026-11-30). Rick, Small & Finkel, 'Fatal (Fiscal) Attraction', JMR 48(2), 2011: surveys incl. 1,209 married people; tightwads and spendthrifts tend to marry each other; the bigger a couple's tightwad-spendthrift gap, the more conflict over money, which predicts lower marital well-being. Correlational; the authors say these marriages are not doomed. The $180 charge and the couple are illustrative. Gate 2 (gate.py): v1 25.7 fail, v2 scene rewrite 41.5 pass. Guess test on the opening: 3 of 3 guessed 'the saver starts it' (answer: the gap), pass. REBUILD v6 (Srini 2026-11-30: payoff unclear, 'what is the gap, is there a threshold?'): paper read; no threshold in the study; the gap's link to marital well-being runs through money arguments (Financial Harmony mediates). Payoff = the fights, not the gap; move = a number the couple picks together (our tip, labelled). Track sped up 1.1x after mixing. v7 (fresh check FAIL on causal wording): 'wasn't what hurt / the fights were' -> 'the gap alone didn't predict an unhappy marriage; the money arguments did' (matches the paper: controlling for disagreement about finances, the gap had no remaining link); small labels enlarged.",
  "scenes": [
   {
    "text": "She saves every dollar. He spends every dollar. Who starts the money fights?"
@@ -19,10 +19,10 @@
    "text": "Twelve hundred married people. The further apart, the more they argued about money."
   },
   {
-   "text": "But the gap wasn't what hurt the marriage."
+   "text": "But the gap alone didn't predict an unhappy marriage."
   },
   {
-   "text": "The fights about money were."
+   "text": "The money arguments did."
   },
   {
    "text": "Pick one number together. Under it, no questions. Over it, ask first."
