@@ -331,6 +331,12 @@ Srini's decisions, 2026-12-01:
    format; record a guess as information only.
 4. **Two-person openings only where they fit the pillar** (couples and family). Pillars such as "your first $100K"
    or "six figures, still broke" speak to one person.
+6. **The house word-timed headline is required in every Reel (Srini, 2026-12-01: "that's a rule").** The spoken
+   line sits at the top and its words appear one at a time as they are said, with the house highlight bubble on the
+   key words (`Headline` in `remotion/src/reelkit.tsx`). Use it exactly as the published Reels do (upcoming words
+   shown faintly, each word sharpening as it is said); never replace it with static or whole-line text (C01 regressed
+   this once). Card numbers appear as their word is spoken. Srini's "no blur" note (2026-12-01) was about the table,
+   not this headline.
 5. Still binding: claims carry their own sample (Contrast-pair rule 10); calculations are re-checked before
    building; examples are labelled illustrative; the artifact never depends on downloading DivvyUpp.
 

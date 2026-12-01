@@ -9,7 +9,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame, Sequence} from 'remotion';
 import {Background, C, CL, ease, fontFamily} from './kit';
 import {Person} from './S10Person';
-import {Box, Frost, sp, timing, T, Word, GRID, autoGroups} from './reelkit';
+import {Box, Frost, Headline, sp, timing, T, Word, GRID, autoGroups} from './reelkit';
 import wordsJson from './words_c01.json';
 
 const RAW = wordsJson as Word[];
@@ -43,14 +43,11 @@ const GROUPS: [number, number][] = (() => {
   return g;
 })();
 void autoGroups;
-// Lines appear whole, so anything a line states goes on screen when that line appears, not when the word is spoken.
-const ln = (i: number) => {
-  const t = RAW[i].s, k = W.findIndex(w => w.s <= t + 1e-6 && t <= w.e + 1e-6);
-  const g = GROUPS.find(([a, b]) => a <= k && k <= b);
-  return g ? T(W[g[0]].s) - 2 : at(i);
-};
-const KEY = new Set(['50/50', 'unfair', 'four-step', 'fairly,', 'twice', 'income', '$7,000.', '$3,500.', '$6,000.', '$4,000.', '$500.', '$10,500.',
+// Words appear one at a time as spoken (house headline), so a number goes on the card as its word is said.
+const ln = (i: number) => at(i) - 3;
+const KEY = new Set(['fixes.', 'fair:', 'different.', '50/50', 'unfair', 'four-step', 'fairly,', 'twice', 'income', '$7,000.', '$3,500.', '$6,000.', '$4,000.', '$500.', '$10,500.',
   '2/3', '1/3.', '1/3', '$6,000', '$2,000.', '$3,000', '$1,500.', '$5,000,', 'family?', 'sacrifice.', '$1,500', 'half.', '$750,', '$2,250.', '$1,000,', '$1,000', '$250', 'fun', 'sacrifices.']);
+const HL = new Set(W.map((w, i) => (KEY.has(w.w) ? i : -1)).filter(i => i >= 0));
 const WHITE = '#FFFFFF', ROW = '#F6F2ED', GREY = C.grey;
 const SHADOW = '0 14px 34px rgba(60,30,10,0.13), 0 2px 6px rgba(60,30,10,0.06)';
 const bounce = {damping: 10, stiffness: 200, mass: 0.6};
@@ -66,25 +63,6 @@ const usd = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 type Mood = 'happy' | 'neutral' | 'sad' | 'worried' | 'confused';
 
 // ---------------- house page (amber background, white panels with soft shadows); words appear whole and sharp ----------------
-// The spoken line appears whole and sharp; each key word turns orange as it is said.
-const Line: React.FC = () => {
-  const f = useCurrentFrame();
-  const a0 = (i: number) => T(W[i].s);
-  const gi = GROUPS.findIndex(([a], j) => f >= (j === 0 ? 0 : a0(a) - 2) && (j === GROUPS.length - 1 || f < a0(GROUPS[j + 1][0]) - 2));
-  if (gi < 0) return null;
-  const [a, b] = GROUPS[gi];
-  const start = gi === 0 ? -99 : a0(a) - 2;
-  const pin = interpolate(f, [start, start + 4], [0, 1], CL);
-  return (
-    <div style={{position: 'absolute', top: 300, left: 60, right: 60, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '4px 18px',
-      opacity: pin, transform: `translateY(${(1 - pin) * 14}px)`}}>
-      {W.slice(a, b + 1).map((w, k) => {
-        const i = a + k; const on = KEY.has(w.w) && f >= a0(i);
-        return <span key={i} style={{fontFamily, fontWeight: 800, fontSize: 70, lineHeight: 1.14, letterSpacing: -1, color: on ? C.orange : C.ink}}>{w.w}</span>;
-      })}
-    </div>
-  );
-};
 const Scene: React.FC<{from: number; to: number; children: React.ReactNode; first?: boolean; last?: boolean}> = ({from, to, children, first, last}) => {
   const f = useCurrentFrame();
   if (f < from + 2 || f > to + 2) return first && f < to ? <AbsoluteFill>{children}</AbsoluteFill> : null;
@@ -419,7 +397,7 @@ export const C01FairSplit: React.FC = () => (
     <Scene from={S6} to={S7}><Share/></Scene>
     <Scene from={S7} to={END_C01} last><Final/></Scene>
     <Frost/>
-    <Line/>
+    <Headline W={W} groups={GROUPS} hl={HL}/>
     <TopLabel/>
     <Audio src={staticFile('c01.wav')}/>
     {SFX.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}

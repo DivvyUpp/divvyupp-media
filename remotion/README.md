@@ -51,6 +51,8 @@ All commands from the repo root unless noted.
 - **Polish:** callouts are clean cards or pills (no rubber stamps, no hands emoji); a pill on a white background
   needs dark text (white-on-white bug, 2026-11-29); no green (orange = spending/problem, near-black = kept/safe);
   no equations on screen; "illustrative example" label when the story is made up.
+- **Headline (required, Srini 2026-12-01):** every Reel uses `Headline` from `reelkit.tsx` exactly as the published Reels
+  do: words sharpen one at a time as spoken, highlight bubbles on key words. Never a static line.
 - **Safe zones:** keep content inside y 255-1660 and out of x > 905 for y > 1150 (Instagram's UI).
 - **Polish (Srini's review of the gate-test Reels, 2026-11-29); `src/reelkit.tsx` builds these in:**
   - **No emoji anywhere** (no house, icon or hand emoji): draw shapes in brand colours (see `House` in
