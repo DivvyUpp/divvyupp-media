@@ -1,0 +1,32 @@
+{
+  "run": "post",
+  "date": "2026-12-02",
+  "attempts": [
+    {
+      "started_at": "2026-12-02T08:59:50-05:00",
+      "finished_at": "2026-12-02T09:04:30-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9am slot: posted C02 (split ranked worst to best) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. A38 (noon) and A32 (3pm) wait for their slots.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-c02-split-ranked",
+          "hook": "\"It's only $500 each,\" he says about the weekend away.",
+          "status": "posted",
+          "file": "reels/2026-12-02-c02-split-ranked.mp4",
+          "permalink": "https://www.instagram.com/p/DgcuBMUsT9P"
+        }
+      ]
+    }
+  ]
+}
