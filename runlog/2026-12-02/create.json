@@ -37,6 +37,24 @@
           "file": "reels/2026-12-02-b-one-income.mp4"
         }
       ]
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-02T11:52:00-05:00",
+      "finished_at": "2026-12-02T11:54:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Queue full: 7 unposted entries count toward the cap of 6 (3 approved, 4 pending review from 12-01 and 12-02), so nothing was built.",
+      "outputs": [
+        {
+          "label": "Pass 2 note",
+          "path": "hypotheses/2026-12-02.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-02/preflight-create-p2.json"
+        }
+      ]
     }
   ]
 }

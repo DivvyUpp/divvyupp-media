@@ -1,0 +1,15 @@
+Blind guess tests, 2026-12-02 research pass 2 (PLAYBOOK Contrast-pair rule 9). One fresh reader per opening; it saw
+only the opening line plus "about a real study, ends with a suggestion". Run BEFORE opening any paper.
+
+S77 retiree spend-down
+  Opening: "She retires with $600,000 saved. Everyone tells her: make it last. Eighteen years later, how much of it has she actually spent?"
+  Guess:   only about 12%; $500K+ retirees still hold ~88% after ~18 years; suggestion: let yourself spend (high)
+  Named:   EBRI / BlackRock "Spending in Retirement" (2018, Banerjee)          RIGHT -> fail
+S78 payment cut vs principal cut
+  Opening: "Two neighbors, both owe more on the house than it's worth. The bank cuts her monthly payment by $500. It cuts $50,000 off what he owes. Which one is more likely to lose the house?"
+  Guess:   he is; payment cuts reduced defaults, principal cuts for underwater borrowers had almost no effect; ask for a lower payment (high)
+  Named:   Ganong & Noel, AER 2020                                              RIGHT -> fail
+
+2 of 2 guessed at high confidence and both readers named the paper. The "reversal / absent effect" class picked to
+avoid the nudge canon is known to the reader too when the paper is a well-cited economics result. 33 pitches in a row
+have now failed (since S45).

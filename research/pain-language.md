@@ -46,3 +46,16 @@ Under Caleb Hammer's stay-at-home mom vs two-jobs dad Short, nearly every top co
 by name of role, with thousands of likes; only a few say both roles count. Same pattern as the high-earner Shorts on
 2026-11-23. For us: keep couple examples drawn and framed as examples (PLAYBOOK), and aim the snark at the habit,
 never at one partner. See `research/2026-11-27.md` finding 4.
+
+## Couples splitting money: comment words (2026-12-02, research pass 2)
+Read with the YouTube Data API (top 100 comments by relevance) under three couple-money Shorts. The most-liked comments
+are verdicts on one partner ("abuse", "run", "leave him"); the rows below are the few about how couples split money.
+See `research/2026-12-02-p2.md` finding 2.
+
+| Phrase | Where seen | Link | Date | Times seen |
+|---|---|---|---|---|
+| "There's no such thing as 50/50 in a marriage" (56 likes) | YouTube comment, Rachel Cruze "Her Husband Said He'd Loan Her Money For Groceries" | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 1 (plus "A marriage is supposed to be an equal partnership", same Short) |
+| "Write him an invoice for all the childcare, cooking, cleaning" (147 likes; unpaid work as her side of the split) | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 2 (also "If you weren't married the book keeper would be getting paid for your job", Ramsey "My Husband Wants a Postnup", https://www.youtube.com/shorts/z0-BQHhGvJk) |
+| "Saying 'I'll give you a loan' turns you into a bank" | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 2 |
+| "They're trying to make their role a competition of who has it harder" | YouTube comment, Caleb Hammer "Stay-At-Home Mom VS Dad With TWO Jobs" | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |
+| "I have this same argument over and over" | same Short | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |
