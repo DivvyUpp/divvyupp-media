@@ -2,6 +2,7 @@
 // Same illustrative couple as C01: take-home $7,000 and $3,500, shared bills $6,000.
 // 3) 50/50: each pays $3,000; keeps $4,000 / $500. 2) By income (2/3, 1/3): pays $4,000 / $2,000; keeps $3,000 / $1,500.
 // 1) Equal free money: $10,500 - $6,000 = $4,500, so $2,250 each; he pays $4,750, she pays $1,250. The ranking is our opinion.
+// v3: each then saves $1,000, puts $1,000 toward groceries and gas, keeps $250 fun money (C01's plan; bills are rent, utilities, insurance).
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
@@ -14,19 +15,20 @@ const RAW = wordsJson as Word[];
 // [first word, last word, shown as]; checked against words_c02.json
 const W = makeWords(RAW, [[2, 3, '$500'], [37, 37, '50/50.'], [41, 42, '$7,000.'], [46, 47, '$3,500.'], [50, 51, '$6,000.'], [56, 57, '$4,000.'],
   [60, 61, '$500.'], [69, 69, '2/3,'], [70, 71, '$4,000.'], [74, 75, '$2,000.'], [78, 79, '$3,000,'], [82, 83, '$1,500.'],
-  [102, 105, '$10,500.'], [108, 109, '$6,000.'], [111, 112, '$4,500'], [117, 118, '$2,250'], [123, 124, '$4,750'], [130, 131, '$1,250.']]);
+  [102, 105, '$10,500.'], [108, 109, '$6,000.'], [111, 112, '$4,500'], [117, 118, '$2,250'], [123, 124, '$4,750'], [130, 131, '$1,250.'],
+  [134, 135, '$1,000,'], [137, 138, '$1,000'], [145, 145, '$250']]);
 const GROUPS = makeLines(W);
 const HL = makeHL(W, ['$500', 'nothing.', 'everything', 'worst:', '50/50.', '$4,000.', '$500.', '2/3,', '$2,000.', '$3,000,', '$1,500.', 'Fairer.',
-  'twice', 'equal', '$10,500.', '$6,000.', '$4,500', '$2,250', '$4,750', '$1,250.', 'partner.', 'fair?']);
+  'twice', 'equal', '$10,500.', '$6,000.', '$4,500', '$2,250', '$4,750', '$1,250.', 'saves', '$1,000,', '$1,000', '$250', 'fun', 'partner.', 'fair?']);
 const {at, ln, end} = clock(RAW);
 export const END_C02 = end + 60;   // hold the finished ranking 2 extra seconds for a screenshot
-const S2 = at(28) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(93) - 6, S6 = at(132) - 6;
+const S2 = at(28) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(93) - 6, S6 = at(132) - 6, S7 = at(149) - 6;
 const BAR = CW - 52;
 
 // ---------------- the ranking card (worst at the bottom, filled bottom-up) ----------------
 type Rank = {n: number; label: string; keeps: string};
 const RANKS: Rank[] = [
-  {n: 1, label: 'Equal free money', keeps: 'Each keeps $2,250'},
+  {n: 1, label: 'Equal free money', keeps: 'Each keeps $2,250 · saves $1,000'},
   {n: 2, label: 'Split by income', keeps: 'He keeps $3,000 · She keeps $1,500'},
   {n: 3, label: 'Fifty-fifty', keeps: 'He keeps $4,000 · She keeps $500'},
 ];
@@ -201,15 +203,44 @@ const Equal: React.FC = () => {
   );
 };
 
-// ---------------- scene 6: the full ranking, held for a screenshot; one ask: send it ----------------
+// ---------------- scene 6: what each of them does with the $2,250 (same plan as C01) ----------------
+const Cell: React.FC<{p: number; a: string; v: string; sub: string; first?: boolean; orange?: boolean}> = ({p, a, v, sub, first, orange}) => (
+  <div style={{flex: 1, paddingLeft: first ? 0 : 18, marginLeft: first ? 0 : 18, borderLeft: first ? 'none' : '2px solid rgba(255,255,255,0.16)',
+    opacity: Math.min(p * 1.6, 1), transform: `translateY(${(1 - Math.min(p, 1)) * 30}px)`}}>
+    <div style={{fontSize: 28, fontWeight: 600, color: '#CFC6BC'}}>{a}</div>
+    <div style={{fontSize: 56, fontWeight: 700, letterSpacing: -1.5, color: orange ? C.orange : WHITE}}>{v}</div>
+    <div style={{fontSize: 26, fontWeight: 500, color: '#CFC6BC'}}>{sub}</div>
+  </div>
+);
+const Plan: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <At y={650}><Box w={CW} style={{padding: '24px 26px 26px'}}>
+        <RankHead n={1} t="Equal free money" sub="What each of them does with it, every month"/>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+          <span style={{fontSize: 34, fontWeight: 600, color: C.ink}}>Each keeps</span>
+          <span style={{fontSize: 56, fontWeight: 700, letterSpacing: -1.5, color: C.orange}}>$2,250</span></div>
+        <div style={{display: 'flex', marginTop: 16, padding: '18px 22px', borderRadius: 20, background: C.ink}}>
+          <Cell p={sp(f, ln(133), bounce)} a="Saves" v="$1,000" sub="shared goal" orange first/>
+          <Cell p={sp(f, ln(136), bounce)} a="Living costs" v="$1,000" sub="groceries, gas"/>
+          <Cell p={sp(f, ln(144), bounce)} a="Fun money" v="$250" sub="no questions"/>
+        </div>
+      </Box></At>
+      <Pair y={1300} h={360} him="happy" her="happy" from={S6 + 4}/>
+    </AbsoluteFill>
+  );
+};
+
+// ---------------- scene 7: the full ranking, held for a screenshot; one ask: send it ----------------
 const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
       <At y={650}><Ranking shown={[1, 1, 1]} values={[1, 1, 1]} hot={0}/></At>
-      <Center y={1150}><Tag p={sp(f, ln(132), bounce)} t="Send this to your partner" size={36}/></Center>
-      <Center y={1240}><Tag p={sp(f, ln(139), bounce)} t="Which one is fair?" orange size={36}/></Center>
-      <Pair y={1340} h={320} him="happy" her="happy" from={S6 + 4}/>
+      <Center y={1150}><Tag p={sp(f, ln(149), bounce)} t="Send this to your partner" size={36}/></Center>
+      <Center y={1240}><Tag p={sp(f, ln(156), bounce)} t="Which one is fair?" orange size={36}/></Center>
+      <Pair y={1340} h={320} him="happy" her="happy" from={S7 + 4}/>
     </AbsoluteFill>
   );
 };
@@ -226,7 +257,8 @@ const SFX: [string, number, number][] = ([
   ['whoosh', S3, 0.45], ['pop', ln(38), 0.3], ['pop', ln(43), 0.3], ['pop', ln(56), 0.3], ['thud', ln(60), 0.5],
   ['whoosh', S4, 0.45], ['pop', ln(76), 0.3], ['pop', ln(80), 0.3], ['pop', ln(84), 0.35], ['thud', ln(89), 0.4],
   ['whoosh', S5, 0.45], ['pop', ln(102), 0.3], ['pop', ln(111), 0.35], ['thud', ln(117), 0.45], ['pop', ln(121), 0.3], ['pop', ln(128), 0.3],
-  ['whoosh', S6, 0.4], ['pop', ln(132), 0.35], ['pop', ln(139), 0.35],
+  ['whoosh', S6, 0.4], ['pop', ln(133), 0.35], ['pop', ln(136), 0.3], ['pop', ln(144), 0.3],
+  ['whoosh', S7, 0.4], ['pop', ln(149), 0.35], ['pop', ln(156), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const C02SplitRanked: React.FC = () => (
@@ -237,7 +269,8 @@ export const C02SplitRanked: React.FC = () => (
     <Scene from={S3} to={S4}><FiftyFifty/></Scene>
     <Scene from={S4} to={S5}><ByIncome/></Scene>
     <Scene from={S5} to={S6}><Equal/></Scene>
-    <Scene from={S6} to={END_C02} last><End/></Scene>
+    <Scene from={S6} to={S7}><Plan/></Scene>
+    <Scene from={S7} to={END_C02} last><End/></Scene>
     <Frost/>
     <Headline W={W} groups={GROUPS} hl={HL}/>
     <Label/>
