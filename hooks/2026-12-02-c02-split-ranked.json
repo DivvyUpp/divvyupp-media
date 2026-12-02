@@ -4,28 +4,25 @@
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
   "speed": 1.2,
   "max_gap": 0.4,
-  "note": "DRAFT for Srini's review (2026-12-02). Fair Split sequel in the 'worst to best' format (research: @wealthwithethan1 'Why my wife and I don't split bills 50/50', about 22x its account median). Mirror opening, no 'Here's a N-step' announcement (C01/A35 lost 14-15 points on that line), payoff then stop, share line. Same couple and numbers as C01: take-home $7,000 / $3,500, shared bills $6,000. 50/50 -> keeps $4,000 / $500. By income (2/3, 1/3) -> pays $4,000 / $2,000, keeps $3,000 / $1,500. Bills first from pooled pay, rest split evenly -> $10,500 - $6,000 = $4,500 -> $2,250 each. The ranking is our opinion; label it 'Our ranking' on screen.",
+  "note": "Fair Split sequel, 'worst to best' format (Srini approved the script 2026-12-02). Same couple and numbers as C01: take-home $7,000 / $3,500, shared bills $6,000. 3) 50/50: pays $3,000 each, keeps $4,000 / $500. 2) By income (2/3, 1/3): pays $4,000 / $2,000, keeps $3,000 / $1,500. 1) Equal free money: $10,500 - $6,000 = $4,500, $2,250 each, so he pays $4,750 and she pays $1,250. Srini 2026-12-02: number one made concrete (who pays, who keeps); 'split by bill' rank cut (no numbers, filler); three ranks. One ask only: send to partner (sends per reach is the reach signal for non-followers); the comment ask is tested separately in C03. The ranking is our opinion; labelled 'Our ranking' on screen.",
   "scenes": [
     {
       "text": "[curious] \"It's only five hundred each,\" he says about the weekend away. To him, that's nothing. To her, it's everything she has left after her half of the bills."
     },
     {
-      "text": "Four ways couples split money. Number four, the worst: fifty-fifty."
+      "text": "Three ways couples split money. Number three, the worst: fifty-fifty."
     },
     {
       "text": "He takes home seven thousand. She takes home thirty-five hundred. Bills are six thousand. Half each: he keeps four thousand. She keeps five hundred."
     },
     {
-      "text": "Number three: you pay the rent, I pay the rest. It changes every month, and someone is always keeping score."
-    },
-    {
       "text": "Number two: split by income. He pays two-thirds, four thousand. She pays two thousand. He keeps three thousand, she keeps fifteen hundred. Fairer. But he still has twice the free money."
     },
     {
-      "text": "Number one: the bills come out first, from both paychecks together. Then they split what's left, evenly. Twenty-two fifty each."
+      "text": "Number one: equal free money. Together they take home ten thousand five hundred. Bills take six thousand. The forty-five hundred left is split evenly: twenty-two fifty each. So he pays forty-seven fifty of the bills. She pays twelve fifty."
     },
     {
-      "text": "[warm] Send this to your partner. Then ask: which number are we?"
+      "text": "[warm] Send this to your partner. Then ask: which one is fair?"
     }
   ]
 }
