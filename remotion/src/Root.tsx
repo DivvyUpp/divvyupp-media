@@ -21,6 +21,7 @@ import {A35PayOrder, A35Cover, END_A35} from './A35PayOrder';
 import {A29RealLimit, A29Cover, END_A29} from './A29RealLimit';
 import {A38PaydaySave, A38Cover, END_A38} from './A38PaydaySave';
 import {A01NoQuestions, A01Cover, END_A01} from './A01NoQuestions';
+import {C05MoneyDate, C05Cover, END_C05} from './C05MoneyDate';
 import {B16OneIncome, B16Cover, END_B16} from './B16OneIncome';
 import {C02SplitRanked, C02Cover, END_C02} from './C02SplitRanked';
 import {C03WhoseSide, C03Cover, END_C03} from './C03WhoseSide';
@@ -65,6 +66,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="A38Cover" component={A38Cover} durationInFrames={1} {...V}/>
   <Composition id="A01NoQuestions" component={A01NoQuestions} durationInFrames={END_A01} {...V}/>
   <Composition id="A01Cover" component={A01Cover} durationInFrames={1} {...V}/>
+  <Composition id="C05MoneyDate" component={C05MoneyDate} durationInFrames={END_C05} {...V}/>
+  <Composition id="C05Cover" component={C05Cover} durationInFrames={1} {...V}/>
   <Composition id="B16OneIncome" component={B16OneIncome} durationInFrames={END_B16} {...V}/>
   <Composition id="B16Cover" component={B16Cover} durationInFrames={1} {...V}/>
   <Composition id="C02SplitRanked" component={C02SplitRanked} durationInFrames={END_C02} {...V}/>

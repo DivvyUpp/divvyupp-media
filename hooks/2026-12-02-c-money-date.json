@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-02-c-money-date",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Content-playbook concept 05 (The 10-Minute Money Date), insight, not a study. Couples topic proven on our own data (backlog #1, C01-r2). Illustrative story; the $300 wedding and the coffee amounts are our example. Gate 2 v1 (scene) 51.4 pass.",
+  "scenes": [
+    {
+      "text": "[tense] Sunday night. He opens the card statement and starts reading her coffee runs out loud. Six fifty. Six fifty. Seven twenty."
+    },
+    {
+      "text": "She closes the laptop. Another money talk, over in two minutes."
+    },
+    {
+      "text": "He thinks she's hiding something. She isn't. Every talk they have starts with what she already spent, and nobody can change last week."
+    },
+    {
+      "text": "So they try a ten-minute money date. Four questions, and none of them is about last week."
+    },
+    {
+      "text": "Two minutes: what's coming up? His brother's wedding. Three hundred dollars."
+    },
+    {
+      "text": "Two minutes: how much can we comfortably spend this week?"
+    },
+    {
+      "text": "Two minutes: are we on track for the trip?"
+    },
+    {
+      "text": "But the last question gets the most time, and it doesn't need a calculator."
+    },
+    {
+      "text": "[softly] Four minutes: is anything about money making you anxious? She says the card bill. He says his job."
+    },
+    {
+      "text": "No blame. One shared decision. [warm] Next Sunday, she's the one who opens the laptop."
+    },
+    {
+      "text": "Send this to your partner. Sunday night, ten minutes."
+    }
+  ]
+}

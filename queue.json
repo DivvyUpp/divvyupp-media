@@ -1386,5 +1386,22 @@
     "youtube_postproxy_id": "rDtma2R",
     "youtube_url": "https://www.youtube.com/watch?v=P168KnmzKS0",
     "youtube_id": "P168KnmzKS0"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-02",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-02.md",
+    "id": "2026-12-02-c-money-date",
+    "file": "reels/2026-12-02-c-money-date.mp4",
+    "cover": "reels/2026-12-02-c-money-date_cover.jpg",
+    "spec": "hooks/2026-12-02-c-money-date.json",
+    "lane": "exploit",
+    "hook": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop. (couples artifact, concept 05)",
+    "caption": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop. Every money talk starts with what's already spent, and nobody can change last week.\n\nThe 10-Minute Money Date (four questions, none about last week):\n1. 2 min: What's coming up?\n2. 2 min: How much can we comfortably spend this week?\n3. 2 min: Are we on track for our goals?\n4. 4 min: Is anything about money making you anxious?\nNo blame. Make one shared decision.\n\nIllustrative example; the questions are our editorial tool, not a study.\n\nSend this to your partner. Sunday night, 10 minutes.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
+    "tiktok_caption": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop. Every money talk starts with what's already spent, and nobody can change last week.\n\nThe 10-Minute Money Date (four questions, none about last week):\n1. 2 min: What's coming up?\n2. 2 min: How much can we comfortably spend this week?\n3. 2 min: Are we on track for our goals?\n4. 4 min: Is anything about money making you anxious?\nNo blame. Make one shared decision.\n\nIllustrative example; the questions are our editorial tool, not a study.\n\nSend this to your partner. Sunday night, 10 minutes.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
+    "note": "Content-playbook concept 05 on the backlog #1 couples package (research pass 3 create).",
+    "gate3_score": 56.6
   }
 ]

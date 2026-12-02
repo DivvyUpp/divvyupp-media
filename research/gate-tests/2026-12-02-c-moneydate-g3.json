@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try the 10-minute version Sunday? I like the part about talking through what’s coming up instead of going over receipts."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna try the 10-minute thing on Sunday? I like the part about just talking through what's coming up."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 56.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try the 10-minute version Sunday? I like the part about talking through what’s coming up instead of going over receipts."
+  },
+  {
+   "to": "my partner",
+   "message": "Wanna try the 10-minute thing on Sunday? I like the part about just talking through what's coming up."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.0
+}
