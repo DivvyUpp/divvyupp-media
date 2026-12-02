@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-c03-whose-side",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "DRAFT for Srini's review (2026-12-02). 'Take a side' format (research: @georgiamoneyca 'boyfriend earns 5x, we split 50/50' about 7.7x; French and Spanish 50/50 videos 1.2M and 1.6M). Goal: comments (our comment rate is 0.0%). Both sides get a fair case; no verdict. Numbers: take-home $2,000 / $10,000 (5x), shared bills $3,600, half each $1,800 -> she keeps $200, he keeps $8,200.",
+  "scenes": [
+    {
+      "text": "[curious] He earns five times what she does. She still insists on paying half of every bill."
+    },
+    {
+      "text": "Her side: \"I don't want to owe anyone. Paying half keeps me independent.\""
+    },
+    {
+      "text": "His side: \"You're putting almost everything you earn into rent. I'm saving thousands. How is that fair to us?\""
+    },
+    {
+      "text": "She takes home two thousand a month. He takes home ten. Half the bills is eighteen hundred each. She keeps two hundred. He keeps eight thousand two hundred."
+    },
+    {
+      "text": "[curious] So who's right? Tell us in the comments. Which side are you on?"
+    }
+  ]
+}
