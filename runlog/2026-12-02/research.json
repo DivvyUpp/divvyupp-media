@@ -1,74 +1,104 @@
 {
-  "run": "research",
-  "date": "2026-12-02",
-  "attempts": [
+ "run": "research",
+ "date": "2026-12-02",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-02T05:59:12-05:00",
+   "finished_at": "2026-12-02T06:04:19-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "C01 fair-split r2 (two-person opening + couples rule card) set our best skip (28.7%) and first real saves (16.8 per 1,000) at 12 h; Gump shows couples-split artifacts at 8 accounts (no baselines), so a follow-up, the couples 'no-questions number' card, is the new backlog #1. 0 of 5 study pitches passed the blind guess test (run before opening papers); every reader named the paper.",
+   "outputs": [
     {
-      "pass": 1,
-      "started_at": "2026-12-02T05:59:12-05:00",
-      "finished_at": "2026-12-02T06:04:19-05:00",
-      "status": "ok",
-      "trigger": "scheduled",
-      "summary": "C01 fair-split r2 (two-person opening + couples rule card) set our best skip (28.7%) and first real saves (16.8 per 1,000) at 12 h; Gump shows couples-split artifacts at 8 accounts (no baselines), so a follow-up, the couples 'no-questions number' card, is the new backlog #1. 0 of 5 study pitches passed the blind guess test (run before opening papers); every reader named the paper.",
-      "outputs": [
-        {
-          "label": "Research brief",
-          "path": "research/2026-12-02.md"
-        },
-        {
-          "label": "Backlog",
-          "path": "backlog.md"
-        },
-        {
-          "label": "Study bank (S72-S76)",
-          "path": "research/study-bank.md"
-        },
-        {
-          "label": "Guess tests",
-          "path": "research/gate-tests/2026-12-02-guess-tests.txt"
-        },
-        {
-          "label": "Shorts pull",
-          "path": "research/shorts-2026-12-02.csv"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-02/preflight-research-p1.json"
-        }
-      ]
+     "label": "Research brief",
+     "path": "research/2026-12-02.md"
     },
     {
-      "pass": 2,
-      "started_at": "2026-12-02T11:29:00-05:00",
-      "finished_at": "2026-12-02T11:52:00-05:00",
-      "status": "ok",
-      "trigger": "scheduled",
-      "summary": "Asked why breakouts win 0 follows: series labels alone are 0 of 30 at 3x+ in the Shorts pull, and couple-money comment threads are verdicts on one partner, with unpaid work as the first counterweight (5 phrases added to pain-language). 0 of 2 study pitches passed the blind guess test (33 in a row); no bets added; proposes pausing study pitches.",
-      "outputs": [
-        {
-          "label": "Research brief",
-          "path": "research/2026-12-02-p2.md"
-        },
-        {
-          "label": "Backlog",
-          "path": "backlog.md"
-        },
-        {
-          "label": "Study bank (S77-S78)",
-          "path": "research/study-bank.md"
-        },
-        {
-          "label": "Pain language",
-          "path": "research/pain-language.md"
-        },
-        {
-          "label": "Guess tests",
-          "path": "research/gate-tests/2026-12-02-p2-guess-tests.txt"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-02/preflight-research-p2.json"
-        }
-      ]
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank (S72-S76)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-02-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-02.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-02/preflight-research-p1.json"
     }
-  ]
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-02T11:29:00-05:00",
+   "finished_at": "2026-12-02T11:52:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked why breakouts win 0 follows: series labels alone are 0 of 30 at 3x+ in the Shorts pull, and couple-money comment threads are verdicts on one partner, with unpaid work as the first counterweight (5 phrases added to pain-language). 0 of 2 study pitches passed the blind guess test (33 in a row); no bets added; proposes pausing study pitches.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-02-p2.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank (S77-S78)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-02-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-02/preflight-research-p2.json"
+    }
+   ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-02T16:29:00-05:00",
+   "finished_at": "2026-12-02T16:58:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked whether a 'save this' ending or a hook type travels in viral finance videos (Gump, 866 videos: 'save' CTAs are the rarest and lowest median; demonstration hooks the highest, grade C) and whether 2026 papers escape the guess test: 0 of 3 study pitches passed (36 in a row), readers guessed from priors. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-02-p3.md"
+    },
+    {
+     "label": "Study bank (S79-S81)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-02-p3-guess-tests.txt"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-02/preflight-research-p3.json"
+    }
+   ]
+  }
+ ]
 }

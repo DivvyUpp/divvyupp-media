@@ -1,0 +1,19 @@
+Blind guess tests, 2026-12-02 research pass 3 (PLAYBOOK Contrast-pair rule 9). One fresh reader per opening; it saw
+only the opening line plus "about a real study, ends with a suggestion". Run BEFORE opening any paper. This pass
+deliberately pitched 2026 papers (published after most model training) to test whether recency escapes the reader.
+
+S79 budget in mind vs no number (BYU news / Journal of Marketing Research; date not confirmed)
+  Opening: "Two friends walk into the same store. She has a number in her head: spend about fifty dollars. He has no number at all. Who leaves having spent more?"
+  Guess:   she spends more; the $50 works as a target and permission slip (medium-low)
+  Named:   Stilley, Inman & Wakefield 2010 (a different paper)                RIGHT direction -> fail
+S80 forgotten upcoming costs (Jack et al., NBER w35430, 2026)
+  Opening: "Same paycheck. Same month ahead. Before payday, she writes down every cost coming up. He just guesses in his head. How far off is he, and what does it cost him?"
+  Guess:   he underestimates by a quarter or more and runs short; twist: her list is low too (medium)
+  Named:   Howard, Hardisty, Sussman & Lukas 2022 (a different paper)          RIGHT direction -> fail
+S81 "you're beating the neighbours" letter (ZEW Mannheim, gas-crisis field experiment, ~2,600 households)
+  Opening: "Two neighbours both try to cut their heating bill. One gets a letter: 'You're saving more than most homes on your street.' The other hears nothing. Who saves more after that?"
+  Guess:   better-than-average homes slide back toward the norm (boomerang) unless the letter adds approval (medium-high)
+  Named:   Opower / Schultz et al. 2007                                         RIGHT -> fail
+
+Note: two of three readers named a DIFFERENT, older paper and still got the direction. Recency does not escape the
+test: readers guess from the known literature's priors, not from recall of the specific paper.
