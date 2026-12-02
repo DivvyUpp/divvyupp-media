@@ -1355,5 +1355,21 @@
     "youtube_postproxy_id": "Yytr2bm",
     "youtube_url": "https://www.youtube.com/watch?v=QtimEri7U-A",
     "youtube_id": "QtimEri7U-A"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-03",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-02.md",
+    "id": "2026-12-02-c03-whose-side",
+    "file": "reels/2026-12-02-c03-whose-side.mp4",
+    "cover": "reels/2026-12-02-c03-whose-side_cover.jpg",
+    "spec": "hooks/2026-12-02-c03-whose-side.json",
+    "lane": "explore",
+    "hook": "He earns twice what she does. She still insists on paying half of every bill. (take-a-side comment test, same couple as C01/C02; 33 s)",
+    "caption": "He earns twice what she does. She still insists on paying half of every bill.\n\nIllustrative numbers, monthly take-home pay: she takes home $3,500, he takes home $7,000, and the bills are $6,000. Half each is $3,000. She keeps $500. He keeps $4,000.\n\nHis side: \"We're a team. You're broke every month, and I have thousands left over. Let me pay more.\"\n\nHer side: \"I've seen what happens when one person pays for everything. They get the final say. I'd rather be broke than owe you.\"\n\nSo who's right? Tell us in the comments. Which side are you on?\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesandmoney #personalfinance #moneytips #marriage #relationships",
+    "tiktok_caption": "He earns twice what she does. She still insists on paying half of every bill.\n\nIllustrative numbers, monthly take-home pay: she takes home $3,500, he takes home $7,000, and the bills are $6,000. Half each is $3,000. She keeps $500. He keeps $4,000.\n\nHis side: \"We're a team. You're broke every month, and I have thousands left over. Let me pay more.\"\n\nHer side: \"I've seen what happens when one person pays for everything. They get the final say. I'd rather be broke than owe you.\"\n\nSo who's right? Tell us in the comments. Which side are you on?\n\nDivvyUpp is free while we're in beta: divvyupp.com\n\n#couplesandmoney #personalfinance #moneytips #marriage #relationships",
+    "note": "Take-a-side format test for comments (10x10 research 2026-12-02; comment rate so far 0%). One ask only: comments (C02 tests sends). Both sides get a real point; no answer given. Script approved by Srini 2026-12-02 ('build it'). Post 2026-12-03 so it doesn't run back to back with C02 (same couple). Checks: Whisper word-for-word, zone check clean, mixer cuts near sound: []."
   }
 ]

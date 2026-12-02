@@ -60,7 +60,7 @@ const Ranking: React.FC<{shown: number[]; values: number[]; slots?: number[]; ho
 );
 
 // ---------------- one person's month: take-home bar, the bills part in grey, what's kept ----------------
-const Month: React.FC<{who: string; pay: number; bill: number; pIn: number; pBill: number; pLeft: number; alarm?: boolean}> = ({who, pay, bill, pIn, pBill, pLeft, alarm}) => {
+export const Month: React.FC<{who: string; pay: number; bill: number; pIn: number; pBill: number; pLeft: number; alarm?: boolean}> = ({who, pay, bill, pIn, pBill, pLeft, alarm}) => {
   const full = BAR * pay / 7000, b = BAR * bill / 7000;
   return (
     <div style={{opacity: Math.min(pIn * 1.5, 1), transform: `translateY(${(1 - Math.min(pIn, 1)) * 40}px)`}}>

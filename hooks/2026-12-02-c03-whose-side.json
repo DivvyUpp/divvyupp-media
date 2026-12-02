@@ -2,24 +2,24 @@
   "id": "2026-12-02-c03-whose-side",
   "format": "remotion",
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
-  "speed": 1.2,
+  "speed": 1.5,
   "max_gap": 0.4,
-  "note": "DRAFT for Srini's review (2026-12-02). 'Take a side' format (research: @georgiamoneyca 'boyfriend earns 5x, we split 50/50' about 7.7x; French and Spanish 50/50 videos 1.2M and 1.6M). Goal: comments (our comment rate is 0.0%). Both sides get a fair case; no verdict. Numbers: take-home $2,000 / $10,000 (5x), shared bills $3,600, half each $1,800 -> she keeps $200, he keeps $8,200.",
+  "note": "Take-a-side format test for comments (10x10 research, 2026-12-02; our comment rate is 0%). Script approved by Srini 2026-12-02 ('build it'). Same illustrative couple as C01/C02: take-home $7,000 / $3,500, bills $6,000 split 50/50 -> keeps $4,000 / $500. Srini: 5x was too lopsided -> 2x; his side read as the winner -> numbers moved before the two sides, her side gets a real reason (money becomes say) and the last word. No answer given on purpose. One ask: comments. Speed 1.5 and no [warm] end tag, as in C02.",
   "scenes": [
     {
-      "text": "[curious] He earns five times what she does. She still insists on paying half of every bill."
+      "text": "[curious] He earns twice what she does. She still insists on paying half of every bill."
     },
     {
-      "text": "Her side: \"I don't want to owe anyone. Paying half keeps me independent.\""
+      "text": "She takes home thirty-five hundred. He takes home seven thousand. Half the bills is three thousand each. She keeps five hundred. He keeps four thousand."
     },
     {
-      "text": "His side: \"You're putting almost everything you earn into rent. I'm saving thousands. How is that fair to us?\""
+      "text": "His side: \"We're a team. You're broke every month, and I have thousands left over. Let me pay more.\""
     },
     {
-      "text": "She takes home two thousand a month. He takes home ten. Half the bills is eighteen hundred each. She keeps two hundred. He keeps eight thousand two hundred."
+      "text": "Her side: \"I've seen what happens when one person pays for everything. They get the final say. I'd rather be broke than owe you.\""
     },
     {
-      "text": "[curious] So who's right? Tell us in the comments. Which side are you on?"
+      "text": "So who's right? Tell us in the comments. Which side are you on?"
     }
   ]
 }
