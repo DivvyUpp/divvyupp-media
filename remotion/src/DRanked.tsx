@@ -40,8 +40,8 @@ const Under: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, 
 const Ranking: React.FC<{title: string; ranks: RankSpec[]; shown: number[]; twists: number[]; hot?: number; slots?: number[]}> = ({title, ranks, shown, twists, hot = -1, slots = [1, 1, 1]}) => (
   <Box w={CW} style={{padding: '22px 26px 14px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 2}}>
-      <div style={{fontSize: 40, fontWeight: 800, color: C.ink, letterSpacing: -1}}>{title}</div>
-      <div style={{fontSize: 24, fontWeight: 600, color: GREY, whiteSpace: 'nowrap'}}>our ranking</div>
+      <div style={{fontSize: 24, fontWeight: 800, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>
+      <div style={{fontSize: 24, fontWeight: 700, color: GREY, whiteSpace: 'nowrap'}}><span style={{color: C.orange}}>worst → best</span> · our ranking</div>
     </div>
     {ranks.map((r, i) => {
       const n = i + 1, on = shown[i] ?? 0, tw = twists[i] ?? 0, s = Math.min(slots[i] ?? 1, 1);
@@ -84,11 +84,9 @@ export const makeD = (cfg: DCfg) => {
 
   const Hook: React.FC = () => {
     const f = useCurrentFrame();
-    const title = sp(f, 24, bounce);
     const turned = hook.turnAt !== undefined && f >= ln(hook.turnAt);
     return (
       <AbsoluteFill>
-        <Center y={630}><Tag p={title} t={`${cfg.title} · worst → best`} size={32}/></Center>
         {hook.statement && (
           <At y={740} p={sp(f, ln(hook.statement.at), soft)}><Box w={CW} style={{padding: '18px 26px'}}>
             <div style={{fontSize: 24, fontWeight: 700, color: GREY, letterSpacing: 1}}>BANK STATEMENT</div>
@@ -120,7 +118,7 @@ export const makeD = (cfg: DCfg) => {
     const r = R[idx];
     return (
       <AbsoluteFill>
-        <At y={630}><Ranking title={cfg.title} ranks={R} shown={shown} twists={twists} hot={idx} slots={slots}/></At>
+        <At y={650}><Ranking title={cfg.title} ranks={R} shown={shown} twists={twists} hot={idx} slots={slots}/></At>
         {idx > 0 && <Center y={1080}><Tag p={sp(f, (idx === 2 ? S3 : S2) + 10, bounce)} t="#1 is the one nobody tries" orange size={32}/></Center>}
         {idx === 0 && (
           <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1070, display: 'flex', gap: 16}}>
@@ -156,10 +154,14 @@ export const makeD = (cfg: DCfg) => {
     );
   };
 
+  // the list title stays pinned above the card from the first second until the end card (Srini 2026-12-02)
   const Label: React.FC = () => {
     const f = useCurrentFrame();
-    return <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 26, fontWeight: 800, color: GREY, letterSpacing: 1.2,
-      opacity: interpolate(f, [S3, S3 + 8, SE, SE + 8], [0, 1, 1, 0], CL)}}>ILLUSTRATIVE EXAMPLE</div>;
+    const p = sp(f, 4, soft);
+    return <div style={{position: 'absolute', left: GRID.l, width: CW, top: 548, fontFamily, fontSize: 50, fontWeight: 800, letterSpacing: -1.2, color: C.ink,
+      whiteSpace: 'nowrap', opacity: Math.min(p * 1.5, 1) * interpolate(f, [SE - 2, SE + 6], [1, 0], CL), transform: `translateY(${(1 - Math.min(p, 1)) * 20}px)`}}>
+      {cfg.title.replace(/^3 ways/, '')
+        ? <><span style={{color: C.orange}}>3 ways</span>{cfg.title.replace(/^3 ways/, '')}</> : cfg.title}</div>;
   };
 
   const sfx: [string, number, number][] = ([
