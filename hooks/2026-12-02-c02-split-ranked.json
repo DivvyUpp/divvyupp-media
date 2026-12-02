@@ -2,9 +2,9 @@
   "id": "2026-12-02-c02-split-ranked",
   "format": "remotion",
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
-  "speed": 1.2,
+  "speed": 1.5,
   "max_gap": 0.4,
-  "note": "Fair Split sequel, 'worst to best' format (Srini approved the script 2026-12-02). Same couple and numbers as C01: take-home $7,000 / $3,500, shared bills $6,000. 3) 50/50: pays $3,000 each, keeps $4,000 / $500. 2) By income (2/3, 1/3): pays $4,000 / $2,000, keeps $3,000 / $1,500. 1) Equal free money: $10,500 - $6,000 = $4,500, $2,250 each, so he pays $4,750 and she pays $1,250. Srini 2026-12-02: number one made concrete (who pays, who keeps); 'split by bill' rank cut (no numbers, filler); three ranks. One ask only: send to partner (sends per reach is the reach signal for non-followers); the comment ask is tested separately in C03. The ranking is our opinion; labelled 'Our ranking' on screen.",
+  "note": "Fair Split sequel, 'worst to best' format (Srini approved the script 2026-12-02). Same couple and numbers as C01: take-home $7,000 / $3,500, shared bills $6,000. 3) 50/50: pays $3,000 each, keeps $4,000 / $500. 2) By income (2/3, 1/3): pays $4,000 / $2,000, keeps $3,000 / $1,500. 1) Equal free money: $10,500 - $6,000 = $4,500, $2,250 each, so he pays $4,750 and she pays $1,250. Srini 2026-12-02: number one made concrete (who pays, who keeps); 'split by bill' rank cut (no numbers, filler); three ranks. One ask only: send to partner (sends per reach is the reach signal for non-followers); the comment ask is tested separately in C03. The ranking is our opinion; labelled 'Our ranking' on screen. v2 (Srini 2026-12-02): 'the voice at the very end sounds kind of different' -> [warm] tag removed from the last line; 'it seems slow ... make it like 1.5x' -> speed 1.2 -> 1.5 (one atempo stretch over the whole take).",
   "scenes": [
     {
       "text": "[curious] \"It's only five hundred each,\" he says about the weekend away. To him, that's nothing. To her, it's everything she has left after her half of the bills."
@@ -22,7 +22,7 @@
       "text": "Number one: equal free money. Together they take home ten thousand five hundred. Bills take six thousand. The forty-five hundred left is split evenly: twenty-two fifty each. So he pays forty-seven fifty of the bills. She pays twelve fifty."
     },
     {
-      "text": "[warm] Send this to your partner. Then ask: which one is fair?"
+      "text": "Send this to your partner. Then ask: which one is fair?"
     }
   ]
 }
