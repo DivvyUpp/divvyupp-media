@@ -27,6 +27,32 @@
           "permalink": "https://www.instagram.com/p/DgcuBMUsT9P"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-02T11:58:50-05:00",
+      "finished_at": "2026-12-02T12:01:56-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Noon slot: posted C03 (take a side: he earns twice, she pays half) to Instagram and YouTube Shorts via Postproxy, as Srini asked. TikTok is paused (switched off), not sent. A38 (3pm) and A32 (6pm) wait for their slots.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-c03-whose-side",
+          "hook": "He earns twice what she does. She still insists on paying half of every bill.",
+          "status": "posted",
+          "file": "reels/2026-12-02-c03-whose-side.mp4",
+          "permalink": "https://www.instagram.com/p/DgdCgVpBFOP"
+        }
+      ]
     }
   ]
 }
