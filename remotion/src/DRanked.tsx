@@ -28,6 +28,7 @@ export type DCfg = {
   line?: {a: string; b: string; at: number; at2: number};  // optional closing line before the send ask
   rule: string[];                      // end-card artifact, one line per entry
   sendTag: string;
+  headSize?: number;                   // smaller headline when an opening line would wrap to three lines
 };
 
 const stripQ = (W: Word[]) => W.map(w => ({...w, w: w.w.replace(/["“”]/g, '')}));
@@ -40,8 +41,8 @@ const Under: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, 
 const Ranking: React.FC<{title: string; ranks: RankSpec[]; shown: number[]; twists: number[]; hot?: number; slots?: number[]}> = ({title, ranks, shown, twists, hot = -1, slots = [1, 1, 1]}) => (
   <Box w={CW} style={{padding: '22px 26px 14px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 2}}>
-      <div style={{fontSize: 24, fontWeight: 800, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>
-      <div style={{fontSize: 24, fontWeight: 700, color: GREY, whiteSpace: 'nowrap'}}><span style={{color: C.orange}}>worst → best</span> · our ranking</div>
+      <div/>
+      <div style={{fontSize: 24, fontWeight: 700, color: GREY, whiteSpace: 'nowrap'}}>our ranking</div>
     </div>
     {ranks.map((r, i) => {
       const n = i + 1, on = shown[i] ?? 0, tw = twists[i] ?? 0, s = Math.min(slots[i] ?? 1, 1);
@@ -157,11 +158,8 @@ export const makeD = (cfg: DCfg) => {
   // the list title stays pinned above the card from the first second until the end card (Srini 2026-12-02)
   const Label: React.FC = () => {
     const f = useCurrentFrame();
-    const p = sp(f, 4, soft);
-    return <div style={{position: 'absolute', left: GRID.l, width: CW, top: 548, fontFamily, fontSize: 50, fontWeight: 800, letterSpacing: -1.2, color: C.ink,
-      whiteSpace: 'nowrap', opacity: Math.min(p * 1.5, 1) * interpolate(f, [SE - 2, SE + 6], [1, 0], CL), transform: `translateY(${(1 - Math.min(p, 1)) * 20}px)`}}>
-      {cfg.title.replace(/^3 ways/, '')
-        ? <><span style={{color: C.orange}}>3 ways</span>{cfg.title.replace(/^3 ways/, '')}</> : cfg.title}</div>;
+    return <div style={{opacity: interpolate(f, [SE - 2, SE + 6], [1, 0], CL)}}>
+      <Center y={556}><Tag p={sp(f, 4, bounce)} t={`${cfg.title} · worst → best`} size={34}/></Center></div>;
   };
 
   const sfx: [string, number, number][] = ([
@@ -183,7 +181,7 @@ export const makeD = (cfg: DCfg) => {
       <Scene from={S1} to={SE} cut><RankScene idx={0}/></Scene>
       <Scene from={SE} to={END} last><End/></Scene>
       <Frost/>
-      <Headline W={W} groups={GROUPS} hl={HL}/>
+      <Headline W={W} groups={GROUPS} hl={HL} size={cfg.headSize}/>
       <Label/>
       <Audio src={staticFile(cfg.audio)}/>
       {sfx.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}
@@ -268,7 +266,7 @@ export const D04 = makeD({
     {label: 'She pays it alone', twist: "$400 a month · she can't save", twistAt: 24, him: 'neutral', her: 'sad'},
   ],
   tiles: [{label: 'Payment', value: '$400', at: 46}, {label: 'He pays', value: '$267', at: 56}, {label: 'She pays', value: '$133', at: 59, orange: true}],
-  rule: ['Married debt is', 'a household bill.', 'Split it by income.'], sendTag: 'Send this to your partner',
+  rule: ['Married debt is', 'a household bill.', 'Split it by income.'], sendTag: 'Send this to your partner', headSize: 60,
 });
 // D05: she spent $900; he thought $300; #1: one $800 number, $400 each.
 export const D05 = makeD({
