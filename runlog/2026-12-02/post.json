@@ -53,6 +53,32 @@
           "permalink": "https://www.instagram.com/p/DgdCgVpBFOP"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-02T14:59:59-05:00",
+      "finished_at": "2026-12-02T15:03:31-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "3pm slot: posted A38 (Payday Save: round-ups vs a payday transfer) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. A32 (6pm) waits for its slot.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-a38-payday-save",
+          "hook": "\"My app saves for me,\" she tells him. It rounds up every coffee.",
+          "status": "posted",
+          "file": "reels/2026-12-01-a38-payday-save.mp4",
+          "permalink": "https://www.instagram.com/p/DgdXVZbB60h"
+        }
+      ]
     }
   ]
 }

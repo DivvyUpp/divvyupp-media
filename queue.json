@@ -1228,7 +1228,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-02",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1243,7 +1243,14 @@
     "replaces": "2026-11-30-s38-roundups",
     "note": "Rehook (Srini 2026-12-01): only the first ~3 seconds changed, to a two-person moment like the three 1K+ Reels (skip rate 34-38% vs 42-55% for number/claim openings). Everything after the opening is the same script. Re-cut 2026-12-02 ~01:00 ET, Srini: \"Let's cut the promise line from 38 and 32 tonight.\" The \"Here's a three-step …\" line is removed (C01 and A35 lost 14-15 points of viewers on it); re-voiced, re-rendered, Whisper and zone checks clean.",
     "not_before": "14:50",
-    "approved_note": "Srini 2026-12-01 15:00 ET: \"Approve all five\" (rehooked). Moved one slot later 2026-12-02 08:27 ET for C02 (Srini: 'move the ones that are already there over by a slot'). Moved one more slot 2026-12-02 10:01 ET for C03 at noon (Srini)."
+    "approved_note": "Srini 2026-12-01 15:00 ET: \"Approve all five\" (rehooked). Moved one slot later 2026-12-02 08:27 ET for C02 (Srini: 'move the ones that are already there over by a slot'). Moved one more slot 2026-12-02 10:01 ET for C03 at noon (Srini).",
+    "instagram_postproxy_id": "70tWk2M",
+    "instagram_url": "https://www.instagram.com/p/DgdXVZbB60h",
+    "instagram_id": "DgdXVZbB60h",
+    "posted_at": "2026-12-02T15:02:20-05:00",
+    "youtube_postproxy_id": "4Xt7wpP",
+    "youtube_url": "https://www.youtube.com/watch?v=c1fnb3KI25Q",
+    "youtube_id": "c1fnb3KI25Q"
   },
   {
     "kind": "main",
