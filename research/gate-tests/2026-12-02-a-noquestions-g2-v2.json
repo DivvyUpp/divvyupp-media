@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 65.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I like the part where we each get our own spending money. Wanna pick a number that works for us?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I like the idea of each having some money we can spend without checking in. What number would feel right for us?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "I like the part where we each get our own spending money. Wanna pick a number that works for us?"
+  },
+  {
+   "to": "my partner",
+   "message": "I like the idea of each having some money we can spend without checking in. What number would feel right for us?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 1.5
+}

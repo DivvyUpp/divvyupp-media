@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-02-b-one-income",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Content-playbook concept 16 (The One-Income Stress Test), calc, illustrative: $6,000 + $5,000 = $11,000 take-home; essentials $9,000; alone: -$3,000 / -$4,000 a month; bigger gap x 6 = $24,000. Six months is a common rule of thumb (our assumption), before any unemployment benefits. Story: four months out of work uses $16,000 of the $24,000. Gate 2 v1 (concept as written) 17.1 fail; v2 (scene) 54.2 pass.",
+  "scenes": [
+    {
+      "text": "He brings home six thousand a month. She brings home five. They're about to sign for a bigger house that makes their life cost nine."
+    },
+    {
+      "text": "Two thousand spare. Looks safe."
+    },
+    {
+      "text": "[serious] Then she asks one question: what if one of us loses a job?"
+    },
+    {
+      "text": "On his six thousand alone, they'd be three thousand short, every month. On her five, four thousand short."
+    },
+    {
+      "text": "That's the problem with two incomes: you can build a life that needs both."
+    },
+    {
+      "text": "So before they sign, she takes the bigger gap, times six. Twenty-four thousand. They wait, and save it first."
+    },
+    {
+      "text": "In March, his team gets cut. It takes four months to find a new job. [relieved] They don't miss a single bill."
+    },
+    {
+      "text": "Add both pays. Take out the essentials. Test each income alone. Bigger gap, times six."
+    },
+    {
+      "text": "[warm] Send this to whoever you'd buy the house with."
+    }
+  ]
+}

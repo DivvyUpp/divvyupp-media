@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Could we try this with our numbers before we decide how much house we can afford?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we run this with our numbers before we make an offer?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 58.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "Could we try this with our numbers before we decide how much house we can afford?"
+  },
+  {
+   "to": "my partner",
+   "message": "Can we run this with our numbers before we make an offer?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 2.0
+}
