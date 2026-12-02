@@ -24,7 +24,7 @@ const ROWS: RowSpec[] = [
   {label: 'Add both take-home pays', value: '$11,000 a month', sub: 'his $6,000 · her $5,000'},
   {label: 'Take out the essentials', value: '$9,000 a month', sub: 'mortgage, daycare, food, car'},
   {label: 'Test each income alone', value: '$3,000 / $4,000 short', sub: 'a month, on his pay / on her pay'},
-  {label: 'Bigger gap, times six', value: '$24,000 cushion', sub: '$4,000 a month for 6 months'},
+  {label: 'Bigger gap, times six', value: '$24,000 cushion', sub: '$4,000 a month × 6 months (a rule of thumb)'},
 ];
 const TITLE = 'The One-Income Test';
 const LABEL = 'ILLUSTRATIVE · TAKE-HOME PAY';
@@ -67,7 +67,7 @@ const Spare: React.FC = () => {
     <AbsoluteFill>
       <TopLabel t={LABEL}/>
       <At y={640} p={sp(f, S2 + 2, soft)}><Formula title={TITLE} rows={ROWS} tight fills={[1, 1, 0, 0]} hot={1}
-        hints={[undefined, undefined, undefined, 'the number most couples skip']} hintO={[0, 0, 0, 1]}>
+        hints={[undefined, undefined, undefined, 'the cushion']} hintO={[0, 0, 0, 1]}>
         <div style={{display: 'flex', justifyContent: 'center', marginTop: 14}}><Tag p={sp(f, ln(25), bounce)} t="$2,000 spare. Looks safe." size={34}/></div>
       </Formula></At>
       <Duo him="happy" her="happy" y0={1330} h0={300}/>
@@ -142,8 +142,8 @@ const Cushion: React.FC = () => {
 const March: React.FC = () => {
   const f = useCurrentFrame();
   const months = ['Mar', 'Apr', 'May', 'Jun'];
-  const t0 = ln(95), step = Math.max(6, Math.round((ln(108) - t0) / 4));
-  const used = months.filter((_, i) => f >= t0 + i * step).length;
+  const ts = [ln(95), ln(102), ln(102) + 8, ln(102) + 16];
+  const used = ts.filter(t => f >= t).length;
   return (
     <AbsoluteFill>
       <TopLabel t={LABEL}/>
@@ -153,8 +153,9 @@ const March: React.FC = () => {
           <span style={{fontSize: 72, fontWeight: 700, letterSpacing: -1.5, color: C.ink}}>{usd(24000 - used * 4000)}</span>
         </div>
         <div style={{fontSize: 30, fontWeight: 600, color: C.orange, opacity: Math.min(sp(f, ln(99), soft) * 1.6, 1)}}>His team is cut · living on her $5,000</div>
+        <div style={{fontSize: 30, fontWeight: 600, color: C.ink, opacity: Math.min(sp(f, ln(109), soft) * 1.6, 1)}}>$16,000 used · $8,000 still there</div>
         <div style={{display: 'flex', gap: 14, marginTop: 18}}>
-          {months.map((m, i) => { const p = sp(f, t0 + i * step, bounce); return (
+          {months.map((m, i) => { const p = sp(f, ts[i], bounce); return (
             <div key={m} style={{flex: 1, borderRadius: 18, background: '#F6F2ED', padding: '12px 0', textAlign: 'center', opacity: Math.min(p * 1.6, 1),
               transform: `scale(${0.8 + 0.2 * Math.min(p, 1.05)})`}}>
               <div style={{fontSize: 30, fontWeight: 700, color: C.ink}}>{m}</div>
@@ -176,7 +177,7 @@ const End: React.FC = () => {
       <At y={600}><Formula title={TITLE} rows={ROWS} tight fills={[1, 1, 1, 1]} hot={f >= ln(130) ? -1 : hot} side="your numbers">
         <Strip title="Run it before a bigger house or another car." p={sp(f, ln(130), soft)}/>
       </Formula></At>
-      <Center y={1420}><Tag p={sp(f, ln(130), bounce)} t="Send this to whoever you'd buy a house with" orange size={34}/></Center>
+      <Center y={1420}><Tag p={sp(f, ln(130), bounce)} t="Send this to whoever you'd buy the house with" orange size={34}/></Center>
       <Center y={1520}><div style={{fontSize: 26, fontWeight: 600, color: GREY, textAlign: 'center', opacity: Math.min(sp(f, ln(134), soft) * 1.6, 1)}}>
         Illustrative · six months is a rule of thumb, before any unemployment pay</div></Center>
     </AbsoluteFill>
@@ -218,6 +219,9 @@ export const B16Cover: React.FC = () => (
       <Stat label="He brings home" value="$6,000" sub="a month"/><Stat label="She brings home" value="$5,000" sub="a month"/>
     </div>
     <div style={{position: 'absolute', left: GRID.l, width: CW, top: 770}}><House p={1} cost={1}/></div>
-    <Duo him="worried" her="worried" y0={1010} h0={560}/>
+    <div style={{position: 'absolute', left: GRID.l, width: CW, top: 960, display: 'flex', justifyContent: 'center'}}>
+      <span style={{fontSize: 40, fontWeight: 700, color: WHITE, background: C.ink, borderRadius: 999, padding: '12px 30px'}}>The number to know first: <span style={{color: C.orange}}>$24,000</span></span></div>
+    <div style={{position: 'absolute', left: GRID.l, top: 1050, fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>
+    <Duo him="worried" her="worried" y0={1100} h0={480}/>
   </AbsoluteFill>
 );

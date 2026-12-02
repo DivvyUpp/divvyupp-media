@@ -1,0 +1,42 @@
+{
+  "run": "create",
+  "date": "2026-12-02",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-02T06:27:00-05:00",
+      "finished_at": "2026-12-02T07:25:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Postmortems: s10-person supported at 72 h (13.7 sends/1k, skip 35.6%); s17-ostrich and paycheck-stops refuted; founder Day Zero inconclusive. Built two artifact Reels (couples no-questions number, backlog #1; one-income stress test, concept 16); both pass Gates 2 and 3. No Study Reel: no unbuilt gate1-pass rows left.",
+      "outputs": [
+        {
+          "label": "Hypothesis cards",
+          "path": "hypotheses/2026-12-02.md"
+        },
+        {
+          "label": "Postmortems",
+          "path": "hypotheses/2026-11-29.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-02/preflight-create-p1.json"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-a-no-questions",
+          "hook": "Saturday, at the checkout. She texts him before a $40 sweater. He bought a $200 drill and asked no one.",
+          "status": "pending_review",
+          "file": "reels/2026-12-02-a-no-questions.mp4"
+        },
+        {
+          "id": "2026-12-02-b-one-income",
+          "hook": "He brings home $6,000. She brings home $5,000. They're about to sign for a bigger house.",
+          "status": "pending_review",
+          "file": "reels/2026-12-02-b-one-income.mp4"
+        }
+      ]
+    }
+  ]
+}

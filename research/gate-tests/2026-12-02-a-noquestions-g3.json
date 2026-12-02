@@ -2,24 +2,8 @@
  "stage": "render",
  "model": "gpt-6.2-sol",
  "rubric": "v2",
- "experience_score": 54.3,
+ "experience_score": 52.8,
  "reads": [
-  {
-   "story": 4,
-   "turn": 3,
-   "reaction": 1,
-   "stakes": 2,
-   "instruction": 3,
-   "conflict": 4,
-   "you_callout": false,
-   "tell_someone": 3,
-   "sender_look": 3,
-   "dm": {
-    "to": "my partner",
-    "message": "The $400 isn't our number, but I kinda like the idea of each having some money we can spend without checking in. What do you think?"
-   },
-   "visual_hook": 3
-  },
   {
    "story": 4,
    "turn": 3,
@@ -32,24 +16,40 @@
    "sender_look": 3,
    "dm": {
     "to": "my partner",
-    "message": "The no-asking money part actually makes sense. What would our number be?"
+    "message": "I like the idea of each having some money we can spend without checking in. Want to pick a number that works for us?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I like the idea of us each having money we can spend without checking in. What number would feel right for us?"
    },
    "visual_hook": 3
   }
  ],
- "visual_hook": 3.0,
- "combined": 66.3,
+ "visual_hook": 2.5,
+ "combined": 62.8,
  "bar": 50,
  "borderline_from": 43,
  "verdict": "pass",
  "dm": [
   {
    "to": "my partner",
-   "message": "The $400 isn't our number, but I kinda like the idea of each having some money we can spend without checking in. What do you think?"
+   "message": "I like the idea of each having some money we can spend without checking in. Want to pick a number that works for us?"
   },
   {
    "to": "my partner",
-   "message": "The no-asking money part actually makes sense. What would our number be?"
+   "message": "I like the idea of us each having money we can spend without checking in. What number would feel right for us?"
   }
  ],
  "weakest": [
@@ -57,5 +57,5 @@
   "stakes",
   "turn"
  ],
- "instruction": 2.5
+ "instruction": 2.0
 }

@@ -83,7 +83,7 @@ const Turn: React.FC = () => {
     <AbsoluteFill>
       <At y={650} p={sp(f, S4 + 4, soft)}><div style={{background: WHITE, borderRadius: 28, padding: '26px 30px', boxShadow: SHADOW}}>
         <div style={{fontSize: 30, fontWeight: 700, color: GREY}}>What started the fight</div>
-        <div style={{fontSize: 56, fontWeight: 700, color: C.ink, letterSpacing: -1, lineHeight: 1.15, marginTop: 6}}>{f >= ln(37) ? 'Not her. ' : ''}<span style={{color: C.orange, opacity: f >= ln(40) ? 1 : 0}}>The asking.</span></div>
+        <div style={{fontSize: 56, fontWeight: 700, color: C.ink, letterSpacing: -1, lineHeight: 1.15, marginTop: 6}}>{f >= ln(38) ? 'Half right: ' : ''}<span style={{color: C.orange, opacity: f >= ln(40) ? 1 : 0}}>the asking.</span></div>
         <div style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 20}}>
           <span style={{fontSize: 36, fontWeight: 700, color: C.ink, background: '#F6F2ED', borderRadius: 999, padding: '10px 24px', opacity: Math.min(sp(f, ln(45), soft) * 1.6, 1)}}>“Is this okay?”</span>
           <span style={{fontSize: 40, fontWeight: 700, color: GREY, opacity: Math.min(vote * 1.6, 1)}}>→</span>
@@ -101,10 +101,10 @@ const Build: React.FC = () => {
   const slots = [0, 1, 2, 3].map(i => sp(f, S5 + 6 + i * 4, soft));
   return (
     <AbsoluteFill>
-      <TopLabel t="ILLUSTRATIVE · $9,000 A MONTH TAKE-HOME"/>
+      <TopLabel t={f >= ln(75) ? 'ILLUSTRATIVE · $9,000 A MONTH TAKE-HOME' : 'ILLUSTRATIVE EXAMPLE'}/>
       <At y={640}><Formula title={TITLE} rows={ROWS} tight slots={slots} fills={[f >= ln(71) ? 1 : f >= ln(63) ? 0.6 : 0, f >= ln(83) ? 1 : f >= ln(80) ? 0.6 : 0, f >= ln(91) ? 1 : f >= ln(88) ? 0.6 : 0, 0]}
         hot={f >= ln(88) ? 2 : f >= ln(80) ? 1 : 0} hints={[undefined, undefined, undefined, 'the fix']} hintO={[0, 0, 0, 1]}/></At>
-      <Duo him="neutral" her="neutral" y0={1240} h0={360}/>
+      <Duo him="neutral" her="neutral" y0={1300} h0={320}/>
     </AbsoluteFill>
   );
 };
@@ -114,9 +114,9 @@ const Fix: React.FC = () => {
   return (
     <AbsoluteFill>
       <TopLabel t="ILLUSTRATIVE · $9,000 A MONTH TAKE-HOME"/>
-      <At y={640}><Formula title={TITLE} rows={ROWS} tight fills={[1, 1, 1, f >= ln(104) ? 1 : f >= ln(97) ? 0.6 : 0]} hot={3}
+      <At y={640}><Formula title={TITLE} rows={f >= ln(113) ? ROWS : ROWS.map((r, i) => (i === 3 ? {...r, sub: undefined} : r))} tight fills={[1, 1, 1, f >= ln(104) ? 1 : f >= ln(97) ? 0.6 : 0]} hot={3}
         hints={[undefined, undefined, undefined, 'the fix']} hintO={[0, 0, 0, 1]} tags={[undefined, undefined, undefined, 'our example']} tagO={[0, 0, 0, sp(f, ln(113), soft)]}/></At>
-      <Duo him={f >= ln(104) ? 'happy' : 'neutral'} her={f >= ln(104) ? 'happy' : 'neutral'} changedAt={ln(104)} y0={1240} h0={360}/>
+      <Duo him={f >= ln(104) ? 'happy' : 'neutral'} her={f >= ln(104) ? 'happy' : 'neutral'} changedAt={ln(104)} y0={1300} h0={320}/>
     </AbsoluteFill>
   );
 };
@@ -184,6 +184,9 @@ export const A01Cover: React.FC = () => (
       <Buy p={1} what="Her sweater" amt="$40" note="Texts him first" orange/>
       <Buy p={1} what="His drill" amt="$200" note="Asked no one"/>
     </div>
-    <Duo him="neutral" her="worried" y0={1000} h0={560}/>
+    <div style={{position: 'absolute', left: GRID.l, width: CW, top: 900, display: 'flex', justifyContent: 'center'}}>
+      <span style={{fontSize: 40, fontWeight: 700, color: WHITE, background: C.ink, borderRadius: 999, padding: '12px 30px'}}>The fix: <span style={{color: C.orange}}>one number</span>, no asking</span></div>
+    <div style={{position: 'absolute', left: GRID.l, top: 990, fontSize: 26, fontWeight: 700, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>
+    <Duo him="neutral" her="worried" y0={1060} h0={520}/>
   </AbsoluteFill>
 );
