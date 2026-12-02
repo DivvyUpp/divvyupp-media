@@ -112,6 +112,32 @@
           "permalink": "https://www.instagram.com/p/DgbHQVBJjJs"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-01T20:58:32-05:00",
+      "finished_at": "2026-12-01T21:00:50-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted A35 Pay-Down Order rehook (r2) in the 9pm slot to Instagram via Postproxy. Instagram only by design (rehook repost; TikTok and YouTube keep the original).",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-01-a35-pay-order-r2",
+          "hook": "\"Half on each card,\" he says. She's not so sure. Two credit cards, $500 extra: how you split it decides how much interest you pay.",
+          "status": "posted",
+          "file": "reels/2026-12-01-a35-pay-order-r2.mp4",
+          "permalink": "https://www.instagram.com/p/DgbbgRcuenZ"
+        }
+      ]
     }
   ]
 }
