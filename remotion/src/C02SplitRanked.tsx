@@ -13,16 +13,16 @@ import {makeWords, makeLines, makeHL, clock, Duo, Pair, Say, Scene, Tag, Center,
 
 const RAW = wordsJson as Word[];
 // [first word, last word, shown as]; checked against words_c02.json
-const W = makeWords(RAW, [[2, 3, '$500'], [37, 37, '50/50.'], [41, 42, '$7,000.'], [46, 47, '$3,500.'], [50, 51, '$6,000.'], [56, 57, '$4,000.'],
-  [60, 61, '$500.'], [69, 69, '2/3,'], [70, 71, '$4,000.'], [74, 75, '$2,000.'], [78, 79, '$3,000,'], [82, 83, '$1,500.'],
-  [102, 105, '$10,500.'], [108, 109, '$6,000.'], [111, 112, '$4,500'], [117, 118, '$2,250'], [123, 124, '$4,750'], [130, 131, '$1,250.'],
-  [134, 135, '$1,000,'], [137, 138, '$1,000'], [145, 145, '$250']]);
+const W = makeWords(RAW, [[2, 3, '$500'], [43, 43, '50/50.'], [47, 48, '$7,000.'], [52, 53, '$3,500.'], [56, 57, '$6,000.'], [62, 63, '$4,000.'],
+  [66, 67, '$500.'], [75, 75, '2/3,'], [76, 77, '$4,000.'], [80, 81, '$2,000.'], [84, 85, '$3,000,'], [88, 89, '$1,500.'],
+  [108, 111, '$10,500.'], [114, 115, '$6,000.'], [117, 118, '$4,500'], [123, 124, '$2,250'], [129, 130, '$4,750'], [136, 137, '$1,250.'],
+  [140, 141, '$1,000,'], [143, 144, '$1,000'], [151, 151, '$250']]);
 const GROUPS = makeLines(W);
 const HL = makeHL(W, ['$500', 'nothing.', 'everything', 'worst:', '50/50.', '$4,000.', '$500.', '2/3,', '$2,000.', '$3,000,', '$1,500.', 'Fairer.',
   'twice', 'equal', '$10,500.', '$6,000.', '$4,500', '$2,250', '$4,750', '$1,250.', 'saves', '$1,000,', '$1,000', '$250', 'fun', 'partner.', 'fair?']);
 const {at, ln, end} = clock(RAW);
 export const END_C02 = end + 60;   // hold the finished ranking 2 extra seconds for a screenshot
-const S2 = at(28) - 6, S3 = at(38) - 6, S4 = at(62) - 6, S5 = at(93) - 6, S6 = at(132) - 6, S7 = at(149) - 6;
+const S2 = at(28) - 6, S3 = at(44) - 6, S4 = at(68) - 6, S5 = at(99) - 6, S6 = at(138) - 6, S7 = at(155) - 6;
 const BAR = CW - 52;
 
 // ---------------- the ranking card (worst at the bottom, filled bottom-up) ----------------
@@ -115,9 +115,14 @@ const Hook: React.FC = () => {
 const Intro: React.FC = () => {
   const f = useCurrentFrame();
   const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + (2 - i) * 4, soft));
+  const pew = sp(f, ln(33), bounce);
   return (
     <AbsoluteFill>
-      <At y={650} p={card}><Ranking shown={[0, 0, f >= ln(37) ? 1 : 0]} values={[0, 0, 0]} slots={slots} hot={f >= ln(33) ? 2 : -1}/></At>
+      <At y={650} p={card}><Ranking shown={[0, 0, f >= ln(43) ? 1 : 0]} values={[0, 0, 0]} slots={slots} hot={f >= ln(39) ? 2 : -1}/></At>
+      {/* 50/50 is only the worst when incomes differ (Srini 2026-12-02); Pew 2023: one spouse earns >60% in 71% of marriages */}
+      <Center y={1080}><Tag p={pew} t="One earns more in 7 of 10 marriages" orange size={32}/></Center>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1160, textAlign: 'center', fontSize: 26, fontWeight: 600, color: GREY,
+        opacity: Math.min(pew * 1.6, 1)}}>over 60% of the couple's pay · Pew Research, 2023</div>
       <Pair y={1290} h={360} him="neutral" her="neutral" from={S2 + 4}/>
     </AbsoluteFill>
   );
@@ -126,17 +131,17 @@ const Intro: React.FC = () => {
 // ---------------- scene 3: fifty-fifty: she keeps $500 ----------------
 const FiftyFifty: React.FC = () => {
   const f = useCurrentFrame();
-  const a = sp(f, ln(38), soft), b = sp(f, ln(43), soft);
-  const bills = interpolate(f, [ln(52), ln(52) + 12], [0, 1], {...CL, easing: ease});
+  const a = sp(f, ln(44), soft), b = sp(f, ln(49), soft);
+  const bills = interpolate(f, [ln(58), ln(58) + 12], [0, 1], {...CL, easing: ease});
   return (
     <AbsoluteFill>
       <At y={650}><Box w={CW} style={{padding: '24px 26px 26px'}}>
-        <RankHead n={3} t="Fifty-fifty" sub={f >= ln(48) ? 'Bills $6,000 · $3,000 each' : ' '}/>
-        <Month who="He" pay={7000} bill={3000} pIn={a} pBill={bills} pLeft={sp(f, ln(56), bounce)}/>
+        <RankHead n={3} t="Fifty-fifty" sub={f >= ln(54) ? 'Bills $6,000 · $3,000 each' : ' '}/>
+        <Month who="He" pay={7000} bill={3000} pIn={a} pBill={bills} pLeft={sp(f, ln(62), bounce)}/>
         <div style={{height: 26}}/>
-        <Month who="She" pay={3500} bill={3000} pIn={b} pBill={bills} pLeft={sp(f, ln(60), bounce)} alarm/>
+        <Month who="She" pay={3500} bill={3000} pIn={b} pBill={bills} pLeft={sp(f, ln(66), bounce)} alarm/>
       </Box></At>
-      <Pair y={1330} h={340} him={f >= ln(56) ? 'happy' : 'neutral'} her={f >= ln(60) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(60)}/>
+      <Pair y={1330} h={340} him={f >= ln(62) ? 'happy' : 'neutral'} her={f >= ln(66) ? 'sad' : 'neutral'} from={S3 + 4} changedAt={ln(66)}/>
     </AbsoluteFill>
   );
 };
@@ -144,20 +149,20 @@ const FiftyFifty: React.FC = () => {
 // ---------------- scene 4: split by income: fairer, but he has twice the free money ----------------
 const ByIncome: React.FC = () => {
   const f = useCurrentFrame();
-  const hb = interpolate(f, [ln(68), ln(68) + 12], [0, 1], {...CL, easing: ease}), sb = interpolate(f, [ln(72), ln(72) + 12], [0, 1], {...CL, easing: ease});
-  const fairer = sp(f, ln(84), bounce), twice = sp(f, ln(89), bounce);
+  const hb = interpolate(f, [ln(74), ln(74) + 12], [0, 1], {...CL, easing: ease}), sb = interpolate(f, [ln(78), ln(78) + 12], [0, 1], {...CL, easing: ease});
+  const fairer = sp(f, ln(90), bounce), twice = sp(f, ln(95), bounce);
   return (
     <AbsoluteFill>
       <At y={650}><Box w={CW} style={{padding: '24px 26px 26px'}}>
         <RankHead n={2} t="Split by income" sub="Bills $6,000 · He pays 2/3 · She pays 1/3"/>
-        <Month who="He" pay={7000} bill={4000} pIn={1} pBill={hb} pLeft={sp(f, ln(76), bounce)}/>
+        <Month who="He" pay={7000} bill={4000} pIn={1} pBill={hb} pLeft={sp(f, ln(82), bounce)}/>
         <div style={{height: 26}}/>
-        <Month who="She" pay={3500} bill={2000} pIn={1} pBill={sb} pLeft={sp(f, ln(80), bounce)}/>
+        <Month who="She" pay={3500} bill={2000} pIn={1} pBill={sb} pLeft={sp(f, ln(86), bounce)}/>
       </Box></At>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1215, display: 'flex', justifyContent: 'space-between'}}>
         <Tag p={fairer} t="Fairer" size={34}/><Tag p={twice} t="He has 2× the free money" orange size={34}/>
       </div>
-      <Pair y={1330} h={340} him="neutral" her={f >= ln(89) ? 'confused' : f >= ln(84) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={ln(84)}/>
+      <Pair y={1330} h={340} him="neutral" her={f >= ln(95) ? 'confused' : f >= ln(90) ? 'happy' : 'neutral'} from={S4 + 4} changedAt={ln(90)}/>
     </AbsoluteFill>
   );
 };
@@ -176,8 +181,8 @@ const Pays: React.FC<{p: number; who: string; pays: number}> = ({p, who, pays}) 
 );
 const Equal: React.FC = () => {
   const f = useCurrentFrame();
-  const pool = sp(f, ln(102), soft), bills = interpolate(f, [ln(108), ln(108) + 12], [0, 1], {...CL, easing: ease});
-  const left = sp(f, ln(111), bounce), split = interpolate(f, [ln(117), ln(117) + 10], [0, 1], {...CL, easing: ease});
+  const pool = sp(f, ln(108), soft), bills = interpolate(f, [ln(114), ln(114) + 12], [0, 1], {...CL, easing: ease});
+  const left = sp(f, ln(117), bounce), split = interpolate(f, [ln(123), ln(123) + 10], [0, 1], {...CL, easing: ease});
   const bw = BAR * 6000 / 10500, lw = BAR - bw;
   return (
     <AbsoluteFill>
@@ -196,9 +201,9 @@ const Equal: React.FC = () => {
         </div>
       </Box></At>
       <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1090, display: 'flex', gap: 20}}>
-        <Pays p={sp(f, ln(121), bounce)} who="He" pays={4750}/><Pays p={sp(f, ln(128), bounce)} who="She" pays={1250}/>
+        <Pays p={sp(f, ln(127), bounce)} who="He" pays={4750}/><Pays p={sp(f, ln(134), bounce)} who="She" pays={1250}/>
       </div>
-      <Pair y={1330} h={340} him="neutral" her={f >= ln(117) ? 'happy' : 'neutral'} from={S5 + 4} changedAt={ln(117)}/>
+      <Pair y={1330} h={340} him="neutral" her={f >= ln(123) ? 'happy' : 'neutral'} from={S5 + 4} changedAt={ln(123)}/>
     </AbsoluteFill>
   );
 };
@@ -222,9 +227,9 @@ const Plan: React.FC = () => {
           <span style={{fontSize: 34, fontWeight: 600, color: C.ink}}>Each keeps</span>
           <span style={{fontSize: 56, fontWeight: 700, letterSpacing: -1.5, color: C.orange}}>$2,250</span></div>
         <div style={{display: 'flex', marginTop: 16, padding: '18px 22px', borderRadius: 20, background: C.ink}}>
-          <Cell p={sp(f, ln(133), bounce)} a="Saves" v="$1,000" sub="shared goal" orange first/>
-          <Cell p={sp(f, ln(136), bounce)} a="Living costs" v="$1,000" sub="groceries, gas"/>
-          <Cell p={sp(f, ln(144), bounce)} a="Fun money" v="$250" sub="no questions"/>
+          <Cell p={sp(f, ln(139), bounce)} a="Saves" v="$1,000" sub="shared goal" orange first/>
+          <Cell p={sp(f, ln(142), bounce)} a="Living costs" v="$1,000" sub="groceries, gas"/>
+          <Cell p={sp(f, ln(150), bounce)} a="Fun money" v="$250" sub="no questions"/>
         </div>
       </Box></At>
       <Pair y={1300} h={360} him="happy" her="happy" from={S6 + 4}/>
@@ -238,8 +243,8 @@ const End: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={650}><Ranking shown={[1, 1, 1]} values={[1, 1, 1]} hot={0}/></At>
-      <Center y={1150}><Tag p={sp(f, ln(149), bounce)} t="Send this to your partner" size={36}/></Center>
-      <Center y={1240}><Tag p={sp(f, ln(156), bounce)} t="Which one is fair?" orange size={36}/></Center>
+      <Center y={1150}><Tag p={sp(f, ln(155), bounce)} t="Send this to your partner" size={36}/></Center>
+      <Center y={1240}><Tag p={sp(f, ln(162), bounce)} t="Which one is fair?" orange size={36}/></Center>
       <Pair y={1340} h={320} him="happy" her="happy" from={S7 + 4}/>
     </AbsoluteFill>
   );
@@ -253,12 +258,12 @@ const Label: React.FC = () => {
 
 const SFX: [string, number, number][] = ([
   ['pop', 2, 0.3], ['pop', ln(13), 0.3], ['thud', ln(17), 0.4],
-  ['whoosh', S2, 0.45], ['thud', ln(37), 0.4],
-  ['whoosh', S3, 0.45], ['pop', ln(38), 0.3], ['pop', ln(43), 0.3], ['pop', ln(56), 0.3], ['thud', ln(60), 0.5],
-  ['whoosh', S4, 0.45], ['pop', ln(76), 0.3], ['pop', ln(80), 0.3], ['pop', ln(84), 0.35], ['thud', ln(89), 0.4],
-  ['whoosh', S5, 0.45], ['pop', ln(102), 0.3], ['pop', ln(111), 0.35], ['thud', ln(117), 0.45], ['pop', ln(121), 0.3], ['pop', ln(128), 0.3],
-  ['whoosh', S6, 0.4], ['pop', ln(133), 0.35], ['pop', ln(136), 0.3], ['pop', ln(144), 0.3],
-  ['whoosh', S7, 0.4], ['pop', ln(149), 0.35], ['pop', ln(156), 0.35],
+  ['whoosh', S2, 0.45], ['pop', ln(33), 0.3], ['thud', ln(43), 0.4],
+  ['whoosh', S3, 0.45], ['pop', ln(44), 0.3], ['pop', ln(49), 0.3], ['pop', ln(62), 0.3], ['thud', ln(66), 0.5],
+  ['whoosh', S4, 0.45], ['pop', ln(82), 0.3], ['pop', ln(86), 0.3], ['pop', ln(90), 0.35], ['thud', ln(95), 0.4],
+  ['whoosh', S5, 0.45], ['pop', ln(108), 0.3], ['pop', ln(117), 0.35], ['thud', ln(123), 0.45], ['pop', ln(127), 0.3], ['pop', ln(134), 0.3],
+  ['whoosh', S6, 0.4], ['pop', ln(139), 0.35], ['pop', ln(142), 0.3], ['pop', ln(150), 0.3],
+  ['whoosh', S7, 0.4], ['pop', ln(155), 0.35], ['pop', ln(162), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const C02SplitRanked: React.FC = () => (
