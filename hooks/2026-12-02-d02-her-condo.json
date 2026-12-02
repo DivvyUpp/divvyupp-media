@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-d02-her-condo",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "C02-mold couples-tension Reel, <=30 s, Mirror Principle (mirror moment -> ranked worst-to-best -> #1 reveal -> end-card artifact -> send ask). Scripts approved by Srini 2026-12-02 ('all of these look really good ... build all of them'). Illustrative numbers; ranking is ours. 'Three ways' framing is on screen only (no spoken setup line) to protect the first 8 s.",
+  "scenes": [
+    {
+      "text": "[curious] He moves into her condo. She says, \"Half the mortgage. Twelve hundred.\" He says, \"So I'm paying off your place?\""
+    },
+    {
+      "text": "Number three, the worst: he pays half the mortgage. Her equity, his money."
+    },
+    {
+      "text": "Number two: he pays nothing. She resents it by spring."
+    },
+    {
+      "text": "Number one: he pays half the rent it would get. It rents for two thousand, so he pays one thousand. She keeps the equity."
+    },
+    {
+      "text": "Send this to whoever's moving in."
+    }
+  ]
+}

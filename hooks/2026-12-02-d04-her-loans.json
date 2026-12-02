@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-d04-her-loans",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "C02-mold couples-tension Reel, <=30 s, Mirror Principle (mirror moment -> ranked worst-to-best -> #1 reveal -> end-card artifact -> send ask). Scripts approved by Srini 2026-12-02 ('all of these look really good ... build all of them'). Illustrative numbers; ranking is ours. 'Three ways' framing is on screen only (no spoken setup line) to protect the first 8 s.",
+  "scenes": [
+    {
+      "text": "[curious] She brought thirty thousand in student loans into the marriage. He says, \"Your debt, your problem.\""
+    },
+    {
+      "text": "Number three, the worst: she pays it alone. Four hundred a month, and she can't save."
+    },
+    {
+      "text": "Number two: he pays it all. Now she owes him."
+    },
+    {
+      "text": "Number one: it's a household bill, split by income. He earns twice as much. He pays two-sixty-seven. She pays one-thirty-three."
+    },
+    {
+      "text": "Send this to your partner. Ask whose problem it is."
+    }
+  ]
+}

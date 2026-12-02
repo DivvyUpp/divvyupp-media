@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-d01-stay-home",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "C02-mold couples-tension Reel, <=30 s, Mirror Principle (mirror moment -> ranked worst-to-best -> #1 reveal -> end-card artifact -> send ask). Scripts approved by Srini 2026-12-02 ('all of these look really good ... build all of them'). Illustrative numbers; ranking is ours. 'Three ways' framing is on screen only (no spoken setup line) to protect the first 8 s.",
+  "scenes": [
+    {
+      "text": "[curious] She hasn't had a paycheck since the baby. To buy a hundred-dollar jacket, she still asks him first."
+    },
+    {
+      "text": "Number three, the worst: she asks every time."
+    },
+    {
+      "text": "Number two: he gives her an allowance. It's still his money."
+    },
+    {
+      "text": "Number one: equal fun money. Nine thousand take-home. Bills and savings take eight. Five hundred each, and nobody asks."
+    },
+    {
+      "text": "Her work at home earned that paycheck too."
+    },
+    {
+      "text": "Send this to whoever stays home."
+    }
+  ]
+}

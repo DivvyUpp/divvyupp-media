@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-02-d05-gifts",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "C02-mold couples-tension Reel, <=30 s, Mirror Principle (mirror moment -> ranked worst-to-best -> #1 reveal -> end-card artifact -> send ask). Scripts approved by Srini 2026-12-02 ('all of these look really good ... build all of them'). Illustrative numbers; ranking is ours. 'Three ways' framing is on screen only (no spoken setup line) to protect the first 8 s.",
+  "scenes": [
+    {
+      "text": "[curious] It's December. She's spent nine hundred on gifts. He thought they agreed on three hundred. Nobody ever said a number."
+    },
+    {
+      "text": "Number three, the worst: you both buy from the joint account."
+    },
+    {
+      "text": "Number two: each of you pays for your own family. His family is bigger."
+    },
+    {
+      "text": "Number one: set one number tonight. Say eight hundred. Four hundred each, and when it's gone, it's gone."
+    },
+    {
+      "text": "Send this to your partner before the next order."
+    }
+  ]
+}

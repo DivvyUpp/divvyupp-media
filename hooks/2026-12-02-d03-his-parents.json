@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-d03-his-parents",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "C02-mold couples-tension Reel, <=30 s, Mirror Principle (mirror moment -> ranked worst-to-best -> #1 reveal -> end-card artifact -> send ask). Scripts approved by Srini 2026-12-02 ('all of these look really good ... build all of them'). Illustrative numbers; ranking is ours. 'Three ways' framing is on screen only (no spoken setup line) to protect the first 8 s.",
+  "scenes": [
+    {
+      "text": "[curious] She found it on the bank statement. Eight hundred a month, to his parents. He never mentioned it."
+    },
+    {
+      "text": "Number three, the worst: keep sending it quietly."
+    },
+    {
+      "text": "Number two: stop sending it. Now he's the son who walked away."
+    },
+    {
+      "text": "Number one: agree on the number together. List it as a bill, like rent. Then split what's left."
+    },
+    {
+      "text": "Helping family is fine. Hiding it isn't."
+    },
+    {
+      "text": "Send this to your partner before the next statement."
+    }
+  ]
+}
