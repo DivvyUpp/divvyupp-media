@@ -79,6 +79,20 @@
           "permalink": "https://www.instagram.com/p/DgdXVZbB60h"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-02T17:59:27-05:00",
+      "finished_at": "2026-12-02T17:59:34-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "6pm slot: Nothing approved to post. A32 is on hold (Srini cancelled the 6 pm slot); the rest of the queue is pending review.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        }
+      ],
+      "reels": []
     }
   ]
 }
