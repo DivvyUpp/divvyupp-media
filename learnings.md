@@ -44,6 +44,16 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Gate 2 (2026-11-30-s11-dishes, dropped):** a quiz whose answer most viewers already guess ("money") loses
   retention at the reveal; the judges' DMs were all about the screenshot-ready checklist. One script, gate scores only.
 
+## Update 2026-12-02 (72 h reads)
+- **2026-11-29-s10-person supported at 72 h** (1,461 reached, skip 35.6%, 13.7 sends/1k, watch 0.53). Early reads
+  point the same way for every person-led or two-person opening since: 2026-11-29-two-plans (d1 34.1%, 1,395 views),
+  2026-11-30-s25-points (d1 38.0%), 2026-12-01-c01-fair-split-r2 (12 h: 28.7%, 16.8 saves/1k, 8.4 sends/1k). Becomes a
+  rule once a second one is supported at 72 h (two-plans and s25-points are read tomorrow).
+- **Refuted on sends:** 2026-11-29-s17-ostrich (0 sends, investors topic) and 2026-11-30-paycheck-stops (0 sends, sad
+  one-person countdown). Both had skip under 50%: holding viewers is not the same as giving them someone to send it to.
+- **Grader calibration (3 Reels):** experience score 37.1 / 22.9 / 20.0 vs sends 0 / 13.7 / 0. No sign yet that it
+  predicts sends. Keep collecting (Monday review checks n).
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

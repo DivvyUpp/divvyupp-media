@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-02-a-no-questions",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Backlog #1 (2026-12-02), couples artifact follow-up to 2026-12-01-c01-fair-split-r2; content-playbook concept 03 (Permission-Free Money). Insight, not a study: all numbers illustrative ($9,000 take-home: bills $5,600, savings $1,500, shared fun $1,100, $400 each personal = $9,000). The $400 and the $150 cutoff are our example, not research. Gate 2 v1 (explanation) 25.8 fail; v2 (scene) 65.8 pass.",
+  "scenes": [
+    {
+      "text": "[playful] Saturday, at the checkout. She holds up a forty-dollar sweater and texts him: is this okay?"
+    },
+    {
+      "text": "Last week he bought a two-hundred-dollar drill and asked no one."
+    },
+    {
+      "text": "[amused] That night they fight, and he says she started it."
+    },
+    {
+      "text": "He's half right. The asking started it. Every \"is this okay?\" turns forty dollars into a vote on who spends more."
+    },
+    {
+      "text": "So they change one thing. First, shared bills come out: rent, groceries, gas. Fifty-six hundred of the nine thousand they bring home."
+    },
+    {
+      "text": "Then shared savings, fifteen hundred, before anyone spends. Then shared fun, eleven hundred: dates, gifts, the house."
+    },
+    {
+      "text": "But the fix is the last number."
+    },
+    {
+      "text": "Four hundred each, every month, spent with no asking. Anything shared over a hundred fifty, they talk first."
+    },
+    {
+      "text": "[warm] Next Saturday, she buys the sweater. No text. No fight. He doesn't even know."
+    },
+    {
+      "text": "Send this to your partner, and pick your number together."
+    }
+  ]
+}

@@ -16,3 +16,8 @@ Control:       Median of the last 5 mains
 Prediction:    72h: follows >= 3; avg watch / length >= 0.25; sends >= 1
 Kind:          main
 ```
+
+## Postmortem, 72 h (read 2026-12-02)
+80 views / 73 reached (< 100): **inconclusive**. Skip 83.6%, avg watch 13.8 s of 87.4 s (0.16), 0 sends, 0 saves.
+Followers 5 → 6 over the period (not attributable to one Reel). Experience score 34.3. A trust Reel shown mostly to
+strangers lost them at the start; it needs profile visitors, which we don't yet get.

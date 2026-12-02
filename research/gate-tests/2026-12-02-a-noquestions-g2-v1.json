@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 25.8,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I don’t know about $400, but I like the idea of each having some money we can spend without checking in. What number would work for us?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "The opener is a little much, but I like the idea of each having some money we can spend without checking in. What number would feel right for us?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "I don’t know about $400, but I like the idea of each having some money we can spend without checking in. What number would work for us?"
+  },
+  {
+   "to": "my partner",
+   "message": "The opener is a little much, but I like the idea of each having some money we can spend without checking in. What number would feel right for us?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

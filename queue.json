@@ -1296,5 +1296,39 @@
     "tiktok_caption": "Two sisters. One makes $90K, one makes $250K. The $90K sister won't ask for a raise because \"money stops making you happier at $75K.\" Is that true?\n\nA 2023 study pinged 33,391 employed US adults at random moments: how do you feel right now? For most people, happiness kept rising with income past $100K. For the happiest 30%, it rose even faster. Only the least happy, roughly 15-20%, flattened out around $100K. And Daniel Kahneman, behind the original $75K finding, co-wrote it.\n\nCaveats: correlational, not proof that money causes it. Employed, self-selected app users. It's log income, so each extra dollar counts a little less. The sisters are an illustrative example.\n\nOur tip: write down the raise you've been putting off, and the date you'll ask.\n\nSend this to the friend who says money can't buy happiness past $75K.\n\nStudy: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved\", PNAS, 2023.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#money #happiness #salary #personalfinance #careeradvice",
     "gate3_score": 60.5,
     "first_comment": "📄 The study: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved,\" PNAS, 2023\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10013834/"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-02",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-02.md",
+    "id": "2026-12-02-a-no-questions",
+    "file": "reels/2026-12-02-a-no-questions.mp4",
+    "cover": "reels/2026-12-02-a-no-questions_cover.jpg",
+    "spec": "hooks/2026-12-02-a-no-questions.json",
+    "lane": "exploit",
+    "hook": "Saturday, at the checkout. She texts him before a $40 sweater. He bought a $200 drill and asked no one. (couples artifact, backlog #1 / concept 03)",
+    "caption": "Saturday, at the checkout. She texts him before a $40 sweater. Last week he bought a $200 drill and asked no one. Guess who \"started\" the fight.\n\nThe No-Questions Number (illustrative, $9,000 a month take-home):\n1. Shared bills first: $5,600 (rent, groceries, gas)\n2. Shared savings next: $1,500, before anyone spends\n3. Shared fun: $1,100 (dates, gifts, the house)\n4. Your no-questions number: $400 each, every month, spent with no asking. Anything shared over $150, you talk first.\n\nThe $400 and the $150 are our example, not a study. Pick yours together.\n\nSend this to your partner.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
+    "tiktok_caption": "Saturday, at the checkout. She texts him before a $40 sweater. Last week he bought a $200 drill and asked no one. Guess who \"started\" the fight.\n\nThe No-Questions Number (illustrative, $9,000 a month take-home):\n1. Shared bills first: $5,600 (rent, groceries, gas)\n2. Shared savings next: $1,500, before anyone spends\n3. Shared fun: $1,100 (dates, gifts, the house)\n4. Your no-questions number: $400 each, every month, spent with no asking. Anything shared over $150, you talk first.\n\nThe $400 and the $150 are our example, not a study. Pick yours together.\n\nSend this to your partner.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
+    "note": "Backlog #1, follow-up to C01-r2 on the same package.",
+    "gate3_score": 66.3
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-02",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-02.md",
+    "id": "2026-12-02-b-one-income",
+    "file": "reels/2026-12-02-b-one-income.mp4",
+    "cover": "reels/2026-12-02-b-one-income_cover.jpg",
+    "spec": "hooks/2026-12-02-b-one-income.json",
+    "lane": "exploit",
+    "hook": "He brings home $6,000. She brings home $5,000. They're about to sign for a bigger house. (artifact, content-playbook concept 16)",
+    "caption": "He brings home $6,000 a month. She brings home $5,000. They're about to sign for a bigger house that makes their life cost $9,000.\n\nThe One-Income Test (illustrative numbers):\n1. Add both take-home pays: $11,000\n2. Take out the essentials: $9,000\n3. Test each income alone: $3,000 short on his, $4,000 short on hers, every month\n4. Bigger gap, times six: $24,000. That's the cushion before you sign.\n\nSix months is a common rule of thumb, before any unemployment pay. Run it before a bigger house or another car.\n\nSend this to whoever you'd buy a house with.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #emergencyfund #homebuying #personalfinance #moneytips",
+    "tiktok_caption": "He brings home $6,000 a month. She brings home $5,000. They're about to sign for a bigger house that makes their life cost $9,000.\n\nThe One-Income Test (illustrative numbers):\n1. Add both take-home pays: $11,000\n2. Take out the essentials: $9,000\n3. Test each income alone: $3,000 short on his, $4,000 short on hers, every month\n4. Bigger gap, times six: $24,000. That's the cushion before you sign.\n\nSix months is a common rule of thumb, before any unemployment pay. Run it before a bigger house or another car.\n\nSend this to whoever you'd buy a house with.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #emergencyfund #homebuying #personalfinance #moneytips",
+    "note": "Content-playbook concept 16, told as a scene.",
+    "gate3_score": 58.0
   }
 ]
