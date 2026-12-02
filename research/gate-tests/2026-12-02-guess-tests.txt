@@ -1,0 +1,12 @@
+Blind guess tests, 2026-12-02 research pass 1 (PLAYBOOK Contrast-pair rule 9). One fresh reader per opening; it saw
+only the opening line plus "about a real study, ends with a suggestion". Run BEFORE opening any paper (pass-3
+proposal (a) of 2026-12-01: it costs no rigour, since a guessed row fails whatever its numbers say).
+
+S72 requested gifts   guess: list gift wins; recipients even rate it more thoughtful (high)       named Gino & Flynn 2011       RIGHT -> fail
+S73 regifting         guess: giver far less hurt than the regifter thinks (high)                  named Adams, Flynn & Norton 2012  RIGHT -> fail
+S74 placebo price     guess: pricier pill relieves more, even as placebo (medium-high)            named Waber et al. 2008       RIGHT -> fail
+S75 tightwads         guess: tightwads outnumber spendthrifts (medium-high)                       named Rick, Cryder & Loewenstein 2008  RIGHT -> fail
+S76 gift price        guess: price makes no difference; givers overestimate it (medium-high)      named Flynn & Adams 2009      RIGHT -> fail
+
+5 of 5 guessed and all 5 readers named the paper. "Less admirable choice wins" results from well-known
+consumer-psychology papers are known to the reader too.

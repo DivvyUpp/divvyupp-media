@@ -1,0 +1,14 @@
+{"run": "research", "date": "2026-12-02", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-02T05:59:12-05:00", "finished_at": "2026-12-02T06:04:19-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "C01 fair-split r2 (two-person opening + couples rule card) set our best skip (28.7%) and first real saves (16.8 per 1,000) at 12 h; Gump shows couples-split artifacts at 8 accounts (no baselines), so a follow-up, the couples 'no-questions number' card, is the new backlog #1. 0 of 5 study pitches passed the blind guess test (run before opening papers); every reader named the paper.",
+  "outputs": [
+    {"label": "Research brief", "path": "research/2026-12-02.md"},
+    {"label": "Backlog", "path": "backlog.md"},
+    {"label": "Study bank (S72-S76)", "path": "research/study-bank.md"},
+    {"label": "Guess tests", "path": "research/gate-tests/2026-12-02-guess-tests.txt"},
+    {"label": "Shorts pull", "path": "research/shorts-2026-12-02.csv"},
+    {"label": "Pre-flight", "path": "runlog/2026-12-02/preflight-research-p1.json"}
+  ]
+}]}
