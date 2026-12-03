@@ -79,6 +79,32 @@
           "permalink": "https://www.instagram.com/p/Dgf8O5FI_0g"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-03T17:57:50-05:00",
+      "finished_at": "2026-12-03T18:00:22-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "6pm slot: posted D03 (money to his parents, worst to best) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. Nothing else approved is waiting.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-d03-his-parents",
+          "hook": "She found it on the bank statement. $800 a month, to his parents. He never mentioned it.",
+          "status": "posted",
+          "file": "reels/2026-12-02-d03-his-parents.mp4",
+          "permalink": "https://www.instagram.com/p/DggQYRjOHH7"
+        }
+      ]
     }
   ]
 }
