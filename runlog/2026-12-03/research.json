@@ -35,6 +35,28 @@
      "path": "runlog/2026-12-03/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-03T11:28:38-05:00",
+   "finished_at": "2026-12-03T11:31:33-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Quoted-line openings: titles quoting someone in the first person go 0 of 24 at 3x+, while narrated reported speech ('Her husband said...') goes 3 of 7 at 3x+ across 3 orgs, so keep the C02 shape (a narrator tells what one partner said to the other). New explore idea: the two partners' answers to one money question as the reveal (Jay Shetty, 497K). Study pitches 0 of 2 (both papers named; 41 in a row). No backlog change.",
+   "outputs": [
+    {
+     "label": "Research brief (pass 2)",
+     "path": "research/2026-12-03-p2.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-03-p2-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    }
+   ]
   }
  ]
 }

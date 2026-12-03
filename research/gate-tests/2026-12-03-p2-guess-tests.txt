@@ -1,0 +1,16 @@
+Blind guess tests, research 2026-12-03 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader was a fresh subagent told not
+to use tools, given only the opening line plus "it is about a real study and ends with a suggestion". Run BEFORE opening
+any paper.
+
+S85  Opening: "Two friends, same 40-hour week. Her hourly pay just doubled. His stayed the same. Which one now feels like
+     they never have enough time?"
+  Guess:   she does; when your time is worth more money it feels scarcer (medium-high)
+  Named:   DeVoe & Pfeffer 2011, Journal of Applied Psychology                    NAMED THE PAPER -> fail
+
+S86  Opening: "Two brothers, same income. One buys a house. The other keeps renting. Five years later, which one is
+     happier with his life?"
+  Guess:   the buyer is no happier with his life; the home-satisfaction boost fades (medium)
+  Named:   Foye, Clapham & Gabrieli 2018, Urban Studies (best guess)              NAMED THE PAPER -> fail
+
+Note: chosen from areas the bank had not used (pay rate and time; housing and overturned advice). 41 pitches in a row
+have now failed.
