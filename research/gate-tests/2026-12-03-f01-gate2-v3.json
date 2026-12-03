@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The Sunday number thing seems doable. Wanna try it?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I kinda like the Sunday check-in idea. Wanna try it this week?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The Sunday number thing seems doable. Wanna try it?"
+  },
+  {
+   "to": "my partner",
+   "message": "I kinda like the Sunday check-in idea. Wanna try it this week?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 2.0
+}

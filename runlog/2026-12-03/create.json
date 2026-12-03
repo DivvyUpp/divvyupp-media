@@ -49,6 +49,35 @@
      "path": "runlog/2026-12-03/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-03T16:44:00-05:00",
+   "finished_at": "2026-12-03T17:25:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Queue had room (5 of 6). Built one Reel, backlog #4 'we're fine' on the C02 mold: Gate 2 57.1 and Gate 3 57.4, but the fresh check failed it (gendered cliche, card-bill gap, 39 s). The one fix (roles swapped) scored 42.5 at Gate 3, a fail, so it was dropped and nothing was queued. No Study Reel (no gate1-pass rows).",
+   "outputs": [
+    {
+     "label": "Hypothesis card (pass 3)",
+     "path": "hypotheses/2026-12-03.md"
+    },
+    {
+     "label": "Gate 3 (v3, fail)",
+     "path": "research/gate-tests/2026-12-03-f01-gate3.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-03/preflight-create-p3.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-03-f01-werefine",
+     "hook": "He asks, \"Are we okay this month?\" She says, \"We're fine,\" and starts booking the ski weekend.",
+     "status": "dropped"
+    }
+   ]
   }
  ]
 }

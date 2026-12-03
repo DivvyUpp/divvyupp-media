@@ -11,6 +11,7 @@ import d03 from './words_d03.json';
 import d04 from './words_d04.json';
 import d05 from './words_d05.json';
 import p01 from './words_p01.json';
+import f01 from './words_f01.json';
 import {makeWords, makeLines, makeHL, clock, Duo, Pair, Say, Scene, Tag, Center, At, CW, SHADOW, WHITE, GREY, DIV, SOFT,
   bounce, soft, sp, useCurrentFrame, interpolate, CL, Float, C, fontFamily, GRID, Word, Mood} from './artifactkit';
 
@@ -301,4 +302,23 @@ export const P01 = makeD({
   ],
   tiles: [{label: 'Each kid, a year', value: '$800', at: 55, orange: true}, {label: 'Leo: party', value: 'smaller', at: 61}, {label: 'The rest', value: 'scooter', at: 65}],
   rule: ['$800 a year per kid.', 'Same for both.', 'They choose.'], sendTag: 'Send this to your co-parent',
+});
+// F01 (2026-12-03 p3, backlog #4): the mold on the "we're fine" money talk. $240 left after the card bill, 8 days to payday = $30 a day.
+// v3 after the fresh check: roles swapped (he asks, she books), #2 gender-neutral, the trip is booked for next month.
+export const F01 = makeD({
+  raw: f01 as Word[], audio: 'f01.wav', title: '3 ways to handle “we’re fine”',
+  spans: [[20, 23, '$240,'], [68, 69, '$240,'], [72, 72, '$30']],
+  hl: ['okay', 'fine,', 'ski', '$240,', 'card', 'worst:', 'stops', 'Nobody', 'over', 'person.', 'Sunday,', 'out', '$30', 'next', 'Fine', 'partner.'],
+  hook: {bubbles: [{who: 'him', text: '“Are we okay this month?”', at: 2}, {who: 'her', text: '“We’re fine.”', at: 9}],
+    chips: [{t: 'Account: $240 · 8 days to payday', at: -1, orange: true}, {t: 'Books ski weekend', at: 12, under: 'her'}],
+    him: 'confused', her: 'neutral', turnAt: 12, him2: 'worried', her2: 'happy'},
+  n3: 32, n2: 41, n1: 57, send: 88,
+  ranks: [
+    {label: 'One number, every Sunday', twist: '$30 a day · said out loud', twistAt: 72, him: 'happy', her: 'happy'},
+    {label: 'One of them takes over', twist: 'Every no comes from one person', twistAt: 50, him: 'frustrated', her: 'frustrated'},
+    {label: 'He stops asking', twist: 'Nobody looks', twistAt: 39, him: 'sad', her: 'neutral'},
+  ],
+  tiles: [{label: 'Left', value: '$240', at: 68}, {label: 'Days to payday', value: '8', at: 70}, {label: 'Per day', value: '$30', at: 72, orange: true}],
+  line: {a: 'Ski weekend', b: 'next month', at: 76, at2: 81},
+  rule: ['“Fine” is a number.', 'Say it out loud,', 'every Sunday.'], sendTag: 'Send this to your partner', headSize: 60,
 });

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 57.1,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The $30-a-day part actually makes sense. Want to try that Sunday?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The Sunday check-in part actually sounds doable. Wanna try it this week?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The $30-a-day part actually makes sense. Want to try that Sunday?"
+  },
+  {
+   "to": "my partner",
+   "message": "The Sunday check-in part actually sounds doable. Wanna try it this week?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "story"
+ ],
+ "instruction": 2.0
+}

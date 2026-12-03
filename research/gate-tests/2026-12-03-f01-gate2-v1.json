@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try the Sunday check-in? I like that pizza still made the cut."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try the Sunday check-in? I like that the pizza still fits 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try the Sunday check-in? I like that pizza still made the cut."
+  },
+  {
+   "to": "my partner",
+   "message": "Could we try the Sunday check-in? I like that the pizza still fits 😂"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

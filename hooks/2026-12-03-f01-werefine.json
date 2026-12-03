@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-03-f01-werefine",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "Backlog #4 (couple money conflict, the 'we're fine' money talk, proven) on the C02 mold (D-series build, DRanked), opened per backlog #3. Gate 2: v1 35.7 borderline; v2 (scene + reactions) 57.1 pass, built, Gate 3 57.4, then the fresh check failed it (she worries/polices, he spends/hides: a gendered cliche; card bill outside the $240; 39 s); v3 (roles swapped, #2 gender-neutral, $240 after the card bill, trip booked for next month) 45.7 pass. Numbers illustrative ($240 / 8 days = $30 a day); the ranking is ours. '3 ways' on screen only. Speed 1.5 as C02, the D-series and P01.",
+  "scenes": [
+    {
+      "text": "[curious] He asks, \"Are we okay this month?\" She says, \"We're fine,\" and starts booking the ski weekend. The account says two hundred forty dollars, after the card bill. Eight days to payday."
+    },
+    {
+      "text": "Number three, the worst: he stops asking. Nobody looks."
+    },
+    {
+      "text": "Number two: one of them takes over the money. Now every no comes from one person."
+    },
+    {
+      "text": "Number one: every Sunday, they say one number out loud together. Two forty, eight days: thirty a day. She books the ski weekend for next month."
+    },
+    {
+      "text": "Fine is a number now."
+    },
+    {
+      "text": "Send this to your partner."
+    }
+  ]
+}
