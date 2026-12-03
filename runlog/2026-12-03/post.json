@@ -27,6 +27,32 @@
           "permalink": "https://www.instagram.com/p/DgfSzxwuS-a"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-03T11:58:48-05:00",
+      "finished_at": "2026-12-03T12:01:53-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Noon slot: posted D04 (her student loans, worst to best) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. D02/D03 wait for their 3pm/6pm slots.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-d04-her-loans",
+          "hook": "She brought $30,000 in student loans into the marriage. He says, \"Your debt, your problem.\"",
+          "status": "posted",
+          "file": "reels/2026-12-02-d04-her-loans.mp4",
+          "permalink": "https://www.instagram.com/p/DgfnTDMqn7m"
+        }
+      ]
     }
   ]
 }
