@@ -101,7 +101,7 @@ export const makeD = (cfg: DCfg) => {
         <Float amp={5} period={80}><Duo him={turned && hook.him2 ? hook.him2 : hook.him} her={turned && hook.her2 ? hook.her2 : hook.her}
           changedAt={hook.turnAt !== undefined ? ln(hook.turnAt) : undefined} y0={980} h0={400}/></Float>
         {(hook.chips ?? []).map((c, i) => {
-          const p = sp(f, ln(c.at), bounce);
+          const p = c.at < 0 ? 1 : sp(f, ln(c.at), bounce);  // at < 0: on screen from frame 0
           if (!c.under) return <Center key={i} y={(hook.chips ?? []).some(x => x.under) ? 1490 : 1410}><Tag p={p} t={c.t} orange={c.orange} size={34}/></Center>;
           const x = c.under === 'him' ? 540 - 40 - hw(400) / 2 : 540 + 40 + hw(400) / 2;
           return <Under key={i} x={x} y={1400}><Tag p={p} t={c.t} orange={c.orange} size={32}/></Under>;
@@ -165,7 +165,7 @@ export const makeD = (cfg: DCfg) => {
 
   const sfx: [string, number, number][] = ([
     ['pop', 24, 0.3],
-    ...(hook.bubbles ?? []).map(b => ['pop', ln(b.at), 0.3]), ...(hook.chips ?? []).map(c => ['pop', ln(c.at), 0.3]),
+    ...(hook.bubbles ?? []).map(b => ['pop', ln(b.at), 0.3]), ...(hook.chips ?? []).filter(c => c.at >= 0).map(c => ['pop', ln(c.at), 0.3]),
     ...(hook.statement ? [['thud', ln(hook.statement.at), 0.45]] : []),
     ['whoosh', S3, 0.45], ['thud', ln(cfg.n3), 0.4], ['pop', ln(R[2].twistAt), 0.3],
     ['whoosh', S2, 0.35], ['pop', ln(cfg.n2), 0.3], ['thud', ln(R[1].twistAt), 0.4],
@@ -291,7 +291,7 @@ export const P01 = makeD({
   spans: [[3, 5, '$600.'], [11, 12, '$600'], [55, 56, '$800']],
   hl: ['$600.', 'Dad', 'yes.', 'fork.', 'worst:', 'forever.', 'score.', 'whatever', 'louder', 'yearly', '$800', 'scooter', 'counting', 'co-parent.'],
   hook: {bubbles: [{who: 'him', text: 'Leo: “So mine gets $600 too, right?”', at: 8}],
-    chips: [{t: "Maya's party: $600", at: 0, orange: true}, {t: 'Dad: “Yes.”', at: 15, under: 'him'}, {t: 'Mom drops her fork', at: 18, under: 'her', orange: true}],
+    chips: [{t: "Maya's party: $600", at: -1, orange: true}, {t: 'Dad: “Yes.”', at: 15, under: 'him'}, {t: 'Mom drops her fork', at: 18, under: 'her', orange: true}],
     him: 'neutral', her: 'neutral', turnAt: 17, him2: 'happy', her2: 'worried'},
   n3: 22, n2: 35, n1: 48, send: 72,
   ranks: [
@@ -300,6 +300,5 @@ export const P01 = makeD({
     {label: 'Match every dollar, forever', twist: 'Now the kids keep score', twistAt: 30, him: 'worried', her: 'frustrated'},
   ],
   tiles: [{label: 'Each kid, a year', value: '$800', at: 55, orange: true}, {label: 'Leo: party', value: 'smaller', at: 61}, {label: 'The rest', value: 'scooter', at: 65}],
-  line: {a: "Nobody's counting", b: 'anymore', at: 69, at2: 71},
-  rule: ['One number per kid,', 'every year.', 'They choose.'], sendTag: 'Send this to your co-parent',
+  rule: ['$800 a year per kid.', 'Same for both.', 'They choose.'], sendTag: 'Send this to your co-parent',
 });
