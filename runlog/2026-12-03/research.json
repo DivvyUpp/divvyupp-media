@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-03",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-03T05:58:00-05:00",
+   "finished_at": "2026-12-03T06:02:58-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "C02 (ranked couples split) is our biggest Reel yet: 26.5 sends per 1,000 on 4,975 reached. Outside, fairness dilemmas between two people break out (Cruze 13.6x on parents' spending per child), but rankings only on one account. New backlog #1: the C02 mold on a parent dilemma. Study pitches 0 of 3 (39 in a row failed).",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-03.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-03-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-03.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-03/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

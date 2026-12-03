@@ -1,0 +1,20 @@
+Blind guess tests, research 2026-12-03 pass 1 (PLAYBOOK Contrast-pair rule 9). Each reader was a fresh subagent with no
+tools, given only the opening line plus "it is about a real study and ends with a suggestion". Run BEFORE opening any paper.
+
+S82  Opening: "Two married couples buy the same lottery ticket. One couple wins fifty thousand dollars. The other wins a
+     thousand. Three years later, which couple is more likely to be divorced?"
+  Guess:   neither; the bigger prize made no real difference to divorce three years later (medium)
+  Named:   Hankins & Hoekstra 2011, JHR                                           NAMED THE PAPER -> fail
+
+S83  Opening: "Two sisters, both raising young kids. One wins a hundred thousand dollars. Ten years later, whose kids are
+     doing better?"
+  Guess:   the winner's kids do no better in health, school or development (medium)
+  Named:   Cesarini, Lindqvist, Östling & Wallace 2016, QJE                       NAMED THE PAPER -> fail
+
+S84  Opening: "Two friends each owe five thousand dollars. She owes it on one card. He owes it on four. Someone pays off
+     part of their debt for them. Whose head clears more?"
+  Guess:   clearing whole accounts helps more than cutting the amount; he gains more if cards are closed (medium)
+  Named:   Ong, Theseira & Ng 2019, PNAS                                          NAMED THE PAPER -> fail
+
+Note: the "absent effect" (S82, S83) and debt-count (S84) types the 2026-12-01 counterintuitive pass said might pass
+were all named. 39 pitches in a row have now failed.

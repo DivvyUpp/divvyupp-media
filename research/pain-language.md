@@ -59,3 +59,6 @@ See `research/2026-12-02-p2.md` finding 2.
 | "Saying 'I'll give you a loan' turns you into a bank" | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 2 |
 | "They're trying to make their role a competition of who has it harder" | YouTube comment, Caleb Hammer "Stay-At-Home Mom VS Dad With TWO Jobs" | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |
 | "I have this same argument over and over" | same Short | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |
+| "Why are the expenses of a child of TWO people going on ONE person's credit card?" (250 likes) | YouTube comment, The Ramsey Show Highlights "Responsible For His Fiancée's Debt?" | https://www.youtube.com/shorts/_JIhAHFALMw | 2026-12-03 | 1 |
+| "The debt isn't the problem, it's the behavior" (30 likes) | same Short | https://www.youtube.com/shorts/_JIhAHFALMw | 2026-12-03 | 1 |
+| "If you have a partner and a child together, there is no more mine and hers, only ours" | same Short | https://www.youtube.com/shorts/_JIhAHFALMw | 2026-12-03 | 1 |
