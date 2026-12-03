@@ -53,6 +53,32 @@
           "permalink": "https://www.instagram.com/p/DgfnTDMqn7m"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-03T15:00:30-05:00",
+      "finished_at": "2026-12-03T15:04:26-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "3pm slot: posted D02 (moving into her condo, worst to best) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. D03 waits for the 6pm slot.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-d02-her-condo",
+          "hook": "He moves into her condo. She says, \"Half the mortgage. $1,200.\" He says, \"So I'm paying off your place?\"",
+          "status": "posted",
+          "file": "reels/2026-12-02-d02-her-condo.mp4",
+          "permalink": "https://www.instagram.com/p/Dgf8O5FI_0g"
+        }
+      ]
     }
   ]
 }
