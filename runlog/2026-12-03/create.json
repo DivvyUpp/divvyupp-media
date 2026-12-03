@@ -1,0 +1,40 @@
+{
+ "run": "create",
+ "date": "2026-12-03",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-03T06:28:00-05:00",
+   "finished_at": "2026-12-03T11:50:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Postmortems: two-plans, s25-points, house-ladder refuted on sends; money-line-ep1 inconclusive. New rule: two-person openings hold strangers (3 Reels <=38% skip), but holding is not sending. Built one Reel, backlog #1 (C02 mold on a parent dilemma): Gate 2 54.2, Gate 3 55.2. Funnel 12-02: 0 Instagram landings.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-03.md"
+    },
+    {
+     "label": "Postmortems",
+     "path": "hypotheses/2026-11-30.md"
+    },
+    {
+     "label": "Learnings",
+     "path": "learnings.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-03/preflight-create-p1.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-03-p01-birthdays",
+     "hook": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\" Dad says yes. Mom drops her fork.",
+     "status": "pending_review",
+     "file": "reels/2026-12-03-p01-birthdays.mp4"
+    }
+   ]
+  }
+ ]
+}

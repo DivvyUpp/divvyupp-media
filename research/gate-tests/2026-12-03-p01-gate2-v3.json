@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my co-parent",
+    "message": "Not saying $800, but what do you think about giving them the same budget and letting them decide how much goes toward the party?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my co-parent",
+    "message": "What do you think about giving each kid the same yearly budget and letting them pick how much goes toward their party?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my co-parent",
+   "message": "Not saying $800, but what do you think about giving them the same budget and letting them decide how much goes toward the party?"
+  },
+  {
+   "to": "my co-parent",
+   "message": "What do you think about giving each kid the same yearly budget and letting them pick how much goes toward their party?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}

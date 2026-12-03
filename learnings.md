@@ -54,6 +54,20 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Grader calibration (3 Reels):** experience score 37.1 / 22.9 / 20.0 vs sends 0 / 13.7 / 0. No sign yet that it
   predicts sends. Keep collecting (Monday review checks n).
 
+## Update 2026-12-03 (72 h reads)
+- **Rule (enters today; established on skip, not on sends): a person-led or two-person opening holds strangers.**
+  Three Reels read at 72 h on 1,200+ reached each: 2026-11-29-s10-person (skip 35.6%), 2026-11-29-two-plans (34.5%),
+  2026-11-30-s25-points (38.0%), against 47-81% for every group-result or "you" opener. Leaves after two contradicting
+  Reels.
+- **Holding is not sending.** Of those three, only s10-person (a couple's scene, sent to the partner) got sends (13.7/1k);
+  two-plans 2.4/1k and s25-points 1.6/1k. Since then the sends have come from two-person payoffs a viewer can hand to
+  one specific person: C02 26.5/1k, C01-r2 8.9/1k, C03 8.5/1k (early reads, not yet 72 h). Promising, not a rule.
+- **Refuted:** 2026-11-30-house-ladder (0 sends on 160 reached, watch 0.25; the affordability topic missed again).
+  **Inconclusive:** 2026-11-30-money-line-ep1 (no card; 0 sends, 79 s, watch 0.25).
+- **Grader calibration (n = 16 own Reels with 100+ reached at 72 h):** experience score vs sends/1k Spearman +0.22
+  (p 0.42, no signal); vs skip -0.51 (p 0.05: higher scores skip a little less). The three highest-scored Reels
+  (87.2, 62.8, 51.4) got 0-1.6 sends/1k. The grader is a weak skip predictor and no sends predictor yet.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

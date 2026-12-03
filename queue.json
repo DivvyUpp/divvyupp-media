@@ -1503,5 +1503,25 @@
     "youtube_url": "https://www.youtube.com/watch?v=lUZTBs7COwE",
     "youtube_id": "lUZTBs7COwE",
     "media_id": "18123243121800025"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-03",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-03.md",
+    "id": "2026-12-03-p01-birthdays",
+    "file": "reels/2026-12-03-p01-birthdays.mp4",
+    "cover": "reels/2026-12-03-p01-birthdays_cover.jpg",
+    "spec": "hooks/2026-12-03-p01-birthdays.json",
+    "lane": "exploit",
+    "topic_family": "C02-mold",
+    "parent_id": "2026-12-02-c02-split-ranked",
+    "hook": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\" Dad says yes. Mom drops her fork. (C02 mold on a parent dilemma, ranked worst-to-best, 33.0 s)",
+    "caption": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\" Dad says yes. Mom drops her fork.\n\n3 ways to handle birthday money with two kids, worst to best (our ranking):\n3. Match every dollar, forever. Now the kids keep score.\n2. Give each kid whatever they ask for. The louder kid wins.\n1. One yearly number per kid: $800 each for birthdays. Each kid picks how to spend it. Leo picks a smaller party, and a scooter with the rest.\n\nNobody's counting anymore.\n\nSend this to your co-parent.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#parenting #momlife #personalfinance #moneytips #siblings",
+    "tiktok_caption": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\" Dad says yes. Mom drops her fork.\n\n3 ways to handle birthday money with two kids, worst to best (our ranking):\n3. Match every dollar, forever. Now the kids keep score.\n2. Give each kid whatever they ask for. The louder kid wins.\n1. One yearly number per kid: $800 each for birthdays. Each kid picks how to spend it. Leo picks a smaller party, and a scooter with the rest.\n\nNobody's counting anymore.\n\nSend this to your co-parent.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#parenting #momlife #personalfinance #moneytips #siblings",
+    "gate2": 54.2,
+    "gate3_score": 55.2,
+    "note": "Create pass 1 2026-12-03, backlog #1. D-series build (DRanked). Gate 2 54.2, Gate 3 55.2, Whisper diff clean, zone check clean. Voice speed 1.5 as the D-series. No 'illustrative' label on screen or in the caption (Srini 2026-12-02 D-series rule)."
   }
 ]

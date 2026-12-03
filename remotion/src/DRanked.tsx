@@ -10,6 +10,7 @@ import d02 from './words_d02.json';
 import d03 from './words_d03.json';
 import d04 from './words_d04.json';
 import d05 from './words_d05.json';
+import p01 from './words_p01.json';
 import {makeWords, makeLines, makeHL, clock, Duo, Pair, Say, Scene, Tag, Center, At, CW, SHADOW, WHITE, GREY, DIV, SOFT,
   bounce, soft, sp, useCurrentFrame, interpolate, CL, Float, C, fontFamily, GRID, Word, Mood} from './artifactkit';
 
@@ -283,4 +284,22 @@ export const D05 = makeD({
   ],
   tiles: [{label: 'Gift budget', value: '$800', at: 52}, {label: 'Hers', value: '$400', at: 54, orange: true}, {label: 'His', value: '$400', at: 54, orange: true}],
   rule: ['One gift number.', 'Half each.', 'Gone is gone.'], sendTag: 'Send this to your partner',
+});
+// P01 (2026-12-03, backlog #1): the mold on a parent dilemma. Maya's party $600; #1 = $800 a year per kid, each kid chooses.
+export const P01 = makeD({
+  raw: p01 as Word[], audio: 'p01.wav', title: '3 ways to handle birthday money',
+  spans: [[3, 5, '$600.'], [11, 12, '$600'], [55, 56, '$800']],
+  hl: ['$600.', 'Dad', 'yes.', 'fork.', 'worst:', 'forever.', 'score.', 'whatever', 'louder', 'yearly', '$800', 'scooter', 'counting', 'co-parent.'],
+  hook: {bubbles: [{who: 'him', text: 'Leo: “So mine gets $600 too, right?”', at: 8}],
+    chips: [{t: "Maya's party: $600", at: 0, orange: true}, {t: 'Dad: “Yes.”', at: 15, under: 'him'}, {t: 'Mom drops her fork', at: 18, under: 'her', orange: true}],
+    him: 'neutral', her: 'neutral', turnAt: 17, him2: 'happy', her2: 'worried'},
+  n3: 22, n2: 35, n1: 48, send: 72,
+  ranks: [
+    {label: 'One yearly number per kid', twist: '$800 each · they choose', twistAt: 55, him: 'happy', her: 'happy'},
+    {label: 'Whatever each kid asks for', twist: 'The louder kid wins', twistAt: 44, him: 'happy', her: 'worried'},
+    {label: 'Match every dollar, forever', twist: 'Now the kids keep score', twistAt: 30, him: 'worried', her: 'frustrated'},
+  ],
+  tiles: [{label: 'Each kid, a year', value: '$800', at: 55, orange: true}, {label: 'Leo: party', value: 'smaller', at: 61}, {label: 'The rest', value: 'scooter', at: 65}],
+  line: {a: "Nobody's counting", b: 'anymore', at: 69, at2: 71},
+  rule: ['One number per kid,', 'every year.', 'They choose.'], sendTag: 'Send this to your co-parent',
 });

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 24.3,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my co-parent",
+    "message": "Not sold on $800, but what do you think about giving each kid the same budget and letting them pick how to spend it?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my co-parent",
+    "message": "What do you think of a yearly budget per kid instead of trying to make every birthday cost the same?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my co-parent",
+   "message": "Not sold on $800, but what do you think about giving each kid the same budget and letting them pick how to spend it?"
+  },
+  {
+   "to": "my co-parent",
+   "message": "What do you think of a yearly budget per kid instead of trying to make every birthday cost the same?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.5
+}

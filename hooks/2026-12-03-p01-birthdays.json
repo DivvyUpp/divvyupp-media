@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-03-p01-birthdays",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.5,
+  "max_gap": 0.4,
+  "note": "Backlog #1 (2026-12-03): the C02 mold (D-series build, DRanked) on a parent dilemma between two kids. Gate 2 v2 54.2 pass. Numbers illustrative; the ranking is ours. '3 ways' on screen only, never spoken (D-series rule). Speed 1.5 as C02 and the D-series (Srini-approved), above create.md's 1.2 note: flagged to Srini.",
+  "scenes": [
+    {"text": "[curious] Maya's party cost six hundred dollars. Leo asks, \"So mine gets six hundred too, right?\" Dad says yes. Mom drops her fork."},
+    {"text": "Number three, the worst: match every dollar, forever. Now the kids keep score."},
+    {"text": "Number two: give each kid whatever they ask for. The louder kid wins."},
+    {"text": "Number one: one yearly number per kid. Eight hundred each. Leo picks a smaller party, and a scooter with the rest."},
+    {"text": "Nobody's counting anymore."},
+    {"text": "Send this to your co-parent."}
+  ]
+}

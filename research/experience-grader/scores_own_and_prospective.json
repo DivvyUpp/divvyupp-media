@@ -108,6 +108,38 @@
    "skip": 0.485,
    "sends_per_1k": 0.0,
    "read": "72h 2026-12-02"
+  },
+  {
+   "id": "2026-11-29-two-plans",
+   "experience_score": 31.4,
+   "reach": 1236,
+   "skip": 0.345,
+   "sends_per_1k": 2.4271844660194173,
+   "read": "72h 2026-12-03"
+  },
+  {
+   "id": "2026-11-30-s25-points",
+   "experience_score": 62.8,
+   "reach": 1262,
+   "skip": 0.38,
+   "sends_per_1k": 1.5847860538827259,
+   "read": "72h 2026-12-03"
+  },
+  {
+   "id": "2026-11-30-house-ladder",
+   "experience_score": 28.6,
+   "reach": 160,
+   "skip": 0.478,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-03"
+  },
+  {
+   "id": "2026-11-30-money-line-ep1",
+   "experience_score": 87.2,
+   "reach": 118,
+   "skip": 0.516,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-03"
   }
  ],
  "prospective_logged_2026-11-30": [
@@ -116,7 +148,7 @@
    "experience_score": 87.2,
    "dm": {
     "to": "My partner",
-    "message": "The banana part got me \ud83d\ude02 But have we actually counted how many months we'd be paying for two daycares?"
+    "message": "The banana part got me 😂 But have we actually counted how many months we'd be paying for two daycares?"
    }
   },
   {
@@ -124,7 +156,7 @@
    "experience_score": 28.6,
    "dm": {
     "to": "My friend who keeps sending me house listings",
-    "message": "That $650k place you sent me\u2014did you realize it could be $4,300 a month even with 20% down?"
+    "message": "That $650k place you sent me—did you realize it could be $4,300 a month even with 20% down?"
    }
   },
   {
