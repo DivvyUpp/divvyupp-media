@@ -57,6 +57,32 @@
      "path": "research/study-bank.md"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-03T16:29:04-05:00",
+   "finished_at": "2026-12-03T16:41:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Friend-group money splits as the next pair for the C02 mold: 0 of 9 friend titles at 3x+ on Shorts, but three Instagram accounts got 333K-1M views (no baselines), so it is an explore idea, not a bet. Study pitches 0 of 2 (both papers named; 43 in a row). No backlog change.",
+   "outputs": [
+    {
+     "label": "Research brief (pass 3)",
+     "path": "research/2026-12-03-p3.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-03-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-03/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

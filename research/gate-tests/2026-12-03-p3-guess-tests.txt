@@ -1,0 +1,15 @@
+Blind guess tests, research 2026-12-03 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader was a fresh subagent told not
+to use tools, given only the pair, the opening line and "it is about a real study and ends with a suggestion". Run
+BEFORE opening any paper.
+
+S87  Opening: "Same restaurant, same menu. One table pays for what they ordered. The other splits it evenly. One table
+     spent way more."
+  Guess:   the split-evenly table spent more; each diner bears only a fraction of their own order (medium-high)
+  Named:   Gneezy, Haruvy & Yafe "diner's dilemma" (and Ariely & Levav)       NAMED THE PAPER -> fail
+
+S88  Opening: "Same street. Their postcode wins the lottery. The neighbors next door didn't even buy a ticket. Six
+     months later, one of them has a new car."
+  Guess:   the non-winning neighbors buy the car; keeping up with the Joneses (medium)
+  Named:   Kuhn, Kooreman, Soetevent & Kapteyn, Dutch Postcode Lottery         NAMED THE PAPER -> fail
+
+Note: chosen from the friends-and-neighbours area (this pass's question). 43 pitches in a row have now failed.
