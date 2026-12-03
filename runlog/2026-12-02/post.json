@@ -93,6 +93,32 @@
         }
       ],
       "reels": []
+    },
+    {
+      "started_at": "2026-12-02T19:48:53-05:00",
+      "finished_at": "2026-12-02T19:51:31-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9pm slot: posted D05 (holiday gift budget, worst to best) to Instagram and YouTube Shorts via Postproxy, as Srini asked ('post one now'). TikTok is paused (switched off), not sent. D01/D04/D02/D03 wait for tomorrow's slots.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-d05-gifts",
+          "hook": "It's December. She's spent $900 on gifts. He thought they agreed on $300.",
+          "status": "posted",
+          "file": "reels/2026-12-02-d05-gifts.mp4",
+          "permalink": "https://www.instagram.com/p/Dgd4S6xywfH"
+        }
+      ]
     }
   ]
 }
