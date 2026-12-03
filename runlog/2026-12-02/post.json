@@ -119,6 +119,20 @@
           "permalink": "https://www.instagram.com/p/Dgd4S6xywfH"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-02T21:00:01-05:00",
+      "finished_at": "2026-12-02T21:00:10-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9pm slot (second firing): Nothing approved to post. D05 already went out for this slot at 7:48 pm; D01/D04/D02/D03 are approved for 2026-12-03.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        }
+      ],
+      "reels": []
     }
   ]
 }
