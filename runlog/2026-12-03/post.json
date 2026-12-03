@@ -1,0 +1,32 @@
+{
+  "run": "post",
+  "date": "2026-12-03",
+  "attempts": [
+    {
+      "started_at": "2026-12-03T08:59:46-05:00",
+      "finished_at": "2026-12-03T09:02:37-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9am slot: posted D01 (stay-at-home fun money, worst to best) to Instagram and YouTube Shorts via Postproxy. TikTok is paused (switched off), not sent. D04/D02/D03 wait for their later slots.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-d01-stay-home",
+          "hook": "She hasn't had a paycheck since the baby. To buy a $100 jacket, she still asks him first.",
+          "status": "posted",
+          "file": "reels/2026-12-02-d01-stay-home.mp4",
+          "permalink": "https://www.instagram.com/p/DgfSzxwuS-a"
+        }
+      ]
+    }
+  ]
+}
