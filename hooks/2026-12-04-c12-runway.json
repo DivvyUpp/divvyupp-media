@@ -4,7 +4,7 @@
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
   "speed": 1.2,
   "max_gap": 0.4,
-  "note": "content-playbook concept 12 ('How long can you survive without a paycheck?', calc), the next unbuilt concept in the artifact order after 20. Illustrative numbers: accessible savings $10,000 / monthly must-pays $7,000 = 1.43 months, about 43 days (30-day months); three months $21,000, six months $42,000. Told as a scene (layoffs announced at his company; 'we'd be fine for a year'). Gate 2 v1 40.0 pass at the bar; v2 (layoff scene, 43 days moved to the reveal) 58.5 pass; first take ran 64.7 s, so v3 trimmed to ~105 words (see gate2-v3), built.",
+  "note": "content-playbook concept 12 ('How long can you survive without a paycheck?', calc), the next unbuilt concept in the artifact order after 20. Illustrative numbers: accessible savings $10,000 / monthly must-pays $7,000 = 1.43 months, about 43 days (30-day months); three months $21,000, six months $42,000. Told as a scene (layoffs announced at his company; 'we'd be fine for a year'). Gate 2 v1 40.0 pass at the bar; v2 (layoff scene, 43 days moved to the reveal) 58.5 pass; first take ran 64.7 s, so v3 trimmed to ~105 words (see gate2-v3), built. Fresh check 1 FAIL 84/100 (all five gates pass; long at 57.8 s; end pill into the right rail). The trim (v4 words, Gate 2 v4 48.6) could not be voiced: ElevenLabs character quota used up (130,875 of 131,000, resets 2026-12-16), so the one fix is visual only: frame 0 asks 'How long would their savings last?', end pill narrowed inside x 70-905.",
   "scenes": [
     {
       "text": "[serious] His company just announced layoffs. They make two hundred fifty thousand a year. \"We'd be fine for a year,\" he says. \"We've got the house and the 401(k).\""

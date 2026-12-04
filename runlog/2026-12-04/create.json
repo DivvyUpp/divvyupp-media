@@ -67,6 +67,44 @@
      "status": "dropped"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-04T16:58:00-05:00",
+   "finished_at": "2026-12-04T18:05:00-05:00",
+   "status": "blocked",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 12 (layoffs, 'we'd be fine for a year', the Runway Calculator: 43 days): Gates 2 and 3 passed (62.9, 66.3), but the independent fresh check failed it twice (84, then 82 of the 85 bar, mainly length at 57.8 s), so it was dropped and sent to Srini as 'your call'. Nothing queued.",
+   "blocker": "ElevenLabs character quota used up (130,875 of 131,000 on the Creator plan; resets 2026-12-16). No new voice can be made, so every Create pass is blocked until Srini adds characters or upgrades the ElevenLabs plan.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-04.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-04-c12-gate3-v2.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-04/2026-12-04-c12-runway-zones.png"
+    },
+    {
+     "label": "Stills",
+     "path": "runlog/2026-12-04/2026-12-04-c12-runway-stills.jpg"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-04/preflight-create-p3.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-04-c12-runway",
+     "hook": "His company just announced layoffs. They make two hundred fifty thousand a year.",
+     "status": "dropped"
+    }
+   ]
   }
  ]
 }

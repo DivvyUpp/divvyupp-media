@@ -55,6 +55,8 @@ const Hook: React.FC = () => {
         <Card p={sp(f, -6, bounce)} what="Email from his company" amt="Layoffs" note="announced today" orange/>
         <Card p={sp(f, -2, bounce)} what="They make" amt="$250,000" note="a year"/>
       </div></Float></At>
+      {f < ln(13) + 4 && <div style={{position: 'absolute', left: GRID.l, top: 900, opacity: interpolate(f, [ln(13), ln(13) + 4], [1, 0], CL)}}>
+        <div style={{fontSize: 44, fontWeight: 800, color: WHITE, background: C.orange, borderRadius: 999, padding: '16px 34px', boxShadow: SHADOW}}>How long would their savings last?</div></div>}
       <Say p={sp(f, ln(13), bounce)} who="him" text={f >= ln(21) ? '“We’ve got the house and the 401(k).”' : '“We’d be fine for a year.”'} y={900} size={40}/>
       <Duo him={f >= ln(13) ? 'happy' : 'neutral'} her={f >= ln(1) ? 'worried' : 'neutral'} changedAt={f >= ln(13) ? ln(13) : ln(1)} y0={1060} h0={500}/>
     </AbsoluteFill>
@@ -142,8 +144,9 @@ const End: React.FC = () => {
           <Say p={sp(f, ln(103), bounce)} who="him" text="“Okay. We start tonight.”" y={1300} size={40}/>
           <Duo him={f >= ln(101) ? 'happy' : 'worried'} her={f >= ln(103) ? 'happy' : 'frustrated'} changedAt={ln(101)} y0={1420} h0={220}/>
         </div>}
-        <Center y={1330}><Tag p={sp(f, S7 + 6, bounce)} t="Do this math tonight with whoever you share the bills with" orange size={30}/></Center>
-        <Center y={1430}><div style={{fontSize: 28, fontWeight: 600, color: GREY, opacity: Math.min(sp(f, S7 + 16, soft) * 1.6, 1)}}>Illustrative example · use your own numbers</div></Center>
+        <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1325, opacity: Math.min(sp(f, S7 + 6, bounce) * 1.6, 1)}}>
+          <div style={{fontSize: 32, fontWeight: 800, lineHeight: 1.25, color: WHITE, background: C.orange, borderRadius: 28, padding: '16px 28px', textAlign: 'center'}}>Do this math tonight with<br/>whoever you share the bills with</div></div>
+        <Center y={1470}><div style={{fontSize: 28, fontWeight: 600, color: GREY, opacity: Math.min(sp(f, S7 + 16, soft) * 1.6, 1)}}>Illustrative example · use your own numbers</div></Center>
       </div>
     </AbsoluteFill>
   );
