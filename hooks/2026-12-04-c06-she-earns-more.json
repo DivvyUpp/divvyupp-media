@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-04-c06-she-earns-more",
+  "format": "C02 part 2: 3D couple dialogue opening + ranked verdict (Srini 2026-12-03). Cast: couple C (late 20s).",
+  "voices": {
+    "him": "TX3LPaxmHKxFdv7VOQHJ",
+    "her": "EXAVITQu4vr4xnSDxMaL",
+    "nar": "cgSgspJ2msm6clMCkdW9"
+  },
+  "model": "eleven_v3",
+  "speed": {
+    "him": 1.27,
+    "her": 1.27,
+    "nar": 1.45
+  },
+  "gap": 0.12,
+  "lines": [
+    {
+      "who": "him",
+      "text": "[firm, proud] Three thousand each. I pay my half."
+    },
+    {
+      "who": "her",
+      "text": "[gently] That leaves you five hundred a month."
+    },
+    {
+      "who": "him",
+      "text": "[brushing it off] I'm fine."
+    },
+    {
+      "who": "nar",
+      "text": "Number three, the worst: half each."
+    },
+    {
+      "who": "nar",
+      "text": "Number two: by income."
+    },
+    {
+      "who": "her",
+      "text": "[reasoning] Then you'd keep fifteen hundred. But I'd still have twice as much as you."
+    },
+    {
+      "who": "nar",
+      "text": "Number one:"
+    },
+    {
+      "who": "her",
+      "text": "[warm, persuasive] How about this? It's our money. I pay forty-seven fifty, you pay twelve fifty, and we each keep twenty-two fifty for savings, living costs and fun money. Equal."
+    },
+    {
+      "who": "him",
+      "text": "[softening, relieved] That actually makes sense. Thank you."
+    },
+    {
+      "who": "her",
+      "text": "[warm, smiling] Yes, babe. We're a team."
+    },
+    {
+      "who": "nar",
+      "text": "Send this to whoever insists on half."
+    }
+  ]
+}

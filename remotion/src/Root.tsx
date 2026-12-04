@@ -26,6 +26,7 @@ import {B16OneIncome, B16Cover, END_B16} from './B16OneIncome';
 import {C02SplitRanked, C02Cover, END_C02} from './C02SplitRanked';
 import {C03WhoseSide, C03Cover, END_C03} from './C03WhoseSide';
 import {D01, D02, D03, D04, D05, P01, F01} from './DRanked';
+import {C06, C06Cover, END_C06} from './C06SheEarnsMore';
 import {A32PutBack, A32Cover, END_A32} from './A32PutBack';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
@@ -89,6 +90,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="P01Cover" component={P01.Cover} durationInFrames={1} {...V}/>
   <Composition id="F01Reel" component={F01.Reel} durationInFrames={F01.END} {...V}/>
   <Composition id="F01Cover" component={F01.Cover} durationInFrames={1} {...V}/>
+  <Composition id="C06Reel" component={C06} durationInFrames={END_C06} {...V}/>
+  <Composition id="C06Cover" component={C06Cover} durationInFrames={1} {...V}/>
   <Composition id="A32PutBack" component={A32PutBack} durationInFrames={END_A32} {...V}/>
   <Composition id="A32Cover" component={A32Cover} durationInFrames={1} {...V}/>
   <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>

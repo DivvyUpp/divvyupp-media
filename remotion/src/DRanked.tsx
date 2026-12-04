@@ -17,7 +17,7 @@ import {makeWords, makeLines, makeHL, clock, Duo, Pair, Say, Scene, Tag, Center,
 
 type Chip = {t: string; at: number; orange?: boolean; under?: 'him' | 'her'};
 type Bubble = {who: 'him' | 'her'; text: string; at: number};
-type RankSpec = {label: string; twist: string; twistAt: number; him: Mood; her: Mood};
+export type RankSpec = {label: string; twist: string; twistAt: number; him: Mood; her: Mood};
 type Tile = {label: string; value: string; at: number; orange?: boolean};
 export type DCfg = {
   raw: Word[]; audio: string; spans: [number, number, string][]; hl: string[];
@@ -40,7 +40,7 @@ const Under: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, 
 );
 
 // ---------------- the ranking card: worst at the bottom, filled bottom-up ----------------
-const Ranking: React.FC<{title: string; ranks: RankSpec[]; shown: number[]; twists: number[]; hot?: number; slots?: number[]}> = ({title, ranks, shown, twists, hot = -1, slots = [1, 1, 1]}) => (
+export const Ranking: React.FC<{title: string; ranks: RankSpec[]; shown: number[]; twists: number[]; hot?: number; slots?: number[]}> = ({title, ranks, shown, twists, hot = -1, slots = [1, 1, 1]}) => (
   <Box w={CW} style={{padding: '22px 26px 14px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 2}}>
       <div/>
