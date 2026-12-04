@@ -35,6 +35,32 @@
       "status": "ok",
       "trigger": "manual",
       "summary": "Manual YouTube post of C06 (she earns more) at Srini's request after the hook fix (5632e9c): Postproxy njt7kKm, https://www.youtube.com/watch?v=Xv128IjlXLI"
+    },
+    {
+      "started_at": "2026-12-04T11:58:15-05:00",
+      "finished_at": "2026-12-04T12:02:09-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Noon slot: posted A no-questions (the No-Questions Number) to Instagram and YouTube Shorts via Postproxy (vKtpK6O / 6MtMaO2). TikTok is paused.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-a-no-questions",
+          "hook": "Saturday, at the checkout. She texts him before a $40 sweater.",
+          "status": "posted",
+          "file": "reels/2026-12-02-a-no-questions.mp4",
+          "permalink": "https://www.instagram.com/p/DgiMF19BP3O"
+        }
+      ]
     }
   ]
 }
