@@ -52,7 +52,7 @@ const shotAt = (f: number): Shot => { let s: Shot = 'him'; for (const [t, x] of 
 const Panel: React.FC = () => {
   const f = useCurrentFrame();
   const shrink = interpolate(f, [S3 - 4, S3 + 10], [0, 1], {...CL, easing: ease});
-  const top = 620 + shrink * 470, bottom = 1640;
+  const top = 620, bottom = 1640 - shrink * 470;   // video on top, ranking card below it (Srini 2026-12-04)
   const shot = shotAt(f);
   const since = f - Math.max(...CUTS.filter(([t]) => t <= f).map(([t]) => t));
   const push = 1 + Math.min(since, 150) * 0.0006;                    // slow push-in so a held shot never freezes
@@ -91,14 +91,14 @@ const RankScene: React.FC<{idx: number}> = ({idx}) => {
   const shown = [0, 1, 2].map(i => (f >= ln(starts[i]) ? 1 : 0));
   const twists = [0, 1, 2].map(i => sp(f, ln(R[i].twistAt), soft));
   const slots = idx === 2 ? [0, 1, 2].map(i => sp(f, S3 + 2 + (2 - i) * 4, soft)) : [1, 1, 1];
-  return <At y={640}><Ranking title={TITLE} ranks={R} shown={shown} twists={twists} hot={idx} slots={slots}/></At>;
+  return <At y={1200}><Ranking title={TITLE} ranks={R} shown={shown} twists={twists} hot={idx} slots={slots}/></At>;
 };
 
 const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <At y={630} p={sp(f, SE + 2, soft)}><Box w={CW} style={{padding: '24px 30px 26px'}}>
+      <At y={1200} p={sp(f, SE + 2, soft)}><Box w={CW} style={{padding: '24px 30px 26px'}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 14, marginBottom: 10}}>
           <div style={{width: 52, height: 52, borderRadius: 26, background: C.orange, color: WHITE, fontSize: 28, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>1</div>
@@ -119,7 +119,7 @@ const Label: React.FC = () => {
 
 const SendTag: React.FC = () => {
   const f = useCurrentFrame();
-  return <Center y={1560}><Tag p={sp(f, ln(76), bounce)} t="Send this to whoever insists on half" size={34}/></Center>;
+  return <Center y={1085}><Tag p={sp(f, ln(76), bounce)} t="Send this to whoever insists on half" size={34}/></Center>;
 };
 
 const SFX: [string, number, number][] = ([
