@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This is us when something’s on sale 😂 Can we do the $300 math before we order the patio set?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we do this quick math before we order the couch?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This is us when something’s on sale 😂 Can we do the $300 math before we order the patio set?"
+  },
+  {
+   "to": "my partner",
+   "message": "Can we do this quick math before we order the couch?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 4.0
+}

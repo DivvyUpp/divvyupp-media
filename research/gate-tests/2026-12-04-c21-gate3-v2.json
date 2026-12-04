@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "The 'still enough, I'm buying it' part is us 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Lol this is us every time a sale ends tonight."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 60.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "The 'still enough, I'm buying it' part is us 😂"
+  },
+  {
+   "to": "My partner",
+   "message": "Lol this is us every time a sale ends tonight."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

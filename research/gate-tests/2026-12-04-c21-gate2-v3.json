@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "That $300 at the end got me. We should try this before our next big buy."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "The ‘we have eight grand’ part got me 😂 Can we do this math before we order that couch?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "That $300 at the end got me. We should try this before our next big buy."
+  },
+  {
+   "to": "My partner",
+   "message": "The ‘we have eight grand’ part got me 😂 Can we do this math before we order that couch?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

@@ -1,4 +1,5 @@
 import React from 'react';
+import {C21SafeToSpend, C21Cover, END_C21} from './C21SafeToSpend';
 import {C25GuiltFree, C25Cover, END_C25} from './C25GuiltFree';
 import {S44Sisters, S44Cover, END_S44} from './S44Sisters';
 import {Composition} from 'remotion';
@@ -94,6 +95,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C06Cover" component={C06Cover} durationInFrames={1} {...V}/>
   <Composition id="A32PutBack" component={A32PutBack} durationInFrames={END_A32} {...V}/>
   <Composition id="A32Cover" component={A32Cover} durationInFrames={1} {...V}/>
+  <Composition id="C21SafeToSpend" component={C21SafeToSpend} durationInFrames={END_C21} {...V}/>
+  <Composition id="C21Cover" component={C21Cover} durationInFrames={1} {...V}/>
   <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>
   <Composition id="C25Cover" component={C25Cover} durationInFrames={1} {...V}/>
   <Composition id="S44Sisters" component={S44Sisters} durationInFrames={END_S44} {...V}/>

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 22.9,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Should we check which card has the higher rate before we split the extra payment?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Hey, are we splitting the extra card payment? Looks like we'd save more by putting it all on the higher-interest one after paying both minimums."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Should we check which card has the higher rate before we split the extra payment?"
+  },
+  {
+   "to": "my partner",
+   "message": "Hey, are we splitting the extra card payment? Looks like we'd save more by putting it all on the higher-interest one after paying both minimums."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

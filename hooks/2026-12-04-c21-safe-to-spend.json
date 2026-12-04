@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-04-c21-safe-to-spend",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "content-playbook concept 21 ('$8,400 in the bank, only $300 to spend', calc), the next unbuilt concept in the artifact order. Illustrative numbers: $8,400 checking - $6,600 bills before payday (rent $2,900, car $450, card bill $2,100, daycare $1,150) - $1,000 planned savings - $500 groceries and gas until payday = $300 safe to spend. The couch ($600, 40% off) is our example: after step 3 $800 is left, so step 4 decides it. Gate 2 v1 (concept as written) 10.0 fail; v2 (scene) 41.4 pass; v3 (scene, his objections spoken) 54.3 pass, built; v4 (fresh-check fix: the $1,100 couch was already ruled out after step 3, so the couch is $600; promise spoken; cuts) rebuilt.",
+  "scenes": [
+    {
+      "text": "[playful] Checking says eight thousand four hundred dollars. He's got a six-hundred-dollar couch in the cart. Forty percent off, tonight only."
+    },
+    {
+      "text": "\"We have eight grand,\" he says. She says, four numbers first. They tell you what you can actually spend before payday."
+    },
+    {
+      "text": "Most people stop after the second one. The fourth one decides the couch."
+    },
+    {
+      "text": "One, checking. Eight thousand four hundred."
+    },
+    {
+      "text": "Two, every bill that hits before payday on the fifteenth. Rent, the car, the card bill, daycare. Sixty-six hundred."
+    },
+    {
+      "text": "Three, the thousand they save on payday, moved out first. Eight hundred left."
+    },
+    {
+      "text": "[smug] \"Still enough,\" he says. \"I'm buying it.\""
+    },
+    {
+      "text": "Four, groceries and gas until the fifteenth. Five hundred."
+    },
+    {
+      "text": "Safe to spend, three hundred dollars. Not eight thousand four hundred."
+    },
+    {
+      "text": "[warm] He laughs, and moves the couch to next month's plan. This week's three hundred is guilt-free."
+    },
+    {
+      "text": "Your balance isn't your spending money. Send this to whoever you share a checking account with."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 10.0,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 1,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Should we do this before we order takeout? I always forget to count groceries."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 1,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 1,
+   "sender_look": 3,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Should we do this before we order takeout? I always forget to count groceries."
+  },
+  {
+   "to": "nobody",
+   "message": ""
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}
