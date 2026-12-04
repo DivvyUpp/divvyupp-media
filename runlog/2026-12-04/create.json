@@ -1,0 +1,39 @@
+{
+ "run": "create",
+ "date": "2026-12-04",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-04T06:28:00-05:00",
+   "finished_at": "2026-12-04T06:53:40-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Postmortems: C01-r2 supported (skip 29.3%, 8.9 sends/1k, 17.0 saves/1k); A35-r2 and A29 refuted (0 sends). Funnel 12-03: 0 Instagram landings. Built content-playbook concept 21 (couch vs $300 safe to spend): Gates 2 and 3 passed (60.6), but the independent fresh check failed it twice on claim wording, so it was dropped and sent to Srini as 'your call'. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-04.md"
+    },
+    {
+     "label": "Postmortems",
+     "path": "hypotheses/2026-12-01.md"
+    },
+    {
+     "label": "Gate outputs",
+     "path": "research/gate-tests/2026-12-04-c21-gate3-v2.json"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-04/preflight-create-p1.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-04-c21-safe-to-spend",
+     "hook": "Checking says $8,400. He's got a $600 couch in the cart. Forty percent off, tonight only.",
+     "status": "dropped"
+    }
+   ]
+  }
+ ]
+}
