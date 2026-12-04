@@ -1308,8 +1308,8 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
-    "post_date": "2026-12-02",
+    "status": "approved",
+    "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-02.md",
     "id": "2026-12-02-a-no-questions",
@@ -1321,7 +1321,8 @@
     "caption": "Saturday, at the checkout. She texts him before a $40 sweater. Last week he bought a $200 drill and asked no one. Guess who \"started\" the fight.\n\nThe No-Questions Number (illustrative, $9,000 a month take-home):\n1. Shared bills first: $5,600 (rent, groceries, gas)\n2. Shared savings next: $1,500, before anyone spends\n3. Shared fun: $1,100 (dates, gifts, the house)\n4. Your no-questions number: $400 each, every month, spent with no asking. Anything shared over $150, you talk first.\n\nThe $400 and the $150 are our example, not a study. Pick yours together.\n\nSend this to your partner.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
     "tiktok_caption": "Saturday, at the checkout. She texts him before a $40 sweater. Last week he bought a $200 drill and asked no one. Guess who \"started\" the fight.\n\nThe No-Questions Number (illustrative, $9,000 a month take-home):\n1. Shared bills first: $5,600 (rent, groceries, gas)\n2. Shared savings next: $1,500, before anyone spends\n3. Shared fun: $1,100 (dates, gifts, the house)\n4. Your no-questions number: $400 each, every month, spent with no asking. Anything shared over $150, you talk first.\n\nThe $400 and the $150 are our example, not a study. Pick yours together.\n\nSend this to your partner.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
     "note": "Backlog #1, follow-up to C01-r2 on the same package.",
-    "gate3_score": 62.8
+    "gate3_score": 62.8,
+    "approved_note": "Srini 2026-12-04 ~11:05 ET: \"I like these two. Maybe we go with no questions first, and then the money date one.\" (noon slot)"
   },
   {
     "kind": "main",
@@ -1393,8 +1394,8 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
-    "post_date": "2026-12-02",
+    "status": "approved",
+    "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-02.md",
     "id": "2026-12-02-c-money-date",
@@ -1406,7 +1407,9 @@
     "caption": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop. Every money talk starts with what's already spent, and nobody can change last week.\n\nThe 10-Minute Money Date (four questions, none about last week):\n1. 2 min: What's coming up?\n2. 2 min: How much can we comfortably spend this week?\n3. 2 min: Are we on track for our goals?\n4. 4 min: Is anything about money making you anxious?\nNo blame. Make one shared decision.\n\nIllustrative example; the questions are our editorial tool, not a study.\n\nSend this to your partner. Sunday night, 10 minutes.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
     "tiktok_caption": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop. Every money talk starts with what's already spent, and nobody can change last week.\n\nThe 10-Minute Money Date (four questions, none about last week):\n1. 2 min: What's coming up?\n2. 2 min: How much can we comfortably spend this week?\n3. 2 min: Are we on track for our goals?\n4. 4 min: Is anything about money making you anxious?\nNo blame. Make one shared decision.\n\nIllustrative example; the questions are our editorial tool, not a study.\n\nSend this to your partner. Sunday night, 10 minutes.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #moneytips #marriage #budgeting #personalfinance",
     "note": "Content-playbook concept 05 on the backlog #1 couples package (research pass 3 create).",
-    "gate3_score": 56.6
+    "gate3_score": 56.6,
+    "not_before": "14:00",
+    "approved_note": "Srini 2026-12-04 ~11:05 ET: \"I like these two. Maybe we go with no questions first, and then the money date one.\" (3 pm slot)"
   },
   {
     "kind": "main",
