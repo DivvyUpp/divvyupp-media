@@ -1402,7 +1402,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-02.md",
@@ -1417,7 +1417,14 @@
     "note": "Content-playbook concept 05 on the backlog #1 couples package (research pass 3 create).",
     "gate3_score": 56.6,
     "not_before": "14:00",
-    "approved_note": "Srini 2026-12-04 ~11:05 ET: \"I like these two. Maybe we go with no questions first, and then the money date one.\" (3 pm slot)"
+    "approved_note": "Srini 2026-12-04 ~11:05 ET: \"I like these two. Maybe we go with no questions first, and then the money date one.\" (3 pm slot)",
+    "instagram_postproxy_id": "YytnxK6",
+    "instagram_url": "https://www.instagram.com/p/Dgigsc0tEYR",
+    "instagram_id": "Dgigsc0tEYR",
+    "posted_at": "2026-12-04T15:00:26-05:00",
+    "youtube_postproxy_id": "YytnxKb",
+    "youtube_url": "https://www.youtube.com/watch?v=mJ-8hFs8dlM",
+    "youtube_id": "mJ-8hFs8dlM"
   },
   {
     "kind": "main",

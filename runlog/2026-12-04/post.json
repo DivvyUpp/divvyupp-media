@@ -61,6 +61,32 @@
           "permalink": "https://www.instagram.com/p/DgiMF19BP3O"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-04T14:57:54-05:00",
+      "finished_at": "2026-12-04T15:01:13-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "3pm slot: posted C money-date (the 10-Minute Money Date) to Instagram and YouTube Shorts via Postproxy (YytnxK6 / YytnxKb). TikTok is paused.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-c-money-date",
+          "hook": "Sunday night. He reads her coffee runs out loud. $6.50. $6.50. $7.20. She closes the laptop.",
+          "status": "posted",
+          "file": "reels/2026-12-02-c-money-date.mp4",
+          "permalink": "https://www.instagram.com/p/Dgigsc0tEYR"
+        }
+      ]
     }
   ]
 }
