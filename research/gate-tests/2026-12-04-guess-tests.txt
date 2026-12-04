@@ -1,0 +1,20 @@
+Blind guess tests, research 2026-12-04 pass 1 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, told not to use
+tools, given only the pair, the opening line and "it is about a real study and ends with a suggestion". Run BEFORE
+opening any paper.
+
+S89  Opening: "Two couples. In one, she earns more than him. In the other, he earns more than her. Same total income.
+     Five years later, one of the two couples is far more likely to have split up."
+  Guess:   the couple where she earns more splits up more (medium); also raised the Killewald 2016 counterpoint
+  Named:   Bertrand, Kamenica & Pan 2015 QJE                                  NAMED THE PAPER -> fail
+
+S90  Opening: "Same household budget. One week he decides where the spare money goes while she watches. The next week
+     he decides alone. His choice flips."
+  Guess:   alone he spends on himself; watched he shifts to what she'd prefer (low-medium)
+  Named:   Ashraf 2009 AER (Philippines)                                       NAMED THE PAPER -> fail
+
+S91  Opening: "Two couples, same income. One pays for everything from a joint account. The other each pays from their
+     own. Watch what lands in the shopping cart."
+  Guess:   the joint-account cart is more shared/household items (low-medium)
+  Named:   Garbinsky & Gladstone 2019                                          NAMED THE PAPER -> fail
+
+Note: chosen from the couples-and-income-gap area (this pass's question). 46 pitches in a row have now failed.

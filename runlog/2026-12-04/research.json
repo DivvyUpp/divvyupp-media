@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-04",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-04T05:58:00-05:00",
+   "finished_at": "2026-12-04T06:01:28-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Sends follow the income-gap topic, not the C02 mold: all 3 income-gap couple Reels hit 8.6-37.4 sends per 1,000 (C02 now 37.4 on 8,387 reached), while the 5 D-series topics on the same mold sit at 0-5.3 (early reads). New backlog #2: the mold on a new shared cost (holiday flights) for the same income-gap couple. Study pitches 0 of 3 (46 in a row failed).",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-04.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-04-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-04.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-04/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
