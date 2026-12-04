@@ -1,0 +1,33 @@
+{
+  "run": "post",
+  "date": "2026-12-04",
+  "attempts": [
+    {
+      "started_at": "2026-12-04T08:58:37-05:00",
+      "finished_at": "2026-12-04T09:00:42-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "summary": "9am slot: posted C06 (she earns more, raccoon version) to Instagram via Postproxy (54temYd). YouTube held back; TikTok is paused.",
+      "blocker": "The queue entry's hook field is a file path (hooks/2026-12-04-c06-she-earns-more.json), and the YouTube title comes from it, so the Short would have gone out titled with that path. Fix: put the hook text in the entry's hook field, then Srini asks for YouTube (python3 scripts/post_postproxy.py 2026-12-04-c06-she-earns-more).",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-04-c06-she-earns-more",
+          "hook": "She earns twice what he does. He still insists on paying half.",
+          "status": "posted",
+          "file": "reels/2026-12-04-c06-she-earns-more-raccoon.mp4",
+          "permalink": "https://www.instagram.com/p/Dgh3hDXOcj2"
+        }
+      ]
+    }
+  ]
+}
