@@ -30,7 +30,15 @@ const R: [RankSpec, RankSpec, RankSpec] = [
 
 // ---------------- who is on screen: the speaker's lip-synced close-up, a two-shot while the narrator talks ----------------
 type Shot = 'him' | 'her' | 'two' | 'happy' | 'team';
-const TEAM_F = Math.round(28.7 * 30);   // c06_team.mp4 starts at 28.7 s of the mix (her last line, own lip-sync clip)
+// lip-sync: one short clip per line (a 31 s clip drifted and mouthed through silences), each started LEAD frames early so
+// lips land a touch before the sound, never after it (Srini 2026-12-04: 'the lip sync is not exactly right')
+const LEAD = 2;
+const TEAM_F = Math.round(28.7 * 30) - LEAD;   // c06_team.mp4 starts at 28.7 s of the mix
+const CLIPS: Record<string, number> = {0: 0, 1: 2.125, 2: 4.986, 5: 10.365, 7: 14.996, 8: 25.017};   // line -> clip start (s) in the mix
+const clipLine = (f: number, who: 'him' | 'her') => {
+  const mine = Object.keys(CLIPS).map(Number).filter(l => RAW.find(w => w.line === l)!.who === who);
+  let best = mine[0]; for (const l of mine) if (Math.round(CLIPS[l] * 30) - LEAD <= f) best = l; return best;
+};
 const lineStart = (n: number) => ln(RAW.findIndex(w => w.line === n));
 // cut the moment the previous speaker's last word ends, so nobody mouths silently on screen (Srini 2026-12-04)
 const after = (i: number) => Math.round(RAW[i].e * 30) + 2;
@@ -55,8 +63,8 @@ const Panel: React.FC = () => {
   return (
     <div style={{position: 'absolute', left: GRID.l, width: CW, top, height: bottom - top, borderRadius: 36, overflow: 'hidden',
       boxShadow: '0 18px 40px rgba(60,30,10,0.22)', background: '#3a2a22'}}>
-      {shot === 'him' && <OffthreadVideo src={staticFile('c06_him.mp4')} muted style={fill}/>}
-      {shot === 'her' && <OffthreadVideo src={staticFile('c06_her.mp4')} muted style={fill}/>}
+      {(shot === 'him' || shot === 'her') && (() => { const l = clipLine(f, shot); return (
+        <Sequence from={Math.round(CLIPS[l] * 30) - LEAD} layout="none"><OffthreadVideo src={staticFile(`c06_l${l}.mp4`)} muted style={fill}/></Sequence>); })()}
       {shot === 'team' && <Sequence from={TEAM_F} layout="none"><OffthreadVideo src={staticFile('c06_team.mp4')} muted style={fill}/></Sequence>}
       {shot === 'two' && <Img src={staticFile('c06_two.jpg')} style={fill}/>}
       {shot === 'happy' && <Img src={staticFile('c06_happy.jpg')} style={fill}/>}
