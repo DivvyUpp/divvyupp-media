@@ -49,7 +49,50 @@ const CUTS: [number, Shot][] = [
 ];
 const shotAt = (f: number): Shot => { let s: Shot = 'him'; for (const [t, x] of CUTS) if (f >= t) s = x; return s; };
 
-const Panel: React.FC = () => {
+
+// ---------------- the raccoon (Srini 2026-12-04, v2): he is a still cut-out, so he never walks. He only peeks out from
+// behind an edge (a box, a shoulder, the window frame, the panel edge) for under a second and hides again, the kind of
+// thing a viewer catches on the second watch. Last beat: on the sill with the chips, then gone out the window.
+const T = (s: number) => Math.round(s * 30);
+const OVER_R = 787 / 1387, SIDE_R = 1409 / 882;   // height / width of the two peek cut-outs
+const RAC_BOX = 236;   // top edge of the BOOKS box in the narrator two-shot
+const RAC = {sillX: 620, sillY: 410, chipsH: 190};
+type Peek = {shot: Shot; a: number; b: number; kind: 'over' | 'side'; x: number; line: number; w: number; flip?: boolean};
+// over: ears + eyes rise above a horizontal line (x = left, line = the edge he hides behind, w = width)
+// side: half a face slides in from the panel's right edge (line = top, w = height)
+const PEEKS: Peek[] = [
+  {shot: 'her', a: 3.75, b: 4.55, kind: 'over', x: 30, line: 1020, w: 190},                  // "...leaves you five hundred": bottom-left, behind his shoulder
+  {shot: 'two', a: 8.1, b: 8.95, kind: 'over', x: 372, line: RAC_BOX, w: 118},                // "half each": over the BOOKS box
+  {shot: 'her', a: 12.2, b: 12.95, kind: 'over', x: 95, line: 550, w: 150, flip: true},       // "twice as much": bottom-left, behind his shoulder
+  {shot: 'her', a: 17.7, b: 18.45, kind: 'over', x: 600, line: 550, w: 150},                  // #1, "I pay forty-seven fifty": behind her shoulder
+  {shot: 'her', a: 22.2, b: 23.0, kind: 'side', x: 0, line: 40, w: 200},                      // #1, "for savings": round the window frame
+  {shot: 'him', a: 26.45, b: 27.15, kind: 'over', x: 18, line: 550, w: 160},                  // "that actually makes sense": next to his shoulder
+];
+const Raccoon: React.FC<{shot: Shot; h: number}> = ({shot, h}) => {
+  const f = useCurrentFrame();
+  const els: React.ReactNode[] = [];
+  PEEKS.forEach((k, i) => {
+    if (k.shot !== shot || f < T(k.a) - 1 || f > T(k.b) + 1) return;
+    const p = interpolate(f, [T(k.a), T(k.a) + 5, T(k.b) - 4, T(k.b)], [0, 1, 1, 0], {...CL, easing: ease});
+    if (k.kind === 'over') {
+      const H = k.w * OVER_R;
+      els.push(<div key={i} style={{position: 'absolute', left: 0, top: 0, width: '100%', height: Math.min(k.line, h), overflow: 'hidden'}}>
+        <Img src={staticFile('c06_rac_over.png')} style={{position: 'absolute', left: k.x, top: k.line - H * p * 0.92, width: k.w,
+          transform: k.flip ? 'scaleX(-1)' : undefined}}/></div>);
+    } else {
+      const W = k.w / SIDE_R;
+      els.push(<Img key={i} src={staticFile('c06_rac_side.png')} style={{position: 'absolute', left: CW - W * p * 0.8, top: k.line, height: k.w}}/>);
+    }
+  });
+  if (shot === 'happy') {                                  // on the sill with the chips, a beat, then gone out the window
+    const pop = interpolate(f, [T(31.75), T(31.9)], [0, 1], CL);
+    const gone = interpolate(f, [T(32.65), T(32.9)], [0, 1], {...CL, easing: ease});
+    if (pop > 0) els.push(<Img key="chips" src={staticFile('c06_rac_chips.png')} style={{position: 'absolute', left: RAC.sillX + gone * 300,
+      top: RAC.sillY - RAC.chipsH + (1 - pop) * 30, height: RAC.chipsH, opacity: pop, filter: gone > 0.05 && gone < 0.95 ? 'blur(3px)' : undefined}}/>);
+  }
+  return <>{els}</>;
+};
+const Panel: React.FC<{raccoon?: boolean}> = ({raccoon}) => {
   const f = useCurrentFrame();
   const shrink = interpolate(f, [S3 - 4, S3 + 10], [0, 1], {...CL, easing: ease});
   const top = 620, bottom = 1640 - shrink * 470;   // video on top, ranking card below it (Srini 2026-12-04)
@@ -68,6 +111,7 @@ const Panel: React.FC = () => {
       {shot === 'team' && <Sequence from={TEAM_F} layout="none"><OffthreadVideo src={staticFile('c06_team.mp4')} muted style={fill}/></Sequence>}
       {shot === 'two' && <Img src={staticFile('c06_two.jpg')} style={fill}/>}
       {shot === 'happy' && <Img src={staticFile('c06_happy.jpg')} style={fill}/>}
+      {raccoon && <Raccoon shot={shot} h={bottom - top}/>}
     </div>
   );
 };
@@ -130,10 +174,10 @@ const SFX: [string, number, number][] = ([
   ['whoosh', SE, 0.4], ['pop', ln(76), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, Math.max(0, fr), v]);
 
-export const C06: React.FC = () => (
+export const C06: React.FC<{raccoon?: boolean}> = ({raccoon}) => (
   <AbsoluteFill style={{fontFamily}}>
     <Background/>
-    <Panel/>
+    <Panel raccoon={raccoon}/>
     <Chips/>
     <Scene from={S3} to={S2} keep><RankScene idx={2}/></Scene>
     <Scene from={S2} to={S1} keep cut><RankScene idx={1}/></Scene>
@@ -147,6 +191,7 @@ export const C06: React.FC = () => (
     {SFX.map(([src, from, vol], i) => <Sequence key={i} from={from}><Audio src={staticFile(src)} volume={vol}/></Sequence>)}
   </AbsoluteFill>
 );
+export const C06Raccoon: React.FC = () => <C06 raccoon/>;
 
 export const C06Cover: React.FC = () => (
   <AbsoluteFill style={{fontFamily}}>
