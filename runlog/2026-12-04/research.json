@@ -35,6 +35,40 @@
      "path": "runlog/2026-12-04/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-04T11:28:00-05:00",
+   "finished_at": "2026-12-04T11:52:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Inside the income-gap topic, the costs people name in the fight are monthly (rent, groceries, daycare), not trips: added as alternative scenes on backlog #2. The 484K 'guess who's richer at 40' video logged as an explore idea; roommates' bigger-room split needs proof. Study pitches 0 of 2 (48 in a row failed).",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-04-p2.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-04-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-04/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,16 @@
+Blind guess tests, research 2026-12-04 pass 2 (PLAYBOOK Contrast-pair rule 9). One fresh subagent per pitch, told
+not to use tools, given only the opening line and "it is about a real study and ends with a suggestion". Run BEFORE
+opening any paper.
+
+S92  Opening: "Two coworkers find a website listing everyone's salary. He's paid above the middle. She's paid below
+     it. A month later, only one of them feels any different about the job."
+  Guess:   the one below the median grows less satisfied and job-hunts; the one above feels no happier (high)
+  Named:   Card, Mas, Moretti & Saez 2012 AER                                 NAMED THE PAPER -> fail
+
+S93  Opening: "She earns ten thousand more than her husband. The tax office has both their real numbers. Then the
+     couple fills in a government survey about what each of them earns."
+  Guess:   the survey shrinks the gap: her pay reported lower, his higher (high)
+  Named:   Murray-Close & Heggeness, "Manning Up and Womaning Down"           NAMED THE PAPER -> fail
+
+Note: chosen as "effect absent / reversal" results on income gaps outside the couple (this pass's question). 48
+pitches in a row have now failed.
