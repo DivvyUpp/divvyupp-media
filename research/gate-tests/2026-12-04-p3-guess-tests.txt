@@ -1,0 +1,23 @@
+Blind guess tests, research 2026-12-04 pass 3 (PLAYBOOK Contrast-pair rule 9). One fresh subagent per pitch, told
+not to use tools, given only the opening line and "it is about a real study and ends with a suggestion". Run BEFORE
+opening any paper. Pitches picked from 2026 working papers (newer than most model training) to test pass 2's
+proposal that new papers escape the reader.
+
+S94  Opening: "Two moms each get the same $300 a month for the kids. One gets it as cash. The other gets it loaded on
+     a card for food. Watch what happens to each family's grocery bill."
+  Guess:   about the same; money is fungible, the card barely changes food spending (medium, ~60%)
+  Named:   no single paper (thought of SNAP-vs-cash work)                   WRONG GUESS -> guess test passed
+  Actual (abstract, opened after the test): food-store spending per dollar was higher for in-kind than for cash.
+
+S95  Opening: "Two brothers get paid the same lump sum after harvest. A week later, someone asks one of them a single
+     question. Months later, only one of them still has money when the school fees are due."
+  Guess:   the brother who got the planning question still had money (low-medium)
+  Named:   no                                                               RIGHT DIRECTION -> fail
+
+S96  Opening: "Two roommates both read that prices are about to go up. One of them asks an AI chatbot what to do about
+     it. The other doesn't. Next month, their spending looks very different."
+  Guess:   the chatbot user spent less / more measured (low)
+  Named:   no                                                               RIGHT DIRECTION -> fail (low counts)
+
+Note: 1 of 3 escaped the reader (the first since 2026-12-01), and it was the 2026 paper with a result that runs
+against the textbook (fungibility). It still fails Gate 1 on other grounds (see study-bank S94).

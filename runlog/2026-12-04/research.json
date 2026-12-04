@@ -69,6 +69,32 @@
      "path": "runlog/2026-12-04/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-04T16:28:00-05:00",
+   "finished_at": "2026-12-04T16:58:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Question: why 8,387 reached brought 0 Instagram visits to the site. Found our caption and first-comment link can't be tapped on Instagram (only the bio link can); proposed a 'link in bio' caption line. Gump: app-driving finance Reels name the product by 7 s and end on a comment keyword (one account). Study pitches: 1 of 3 escaped the guess test (first since 12-01) but none passes Gate 1. No new bets.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-04-p3.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-04-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-04/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
