@@ -13,19 +13,19 @@ import {makeWords, makeLines, makeHL, clock, Scene, Tag, Center, At, CW, WHITE, 
 
 type W6 = Word & {who: string; line: number};
 const RAW = raw as W6[];
-const W = makeWords(RAW, [[0, 1, '$3,000'], [10, 11, '$500'], [29, 30, '$1,500.'], [50, 51, '$4,750,'], [54, 55, '$1,250,'], [60, 61, '$2,250']]);
+const W = makeWords(RAW, [[0, 1, '$3,000'], [11, 12, '$500.'], [27, 28, '$1,500.'], [46, 47, '$4,750,'], [50, 51, '$1,250,'], [56, 57, '$2,250.']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['$3,000', 'half.', '$500', 'fine.', 'worst:', 'income.', '$1,500.', 'twice', 'our', 'money.', '$4,750,', '$1,250,', '$2,250', 'Equal.', 'Thank', 'team.']);
+const HL = makeHL(W, ['$3,000', 'half.', '$500.', 'fine.', 'worst:', 'income.', '$1,500.', 'twice', 'our', 'money.', '$4,750,', '$1,250,', '$2,250.', 'Equal.', 'Thank', 'team.']);
 const {at, ln, end} = clock(RAW);
-export const END_C06 = end + 15;
-const S3 = at(16) - 6, S2 = at(22) - 6, S1 = at(40) - 6, SE = at(81) - 6;
+export const END_C06 = Math.min(end + 15, Math.round((RAW[RAW.length - 1].e + 1.0) * 30));   // hold the end card 1 s after the last word
+const S3 = at(15) - 6, S2 = at(21) - 6, S1 = at(36) - 6, SE = at(76) - 6;
 const HIM_X = 45;   // his face sits at ~48% of the landscape clip
 const TITLE = '3 ways to split when she earns more';
 
 const R: [RankSpec, RankSpec, RankSpec] = [
-  {label: 'Equal money left', twist: 'She pays $4,750 · he pays $1,250 · $2,250 each', twistAt: 50, him: 'happy', her: 'happy'},
-  {label: 'Split by income', twist: 'He keeps $1,500 · she keeps $3,000', twistAt: 29, him: 'neutral', her: 'worried'},
-  {label: 'Half each', twist: 'He keeps $500 · she keeps $4,000', twistAt: 20, him: 'neutral', her: 'worried'},
+  {label: 'Equal money left', twist: 'She pays $4,750 · he pays $1,250 · $2,250 each', twistAt: 46, him: 'happy', her: 'happy'},
+  {label: 'Split by income', twist: 'He keeps $1,500 · she keeps $3,000', twistAt: 27, him: 'neutral', her: 'worried'},
+  {label: 'Half each', twist: 'He keeps $500 · she keeps $4,000', twistAt: 19, him: 'neutral', her: 'worried'},
 ];
 
 // ---------------- who is on screen: the speaker's lip-synced close-up, a two-shot while the narrator talks ----------------
@@ -33,8 +33,8 @@ type Shot = 'him' | 'her' | 'two' | 'happy';
 const lineStart = (n: number) => ln(RAW.findIndex(w => w.line === n));
 const CUTS: [number, Shot][] = [
   [0, 'him'], [lineStart(1), 'her'], [lineStart(2), 'him'], [lineStart(3), 'two'], [lineStart(5), 'her'], [lineStart(6), 'two'],
-  [lineStart(7), 'her'], [ln(62), 'him'],          // he listens while she lists what the money is for
-  [ln(69), 'her'], [lineStart(8), 'him'], [lineStart(9), 'her'], [lineStart(10), 'happy'],
+  [lineStart(7), 'her'], [ln(58), 'him'],          // he listens while she lists what the money is for
+  [ln(63), 'her'], [lineStart(8), 'him'], [lineStart(9), 'her'], [lineStart(10), 'happy'],
 ];
 const shotAt = (f: number): Shot => { let s: Shot = 'him'; for (const [t, x] of CUTS) if (f >= t) s = x; return s; };
 
@@ -75,7 +75,7 @@ const Chips: React.FC = () => {
 
 const RankScene: React.FC<{idx: number}> = ({idx}) => {
   const f = useCurrentFrame();
-  const starts = [40, 22, 16];
+  const starts = [36, 21, 15];
   const shown = [0, 1, 2].map(i => (f >= ln(starts[i]) ? 1 : 0));
   const twists = [0, 1, 2].map(i => sp(f, ln(R[i].twistAt), soft));
   const slots = idx === 2 ? [0, 1, 2].map(i => sp(f, S3 + 2 + (2 - i) * 4, soft)) : [1, 1, 1];
@@ -107,15 +107,15 @@ const Label: React.FC = () => {
 
 const SendTag: React.FC = () => {
   const f = useCurrentFrame();
-  return <Center y={1560}><Tag p={sp(f, ln(81), bounce)} t="Send this to whoever insists on half" size={34}/></Center>;
+  return <Center y={1560}><Tag p={sp(f, ln(76), bounce)} t="Send this to whoever insists on half" size={34}/></Center>;
 };
 
 const SFX: [string, number, number][] = ([
   ['pop', 8, 0.25], ['pop', 14, 0.25], ['pop', 20, 0.25],
-  ['whoosh', S3, 0.45], ['thud', ln(16), 0.4], ['pop', ln(20), 0.3],
-  ['whoosh', S2, 0.35], ['pop', ln(22), 0.3], ['thud', ln(35), 0.35],
-  ['whoosh', S1, 0.35], ['pop', ln(40), 0.35], ['pop', ln(50), 0.3], ['pop', ln(60), 0.3],
-  ['whoosh', SE, 0.4], ['pop', ln(81), 0.35],
+  ['whoosh', S3, 0.45], ['thud', ln(15), 0.4], ['pop', ln(19), 0.3],
+  ['whoosh', S2, 0.35], ['pop', ln(21), 0.3], ['thud', ln(33), 0.35],
+  ['whoosh', S1, 0.35], ['pop', ln(36), 0.35], ['pop', ln(46), 0.3], ['pop', ln(56), 0.3],
+  ['whoosh', SE, 0.4], ['pop', ln(76), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, Math.max(0, fr), v]);
 
 export const C06: React.FC = () => (
