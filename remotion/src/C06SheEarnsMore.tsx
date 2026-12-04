@@ -32,10 +32,12 @@ const R: [RankSpec, RankSpec, RankSpec] = [
 type Shot = 'him' | 'her' | 'two' | 'happy' | 'team';
 const TEAM_F = Math.round(28.7 * 30);   // c06_team.mp4 starts at 28.7 s of the mix (her last line, own lip-sync clip)
 const lineStart = (n: number) => ln(RAW.findIndex(w => w.line === n));
+// cut the moment the previous speaker's last word ends, so nobody mouths silently on screen (Srini 2026-12-04)
+const after = (i: number) => Math.round(RAW[i].e * 30) + 2;
 const CUTS: [number, Shot][] = [
-  [0, 'him'], [lineStart(1), 'her'], [lineStart(2), 'him'], [lineStart(3), 'two'], [lineStart(5), 'her'], [lineStart(6), 'two'],
+  [0, 'him'], [after(6), 'her'], [after(12), 'him'], [lineStart(3), 'two'], [lineStart(5), 'her'], [lineStart(6), 'two'],
   [lineStart(7), 'her'],   // no listening cut to him: his silent clip mouths words (Srini 2026-12-04)
-  [lineStart(8), 'him'], [lineStart(9), 'team'], [lineStart(10), 'happy'],
+  [lineStart(8), 'him'], [after(70), 'team'], [lineStart(10), 'happy'],
 ];
 const shotAt = (f: number): Shot => { let s: Shot = 'him'; for (const [t, x] of CUTS) if (f >= t) s = x; return s; };
 
