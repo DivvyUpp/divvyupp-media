@@ -1559,7 +1559,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-03.md",
@@ -1577,7 +1577,14 @@
     "gate3_score": 55.2,
     "note": "Create pass 1 2026-12-03, backlog #1. D-series build (DRanked). Gate 2 54.2, Gate 3 55.2, Whisper diff clean, zone check clean. Voice speed 1.5 as the D-series. No 'illustrative' label on screen or in the caption (Srini 2026-12-02 D-series rule).",
     "not_before": "17:00",
-    "approved_note": "Srini 2026-12-04: \"2026-12-03-p01-birthdays.mp4 is also good. Maybe this one can actually go out first before the other ones.\" 6 pm slot, after Money Date."
+    "approved_note": "Srini 2026-12-04: \"2026-12-03-p01-birthdays.mp4 is also good. Maybe this one can actually go out first before the other ones.\" 6 pm slot, after Money Date.",
+    "instagram_postproxy_id": "G1tO8v8",
+    "instagram_url": "https://www.instagram.com/p/Dgi1S5mquLS",
+    "instagram_id": "Dgi1S5mquLS",
+    "posted_at": "2026-12-04T18:00:29-05:00",
+    "youtube_postproxy_id": "M9tJOkr",
+    "youtube_url": "https://www.youtube.com/watch?v=eu6aOJoFTsY",
+    "youtube_id": "eu6aOJoFTsY"
   },
   {
     "id": "2026-12-04-c06-she-earns-more",

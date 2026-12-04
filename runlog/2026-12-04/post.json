@@ -87,6 +87,32 @@
           "permalink": "https://www.instagram.com/p/Dgigsc0tEYR"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-04T17:58:01-05:00",
+      "finished_at": "2026-12-04T18:03:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "6pm slot: posted P01 birthdays (Maya's $600 party) to Instagram and YouTube Shorts via Postproxy (G1tO8v8 / M9tJOkr). TikTok is paused. B one-income waits for its 20:00 not_before.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-03-p01-birthdays",
+          "hook": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\"",
+          "status": "posted",
+          "file": "reels/2026-12-03-p01-birthdays.mp4",
+          "permalink": "https://www.instagram.com/p/Dgi1S5mquLS"
+        }
+      ]
     }
   ]
 }
