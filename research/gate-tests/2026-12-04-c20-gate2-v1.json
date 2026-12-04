@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 38.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me think of our car insurance. Want to check when it’s due and start setting money aside?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we pull up our renewal dates this weekend? The catch-up part seems useful for anything due soon."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me think of our car insurance. Want to check when it’s due and start setting money aside?"
+  },
+  {
+   "to": "my partner",
+   "message": "Can we pull up our renewal dates this weekend? The catch-up part seems useful for anything due soon."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "turn"
+ ],
+ "instruction": 4.0
+}

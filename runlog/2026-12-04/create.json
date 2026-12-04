@@ -34,6 +34,39 @@
      "status": "dropped"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-04T11:53:00-05:00",
+   "finished_at": "2026-12-04T12:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 20 (car insurance 'out of nowhere', the No-Surprise Calendar): Gates 2 and 3 passed (51.5, 59.2), but the independent fresh check failed it twice (82, then 84 of the 85 bar), so it was dropped and sent to Srini as 'your call'. Backlog #2 waits for C06's first read. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-04.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-04-c20-gate3-v3.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-04/2026-12-04-c20-surprise-bills-zones.png"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-04/preflight-create-p2.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-04-c20-surprise-bills",
+     "hook": "The car insurance renewal just landed. Twelve hundred dollars, due in three months.",
+     "status": "dropped"
+    }
+   ]
   }
  ]
 }

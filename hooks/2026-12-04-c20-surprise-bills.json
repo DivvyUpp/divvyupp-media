@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-04-c20-surprise-bills",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "content-playbook concept 20 ('Unexpected expenses that were predictable', calc), the next unbuilt concept in the artifact order after 21. Illustrative numbers: holidays $1,800 + car insurance $1,200 + school $2,400 + vacation $3,000 + gifts $1,200 = $9,600 a year; / 12 = $800 a month (insurance's share $100). Catch-up: $1,200 still missing over 3 months = $400 a month. Told as a scene (insurance renewal 'out of nowhere'; last year it went on the card). Gate 2 v1 38.5 borderline; v2 (conflict and reaction) 55.7 pass; v3 (no 'most people' claim; insurance's $100 share said) 51.5 pass; first take 88 s, so v4 trimmed to 161 words, 51.5 pass, built.",
+  "scenes": [
+    {
+      "text": "[annoyed] The car insurance renewal just landed. Twelve hundred dollars, due in three months. \"That came out of nowhere,\" she says. He pulls up last year. Same bill, same month. It went on the credit card."
+    },
+    {
+      "text": "Four steps turn surprise months into a normal monthly cost. Step three looks finished. Step four saves this bill."
+    },
+    {
+      "text": "One, list every cost that comes once a year. Holidays, eighteen hundred. Insurance, twelve hundred. School, twenty-four hundred. Vacation, three thousand. Gifts, twelve hundred."
+    },
+    {
+      "text": "Two, add them up. Ninety-six hundred."
+    },
+    {
+      "text": "Three, divide by twelve. Eight hundred a month."
+    },
+    {
+      "text": "[curious] \"Done,\" he says. But the insurance is due in three months, and nothing's saved. Its share, a hundred a month, gets them three hundred. Nine hundred short."
+    },
+    {
+      "text": "Four, the catch-up. What's still missing, over the months left. Twelve hundred over three. Four hundred a month, until it's paid."
+    },
+    {
+      "text": "[playful] He grins. \"Still out of nowhere?\" She throws a pillow at him."
+    },
+    {
+      "text": "[warm] Send this to whoever you plan the year with."
+    }
+  ]
+}

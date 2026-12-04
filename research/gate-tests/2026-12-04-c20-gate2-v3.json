@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This is us with car insurance lol. Can we check when ours is due?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, when does our car insurance renew? We should check before we get another one of those emails."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This is us with car insurance lol. Can we check when ours is due?"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, when does our car insurance renew? We should check before we get another one of those emails."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}

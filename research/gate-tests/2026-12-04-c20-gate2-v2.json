@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 55.7,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we check what big bills are due in the next few months? The catch-up part is what I hadn’t thought of."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, when does our car insurance renew? We should check before we do the whole ‘where did that come from’ thing again 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we check what big bills are due in the next few months? The catch-up part is what I hadn’t thought of."
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, when does our car insurance renew? We should check before we do the whole ‘where did that come from’ thing again 😂"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "turn"
+ ],
+ "instruction": 4.0
+}

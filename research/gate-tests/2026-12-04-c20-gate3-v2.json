@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The $100 vs. $400 part got me. Can we check when ours is due?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, when does our car insurance renew? We should check before we do the 'where did that come from' thing again 😂"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 59.2,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The $100 vs. $400 part got me. Can we check when ours is due?"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, when does our car insurance renew? We should check before we do the 'where did that come from' thing again 😂"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "tell_someone"
+ ],
+ "instruction": 4.0
+}
