@@ -15,7 +15,7 @@ type W6 = Word & {who: string; line: number};
 const RAW = raw as W6[];
 const W = makeWords(RAW, [[0, 1, '$3,000'], [11, 12, '$500.'], [27, 28, '$1,500.'], [46, 47, '$4,750,'], [50, 51, '$1,250,'], [56, 57, '$2,250.']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['$3,000', 'half.', '$500.', 'fine.', 'worst:', 'income.', '$1,500.', 'twice', 'our', 'money.', '$4,750,', '$1,250,', '$2,250.', 'Equal.', 'Thank', 'team.']);
+const HL = makeHL(W, ['$3,000', 'half.', '$500.', 'fine.', 'worst:', 'income.', '$1,500.', 'twice', 'our', 'money.', '$4,750,', '$1,250,', '$2,250.', 'Equal.', 'Thank', 'team!']);
 const {at, ln, end} = clock(RAW);
 export const END_C06 = Math.min(end + 15, Math.round((RAW[RAW.length - 1].e + 1.0) * 30));   // hold the end card 1 s after the last word
 const S3 = at(15) - 6, S2 = at(21) - 6, S1 = at(36) - 6, SE = at(76) - 6;
@@ -29,12 +29,13 @@ const R: [RankSpec, RankSpec, RankSpec] = [
 ];
 
 // ---------------- who is on screen: the speaker's lip-synced close-up, a two-shot while the narrator talks ----------------
-type Shot = 'him' | 'her' | 'two' | 'happy';
+type Shot = 'him' | 'her' | 'two' | 'happy' | 'team';
+const TEAM_F = Math.round(28.7 * 30);   // c06_team.mp4 starts at 28.7 s of the mix (her last line, own lip-sync clip)
 const lineStart = (n: number) => ln(RAW.findIndex(w => w.line === n));
 const CUTS: [number, Shot][] = [
   [0, 'him'], [lineStart(1), 'her'], [lineStart(2), 'him'], [lineStart(3), 'two'], [lineStart(5), 'her'], [lineStart(6), 'two'],
-  [lineStart(7), 'her'], [ln(58), 'him'],          // he listens while she lists what the money is for
-  [ln(63), 'her'], [lineStart(8), 'him'], [lineStart(9), 'her'], [lineStart(10), 'happy'],
+  [lineStart(7), 'her'],   // no listening cut to him: his silent clip mouths words (Srini 2026-12-04)
+  [lineStart(8), 'him'], [lineStart(9), 'team'], [lineStart(10), 'happy'],
 ];
 const shotAt = (f: number): Shot => { let s: Shot = 'him'; for (const [t, x] of CUTS) if (f >= t) s = x; return s; };
 
@@ -46,7 +47,7 @@ const Panel: React.FC = () => {
   const since = f - Math.max(...CUTS.filter(([t]) => t <= f).map(([t]) => t));
   const push = 1 + Math.min(since, 150) * 0.0006;                    // slow push-in so a held shot never freezes
   // close-ups are landscape (face off-centre): pan to the face in the tall opening panel; stills are portrait
-  const POS: Record<Shot, string> = {him: `${HIM_X}% 40%`, her: `${67 - shrink * 17}% 40%`, two: '50% 50%', happy: '50% 56%'};
+  const POS: Record<Shot, string> = {him: `${HIM_X}% 40%`, her: `${67 - shrink * 17}% 40%`, two: '50% 50%', happy: '50% 56%', team: '50% 60%'};
   const pos = POS[shot];
   const fill: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${push})`};
   return (
@@ -54,6 +55,7 @@ const Panel: React.FC = () => {
       boxShadow: '0 18px 40px rgba(60,30,10,0.22)', background: '#3a2a22'}}>
       {shot === 'him' && <OffthreadVideo src={staticFile('c06_him.mp4')} muted style={fill}/>}
       {shot === 'her' && <OffthreadVideo src={staticFile('c06_her.mp4')} muted style={fill}/>}
+      {shot === 'team' && <Sequence from={TEAM_F} layout="none"><OffthreadVideo src={staticFile('c06_team.mp4')} muted style={fill}/></Sequence>}
       {shot === 'two' && <Img src={staticFile('c06_two.jpg')} style={fill}/>}
       {shot === 'happy' && <Img src={staticFile('c06_happy.jpg')} style={fill}/>}
     </div>
