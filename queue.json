@@ -1576,6 +1576,9 @@
     "instagram_url": "https://www.instagram.com/p/Dgh3hDXOcj2",
     "instagram_id": "Dgh3hDXOcj2",
     "posted_at": "2026-12-04T09:00:27-05:00",
-    "dialogue_spec": "hooks/2026-12-04-c06-she-earns-more.json"
+    "dialogue_spec": "hooks/2026-12-04-c06-she-earns-more.json",
+    "youtube_postproxy_id": "njt7kKm",
+    "youtube_url": "https://www.youtube.com/watch?v=Xv128IjlXLI",
+    "youtube_id": "Xv128IjlXLI"
   }
 ]

@@ -28,6 +28,13 @@
           "permalink": "https://www.instagram.com/p/Dgh3hDXOcj2"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-04T09:40:57-05:00",
+      "finished_at": "2026-12-04T09:41:13-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Manual YouTube post of C06 (she earns more) at Srini's request after the hook fix (5632e9c): Postproxy njt7kKm, https://www.youtube.com/watch?v=Xv128IjlXLI"
     }
   ]
 }
