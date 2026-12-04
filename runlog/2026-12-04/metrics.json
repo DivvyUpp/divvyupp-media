@@ -1,0 +1,35 @@
+{
+ "run": "metrics",
+ "date": "2026-12-04",
+ "attempts": [
+  {
+   "started_at": "2026-12-04T05:53:30-05:00",
+   "finished_at": "2026-12-04T05:57:58-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Read 31 Reels from the last 8 days via Windsor. Followers: 10 (up from 8). Non-follower views yesterday: 9,946. Logged read_d1 for 2026-12-02-d01-stay-home (1,344 views, 5.3 sends per 1,000 reached, ~21 h), -d04-her-loans (1,228 views, 1.9), -d02-her-condo (1,396 views, 0.0) and -d03-his-parents (374 views, ~12 h); read_72h for 2026-12-01-a29-real-limit, -c01-fair-split-r2 (8.9 sends per 1,000) and -a35-pay-order-r2. C02 split-ranked is now at 10,111 views, 314 shares (37.4 per 1,000). Filled media_id by shortcode for d01, d02, d03 and d04 in queue.json and experiment-log.csv; the archived originals c01-fair-split (DgaJOXGzSiY) and a35-pay-order (DgadtYXOQNG) still have no Windsor row, so their media_id stays empty. TikTok/YouTube are added by the 06:05 run.",
+   "outputs": [
+    {
+     "label": "Instagram numbers",
+     "path": "metrics/2026-12-04.json"
+    },
+    {
+     "label": "Experiment log",
+     "path": "experiment-log.csv"
+    },
+    {
+     "label": "Followers",
+     "path": "followers.csv"
+    },
+    {
+     "label": "Queue (media_id filled)",
+     "path": "queue.json"
+    },
+    {
+     "label": "Run log",
+     "path": "runlog/2026-12-04/metrics.json"
+    }
+   ]
+  }
+ ]
+}
