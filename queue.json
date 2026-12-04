@@ -1291,7 +1291,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "rejected",
     "post_date": "2026-12-01",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-01.md",
@@ -1304,7 +1304,8 @@
     "caption": "Two sisters. One makes $90K, one makes $250K. The $90K sister won't ask for a raise because \"money stops making you happier at $75K.\" Is that true?\n\nA 2023 study pinged 33,391 employed US adults at random moments: how do you feel right now? For most people, happiness kept rising with income past $100K. For the happiest 30%, it rose even faster. Only the least happy, roughly 15-20%, flattened out around $100K. And Daniel Kahneman, behind the original $75K finding, co-wrote it.\n\nCaveats: correlational, not proof that money causes it. Employed, self-selected app users. It's log income, so each extra dollar counts a little less. The sisters are an illustrative example.\n\nOur tip: write down the raise you've been putting off, and the date you'll ask.\n\nSend this to the friend who says money can't buy happiness past $75K.\n\nStudy: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved\", PNAS, 2023. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#money #happiness #salary #personalfinance #careeradvice",
     "tiktok_caption": "Two sisters. One makes $90K, one makes $250K. The $90K sister won't ask for a raise because \"money stops making you happier at $75K.\" Is that true?\n\nA 2023 study pinged 33,391 employed US adults at random moments: how do you feel right now? For most people, happiness kept rising with income past $100K. For the happiest 30%, it rose even faster. Only the least happy, roughly 15-20%, flattened out around $100K. And Daniel Kahneman, behind the original $75K finding, co-wrote it.\n\nCaveats: correlational, not proof that money causes it. Employed, self-selected app users. It's log income, so each extra dollar counts a little less. The sisters are an illustrative example.\n\nOur tip: write down the raise you've been putting off, and the date you'll ask.\n\nSend this to the friend who says money can't buy happiness past $75K.\n\nStudy: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved\", PNAS, 2023.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#money #happiness #salary #personalfinance #careeradvice",
     "gate3_score": 60.5,
-    "first_comment": "📄 The study: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved,\" PNAS, 2023\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10013834/"
+    "first_comment": "📄 The study: Killingsworth, Kahneman & Mellers, \"Income and emotional well-being: A conflict resolved,\" PNAS, 2023\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10013834/",
+    "rejected_note": "Srini 2026-12-04: \"the one with the two sisters is not really all that interesting. We should probably scrap that.\""
   },
   {
     "kind": "main",
@@ -1548,8 +1549,8 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
-    "post_date": "2026-12-03",
+    "status": "approved",
+    "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-03.md",
     "id": "2026-12-03-p01-birthdays",
@@ -1564,7 +1565,9 @@
     "tiktok_caption": "Maya's party cost $600. Leo asks, \"So mine gets $600 too, right?\" Dad says yes. Mom drops her fork.\n\n3 ways to handle birthday money with two kids, worst to best (our ranking):\n3. Match every dollar, forever. Now the kids keep score.\n2. Give each kid whatever they ask for. The louder kid wins.\n1. One yearly number per kid: $800 each for birthdays. Each kid picks how to spend it. Leo picks a smaller party, and a scooter with the rest.\n\nNobody's counting anymore.\n\nSend this to your co-parent.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#parenting #momlife #personalfinance #moneytips #siblings",
     "gate2": 54.2,
     "gate3_score": 55.2,
-    "note": "Create pass 1 2026-12-03, backlog #1. D-series build (DRanked). Gate 2 54.2, Gate 3 55.2, Whisper diff clean, zone check clean. Voice speed 1.5 as the D-series. No 'illustrative' label on screen or in the caption (Srini 2026-12-02 D-series rule)."
+    "note": "Create pass 1 2026-12-03, backlog #1. D-series build (DRanked). Gate 2 54.2, Gate 3 55.2, Whisper diff clean, zone check clean. Voice speed 1.5 as the D-series. No 'illustrative' label on screen or in the caption (Srini 2026-12-02 D-series rule).",
+    "not_before": "17:00",
+    "approved_note": "Srini 2026-12-04: \"2026-12-03-p01-birthdays.mp4 is also good. Maybe this one can actually go out first before the other ones.\" 6 pm slot, after Money Date."
   },
   {
     "id": "2026-12-04-c06-she-earns-more",
