@@ -24,6 +24,25 @@
           "path": "runlog/2026-12-05/preflight-create-p1.json"
         }
       ]
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-05T11:59:00-05:00",
+      "finished_at": "2026-12-05T12:03:00-05:00",
+      "status": "blocked",
+      "trigger": "scheduled",
+      "summary": "Pre-flight passed, but no Reel built: the ElevenLabs quota is still used up. The queue now has 0 approved and 0 pending Reels after the 9am post, so the remaining Post slots today have nothing to post. Research p2: the income-gap couple gets sent because of the pair, not the gap alone (couple split ~5.6x a roommate split on one account).",
+      "blocker": "ElevenLabs character quota: 130,877 of 131,000 used on the Creator plan (123 left; a Reel needs ~500+), resets 2026-12-16; the plan can't extend its limit. No other voice is allowed. Fix: Srini upgrades the ElevenLabs plan (or buys characters), then the next pass builds.",
+      "outputs": [
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-05/preflight-create-p2.json"
+        },
+        {
+          "label": "Research brief (pass 2)",
+          "path": "research/2026-12-05-p2.md"
+        }
+      ]
     }
   ]
 }
