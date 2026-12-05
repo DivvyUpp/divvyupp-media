@@ -128,8 +128,8 @@ of it. Two lines are already adjusted to the pricing rules below (marked †).
 
 > I've spent the last 25 years building technology and solving problems.
 >
-> Back in 2016, I took a shot at entrepreneurship. We built a collaborative video platform, raised money and grew to
-> around 100,000 users. This was before TikTok took over the world. At one point, I was sitting in the office of an
+> Back in 2016, I took a shot at entrepreneurship. We built a collaborative video platform, raised money and grew it to
+> thousands of users. This was before TikTok took over the world. At one point, I was sitting in the office of an
 > early Musical.ly investor when the company was acquired for around a billion dollars. They went on to become a
 > global phenomenon. We couldn't figure out how to scale.
 >
@@ -176,8 +176,12 @@ still overspends.
 
 **Founder facts (stated by Srini, 2026-11-28 and 2026-11-29; use only these, never inflate them):**
 - About 25 years building technology. A full-time job alongside DivvyUpp. No marketing background.
-- 2016 startup: a collaborative video platform, venture-backed, grew to around 100,000 users, before TikTok; it did
-  not scale. Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
+- Startup about ten years ago (2016): a collaborative video app, venture-backed. You started a video and friends added
+  their clips to it; no other platform did that then. It grew to thousands of users, then the market moved to
+  Musical.ly (lip-sync), which became TikTok, and it couldn't grow further. Say "ten years ago" in voice (show 2016 on
+  screen) and "thousands of users"; never 100,000. Never frame it as a failure in a pitch Reel (Srini,
+  2026-11-29). Never claim another company copied the format. It later pivoted
+  to everyday trivia questions with a few million answers; that count is Srini's estimate, not for use without a source. Say "thousands of users", never a precise count (Srini, 2026-11-29). Say "a video app, before TikTok", never "a version of TikTok". He was in the office of an early
   Musical.ly investor around the time Musical.ly was acquired for around a billion dollars; say "around a billion",
   never a precise figure.
 - Led teams whose apps and mobile SDKs reach over 100 million users, and whose products enabled over $100 million in
@@ -196,16 +200,37 @@ still overspends.
   with "after the beta" in the voiceover, on screen or in the caption of the same Reel.
 - The outcome is the **savings goal only**. Never add "or overspend" or any second condition (Srini, 2026-11-28).
 - Never "you only pay if it works" without the savings-goal condition, and never a price without it.
+- Founder series Reels don't say the price (Srini, 2026-11-29): "After the beta, you pay only in a month you hit your
+  savings goal. Miss it, and you pay nothing." The website carries the price. Never "once we launch".
 
-**Episode 0, "Day Zero" (about 45 s; Srini's voice over his still photo in a round frame, Real Numbers style,
-`make_realnumbers_reel.py` with `"presenter"` and `"audio"`):**
-"I've spent 25 years building technology. In 2016, I took a shot at a startup: a video app, before TikTok. We grew to
-about 100,000 users, and couldn't figure out how to scale. Since then, I've led teams whose technology reaches over
-100 million people. But I was making good money, and not keeping enough of it. So I built a system for myself: save
-first, then know exactly what you can safely spend, every day. That's DivvyUpp. Now I want to find out if it works
-for other people. After the beta, you pay $9.99 only in a month you hit your savings goal. Miss it, and you pay
-nothing. A full-time job. No marketing background. Four followers. My first goal: 100 people hitting their savings
-goal. I'll build it in public, numbers included. This is Day Zero."
+**Messaging principle (Srini, 2026-11-29; applies to ALL DivvyUpp content): Savings is the outcome. Safe-to-spend is
+the mechanism. DivvyUpp is the system.** Market the outcome; explain the mechanism only in separate educational
+content. Never present "hit your savings goal AND stay within your spending limit" as two conditions: DivvyUpp
+measures *effective* savings, which already counts overspending (a $1,000 goal, $1,000 moved to savings, then $300
+overspent = $700 effective savings). The savings goal is the only success criterion.
+
+**Episode 0, "Day Zero" (v4, Srini 2026-11-29; about 78 s; ElevenLabs voice, his still photo in a round frame;
+Remotion project `remotion/`, composition `Day0V4`). No dollar figures: not his savings amount, not the price (the site
+carries the price; the contrast "they charge every month / you pay only in a goal month" does the work). The 2016
+startup is a credential ("my first startup, around collaborative video and trivia"), never framed as a failure, and it
+sets up "this is my second, and this one is personal". "Zero marketing background, four followers" is its own light,
+self-deprecating beat.**
+"I've led teams that have built technology used by over 100 million people. But for years, I couldn't keep the money I
+earned. Good salary. No system. I'm Srini. So I built one for myself. No budgeting, no spreadsheets: it sorts every expense into
+fixed or flexible on its own. You save first, and it tells you exactly what you can safely spend, every day. That's
+DivvyUpp. I use it with my own money, and now I save every single month. Ten years ago, I built my first startup,
+around collaborative video and trivia. This is my second. And this one is personal. Now I want to find out if it works
+for other people. The beta is completely free. But here's where it gets interesting. Most budgeting apps charge you
+every month, whether you save a dollar or not. I think that's backwards. After the beta, you pay only in a month you
+hit your savings goal. Miss it, and you pay nothing. I don't want your money unless I'm helping you keep it. Now, full
+disclosure. I have zero marketing background. And my Instagram has exactly four followers. (Music stops; a cricket hops
+across, chirping.) Thank you, all four of you.
+But I'm on a mission: help 100 people hit their savings goal, and build a stronger foundation for their financial
+future. Can I build a business that only succeeds when its customers do? I don't know yet. I'll build it in public,
+numbers included. This is Day Zero. Follow along, and I'll show you every number."
+One spoken ask only, with a reason ("Follow along, and I'll show you every number."); the beta link goes in the
+caption ("Free beta: link in bio"), never a second spoken ask. His name: a "Srini · Founder, DivvyUpp" tag under the photo from frame 1, and spoken once at the turn ("I'm Srini. So I
+built one"), never as the opening line. The hook must read in full on frame 1. The fuller startup story belongs to episode 2.
 
 **Episode list (one idea per Reel; the storyline in brackets):**
 | Ep | Hook |
