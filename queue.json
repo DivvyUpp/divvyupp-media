@@ -1335,7 +1335,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-04",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-02.md",
@@ -1350,7 +1350,14 @@
     "note": "Content-playbook concept 16, told as a scene.",
     "gate3_score": 55.2,
     "not_before": "20:00",
-    "approved_note": "Srini 2026-12-04: \"Yeah, both of those videos actually look pretty good. I think it's good to go.\" 9 pm slot, after P01."
+    "approved_note": "Srini 2026-12-04: \"Yeah, both of those videos actually look pretty good. I think it's good to go.\" 9 pm slot, after P01.",
+    "instagram_postproxy_id": "WLtvv9Y",
+    "instagram_url": "https://www.instagram.com/p/DgjJ5V0K2B_",
+    "instagram_id": "DgjJ5V0K2B_",
+    "posted_at": "2026-12-04T21:00:28-05:00",
+    "youtube_postproxy_id": "bWtRR2z",
+    "youtube_url": "https://www.youtube.com/watch?v=Pv6_ccnI6N0",
+    "youtube_id": "Pv6_ccnI6N0"
   },
   {
     "kind": "main",

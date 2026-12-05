@@ -113,6 +113,32 @@
           "permalink": "https://www.instagram.com/p/Dgi1S5mquLS"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-04T20:58:07-05:00",
+      "finished_at": "2026-12-04T21:01:29-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9pm slot: posted B one-income (the One-Income Test) to Instagram and YouTube Shorts via Postproxy (WLtvv9Y / bWtRR2z). TikTok is paused.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-02-b-one-income",
+          "hook": "He brings home $6,000. She brings home $5,000. They're about to sign for a bigger house.",
+          "status": "posted",
+          "file": "reels/2026-12-02-b-one-income.mp4",
+          "permalink": "https://www.instagram.com/p/DgjJ5V0K2B_"
+        }
+      ]
     }
   ]
 }
