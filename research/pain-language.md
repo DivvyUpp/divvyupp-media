@@ -55,7 +55,7 @@ See `research/2026-12-02-p2.md` finding 2.
 | Phrase | Where seen | Link | Date | Times seen |
 |---|---|---|---|---|
 | "There's no such thing as 50/50 in a marriage" (56 likes) | YouTube comment, Rachel Cruze "Her Husband Said He'd Loan Her Money For Groceries" | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 1 (plus "A marriage is supposed to be an equal partnership", same Short) |
-| "Write him an invoice for all the childcare, cooking, cleaning" (147 likes; unpaid work as her side of the split) | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 2 (also "If you weren't married the book keeper would be getting paid for your job", Ramsey "My Husband Wants a Postnup", https://www.youtube.com/shorts/z0-BQHhGvJk) |
+| "Write him an invoice for all the childcare, cooking, cleaning" (147 likes; unpaid work as her side of the split) | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 4 (also "If you weren't married the book keeper would be getting paid for your job", Ramsey "My Husband Wants a Postnup", https://www.youtube.com/shorts/z0-BQHhGvJk; 2026-12-05 p2, same Short: "Doing the books is physically working" (295 likes) and "staying home and taking care of the children … that is your contribution" (71 likes)) |
 | "Saying 'I'll give you a loan' turns you into a bank" | same Short | https://www.youtube.com/shorts/XKVmNot5ap8 | 2026-12-02 | 2 |
 | "They're trying to make their role a competition of who has it harder" | YouTube comment, Caleb Hammer "Stay-At-Home Mom VS Dad With TWO Jobs" | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |
 | "I have this same argument over and over" | same Short | https://www.youtube.com/shorts/OWyt6tRPDWM | 2026-12-02 | 1 |

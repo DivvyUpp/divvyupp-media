@@ -1,0 +1,21 @@
+Guess tests, research 2026-12-05 pass 2 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given only
+the pair, the planned opening line and "it is about a real study and ends with a suggestion". Run before any source
+was opened for its result.
+
+S99  Pair: two friends at the movies.
+     Opening: "Two friends at the movies. One pays for both tickets. The other splits it to the cent. Which one walks out happier?"
+     Guess: "The friend who pays for both walks out happier; splitting to the cent feels transactional." Confidence: medium.
+     Named: Dunn, Aknin & Norton 2008 (prosocial spending) for the direction.
+     Verdict: RIGHT direction (study: with a best friend, paying the full amount rated happier than splitting) -> gate1-fail guessable.
+
+S100 Pair: two roommates, same paycheck.
+     Opening: "Two roommates, same paycheck. One swipes a card that pays cash back on everything. The other's card pays nothing. Watch the end-of-month bill."
+     Guess: "The cash-back roommate ends with a bigger bill and more debt." Confidence: medium-high. Named: Agarwal, Chakravorti & Lunn 2010.
+     Verdict: not scorable against the paper. Opening the paper afterwards showed it does not compare a rewards card with a
+     no-rewards card: both arms have a 2% cash-back credit card, and the treatment adds the same cash back on checking
+     purchases. The opening tested a claim the paper doesn't make -> row fails Gate 1 on the source (see study bank).
+
+S101 Pair: a married couple.
+     Opening: "She starts getting an extra $1,000 a month, no strings attached. Her husband's paycheck changes too. Guess which way."
+     Guess: "His paycheck goes down." Confidence: medium-high. Named: Vivalt et al. 2024 (OpenResearch guaranteed income).
+     Verdict: RIGHT (NBER w35589: household income excluding the recipient fell about $1,700 a year) -> gate1-fail guessable.
