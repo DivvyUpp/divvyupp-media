@@ -1,0 +1,16 @@
+Guess tests, research 2026-12-05 pass 3 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given only
+the pair, the planned opening line and "it is about a real study and ends with a suggestion". Run before the openings
+were shown to anyone else; the abstracts had been read to write the pair from the paper's actual comparison (p2 lesson).
+
+S102 Pair: a married couple.
+     Opening: "Sunday night. She wants to go over the money with him. He'd rather do it alone. Before they start, they each write down how it'll go."
+     Guess: "Both expect it to go worse than it does ... the talk turns out less tense and more useful than either wrote down." Confidence: low to medium.
+     Named: Kardas, Kumar & Epley 2022 (deep conversations) as the closest work; no couples paper named.
+     Verdict: RIGHT direction (Garcia-Rada et al. 2026: partners underestimate how enjoyable, informative and connecting the talk is) -> gate1-fail guessable.
+
+S103 Pair: a sister and a brother.
+     Opening: "Same $2,000 bonus. Each has two car-sized loans at the same rate, one four years old, one six months old. She puts the bonus on the old loan. He puts it on the new one. One of them pays less interest."
+     Guess: "The interest comes out about the same, because the rates match ... the real difference is behavioural (closing the old account)." Confidence: medium on the twist.
+     Named: Gal & McShane 2012; Kettle et al. 2016; Amar et al. 2011; Gathergood et al. 2019 (none is the paper).
+     Verdict: WRONG (Johnson et al. 2026, JMR: prepaying the newer installment debt often saves more interest; people prefer the older one because of invested effort). Our amortization check: $20,000 5-yr loans at 8%, $2,000 extra saves ~$135 on the 4-yr-old loan vs ~$807 on the 6-month-old loan.
+     -> guess test passed; Gate 1 pass (study bank row S103).

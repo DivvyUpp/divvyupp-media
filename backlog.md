@@ -74,3 +74,5 @@ These feed the same signals but aren't Reel bets, so they aren't scored.
 - **Tag the bio link (2026-11-30 p2, [research/2026-11-30-p2.md](research/2026-11-30-p2.md) finding 1).** Set the bio URL to `https://divvyupp.com/?utm_source=instagram&utm_medium=social&utm_content=bio`. Instagram's in-app browser often sends no referrer, so taps land as `direct` and the funnel shows 0 Instagram landings; until this is done the bridge layer can't be read.
 - **Reply to every comment.** Comments aren't one of the three named signals, but a reply gives a stranger a reason to
   come back (opinion, untested).
+
+Checked 2026-12-05 (research p3, [research/2026-12-05-p3.md](research/2026-12-05-p3.md)): no bets added or removed. #2 gains C-grade support for the conflict-first structure (two more income-gap couple outliers). Order unchanged.

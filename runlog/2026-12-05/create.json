@@ -43,6 +43,25 @@
           "path": "research/2026-12-05-p2.md"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-05T16:59:00-05:00",
+      "finished_at": "2026-12-05T17:02:00-05:00",
+      "status": "blocked",
+      "trigger": "scheduled",
+      "summary": "Pre-flight passed, but no Reel built: the ElevenLabs quota is still used up. Queue: 0 approved, 0 pending, so the 6pm and 9pm slots have nothing to post. Research p3 added S103 (prepaying the newer loan often saves more interest; people pick the older one) as gate1-pass, ready to build once the voice works.",
+      "blocker": "ElevenLabs character quota: 130,877 of 131,000 used on the Creator plan (123 left; a Reel needs ~500+), resets 2026-12-16. No other voice is allowed. Fix: Srini upgrades the ElevenLabs plan (or buys characters), then the next pass builds.",
+      "outputs": [
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-05/preflight-create-p3.json"
+        },
+        {
+          "label": "Research brief (pass 3)",
+          "path": "research/2026-12-05-p3.md"
+        }
+      ]
     }
   ]
 }

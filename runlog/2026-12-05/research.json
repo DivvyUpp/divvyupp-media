@@ -65,6 +65,36 @@
           "path": "runlog/2026-12-05/preflight-research-p2.json"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-05T16:28:00-05:00",
+      "finished_at": "2026-12-05T16:58:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Asked where the tension sits in income-gap couple videos that break out: it rises through the conflict and falls through the fix (two more outside outliers, Gump estimates), so backlog #2 should spend its middle on the conflict. Study bank: S103 (people prepay the older loan; the newer one often saves more interest) passed the blind guess test and Gate 1; S102 guessable; S97 still blocked-source. No new bets.",
+      "outputs": [
+        {
+          "label": "Research brief (pass 3)",
+          "path": "research/2026-12-05-p3.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-05-p3-guess-tests.txt"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-05/preflight-research-p3.json"
+        }
+      ]
     }
   ]
 }
