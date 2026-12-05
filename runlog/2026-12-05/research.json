@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-05",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-05T05:57:56-05:00",
+   "finished_at": "2026-12-05T06:03:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Question: strangers watch and send but followers stay at 10. Our rate is about 0.23 follows per 1,000 non-follower views, roughly twice a published 1.3M-view case (130 follows), so the lever is profile visits to follows, which we don't record yet (proposed for the Metrics pull). P01 birthdays has 0 shares at its first read. Study bank: S97 escaped the blind guess but its paper page returned 403 (blocked-source); S98 guessable. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-05.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-05.csv"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-05-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-05/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

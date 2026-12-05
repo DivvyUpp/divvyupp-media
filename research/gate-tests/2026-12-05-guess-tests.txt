@@ -1,0 +1,26 @@
+Blind guess tests, research 2026-12-05 pass 1 (PLAYBOOK Contrast-pair rule 9). One fresh subagent per pitch, told
+not to use tools, given only the opening line and "it is about a real study and ends with a suggestion". The reader
+saw no study name and no result. (For S97 a press summary had been read before the test; the reader did not see it.)
+
+S97  Opening: "Two couples, same income. In one, only he has a credit card she doesn't know about. In the other, they
+     both have one they keep secret. A study followed couples like these. Which couple ends up with less money and a
+     less happy marriage?"
+  Guess:   the couple where BOTH hide cards does worse ("nobody holds the other accountable") (low)
+  Named:   no paper (guessed Dew / Britt-Lutter / Archuleta financial-infidelity work; wrong authors)
+  Verdict: WRONG GUESS -> guess test passed
+  Actual (press summary, PsyPost 2026-07-21; the paper page returned 403, so not yet verified at the source): in two
+           scenario experiments (789 and 802 married adults), one partner hiding money hurt savings intentions and
+           relationship satisfaction about as much as both hiding; both were worse than both being honest. The
+           abstract (IDEAS) confirms only the main claim: asymmetric couples (one more secretive than the other) keep
+           separate goals, which predicts lower financial well-being and satisfaction.
+
+S98  Opening: "Same job. Same pay. Before he buys anything, he checks his bank balance. Before she buys anything, she
+     thinks about her paycheck. Researchers tracked people like them. One of them spends more."
+  Guess:   the balance checker spends more and saves less (low)
+  Named:   no
+  Verdict: RIGHT DIRECTION -> fail (low counts)
+  Actual (paper opened after the test): 499 Prolific adults, hypothetical car repair; 38.25% (96/251) shown a
+           balance-framed statement chose the $1,200 option vs 20.16% (50/248) shown the same statement framed as
+           income.
+
+Running count: 1 of 2 escaped the reader. Since 2026-12-01, 2 escapes (S94, S97) in 53 pitches.
