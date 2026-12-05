@@ -68,6 +68,17 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
   (p 0.42, no signal); vs skip -0.51 (p 0.05: higher scores skip a little less). The three highest-scored Reels
   (87.2, 62.8, 51.4) got 0-1.6 sends/1k. The grader is a weak skip predictor and no sends predictor yet.
 
+## Update 2026-12-05 (72 h reads)
+- **Rule (enters today; sends): an income-gap couple with a payoff the sender hands to their partner gets sent.**
+  Two Reels supported at 72 h: 2026-12-02-c02-split-ranked (37.2 sends/1k on 8,721 reached, 16.7 saves/1k, skip
+  27.5%) and 2026-12-01-c01-fair-split-r2 (8.9 sends/1k, 17.0 saves/1k). 2026-12-02-c03-whose-side, the same couple
+  as a debate with no answer, read 8.5/1k. Leaves after two contradicting Reels.
+- **The same mold off the income gap is not sent:** 2026-12-02-d05-gifts (gift budget, C02 mold) 0 sends on 418
+  reached at 72 h; D01-D04 and P01 point the same way at their early reads. One 72 h read: promising, not a rule.
+- **Refuted:** 2026-12-01-a38-payday-save (0 sends on 163 reached, skip 50.6%): a one-person app-arithmetic payoff.
+- **Grader calibration (n = 23):** experience score vs sends/1k Spearman +0.18, vs skip -0.36. C02, our best Reel, scored
+  38.5 (borderline): the grader is still no guide to sends.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

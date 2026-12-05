@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 32.8,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we pick a gift budget before we order anything else?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, did we ever actually pick a gift budget? Can we agree on one before we order anything else?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we pick a gift budget before we order anything else?"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, did we ever actually pick a gift budget? Can we agree on one before we order anything else?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

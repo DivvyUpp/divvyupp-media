@@ -1,0 +1,29 @@
+{
+  "run": "create",
+  "date": "2026-12-05",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-05T06:28:00-05:00",
+      "finished_at": "2026-12-05T06:31:44-05:00",
+      "status": "blocked",
+      "trigger": "scheduled",
+      "summary": "Postmortems at 72 h: C02 split-ranked supported (37.2 sends/1k on 8,721 reached, our best), C03 whose-side inconclusive (8.5/1k; comments not in the pull), A38 payday-save and D05 gifts refuted (0 sends). New rule: an income-gap couple with a payoff for the partner gets sent. Funnel 12-04: 0 Instagram landings. No Reel built: the ElevenLabs quota is still used up.",
+      "blocker": "ElevenLabs character quota: 130,877 of 131,000 used on the Creator plan (123 left; a Reel needs ~500+), resets 2026-12-16; the plan can't extend its limit. No other voice is allowed. Fix: Srini upgrades the ElevenLabs plan (or buys characters), then the next pass builds.",
+      "outputs": [
+        {
+          "label": "Postmortems",
+          "path": "hypotheses/2026-12-05.md"
+        },
+        {
+          "label": "Learnings",
+          "path": "learnings.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-05/preflight-create-p1.json"
+        }
+      ]
+    }
+  ]
+}

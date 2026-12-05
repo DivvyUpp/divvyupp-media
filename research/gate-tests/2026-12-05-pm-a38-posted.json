@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 17.1,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who uses roundups to save",
+    "message": "This made me think of your roundup app. I didn't expect the fixed transfers to average twice as much."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who uses roundups to save",
+    "message": "Is this what your app does? I didn’t realize a payday transfer could add up to more than the roundups."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A friend who uses roundups to save",
+   "message": "This made me think of your roundup app. I didn't expect the fixed transfers to average twice as much."
+  },
+  {
+   "to": "My friend who uses roundups to save",
+   "message": "Is this what your app does? I didn’t realize a payday transfer could add up to more than the roundups."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.0
+}

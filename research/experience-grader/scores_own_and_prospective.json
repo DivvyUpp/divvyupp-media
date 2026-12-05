@@ -164,6 +164,38 @@
    "skip": 0.362,
    "sends_per_1k": 0.0,
    "read": "72h 2026-12-04 (scored 2026-12-04 on the posted audio, Whisper transcript)"
+  },
+  {
+   "id": "2026-12-02-c02-split-ranked",
+   "experience_score": 38.5,
+   "reach": 8721,
+   "skip": 0.275,
+   "sends_per_1k": 37.2,
+   "read": "72h 2026-12-05 (scored 2026-12-05 on the posted audio, Whisper transcript)"
+  },
+  {
+   "id": "2026-12-02-c03-whose-side",
+   "experience_score": 61.5,
+   "reach": 1643,
+   "skip": 0.325,
+   "sends_per_1k": 8.5,
+   "read": "72h 2026-12-05 (scored 2026-12-05 on the posted audio, Whisper transcript)"
+  },
+  {
+   "id": "2026-12-01-a38-payday-save",
+   "experience_score": 17.1,
+   "reach": 163,
+   "skip": 0.506,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-05 (scored 2026-12-05 on the posted audio, Whisper transcript)"
+  },
+  {
+   "id": "2026-12-02-d05-gifts",
+   "experience_score": 32.8,
+   "reach": 418,
+   "skip": 0.4,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-05 (scored 2026-12-05 on the posted audio, Whisper transcript)"
   }
  ],
  "prospective_logged_2026-11-30": [

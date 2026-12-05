@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 61.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 0,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just moved in with her boyfriend",
+    "message": "I was fully on his side until she said 'they get the final say.' What do you think?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 0,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just moved in with her boyfriend",
+    "message": "I thought this was just gonna be about splitting bills by income, but the part about who gets the final say got me. What do you think?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who just moved in with her boyfriend",
+   "message": "I was fully on his side until she said 'they get the final say.' What do you think?"
+  },
+  {
+   "to": "My friend who just moved in with her boyfriend",
+   "message": "I thought this was just gonna be about splitting bills by income, but the part about who gets the final say got me. What do you think?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "turn"
+ ],
+ "instruction": 0.0
+}
