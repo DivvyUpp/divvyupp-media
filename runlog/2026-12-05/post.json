@@ -27,6 +27,13 @@
           "permalink": "https://www.instagram.com/p/DgkcSVhBbqt"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-05T11:57:56-05:00",
+      "finished_at": "2026-12-05T11:58:02-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Noon slot: Nothing approved to post."
     }
   ]
 }
