@@ -8,6 +8,13 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post (9am slot)."
+    },
+    {
+      "started_at": "2026-12-06T11:57:47-05:00",
+      "finished_at": "2026-12-06T11:57:47-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post (noon slot)."
     }
   ]
 }
