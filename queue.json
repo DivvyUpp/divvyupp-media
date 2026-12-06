@@ -1651,7 +1651,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-06",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-06.md",
@@ -1666,7 +1666,14 @@
     "note": "Content-playbook concept 19. Create p2 dropped it on the fresh layout check; 2026-12-06 afternoon fix: agreement rows slot in right after the card (no empty card), share-sheet text 28-30 px, 'illustrative' labels replaced by 'our framework'. Gate 3 combined 65.7 before the fix. 76 s.",
     "gate3_score": 65.7,
     "not_before": "15:30",
-    "approved_note": "Srini 2026-12-06: \"Yeah, I think these two look good. I actually would post the second one first.\" 4 pm slot (manual post-routine fire at 15:57)."
+    "approved_note": "Srini 2026-12-06: \"Yeah, I think these two look good. I actually would post the second one first.\" 4 pm slot (manual post-routine fire at 15:57).",
+    "instagram_postproxy_id": "1RtKl37",
+    "instagram_url": "https://www.instagram.com/p/DgnxDUZSbTe",
+    "instagram_id": "DgnxDUZSbTe",
+    "posted_at": "2026-12-06T15:59:30-05:00",
+    "youtube_postproxy_id": "6MtMzKW",
+    "youtube_url": "https://www.youtube.com/watch?v=Irom4ZHrRBQ",
+    "youtube_id": "Irom4ZHrRBQ"
   },
   {
     "kind": "main",

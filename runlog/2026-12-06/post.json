@@ -22,6 +22,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post (3pm slot)."
+    },
+    {
+      "started_at": "2026-12-06T15:57:26-05:00",
+      "finished_at": "2026-12-06T16:01:30-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Posted 2026-12-06-c19-one-paycheck (approved, not_before 15:30) to Instagram and YouTube Shorts via Postproxy. TikTok is paused in post_postproxy.ENABLED, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-06-c19-one-paycheck",
+          "hook": "Tuesday, at the pharmacy. His card is declined. She earns their only paycheck.",
+          "status": "posted",
+          "file": "reels/2026-12-06-c19-one-paycheck.mp4",
+          "permalink": "https://www.instagram.com/p/DgnxDUZSbTe"
+        }
+      ]
     }
   ]
 }
