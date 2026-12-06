@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 32.8,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who uses pay-in-four",
+    "message": "The calendar tip is actually useful. I'd forget which Friday the next payment hits."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who uses pay-in-four",
+    "message": "The calendar tip at the end is actually useful. I'd forget the third payment for sure."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "a friend who uses pay-in-four",
+   "message": "The calendar tip is actually useful. I'd forget which Friday the next payment hits."
+  },
+  {
+   "to": "My friend who uses pay-in-four",
+   "message": "The calendar tip at the end is actually useful. I'd forget the third payment for sure."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

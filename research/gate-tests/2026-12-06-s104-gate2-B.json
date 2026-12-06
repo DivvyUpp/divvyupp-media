@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 31.4,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who uses pay-in-four",
+    "message": "Huh, I would've guessed the bigger limit meant more missed credit card payments. Turns out the missed payments showed up on pay-in-four itself."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who uses pay-in-four",
+    "message": "This made me think of you—setting reminders for all four payments when you buy is actually a good idea."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A friend who uses pay-in-four",
+   "message": "Huh, I would've guessed the bigger limit meant more missed credit card payments. Turns out the missed payments showed up on pay-in-four itself."
+  },
+  {
+   "to": "A friend who uses pay-in-four",
+   "message": "This made me think of you—setting reminders for all four payments when you buy is actually a good idea."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.5
+}

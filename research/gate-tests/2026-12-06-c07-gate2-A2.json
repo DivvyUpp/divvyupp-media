@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we try the last split for our flights and see what the numbers look like?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try the last one when we book our flights? I hadn't thought about splitting it based on what's left after bills."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we try the last split for our flights and see what the numbers look like?"
+  },
+  {
+   "to": "my partner",
+   "message": "Could we try the last one when we book our flights? I hadn't thought about splitting it based on what's left after bills."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.5
+}
