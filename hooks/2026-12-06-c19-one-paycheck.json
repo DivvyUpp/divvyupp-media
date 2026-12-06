@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-06-c19-one-paycheck",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Content-playbook concept 19 (One paycheck, two equal partners), insight, not a study. Illustrative story; the $42 and the pharmacy scene are our example; the four agreements are the playbook's editorial tool. Gate 2 v1 30.0 fail (reaction, conflict, turn); v2 rewrite adds the text exchange, the fight and his question.",
+  "scenes": [
+    {
+      "text": "[tense] Tuesday, at the pharmacy. His card is declined. Forty-two dollars of kids' medicine, and a line behind him."
+    },
+    {
+      "text": "He texts her: why is there no money? She's in a meeting. Twenty minutes later: I moved it to savings this morning. Sorry!"
+    },
+    {
+      "text": "She earns the only paycheck. He stays home with their two kids. They have nine thousand dollars saved. He just can't touch any of it."
+    },
+    {
+      "text": "[frustrated] That night it's a fight. Why do I have to ask for money we both saved? And she says: I didn't know you couldn't see it."
+    },
+    {
+      "text": "So they make four agreements, the ones every one-paycheck couple should make. The fourth is the one most couples skip."
+    },
+    {
+      "text": "One: you both see every account. Two: you both can reach the bills money and the emergency money, without asking."
+    },
+    {
+      "text": "Three: you each get an agreed amount to spend, no permission needed."
+    },
+    {
+      "text": "That fixes Tuesday. [serious] But then he asks her: what happens if you're the one who can't work?"
+    },
+    {
+      "text": "She goes quiet. Four: protect the paycheck for both of you. Insurance on her income, and retirement savings in his name too."
+    },
+    {
+      "text": "[warm] One paycheck. Two equal partners."
+    },
+    {
+      "text": "Send this to your partner, and pick one agreement to make this week."
+    }
+  ]
+}

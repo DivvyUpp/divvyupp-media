@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me realize I’m not sure we can both get to the emergency savings. Can we check tonight?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "That pharmacy bit got me. Can we double-check we can both get to the emergency money?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 74.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me realize I’m not sure we can both get to the emergency savings. Can we check tonight?"
+  },
+  {
+   "to": "my partner",
+   "message": "That pharmacy bit got me. Can we double-check we can both get to the emergency money?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 3.0
+}

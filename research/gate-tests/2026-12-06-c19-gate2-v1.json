@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 30.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about both of us being able to get to the emergency money makes sense. Can we check our setup this weekend?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we check that we can both get to the emergency money? I don't actually know if we can."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The part about both of us being able to get to the emergency money makes sense. Can we check our setup this weekend?"
+  },
+  {
+   "to": "my partner",
+   "message": "Can we check that we can both get to the emergency money? I don't actually know if we can."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 4.0
+}
