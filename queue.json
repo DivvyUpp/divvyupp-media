@@ -1629,5 +1629,22 @@
     "youtube_postproxy_id": "njt7kKm",
     "youtube_url": "https://www.youtube.com/watch?v=Xv128IjlXLI",
     "youtube_id": "Xv128IjlXLI"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-06",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-06.md",
+    "id": "2026-12-06-c07-flights",
+    "file": "reels/2026-12-06-c07-flights.mp4",
+    "cover": "reels/2026-12-06-c07-flights_cover.jpg",
+    "spec": "hooks/2026-12-06-c07-flights.json",
+    "lane": "exploit",
+    "hook": "\"Half each,\" he says about the flights home. He'll have $3,100 left. She'll be $400 short.",
+    "caption": "\"Half each,\" he says about $1,800 in flights home. He takes home $7,000 a month. She takes home $3,500. After bills split 50/50, he has $4,000 left and she has $500.\n\n3 ways to split it, worst to best (our ranking):\n3. Half each: $900 each. She's $400 short.\n2. By income: $1,200 and $600. She's still $100 short.\n1. By what's left after bills: $1,600 and $200. Each spends 40% of what's left. Nobody's short.\n\nSend this to your partner before you book.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #holidaytravel #moneytalk #personalfinance #moneytips",
+    "tiktok_caption": "\"Half each,\" he says about $1,800 in flights home. He takes home $7,000 a month. She takes home $3,500. After bills split 50/50, he has $4,000 left and she has $500.\n\n3 ways to split it, worst to best (our ranking):\n3. Half each: $900 each. She's $400 short.\n2. By income: $1,200 and $600. She's still $100 short.\n1. By what's left after bills: $1,600 and $200. Each spends 40% of what's left. Nobody's short.\n\nSend this to your partner before you book.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #holidaytravel #moneytalk #personalfinance #moneytips",
+    "note": "Backlog #2 (income-gap couple, C02 mold). Create p1 dropped it on the fresh layout check; 2026-12-06 afternoon fix: opening card in at 0.27 s, small text 28 -> 32 px, 'illustrative numbers' label removed (Srini rule). Gate 3 combined 67.7 before the fix. 63.7 s.",
+    "gate3_score": 67.7
   }
 ]

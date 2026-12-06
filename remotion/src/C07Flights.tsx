@@ -36,7 +36,7 @@ const Ranking: React.FC<{shown: number[]; values: number[]; slots?: number[]; ho
   <Box w={CW} style={{padding: '24px 26px 18px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 4}}>
       <div style={{fontSize: 44, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>3 ways to split $1,800</div>
-      <div style={{fontSize: 28, fontWeight: 600, color: GREY}}>our ranking</div>
+      <div style={{fontSize: 32, fontWeight: 600, color: GREY}}>our ranking</div>
     </div>
     {RANKS.map((r, i) => {
       const s = Math.min(slots[i] ?? 1, 1), on = shown[i] ?? 0, v = values[i] ?? 0, isHot = hot === i;
@@ -45,12 +45,12 @@ const Ranking: React.FC<{shown: number[]; values: number[]; slots?: number[]; ho
           borderTop: i ? `2px solid ${DIV}` : 'none', opacity: s, transform: `translateX(${(1 - s) * 50}px)`}}>
           {isHot && <div style={{position: 'absolute', left: -26, top: 10, bottom: 10, width: 6, borderRadius: 3, background: C.orange}}/>}
           <div style={{width: 52, height: 52, borderRadius: 26, flexShrink: 0, background: on ? (r.n === 1 ? C.orange : C.ink) : WHITE, color: on ? WHITE : SOFT,
-            border: on ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 28, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{r.n}</div>
+            border: on ? 'none' : `2px solid ${C.muted}`, boxSizing: 'border-box', fontSize: 32, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{r.n}</div>
           <div style={{flex: 1, minWidth: 0}}>
             {on ? <>
               <div style={{fontSize: 38, fontWeight: 700, color: C.ink, letterSpacing: -0.6}}>{r.label}
                 {r.n === 3 && <span style={{marginLeft: 14, fontSize: 24, fontWeight: 700, color: WHITE, background: C.ink, borderRadius: 999, padding: '3px 14px', verticalAlign: 'middle'}}>worst</span>}</div>
-              {v > 0 && <div style={{fontSize: 28, fontWeight: 600, color: r.n === 1 ? C.orange : GREY, opacity: Math.min(v * 1.6, 1)}}>{r.keeps}</div>}
+              {v > 0 && <div style={{fontSize: 32, fontWeight: 600, color: r.n === 1 ? C.orange : GREY, opacity: Math.min(v * 1.6, 1)}}>{r.keeps}</div>}
             </> : <div style={{fontSize: 34, fontWeight: 600, color: SOFT}}>?</div>}
           </div>
         </div>
@@ -73,7 +73,7 @@ const Month: React.FC<{who: string; pay: number; bill: number; pIn: number; pBil
       </div>
       <div style={{position: 'relative', height: 44, marginTop: 10, width: full * Math.min(pIn * 1.2, 1), borderRadius: 14, background: alarm ? C.orange : C.ink, overflow: 'hidden'}}>
         <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: b * Math.min(pBill, 1), background: C.muted, display: 'flex', alignItems: 'center', paddingLeft: 14,
-          boxSizing: 'border-box', fontSize: 28, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>{pBill > 0.6 ? `${usd(bill)} bills` : ''}</div>
+          boxSizing: 'border-box', fontSize: 32, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>{pBill > 0.6 ? `${usd(bill)} bills` : ''}</div>
       </div>
     </div>
   );
@@ -96,10 +96,10 @@ const Share: React.FC<{who: string; free: number; pay: number; pIn: number; pPay
       <div style={{position: 'relative', height: 44, marginTop: 10}}>
         <div style={{position: 'absolute', left: 0, top: 0, height: 44, width: fw, borderRadius: 14, background: C.ink, overflow: 'hidden'}}>
           <div style={{position: 'absolute', right: 0, top: 0, bottom: 0, width: inside, background: C.muted, display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: 28, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>{inside > 190 && pPay > 0.6 ? `flights ${usd(pay)}` : ''}</div>
+            fontSize: 32, fontWeight: 700, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>{inside > 190 && pPay > 0.6 ? `flights ${usd(pay)}` : ''}</div>
         </div>
         {short && <div style={{position: 'absolute', left: fw + 4, top: 0, height: 44, width: over, borderRadius: 14, background: C.orange,
-          display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 28, fontWeight: 700, color: WHITE, whiteSpace: 'nowrap', overflow: 'hidden'}}>
+          display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 32, fontWeight: 700, color: WHITE, whiteSpace: 'nowrap', overflow: 'hidden'}}>
           {over > 150 && pPay > 0.6 ? `short ${res}` : ''}</div>}
       </div>
     </div>
@@ -108,7 +108,7 @@ const Share: React.FC<{who: string; free: number; pay: number; pIn: number; pPay
 const RankHead: React.FC<{n: number; t: string; sub: string}> = ({n, t, sub}) => (
   <>
     <div style={{display: 'flex', alignItems: 'center', gap: 16}}>
-      <div style={{width: 52, height: 52, borderRadius: 26, background: n === 1 ? C.orange : C.ink, color: WHITE, fontSize: 28, fontWeight: 800,
+      <div style={{width: 52, height: 52, borderRadius: 26, background: n === 1 ? C.orange : C.ink, color: WHITE, fontSize: 32, fontWeight: 800,
         display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
       <div style={{fontSize: 40, fontWeight: 800, letterSpacing: -0.8, color: C.ink}}>{t}</div>
     </div>
@@ -124,7 +124,7 @@ const Under: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, 
 // ---------------- scene 1: "Half each," he says about the flights home ----------------
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const say = sp(f, -4, bounce), him = sp(f, -4, bounce), her = sp(f, -2, bounce), card = sp(f, ln(6), bounce);
+  const say = sp(f, -4, bounce), him = sp(f, -4, bounce), her = sp(f, -2, bounce), card = sp(f, 8, bounce);
   return (
     <AbsoluteFill>
       <Say p={say} who="him" text="“Half each.”" y={650}/>
@@ -251,8 +251,8 @@ const End: React.FC = () => {
 
 const Label: React.FC = () => {
   const f = useCurrentFrame();
-  return <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 28, fontWeight: 800, color: GREY, letterSpacing: 1.2,
-    opacity: interpolate(f, [S2, S2 + 8], [0, 1], CL)}}>ILLUSTRATIVE NUMBERS · TAKE-HOME PAY</div>;
+  return <div style={{position: 'absolute', left: GRID.l, top: 578, fontFamily, fontSize: 32, fontWeight: 800, color: GREY, letterSpacing: 1.2,
+    opacity: interpolate(f, [S2, S2 + 8], [0, 1], CL)}}>TAKE-HOME PAY</div>;
 };
 
 const SFX: [string, number, number][] = ([
