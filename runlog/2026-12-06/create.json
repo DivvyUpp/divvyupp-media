@@ -27,6 +27,43 @@
      "path": "runlog/2026-12-06/preflight-create-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-06T11:30:00-05:00",
+   "finished_at": "2026-12-06T13:10:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "One Reel attempted, none queued. C19 one-paycheck couple (content-playbook concept 19) passed Gates 2-3 (58.5 / 65.7) but failed the fresh layout check twice: first an unsourced 'most couples skip' line, a late promise and no share sheet (fixed and re-voiced at 76 s), then share-sheet text at 21-25 px and a 1 s empty card. Sent to Srini as your call. No Study Reel: S106 passed Gate 1 this hour and is left for pass 3.",
+   "outputs": [
+    {
+     "label": "Hypothesis card (pass 2)",
+     "path": "hypotheses/2026-12-06.md"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/C19OnePaycheck.tsx"
+    },
+    {
+     "label": "Gate 3 r2",
+     "path": "research/gate-tests/2026-12-06-c19-gate3-r2.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-06/2026-12-06-c19-one-paycheck-zones.png"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-06/preflight-create-p2.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-06-c19-one-paycheck",
+     "hook": "Tuesday, at the pharmacy. His card is declined. She earns their only paycheck.",
+     "status": "dropped"
+    }
+   ]
   }
  ]
 }
