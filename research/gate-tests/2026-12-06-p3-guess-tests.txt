@@ -1,0 +1,34 @@
+Blind guess tests, research 2026-12-06 pass 3 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given only
+the planned opening line of each pitch, told "it is about a real study and ends with a suggestion".
+
+S110 (two-income trap, Fisher & Johnson, Census CES WP 19-19): "Same income. In one house both of them work, in the
+  other one paycheck pays for everything. Three years later, which couple is more likely to be filing for bankruptcy?"
+  Guess: "the two-earner couple is more likely to file" (medium-high; named Warren & Tyagi, The Two-Income Trap). RIGHT -> FAIL.
+S111 (couples' foregone 401(k) match, Choukhmane, Goodman & O'Dea): "Her job matches 100%, his matches 50%. They save the
+  same total either way. Do they put the money where the free money is?"
+  Guess: "many couples don't optimize and leave match money unclaimed" (low-medium). RIGHT -> FAIL.
+S112 (relative income and who decides, Klesment & Van Bavel): "One wife earns a little more than her husband. The other
+  earns almost all of it. In which house does he decide the big purchases more often?"
+  Guess: "the husband decides more where she earns almost everything" (medium; named Bertrand, Kamenica & Pan). RIGHT -> FAIL.
+S113 (spousal labor supply after a layoff, Halla, Schmieder & Weber): "He loses his job. She's been home with the kids.
+  Does she go back and make up the money?"
+  Guess: "mostly no, the added-worker effect is weak" (low-medium). RIGHT -> FAIL.
+S114 (she just out-earns him, Gihleb, Giuntella & Stella): "Her raise puts her pay just past her husband's. A year on,
+  who's less satisfied with life: him, or her?"
+  Guess: "he is less satisfied; she isn't the unhappy one" (medium). WRONG (both fell, hers more) -> guess test passes,
+  but the row fails Gate 1 (see study bank).
+
+Create 2026-12-06 p3, S106 final opening (before voice):
+  Script A: "'Autopaying the minimum is how you stay in debt forever,' she tells him. Her new card won't even offer it: her
+  bank is testing that. Seven months later, they compare balances."
+  Guess: main "she paid down more" (wrong) but hedged "or the effect was smaller ... because many people paid only a bit
+  more than the minimum, an anchoring effect" (low-medium; named Guttman-Kenney et al. among candidates). Names the twist
+  mechanism -> FAIL (as S109: a right twist at low confidence is a fail). Script A dropped.
+  Script B: "She's sure he'll be in debt forever. His card autopays the minimum. Hers can't: her bank took that option away
+  in a test. Seven months later, she checks both balances."
+  Guess: "removing the option led people to pay more and carry lower balances; she was right about the direction"
+  (medium; named Keys & Wang, CFPB/FCA as candidates). WRONG -> PASS. Script B built.
+
+Create 2026-12-06 p3, S106 Gate 3 (opening line + frame 0 h0.png, fresh subagent):
+  Guess: "removing the minimum option made people pay down faster; she carried less debt; he's stuck" (low-medium; named
+  Keys & Wang, FCA as candidates). WRONG (debt did not fall) -> PASS.

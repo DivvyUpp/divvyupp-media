@@ -61,6 +61,36 @@
      "path": "runlog/2026-12-06/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-06T16:27:54-05:00",
+   "finished_at": "2026-12-06T16:50:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked whether Study Reels can sit on the income-gap couple, the one topic our data shows gets sent. Outside, the income-gap videos that hold escalate a conflict between the two (Rachel Cruze 1.48M, Ramit), while a calm ledger decays (Gump, C). 0 of 5 new income-gap studies pass Gate 1: four were guessed, S114 fails the Stranger Test. No new bets; 3 audience phrases added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-06-p3.md"
+    },
+    {
+     "label": "Study bank (S110-S114 fail)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-06-p3-guess-tests.txt"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-06/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
