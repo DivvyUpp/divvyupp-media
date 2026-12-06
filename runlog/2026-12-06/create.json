@@ -64,6 +64,32 @@
      "status": "dropped"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-06T16:40:00-05:00",
+   "finished_at": "2026-12-06T17:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "One Reel attempted, none queued. S106 card-autopay Study Reel (a nudge that did nothing) passed Gates 2-3 (57.1 / 62.3) and both blind guess tests, but failed the fresh check twice: first 35 s with late rehooks and the minimum-payer 'winning', then 32.5 s (rule 25-30 s), a loop jump and a payoff the reviewer wouldn't send over the couples Reel. Sent to Srini as your call.",
+   "outputs": [
+    {
+     "label": "Hypothesis card (pass 3)",
+     "path": "hypotheses/2026-12-06.md"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/S106Autopay.tsx"
+    },
+    {
+     "label": "Gate 3 r2",
+     "path": "research/gate-tests/2026-12-06-s106-gate3-r2.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-06/2026-12-06-s106-autopay-zones.png"
+    }
+   ]
   }
  ]
 }
