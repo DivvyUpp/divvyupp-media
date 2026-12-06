@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do we have our card set to pay the full balance or just the minimum? I honestly don’t remember."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who mentioned their card is on autopay",
+    "message": "Wait, is your autopay set to the minimum or the full balance? This made me want to check mine."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, do we have our card set to pay the full balance or just the minimum? I honestly don’t remember."
+  },
+  {
+   "to": "A friend who mentioned their card is on autopay",
+   "message": "Wait, is your autopay set to the minimum or the full balance? This made me want to check mine."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-06-s106-autopay",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Study Reel from study-bank S106 (Guttman-Kenney, Adams, Hunt, Laibson, Stewart & Leary, AEJ: Economic Policy 2025, NBER w31926). Field RCT, one UK lender, 40,708 new cards (20,617 control / 20,091 treated); treated autopay screen had no 'pay the minimum' option. Minimum autopay 36.9% -> 9.6% ('over a third' -> 'under one in ten'; never rounded up); card debt did not fall after seven payment cycles; people picked amounts just above the minimum. The couple is illustrative. Move (full statement balance) is our tip, not the study. Never tell viewers to pay the minimum. v2 (fresh-check fix round): 28-30 s, rehook by 5 s ('who owes less?'), mid rehook ('So the debt fell too?'), result in group terms ('those cards'), both switch to the full balance, send to the partner.",
+  "scenes": [
+    {
+      "text": "[upbeat, quick pace] She's sure her husband will be in debt forever. His card autopays the minimum. Her bank removed that option."
+    },
+    {
+      "text": "Seven months later, who owes less?"
+    },
+    {
+      "text": "Forty thousand cards. Autopaying the minimum fell from over a third to under one in ten."
+    },
+    {
+      "text": "[curious] So the debt fell too? [surprised] No. Those cards owed about the same."
+    },
+    {
+      "text": "People typed a number just above the minimum. She did too."
+    },
+    {
+      "text": "[amused] \"So it was never the button,\" he says. Tonight they both set autopay to the full balance. Send this to your partner."
+    }
+  ]
+}

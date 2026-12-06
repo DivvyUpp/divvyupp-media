@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "I would've guessed she'd owe less. Do we even remember what our card autopay is set to?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who set up our card autopay",
+    "message": "Wait, I thought taking away the minimum option would actually help. Do you remember what ours is set to?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 68.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "I would've guessed she'd owe less. Do we even remember what our card autopay is set to?"
+  },
+  {
+   "to": "My partner, who set up our card autopay",
+   "message": "Wait, I thought taking away the minimum option would actually help. Do you remember what ours is set to?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 1.0
+}

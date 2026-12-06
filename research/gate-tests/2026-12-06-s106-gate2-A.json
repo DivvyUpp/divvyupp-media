@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 64.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who put their credit card on autopay and never checks it",
+    "message": "The part where she just types in a dollar more got me. I should probably check what mine's set to lol"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do we have our card set to autopay the minimum or the full balance? I honestly can't remember."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who put their credit card on autopay and never checks it",
+   "message": "The part where she just types in a dollar more got me. I should probably check what mine's set to lol"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, do we have our card set to autopay the minimum or the full balance? I honestly can't remember."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

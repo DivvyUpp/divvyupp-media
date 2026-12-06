@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Didn’t expect the balances to stay the same. Do you remember what we set our autopay to?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Didn’t expect the balances to stay the same. Do you remember what our autopay is set to?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 62.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Didn’t expect the balances to stay the same. Do you remember what we set our autopay to?"
+  },
+  {
+   "to": "my partner",
+   "message": "Didn’t expect the balances to stay the same. Do you remember what our autopay is set to?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}
