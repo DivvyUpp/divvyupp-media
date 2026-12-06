@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-06-c08-daycare",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Backlog #2 alternative scene (income-gap couple, monthly cost), C02 mold, short version (~35 s) to test length against C07 (64 s). Srini approved the script 2026-12-06. After their other bills: he has $4,500 left, she has $1,500. Daycare $1,800/month. 3) Half each: $900 each -> he keeps $3,600, she keeps $600. 2) By income (2/3, 1/3): $1,200 / $600 -> she keeps $900. 1) By what's left (3:1): $1,350 / $450 -> he keeps $3,150, she keeps $1,050; both keep 70%. Our example; ranking is ours.",
+ "scenes": [
+  {
+   "text": "[upbeat, quick pace] Daycare: eighteen hundred a month. \"Half each,\" he says. She does every pickup, and she'll have six hundred left."
+  },
+  {
+   "text": "[upbeat, quick pace] Three ways to split it. Only one is fair."
+  },
+  {
+   "text": "[upbeat, quick pace] After bills, he has forty-five hundred left. She has fifteen hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] Three, the worst: half each. He keeps thirty-six hundred. She keeps six hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: by income. Twelve hundred and six hundred. She still keeps only nine hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] One: by what's left. He has three times more left, so he pays three times more: thirteen-fifty and four-fifty. Both keep seventy percent."
+  },
+  {
+   "text": "[upbeat, quick pace] Send this to your partner before the next daycare bill."
+  }
+ ]
+}
