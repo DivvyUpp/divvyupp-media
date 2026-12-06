@@ -1,0 +1,16 @@
+Blind guess tests, research 2026-12-06 pass 2 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given
+only the pair and the planned opening line, told "it is about a real study and ends with a suggestion".
+
+S106 (card autopay, Guttman-Kenney et al.): "Same card, same balance: he autopays the minimum, she refuses and picks
+  her own amount. Seven months later, who owes less?"
+  Guess: "She likely owes less ... the minimum acts as an anchor" (medium-high). Result: debt did not fall. WRONG -> PASS.
+S107 (marshmallow, Benjamin et al.): "At four, she waited for the second marshmallow and her brother ate his. At 46,
+  who has more money?"
+  Guess: "the waiter probably does NOT have clearly more money ... (Watts et al.)" (medium). RIGHT -> FAIL.
+S108 (monthly-for-life framing, Levi): "Same savings: he sees four hundred grand, she sees fifteen hundred a month
+  next to what she spends. Who spends less next month?"
+  Guess: "She likely spends less" (medium). RIGHT direction -> FAIL.
+S109 (pay transparency, Cullen & Pakzad-Hurson): "Same job, same degree: in her state coworkers can share salaries, in
+  his they can't. Three years later, whose pay grew more?"
+  Guess: "Her pay grew more or about the same ... could even be slightly negative for the average employee"
+  (low-medium). Names the twist -> FAIL (a right guess at low confidence is a fail).

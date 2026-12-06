@@ -31,6 +31,36 @@
      "path": "runlog/2026-12-06/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-06T11:27:49-05:00",
+   "finished_at": "2026-12-06T12:15:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked whether ending on a card earns saves and sends. Our five artifact Reels with a held card get a median 8.7 saves per 1,000 reached vs about 2 for the rest (Windsor), but sends follow the topic; outside, a spoken 'save this' ask doesn't lift views (Gump, C). S106 (card autopay without the minimum option, 40,708 cards: debt didn't fall) passes Gate 1; S107-S109 failed the guess test. No new bets; #21 marked saves-proven and absorbed by the Artifact format.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-06-p2.md"
+    },
+    {
+     "label": "Study bank (S106 pass, S107-S109 fail)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-06-p2-guess-tests.txt"
+    },
+    {
+     "label": "Backlog (#21 note)",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-06/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }
