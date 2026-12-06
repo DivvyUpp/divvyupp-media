@@ -1,0 +1,6 @@
+{"run": "watchlist", "date": "2026-12-06", "attempts": [{
+  "started_at": "2026-12-06T05:09:00-05:00", "finished_at": "2026-12-06T05:15:31-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Re-checked all 30 YouTube accounts by handle. Removed Keeping It Real With Credit (5 Shorts in 90 days); added Her First 100K (now 50,100 subs, 37 Shorts). Niche list stays at 23. 40 topic searches and ~50 near-miss look-ups vetted; no other new account passed.",
+  "outputs": [{"label": "Watchlist", "path": "research/watchlist.md"}, {"label": "Watchlist CSV", "path": "research/watchlist.csv"}]
+}]}
