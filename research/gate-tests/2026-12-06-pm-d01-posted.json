@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 31.4,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 1,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "What do you think about us each getting the same spending money after bills and savings?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "What do you think about us each having the same amount to spend without checking in?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "What do you think about us each getting the same spending money after bills and savings?"
+  },
+  {
+   "to": "my partner",
+   "message": "What do you think about us each having the same amount to spend without checking in?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 2.5
+}

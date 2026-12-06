@@ -79,6 +79,16 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Grader calibration (n = 23):** experience score vs sends/1k Spearman +0.18, vs skip -0.36. C02, our best Reel, scored
   38.5 (borderline): the grader is still no guide to sends.
 
+## Update 2026-12-06 (72 h reads)
+- **Rule (enters today; sends): the C02 mold on a couple topic other than the income gap is watched but not sent.**
+  Five Reels at 72 h, all on 700+ reached: 2026-12-02-d01-stay-home 5.2 sends/1k, d04-her-loans 1.8, d02-her-condo 0,
+  d03-his-parents 0, d05-gifts 0 (bar 10/1k). Skip held at 31-41%, so the mold keeps people watching; the topic is what
+  gets it sent. D04 put an income split in the #1 answer but opened on her student loans: 1.8/1k, so the income gap
+  has to be the opening, not just the answer. Leaves after two contradicting Reels.
+- **Grader calibration (n = 27):** experience score vs sends/1k Spearman +0.15 (p 0.44), vs skip -0.41 (p 0.03).
+  Among D01-D04 the order was inverse: D02 scored highest (45.8) with 0 sends, D01 lowest (31.4) with the most (5.2/1k).
+- **Goal layer:** 0 Instagram landings on divvyupp.com on 2026-12-05 (`funnel/custom-2026-12-05_2026-12-05.json`).
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who's about to move into their partner's place",
+    "message": "Wait, half the market rent instead of half the mortgage? Did you two talk about that?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend about to move into their partner's place",
+    "message": "Wait, did you two talk about splitting market rent instead of the mortgage?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who's about to move into their partner's place",
+   "message": "Wait, half the market rent instead of half the mortgage? Did you two talk about that?"
+  },
+  {
+   "to": "a friend about to move into their partner's place",
+   "message": "Wait, did you two talk about splitting market rent instead of the mortgage?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

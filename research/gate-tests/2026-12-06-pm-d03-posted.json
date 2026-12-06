@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about treating money we send to family like a regular bill actually makes sense. What do you think?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about putting family help in the budget like rent actually makes sense. Would you do it that way?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The part about treating money we send to family like a regular bill actually makes sense. What do you think?"
+  },
+  {
+   "to": "my partner",
+   "message": "The part about putting family help in the budget like rent actually makes sense. Would you do it that way?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}
