@@ -48,6 +48,13 @@
           "permalink": "https://www.instagram.com/p/DgnxDUZSbTe"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-06T17:57:47-05:00",
+      "finished_at": "2026-12-06T17:57:56-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post yet (6pm slot): the only approved entry, 2026-12-06-c07-flights, has not_before 18:30 ET and this slot ran at 17:57 ET, so it was left for a later slot."
     }
   ]
 }
