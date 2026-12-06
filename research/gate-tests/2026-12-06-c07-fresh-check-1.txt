@@ -1,0 +1,22 @@
+Checked the sampled frames, cover, and supplied script. The contact sheets can’t verify every half-second beat or the recorded audio.
+
+| Check | Result | Evidence |
+|---|---|---|
+| A1. First screen works muted | PASS | **0s:** Two people, “Half each,” and the $1,800 flight total establish the setup without sound. |
+| A2. Visual change every 0.5–1s | FAIL | **0–2s:** The sampled opening frames show essentially the same text, pills, and poses; the required cadence isn’t demonstrated. |
+| A3. Bars drawn to scale | PASS | **12s, 22.5s, 51s:** The visible bars track the 2:1 income ratio, the 8:1 post-bills ratio, and the 60% left / 40% spent split. |
+| A4. Phone readability | FAIL | **17–20s, 25s:** The bills breakdown and in-bar flight labels are tiny at phone-preview size, though there’s no visible white-on-white pill text. |
+| A5. Safe zones | PASS | **0s, 51s, 62.5s:** The hook, key figures, and send line stay clear of the specified exclusion zones. |
+| A6. Consistent terms | PASS | **22.5s, 29s, 40s, 53s:** “Half each,” “By income,” and “By what’s left after bills” carry through to the recap. |
+| A7. Illustrative label | PASS | **8s onward:** “ILLUSTRATIVE NUMBERS · TAKE-HOME PAY” appears above the cards. |
+| A8. No emoji or green | PASS | **6s, 36.5s, cover:** The sweat drop and stress marks are part of the character illustrations, not standalone emoji; no green is visible. |
+| B. Numbers and arithmetic | PASS | **12–20s, 25–27s, 34.5–36.5s, 47–51s:** No mismatch in the visible figures or supplied script; the three splits yield $3,100/−$400, $2,800/−$100, and $2,400/$300, respectively. |
+| C1. Two-person opening; stakes without the winner | FAIL | **0s:** Both people appear and the winner is hidden, but the frame shows only the proposal and price; the $400 shortfall doesn’t appear until **6s**. |
+| C2. A pair the viewer can send it to | PASS | **59.5–62.5s:** The situation and CTA clearly speak to partners booking a trip together. |
+| C3. Rehooks and payoff | PASS | **8–9.5s, 34.5–36.5s → 49–57s:** “Only one leaves nobody short” and “That’s fair” despite a $100 gap both pay off in the 40% split and “Nobody’s short.” |
+| C4. Send line is a suggestion | PASS | **59.5–62.5s:** “Send this to your partner before you book” gives a practical prompt without insulting either person. |
+| C5. Approved length and pacing | PASS | **~64s:** The approved ~63-second format applies, not the 25–30s rule; **38.5–44s** feels slow because the #1 card stays on “pays?” before the amounts arrive. |
+| D. Payoff I’d send | **This Reel** | **49–57s:** I’d send the flight split because it gives us a specific calculation we can use before booking, without asking us to change how we bank. |
+| E. Visible glitches | FAIL | **38.5s:** The woman is missing while the man and #1 card are visible; **55.5–57s:** The large caption ends with a closing quote but has no opening quote. |
+
+VERDICT: FAIL

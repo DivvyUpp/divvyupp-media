@@ -1,0 +1,32 @@
+{
+ "run": "create",
+ "date": "2026-12-06",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-06T06:27:46-05:00",
+   "finished_at": "2026-12-06T06:52:48-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Voice is back (ElevenLabs Pro, 0 of 600,123 used). Postmortems: D01-D04 refuted at 72 h (0-5.2 sends/1k); new rule: the C02 mold off the income gap is watched but not sent. Three Reels attempted, none queued: C07 holiday flights rendered and passed Gates 2-3 (54.2 / 67.7) but failed the fresh layout check twice (static first 1.8 s, 28 px text), sent to Srini as your call; S104 pay-in-four A2 dropped on the guess test, B2 borderline (35.7, your call); S103 dropped (the row's interest saving is paper-only; honest version guessed 3/3), study bank set gate1-fail.",
+   "outputs": [
+    {
+     "label": "Hypotheses and postmortems",
+     "path": "hypotheses/2026-12-06.md"
+    },
+    {
+     "label": "Learnings",
+     "path": "learnings.md"
+    },
+    {
+     "label": "C07 zone sheet",
+     "path": "runlog/2026-12-06/2026-12-06-c07-flights-zones.png"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-06/preflight-create-p1.json"
+    }
+   ]
+  }
+ ]
+}

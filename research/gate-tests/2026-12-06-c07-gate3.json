@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 55.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try the ‘what’s left after bills’ split for our flights and see how it shakes out?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Huh, I hadn’t thought about splitting by what’s left after bills. Want to run our numbers before we book?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 67.7,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Could we try the ‘what’s left after bills’ split for our flights and see how it shakes out?"
+  },
+  {
+   "to": "my partner",
+   "message": "Huh, I hadn’t thought about splitting by what’s left after bills. Want to run our numbers before we book?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

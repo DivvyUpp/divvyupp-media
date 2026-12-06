@@ -1,0 +1,26 @@
+**A. House rules**
+
+- **A1 — PASS (0:00):** Both characters, the half-each proposal, and the $3,100 left / $400 short labels make the stakes clear on mute.
+- **A2 — FAIL (0:00–0:01.8):** The opening holds essentially the same information until the $1,800 flight card appears; the slight pill fade doesn’t add a new beat.
+- **A3 — PASS (0:14, 0:20, 0:27, 0:36.5, 0:51):** The sampled bars are proportional to the amounts shown, including the shortfall extensions and the final 40% splits.
+- **A4 — FAIL (0:20, 0:53):** No white-on-white pills are visible, but the bill labels inside the bars and the ranking-card subtext are too small for a quick phone read.
+- **A5 — PASS (0:00, 0:51, 1:02.5):** Important captions, amounts, and the send line stay inside the specified safe zones in the sampled frames.
+- **A6 — PASS (0:22.5, 0:29, 0:40, 0:53):** “Half each,” “by income,” and “by what’s left after bills” stay consistent through the recap.
+- **A7 — PASS (0:06.6):** “ILLUSTRATIVE NUMBERS · TAKE-HOME PAY” appears on the Reel, though not on the cover.
+- **A8 — FAIL (0:05.6, 0:36.5; cover):** No green is visible, but the blue sweat drop and red anger mark are emoji-style reaction symbols.
+
+**B — PASS (0:00, 0:14–0:20, 0:25–0:27, 0:34.5–0:36.5, 0:44–0:51):** No numerical mismatches in the sampled frames or supplied script: the three splits leave $3,100/−$400, $2,800/−$100, and $2,400/$300 respectively; $1,600 and $200 are each 40% of the corresponding after-bills balance.
+
+**C. Contrast pair**
+
+- **C1 — PASS (0:00):** Both people are visible; the frame reveals the consequence of splitting half each, not which option wins the ranking.
+- **C2 — PASS (0:00, 0:59.5):** The couple booking flights together gives viewers a clear person to send it to: their partner.
+- **C3 — PASS (0:06.6–0:09.5, 0:34.5–0:36.5, 0:51–0:57):** Both rehooks pay off when the final split leaves neither partner short and he revises his judgment of what’s fair.
+- **C4 — PASS (0:59.5–1:02.5):** “Send this to your partner before you book” is a suggestion, not an insult.
+- **C5 — PASS (0:00–0:01.8, 0:59.5–1:02.5):** At about 64 seconds, it fits the approved ~63-second ranking format rather than the standard 25–30 seconds; the opening hold and final CTA linger slightly.
+
+**D — PASS (0:49–0:57):** I’d send this Reel: it gives us a concrete way to split a shared expense before booking, without leaving either person short.
+
+**E — FAIL (0:03.4):** The orange highlight outline cuts across the end of “$3,100”; the amount is still readable, but the box is visibly misaligned.
+
+VERDICT: FAIL

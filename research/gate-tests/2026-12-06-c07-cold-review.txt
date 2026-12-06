@@ -1,0 +1,133 @@
+=== judge 0
+**I’d scroll at 0:22.** “Nine hundred each” just confirms the split I saw at frame zero. I want to know what they do differently, but by then I’ve watched them explain the problem twice. Timestamps are estimates from the description.
+
+**At 0:02:** I understand that “half each” for flights leaves him $3,100 and her $400 short. **By 0:05:** The headline has advanced through those balances word by word; the opening comparison has been spelled out, but I haven’t seen an alternative.
+
+**Stranger Test**
+1. **Stop:** We both earn well, and those two balances explain why the same charge can feel trivial to one of us and impossible to the other.
+2. **Keep watching:** I want to see which split actually lets both book, but the first ranking entry repeats the hook. **Fail.**
+3. **Save:** Yes. I’d revisit the rule for our next trip: split by money left after bills, not by salary.
+4. **Send:** If I reached the reveal, I’d DM my spouse while we’re pricing flights: “Before we book, can we split the flights by what we each have left after bills? The example at the end shows how.” It says I’m proposing a rule, not keeping score.
+
+**Spine:** Commit **0:00**, “Half each”; tension **0:04**, “She’ll be four hundred short”; reveal **0:30**, split by what’s left; mirror **missing**—the CTA doesn’t show either partner recognizing their own pattern.
+
+**Payoff: 3/5.** The math resolves the booking, but her silence is never explained, and we never see him agree to pay $1,600. Last three seconds: relief, then mild irritation at being told to send it.
+
+| Dimension | /5 | Evidence |
+|---|---:|---|
+| Relevance | 5 | The opening balances make our argument concrete. |
+| Stop | 4 | “Half each” contradicts the tags at 0:00. |
+| Retention | 3 | “Three ways” promises a comparison, then starts with the known result. |
+| Payoff | 3 | “She books” skips his decision. |
+| Save | 4 | “Each spends forty percent” gives me a reusable rule. |
+| Share | 3 | The $1,600/$200 example helps with our booking. |
+| Originality | 4 | Income-based still leaves her $100 short. |
+| Visuals | 3 | The opening tags let me compare instantly. |
+
+**72/100 — fails the Stranger Test.**
+=== judge 1
+**I’d scroll at 25s**, when “she’s four hundred short” repeats the opening. I stopped because I recognized the argument; by then I’ve sat through the budget setup just to hear the same result. **Payoff if I finish: 3/5.** The 40%-each reveal is useful and the flights get booked, but the couple’s disagreement gets skipped.
+
+*Only frame 0 is specified; later timestamps are estimates.*
+
+### Stranger test
+- **Stop / 2s:** I understand that “half each” leaves him $3,100 and her $400 short. I immediately wonder whether I’ve been the person who called that fair.
+- **Keep watching / 5s:** The top headline has advanced from “Half each” to the spoken balance contrast, reinforcing the tags. The promise of three methods buys attention, but the first ranking repeats the hook.
+- **Save:** Maybe before booking; the rule is reusable, but I’d want the calculation on one screen.
+- **Send:** My partner, before we book holiday flights: “Can we try #1 for our flights? Same bite out of what’s left after bills, not the same dollar amount.” It says I want a fair conversation without making it an accusation.
+
+**Spine:** Commit 0s (“Half each”); tension ~6s (she stays silent); reveal ~36s (both spend 40%); mirror missing (~39s is a send instruction).  
+**Unfinished:** Why she stays silent, and how he goes from calling the income split fair to apparently going along with $1,600. Booking resolves affordability, not agreement.  
+**Last three seconds:** Relief that neither is short.
+
+### Scorecard
+| Dimension | /5 | Evidence |
+|---|---:|---|
+| Relevance | 4 | At 0s, equal payment hides an unequal squeeze. |
+| Scroll stop | 4 | At 0s, “$3,100 left” versus “$400 short” makes me pause. |
+| Retention | 3 | At ~8s, “Three ways” promises alternatives, but #3 repeats the hook. |
+| Payoff | 3 | At ~37s, “She books” skips his response. |
+| Saveability | 3 | At ~36s, “forty percent” gives me a reusable benchmark for this example. |
+| Shareability | 4 | At ~36s, equal percentages give us a concrete counterproposal. |
+| Originality | 3 | At ~30s, even splitting by income leaves her short. |
+| Visuals | 3 | At 0s, side-by-side tags make the mismatch instantly legible. |
+
+**69/100 — fails the Stranger Test on retention.**
+=== judge 2
+**I’d scroll at 0:19.** The worst-ranked option repeats the shortfall I saw in frame one, after making me sit through both salaries and the bill split. Timestamps are inferred from the script.
+
+- **At 0:02:** “Half each” leaves him $3,100 and puts her $400 short. I don’t yet know what they started with.
+- **By 0:05:** The flights-home context has arrived, and the top headline is spelling out the balances the opening tags already showed.
+- **Why stop?** I know what it’s like for a good salary to leave almost no cushion. Those two tags show why the same charge can feel completely different.
+- **Why keep watching?** I want to see what beats 50/50, but by 0:19 I’m still hearing why 50/50 fails.
+- **Why save?** The leftover-cash rule is reusable, but there’s no quick reference I’d save instead of remembering it.
+- **Send / exact DM:** nobody. Sending it would make me look like I was hinting at a money grievance rather than helping plan a trip.
+
+**Spine:** Commit **0:00**; tension **0:05**, when she stays silent; reveal **0:28**, split by what’s left after bills; mirror **missing**—“Send this to your partner” isn’t one.
+
+**Payoff: 3/5.** Both spending 40% of their leftover money answers the math. Her silence sets up a conversation we never see: how does he go from calling the income split fair to agreeing to pay $1,600? She books, but that turn is missing. **Last three seconds:** mild relief.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | “She’s four hundred short” gets my cash squeeze, but this couple has two incomes. |
+| Scroll-stopping | 4/5 | At 0:00, “Half each” clashes with the two balance tags. |
+| Retention | 2/5 | At 0:19, “Nine hundred each” replays the opening result. |
+| Payoff | 3/5 | “Each spends forty percent” solves the split, not the disagreement. |
+| Saveability | 3/5 | “By what’s left after bills” is reusable without replaying. |
+| Shareability | 0/5 | “Send this to your partner” feels like a nudge, not help. |
+| Originality | 4/5 | At 0:28, leftover cash replaces income. |
+| Visual experience | 3/5 | The ranking card makes the alternatives easy to compare. |
+
+**52/100 — fails the Stranger Test.**
+=== judge 3
+**I’d scroll at 00:11**, when “The one that sounds fair still leaves her short” repeats what the opening already showed. The payoff is **3/5**: useful math, but the couple skips the conversation I wanted to see. Timestamps are estimates from the description.
+
+- **At 00:02:** I get that “Half each” leaves him $3,100 and puts her $400 short; I’m only just learning it’s about flights home.
+- **By 00:05:** The headline has advanced to his $3,100 cushion; the illustration hasn’t revealed anything the opening tags didn’t already tell me.
+- **Spine:** Commit **00:00** (“Half each”); tension **00:04** (her $400 shortfall gets spoken); reveal **00:28** (split by what’s left after bills); mirror **00:38** (“before you book” puts me in their shoes, briefly).
+- **Unfinished:** “She doesn’t say a word” sets up a silence the story never explains. He calls the income split fair, then she books; we never see how they agree to $1,600/$200.
+- **Last three seconds:** Relief. Sending it would say I want us to compare what we can actually afford, not just what we earn.
+
+**Stranger Test:** I stop because the same ticket price leaves one person short. I stay briefly to see whether any split works, but the repeated setup loses me. If I reached the reveal, I’d save the after-bills rule.
+
+**DM to my partner:** “Before we book flights to your mum’s, can we try the last split with our numbers?”
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Relevance | 5 | 00:00 shows an equal charge creating a shortfall. |
+| Scroll stop | 5 | 00:00 makes the $3,100/$400 contrast instantly legible. |
+| Retention | 3 | 00:09 promises three options, then repeats the opening. |
+| Payoff | 3 | 00:37 jumps to booking without agreement. |
+| Saveability | 4 | 00:35 gives me a reusable equal-percentage rule. |
+| Shareability | 4 | 00:38 gives my partner and me a concrete pre-booking decision. |
+| Originality | 4 | 00:28 makes leftover cash—not salary—the basis. |
+| Visuals | 3 | 00:00’s tags expose the imbalance before narration. |
+
+**78/100 — fails retention.**
+=== judge 4
+**I’d scroll at 0:40, after the Reel ends.** The payoff is **3/5**: the math lands; the couple’s story doesn’t. Timestamps are estimated from the script except for frame 0.
+
+**Stranger Test — pass**
+- **Stop:** At 0:02, I understand that “half each” for flights home leaves him with $3,100 and her $400 short. I want to know what he’s missing.
+- **Keep watching:** By 0:05, the opening quote has given way to the spoken dollar contrast in the top caption. Once the Reel promises three splits, I want to see whether splitting by salary actually fixes it.
+- **Save:** I’d save the 40%-each example to rerun with our balances before a big shared purchase.
+- **Send:** To my partner, while we’re pricing holiday flights: “Before we book: can we split these by what we each have left after bills, not by salary? This shows why.”
+
+**Spine:** Commit **0:00** (“Half each” + unequal outcomes); tension **0:06** (“She doesn’t say a word”); reveal **0:28** (“by what’s left after bills”); mirror **0:38** (“before you book”).
+
+**Unfinished:** Her silence is played as significant but never explained. She books the flights, but we never see how they agree to the $1,600/$200 split.
+
+**Last three seconds:** Relief. Sending it says I want us both to afford the trip without making either person defend their salary.
+
+| Dimension | /5 | Evidence |
+|---|---:|---|
+| Audience relevance | 5 | At 0:00, having $3,100 left makes it obvious how the higher earner could miss the problem. |
+| Scroll-stopping power | 4 | At 0:00, “Half each” clashes with “$400 short.” |
+| Retention incentive | 4 | At ~0:06, “Three ways” gives me an answer to wait for. |
+| Payoff | 3 | At ~0:36, “She books the flights” resolves the purchase, not the disagreement. |
+| Saveability | 4 | At ~0:35, “forty percent” gives me a reusable check. |
+| Shareability | 4 | At ~0:38, “before you book” gives me a reason to text my partner now. |
+| Originality | 4 | At ~0:27, even the income split leaves her $100 short. |
+| Visual experience | 3 | The ranking card orders the options but doesn’t show the missing conversation. |
+
+**78/100 — below the old advisory bar.**
