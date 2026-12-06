@@ -111,8 +111,8 @@ const PillTag: React.FC<{t: string; o?: number}> = ({t, o = 1}) => (
   <span style={{display: 'inline-block', marginLeft: 12, fontSize: 24, fontWeight: 700, color: WHITE, background: C.orange, borderRadius: 999, padding: '3px 14px',
     verticalAlign: 'middle', opacity: o, transform: `scale(${0.8 + 0.2 * o})`}}>{t}</span>
 );
-export const Row: React.FC<{n: number; r: RowSpec; p: number; hot?: boolean; first?: boolean; s?: number; tight?: boolean; tag?: string; tagO?: number; hint?: string; hintO?: number}> =
-  ({n, r, p, hot, first, s = 1, tight, tag, tagO = 1, hint, hintO = 0}) => (
+export const Row: React.FC<{n: number; r: RowSpec; p: number; hot?: boolean; first?: boolean; s?: number; tight?: boolean; tag?: string; tagO?: number; hint?: string; hintO?: number; ph?: string}> =
+  ({n, r, p, hot, first, s = 1, tight, tag, tagO = 1, hint, hintO = 0, ph = 'Step'}) => (
   <div style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 22, padding: tight ? '12px 0' : '18px 0', minHeight: tight ? 88 : 120, boxSizing: 'border-box',
     borderTop: first ? 'none' : `2px solid ${DIV}`, opacity: s, transform: `translateX(${(1 - s) * 50}px)`}}>
     {hot && <div style={{position: 'absolute', left: -26, top: 10, bottom: 10, width: 6, borderRadius: 3, background: C.orange}}/>}
@@ -123,20 +123,20 @@ export const Row: React.FC<{n: number; r: RowSpec; p: number; hot?: boolean; fir
         <div style={{fontSize: tight ? 27 : 30, fontWeight: 700, color: GREY, letterSpacing: 0.2}}>{r.label}{tag && tagO > 0 && <PillTag t={tag} o={Math.min(tagO, 1)}/>}</div>
         {p >= 1 && <div style={{fontSize: tight ? 38 : 46, fontWeight: 600, color: C.orange, letterSpacing: -0.8, lineHeight: 1.12}}>{r.value}</div>}
         {p >= 1 && r.sub && <div style={{fontSize: tight ? 28 : 30, fontWeight: 500, color: GREY, marginTop: 2}}>{r.sub}</div>}
-      </> : <div style={{fontSize: tight ? 32 : 38, fontWeight: 600, color: SOFT}}>Step {n}{hint && hintO > 0 && <span style={{color: C.orange, opacity: Math.min(hintO, 1)}}> · {hint}</span>}</div>}
+      </> : <div style={{fontSize: tight ? 32 : 38, fontWeight: 600, color: SOFT}}>{ph} {n}{hint && hintO > 0 && <span style={{color: C.orange, opacity: Math.min(hintO, 1)}}> · {hint}</span>}</div>}
     </div>
   </div>
 );
 export const Formula: React.FC<{title: string; rows: RowSpec[]; fills: number[]; slots?: number[]; hot?: number; tight?: boolean; side?: string;
-  tags?: (string | undefined)[]; tagO?: number[]; hints?: (string | undefined)[]; hintO?: number[]; children?: React.ReactNode}> =
-  ({title, rows, fills, slots, hot = -1, tight, side, tags = [], tagO = [], hints = [], hintO = [], children}) => (
+  tags?: (string | undefined)[]; tagO?: number[]; hints?: (string | undefined)[]; hintO?: number[]; ph?: string; children?: React.ReactNode}> =
+  ({title, rows, fills, slots, hot = -1, tight, side, tags = [], tagO = [], hints = [], hintO = [], ph, children}) => (
   <Box w={CW} style={{padding: tight ? '22px 28px 20px' : '30px 30px 24px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 6}}>
       <div style={{fontSize: tight ? 44 : 52, fontWeight: 800, color: C.ink, letterSpacing: -1.2}}>{title}</div>
       {side && <div style={{fontSize: 28, fontWeight: 600, color: GREY}}>{side}</div>}
     </div>
     {rows.map((r, i) => <Row key={r.label} n={i + 1} r={r} p={Math.min(fills[i] ?? 0, 1)} hot={hot === i} first={i === 0} s={Math.min(slots?.[i] ?? 1, 1)} tight={tight}
-      tag={tags[i]} tagO={tagO[i] ?? 1} hint={hints[i]} hintO={hintO[i] ?? 0}/>)}
+      tag={tags[i]} tagO={tagO[i] ?? 1} hint={hints[i]} hintO={hintO[i] ?? 0} ph={ph}/>)}
     {children}
   </Box>
 );

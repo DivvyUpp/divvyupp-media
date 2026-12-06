@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we double-check that we can both get to the emergency money if we need it?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder—could we both get to our emergency money if we needed it?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we double-check that we can both get to the emergency money if we need it?"
+  },
+  {
+   "to": "my partner",
+   "message": "This made me wonder—could we both get to our emergency money if we needed it?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

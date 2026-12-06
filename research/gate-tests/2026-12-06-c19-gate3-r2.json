@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 55.7,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about both of us being able to get to the emergency money got me thinking. Can we check how ours is set up?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about both of us being able to get to the emergency money got me thinking. Can we check how ours is set up?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.5,
+ "combined": 65.7,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The part about both of us being able to get to the emergency money got me thinking. Can we check how ours is set up?"
+  },
+  {
+   "to": "my partner",
+   "message": "The part about both of us being able to get to the emergency money got me thinking. Can we check how ours is set up?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 3.0
+}
