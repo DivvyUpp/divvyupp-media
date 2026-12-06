@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who uses pay-in-four for furniture",
+    "message": "The calendar thing is actually smart. I'd forget payment three for sure."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who uses pay-in-four",
+    "message": "The calendar tip is actually decent—put all four dates in when you check out."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend who uses pay-in-four for furniture",
+   "message": "The calendar thing is actually smart. I'd forget payment three for sure."
+  },
+  {
+   "to": "A friend who uses pay-in-four",
+   "message": "The calendar tip is actually decent—put all four dates in when you check out."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 2.0
+}

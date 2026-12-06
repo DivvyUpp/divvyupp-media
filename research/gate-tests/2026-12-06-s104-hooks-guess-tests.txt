@@ -1,0 +1,54 @@
+# S104 (2026-12-06-s104-pay-in-four), Create pass 1: blind tests
+
+## Hook review (two blind persona reviewers, fresh model calls)
+1. "Two friends, credit scores one point apart. She gets the bigger pay-in-four limit. He doesn't. Who's worse off months later?"
+2. "Same couch, same checkout. Her score clears the lender's cutoff by one point, so she gets the bigger pay-in-four limit. His misses by one. Who's behind on their bills months later?"
+3. "Roommates split everything, but at checkout the app gives her a bigger pay-in-four limit than him. Which one is in trouble by next year?"
+4. "Sisters, one credit-score point apart. One gets more pay-in-four, one gets less. Who fell behind?"
+5. "He says her bigger pay-in-four limit is a debt trap. She says it's just four payments. A regulator tracked 1.2 million people like her."
+6. "Two coworkers buy the same laptop in four payments. Her limit is bigger, so she keeps buying. Who's behind on their cards by next year?"
+7. "Best friends, one point apart on a lender's cutoff. One got the bigger buy-now-pay-later limit. Guess which one missed more payments."
+
+=== a 27-year-old early-career professional in the US earning $105K who sometimes splits purchases into four payments at checkout
+1. **SCROLL** — Worse off how? That could mean anything.
+2. **STOP** — Wait, did the person who qualified for more actually end up more behind on bills?
+3. **SCROLL** — What does “in trouble” mean? And why does it matter that they’re roommates?
+4. **SCROLL** — Fell behind on what? Feels like a setup for “the one you least expect.”
+5. **STOP** — Did the regulator find that people who use pay-in-four like I do actually miss more payments?
+6. **SCROLL** — Isn’t the answer supposed to be the one you just told me kept buying?
+7. **SCROLL** — Am I just supposed to guess the less obvious one?
+
+**Top two**
+
+| Line | What I think it’s about at 2 seconds | Who I’d send it to |
+|---|---|---|
+| **5** | Whether pay-in-four is really as harmless as it feels at checkout. The 1.2 million makes me think there might be an actual answer. | My friend Maya, who says it’s not really debt because there’s no interest. |
+| **2** | Two people are barely on opposite sides of a credit cutoff, and I want to know if getting the bigger limit backfires. | Nobody. I’d watch for the answer, but I wouldn’t send it. |
+=== a 36-year-old parent in a two-income couple juggling daycare and bills, who argues with their partner about spending
+| # | Gut reaction | Question in my head |
+|---|---|---|
+| 1 | SCROLL | Worse off how? |
+| 2 | STOP | Wait, does getting approved for more actually make it harder to keep up with bills? |
+| 3 | SCROLL | Why does it matter that they’re roommates? |
+| 4 | SCROLL | none |
+| 5 | STOP | Okay, what did the regulator find? Is “it’s just four payments” actually a good argument? |
+| 6 | SCROLL | You already told me she keeps buying. Isn’t that the answer? |
+| 7 | SCROLL | none |
+
+**#5 — Top stop.** At two seconds: This is the argument we have at home about whether splitting a purchase makes it affordable, except somebody actually checked. I’d send it to my partner if the rest of the clip gives a straight answer. I’m not sending another reel just to win an argument.
+
+**#2 — Second stop.** At two seconds: Same couch, almost the same score, but one person gets to borrow more. I want to know if that extra room at checkout comes back to bite them when the other bills hit. I’d send it to nobody.
+
+## Guess test, script A2 opening (before voice)
+Opening (spoken, and the same words on screen): "He calls her bigger pay-in-four limit a debt trap. She buys the sofa anyway. He bets she'll be behind on her cards by next year."
+My guess: A higher pay-in-four limit made people spend more, but it didn’t make them more likely to fall behind on their credit cards over the next year. The suggestion was to use pay-in-four only for purchases you’d already budgeted for.
+
+Confidence: low.
+Verdict: RIGHT (names the reveal: no more behind on credit cards), low confidence = FAIL. A2 dropped.
+
+## Guess test, script B2 opening (information only; B2 is borderline at Gate 2, not built)
+Opening (spoken, and the same words on screen): "Same couch, same checkout. One point over the cutoff, she gets the bigger pay-in-four limit. He doesn't, and he's relieved."
+My guess: Shoppers who barely qualified for the higher pay-in-four limit spent more and were more likely to miss payments than shoppers who barely missed the cutoff. The suggestion: set your own spending cap before checkout instead of treating the app’s limit as your budget.
+
+Confidence: low.
+Verdict: main twist not named (guessed more missed payments generally; the study found none on other credit, only more missed pay-in-four payments). Partly overlaps the one harm found: re-run at Gate 3 if Srini says build.

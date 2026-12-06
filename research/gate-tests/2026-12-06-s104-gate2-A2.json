@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.2,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who uses pay-in-four",
+    "message": "The four calendar reminders are actually a good idea. I’d forget the third one."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who uses pay-in-four",
+    "message": "The four calendar reminders are actually a good idea."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who uses pay-in-four",
+   "message": "The four calendar reminders are actually a good idea. I’d forget the third one."
+  },
+  {
+   "to": "a friend who uses pay-in-four",
+   "message": "The four calendar reminders are actually a good idea."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "tell_someone"
+ ],
+ "instruction": 1.0
+}
