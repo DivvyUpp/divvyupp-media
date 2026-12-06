@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-06",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-06T05:57:40-05:00",
+   "finished_at": "2026-12-06T06:45:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked whether a finance Reel with no voiceover can travel, since two days with no voice quota cut non-follower views from 9,946 to 661 a day. Two wordless finance animations reached 7.2M and 2.5M (no baselines, C). Our own wordless Reel failed with no turn and no pair. S104 (UK pay-in-four study, 1.2M users) passes Gate 1. No new bets. ElevenLabs is now on Pro with full quota, so Create can voice again.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-06.md"
+    },
+    {
+     "label": "Study bank (S104 pass, S105 fail)",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-06-guess-tests.txt"
+    },
+    {
+     "label": "Backlog (#16 kill-pass note)",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-06/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Guess tests, research 2026-12-06 pass 1 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given only
+the pair, the planned opening line and "it is about a real study and ends with a suggestion". The pair and opening
+were written from the paper's actual comparison (just over vs just under a limit cutoff), after reading its full text.
+
+S104 Pair: two friends with almost the same credit score.
+     Opening: "Two friends, one point apart on their credit score. She lands just over the lender's cutoff and gets the bigger pay-in-four limit. He lands just under. A year later, which of them is in more trouble on their other debts, like credit cards?"
+     Guess: "She is in more trouble: the bigger limit led to more spending, higher card balances and more late payments on other debts." Confidence: low to medium.
+     Named: none (mentioned Di Maggio, Katz & Williams 2022 and deHaan et al. 2024 as related, not this design).
+     Verdict: WRONG (FCA OP69: no consistent evidence of more indebtedness, arrears or distress on other credit; some evidence of more missed pay-in-four payments) -> guess test passed; Gate 1 pass (study bank row S104).
+
+S105 not tested (gate1-fail before the test: no honest pair; see row).
