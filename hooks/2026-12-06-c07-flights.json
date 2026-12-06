@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-c07-flights",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Backlog #2 (2026-12-06 Create p1): the C02 mold on the income-gap couple, shared cost = two flights home. Same couple as C01/C02 (take-home $7,000 / $3,500) but here they split bills 50/50 ($3,000 each), so free money is $4,000 / $500. Flights $1,800 (backlog said $1,400; changed so the shares come out in whole dollars). 3) Half each: $900 each -> he has $3,100 left, she is $400 short. 2) By income (2/3, 1/3): $1,200 / $600 -> she is $100 short. 1) By what's left after bills (8:1): $1,600 / $200 = 40% of each one's free money; nobody short. All illustrative; ranking is ours. Speed 1.2 (create.md 3a house limit).",
+  "scenes": [
+    {"text": "[upbeat, quick pace] \"Half each,\" he says about the flights home. He'll have thirty-one hundred left. She'll be four hundred short."},
+    {"text": "Three ways to split it. Only one leaves nobody short."},
+    {"text": "Two flights: eighteen hundred. He takes home seven thousand, she takes home thirty-five hundred. Bills split down the middle leave him four thousand, and her five hundred."},
+    {"text": "Number three, the worst: half each. Nine hundred each. She's four hundred short."},
+    {"text": "Number two: by income. He pays twelve hundred, she pays six hundred. \"That's fair,\" he says. She's still a hundred short."},
+    {"text": "Number one: by what's left after bills. He has eight times what she has left, so he pays sixteen hundred. She pays two hundred. Each spends forty percent of what's left."},
+    {"text": "He does the math. \"Okay. That's actually fair.\" Nobody's short."},
+    {"text": "Send this to your partner before you book."}
+  ]
+}
