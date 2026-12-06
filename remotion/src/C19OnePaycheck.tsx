@@ -48,7 +48,7 @@ const Receipt: React.FC<{card: number; dec: number; price?: number; dots?: numbe
   </div>
 );
 
-const LBL = 'ILLUSTRATIVE EXAMPLE';
+const LBL = 'OUR FRAMEWORK';
 // 0-7.4 s: Tuesday at the pharmacy, his card is declined, a line behind him
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
@@ -83,7 +83,7 @@ const Only: React.FC = () => {
 // 9.7-14.7 s: the promise: four agreements, the fourth is the hardest to say out loud
 const Empty: React.FC = () => {
   const f = useCurrentFrame();
-  const slots = [0, 1, 2, 3].map(i => sp(f, ln(24) + i * 4, soft));
+  const slots = [0, 1, 2, 3].map(i => sp(f, S2B + 6 + i * 4, soft));
   return (
     <AbsoluteFill>
       <TopLabel t={LBL}/>
@@ -172,10 +172,10 @@ const End: React.FC = () => {
   const fade = interpolate(f, [SHEET - 4, SHEET + 6], [1, 0], CL);
   return (
     <AbsoluteFill>
-      {f >= SHEET - 4 && <ShareSheet start={SHEET} tap={TAP} title={TITLE} sub="4 agreements · illustrative example" thumbTop="checklist" thumbBottom="4/4"
+      {f >= SHEET - 4 && <ShareSheet start={SHEET} tap={TAP} title={TITLE} sub="4 agreements · our framework" thumbTop="checklist" thumbBottom="4/4"
         who="Your partner" whoSub="pick one agreement this week" initials="US"/>}
       <div style={{opacity: fade}}>
-        <TopLabel t="ILLUSTRATIVE EXAMPLE · OUR FRAMEWORK"/>
+        <TopLabel t="OUR FRAMEWORK"/>
         <At y={640}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 1]}>
           <Strip title="One paycheck. Two equal partners." p={sp(f, ln(157), soft)}/>
         </Formula></At>
@@ -221,7 +221,7 @@ export const C19Cover: React.FC = () => (
     <div style={{position: 'absolute', left: GRID.l, top: 500}}><Receipt card={1} dec={1}/></div>
     <div style={{position: 'absolute', left: GRID.l, width: CW, top: 845, display: 'flex', justifyContent: 'center'}}>
       <span style={{fontSize: 40, fontWeight: 700, color: WHITE, background: C.ink, borderRadius: 999, padding: '12px 30px'}}>The fix: <span style={{color: C.orange}}>4 agreements</span></span></div>
-    <div style={{position: 'absolute', left: GRID.l, top: 935, fontSize: 28, fontWeight: 700, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>
+    <div style={{position: 'absolute', left: GRID.l, top: 935, fontSize: 28, fontWeight: 700, color: GREY, letterSpacing: 1.2}}>OUR FRAMEWORK</div>
     <Duo him="worried" her="worried" y0={1000} h0={580}/>
   </AbsoluteFill>
 );

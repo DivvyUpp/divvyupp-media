@@ -57,7 +57,7 @@ export const Box: React.FC<{w: number; h?: number; children: React.ReactNode; st
     fontFamily, color: C.ink, overflow: 'hidden', ...style}}>{children}</div>
 );
 export const Cap: React.FC<{t: string; c?: string}> = ({t, c = C.grey}) => (
-  <div style={{fontSize: 20, fontWeight: 800, letterSpacing: 1.6, color: c, textTransform: 'uppercase'}}>{t}</div>
+  <div style={{fontSize: 28, fontWeight: 800, letterSpacing: 1.6, color: c, textTransform: 'uppercase'}}>{t}</div>
 );
 
 // a stat card: caps label, big number, one sub line; `accent` paints the number orange and adds a thin left bar
@@ -113,15 +113,15 @@ export const ShareSheet: React.FC<{start: number; tap: number; title: string; su
         <Cap t="Share"/>
         <div style={{display: 'flex', gap: 24, alignItems: 'center', marginTop: 20}}>
           <div style={{width: 130, height: 172, flexShrink: 0, borderRadius: 18, background: C.cream, border: `3px solid ${C.line}`, display: 'flex', flexDirection: 'column',
-            alignItems: 'center', justifyContent: 'center', fontWeight: 800, gap: 4}}><div style={{fontSize: 24, color: C.grey}}>{thumbTop}</div><div style={{fontSize: 34, color: C.orange}}>{thumbBottom}</div></div>
+            alignItems: 'center', justifyContent: 'center', fontWeight: 800, gap: 4}}><div style={{fontSize: 30, color: C.grey}}>{thumbTop}</div><div style={{fontSize: 34, color: C.orange}}>{thumbBottom}</div></div>
           <div style={{minWidth: 0}}><div style={{fontSize: 38, fontWeight: 800, letterSpacing: -0.5, lineHeight: 1.15}}>{title}</div>
-            <div style={{fontSize: 26, fontWeight: 700, color: C.grey, marginTop: 8}}>{sub}</div></div>
+            <div style={{fontSize: 30, fontWeight: 700, color: C.grey, marginTop: 8}}>{sub}</div></div>
         </div>
         <div style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 30, padding: '18px 20px', borderRadius: 22, background: '#F6F2ED'}}>
           <div style={{width: 68, height: 68, flexShrink: 0, borderRadius: 34, background: C.ink, color: '#fff', fontSize: 26, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{initials}</div>
           <div style={{flex: 1, minWidth: 0}}><div style={{fontSize: 30, fontWeight: 800, lineHeight: 1.15}}>{who}</div>
-            <div style={{fontSize: 22, fontWeight: 700, color: C.grey}}>{whoSub}</div></div>
+            <div style={{fontSize: 28, fontWeight: 700, color: C.grey}}>{whoSub}</div></div>
           <div style={{flexShrink: 0, background: sent ? C.ink : C.orange, color: '#fff', fontSize: 30, fontWeight: 800, borderRadius: 999, padding: '16px 34px',
             transform: `scale(${1 - 0.08 * press})`}}>{sent ? 'Sent' : 'Send'}</div>
         </div>
