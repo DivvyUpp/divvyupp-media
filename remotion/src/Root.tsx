@@ -2,6 +2,7 @@ import React from 'react';
 import {C21SafeToSpend, C21Cover, END_C21} from './C21SafeToSpend';
 import {X01PayingToFeelBad, X01Cover, END_X01} from './X01PayingToFeelBad';
 import {X02ConstantFixing, X02Cover, END_X02} from './X02ConstantFixing';
+import {X03ConstantFixingCouple, X03Cover, END_X03} from './X03ConstantFixingCouple';
 import {C20SurpriseBills, C20Cover, END_C20} from './C20SurpriseBills';
 import {C12Runway, C12Cover, END_C12} from './C12Runway';
 import {C25GuiltFree, C25Cover, END_C25} from './C25GuiltFree';
@@ -124,6 +125,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="X01Cover" component={X01Cover} durationInFrames={1} {...V}/>
   <Composition id="X02ConstantFixing" component={X02ConstantFixing} durationInFrames={END_X02} {...V}/>
   <Composition id="X02Cover" component={X02Cover} durationInFrames={1} {...V}/>
+  <Composition id="X03ConstantFixingCouple" component={X03ConstantFixingCouple} durationInFrames={END_X03} {...V}/>
+  <Composition id="X03Cover" component={X03Cover} durationInFrames={1} {...V}/>
   <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>
   <Composition id="C25Cover" component={C25Cover} durationInFrames={1} {...V}/>
   <Composition id="C24Forgettable" component={C24Forgettable} durationInFrames={END_C24} {...V}/>
