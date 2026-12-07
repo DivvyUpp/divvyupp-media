@@ -102,14 +102,14 @@ export const Tap: React.FC<{x: number; y: number; at: number}> = ({x, y, at}) =>
 
 // share sheet: slides up at `start`, Send is tapped at `tap`. Text wraps inside the card; nothing is allowed to overflow.
 export const ShareSheet: React.FC<{start: number; tap: number; title: string; sub: string; thumbTop: string; thumbBottom: string;
-  who: string; whoSub: string; initials: string}> = ({start, tap, title, sub, thumbTop, thumbBottom, who, whoSub, initials}) => {
+  who: string; whoSub: string; initials: string; w?: number}> = ({start, tap, title, sub, thumbTop, thumbBottom, who, whoSub, initials, w = 940}) => {
   const f = useCurrentFrame();
   const sheet = sp(f, start, {damping: 15, stiffness: 140, mass: 0.8});
   const press = interpolate(f, [tap - 2, tap, tap + 5], [0, 1, 0], CL);
   const sent = f >= tap + 3;
   return (
     <div style={{position: 'absolute', left: GRID.l, top: 660, opacity: Math.min(sheet * 1.4, 1), transform: `translateY(${(1 - sheet) * 220}px)`}}>
-      <Box w={940} style={{padding: '30px 32px'}}>
+      <Box w={w} style={{padding: '30px 32px'}}>
         <Cap t="Share"/>
         <div style={{display: 'flex', gap: 24, alignItems: 'center', marginTop: 20}}>
           <div style={{width: 130, height: 172, flexShrink: 0, borderRadius: 18, background: C.cream, border: `3px solid ${C.line}`, display: 'flex', flexDirection: 'column',
@@ -126,7 +126,7 @@ export const ShareSheet: React.FC<{start: number; tap: number; title: string; su
             transform: `scale(${1 - 0.08 * press})`}}>{sent ? 'Sent' : 'Send'}</div>
         </div>
       </Box>
-      <Tap x={838} y={328} at={tap}/>
+      <Tap x={838 - (940 - w)} y={328} at={tap}/>
     </div>
   );
 };

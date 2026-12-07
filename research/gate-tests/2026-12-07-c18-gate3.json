@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "What if we tried this with what daycare actually costs here?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "What if we tried this for a month just to see what daycare would do to our budget?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 50.9,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "What if we tried this with what daycare actually costs here?"
+  },
+  {
+   "to": "my partner",
+   "message": "What if we tried this for a month just to see what daycare would do to our budget?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 3.0
+}
