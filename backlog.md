@@ -39,6 +39,8 @@ builds them. Proven bets rank first, then supported, then unproven, regardless o
 
 Pruned 2026-12-07 (research p1, [research/2026-12-07.md](research/2026-12-07.md)): **new explore bet added (now #25)**, a self-blame budgeting mirror, to read against today's x01 app-complaint mirror; complaint-led titles have no 3x+ outlier in 1,066 watchlist Shorts. **Old #20 removed** (take-a-side "who's right?" ending: leaning miss on our data, C03 8.6 vs C02 37.4 sends/1k on the same topic, plus a second outside miss on 2026-12-04 p2) to keep the backlog at 25. Old #21-#26 are now #20-#25. Proven order unchanged.
 
+Checked 2026-12-07 (research p2, [research/2026-12-07-p2.md](research/2026-12-07-p2.md)): no bets added or removed. #19 kill pass: the 3x+ parent outliers are identity/opinion videos, not spend breakdowns; still needs proof (data missing). Order unchanged.
+
 Checked 2026-12-05 (research p1, [research/2026-12-05.md](research/2026-12-05.md)): no bets added or removed. Notes on #1 (P01 0 shares at its first read) and #15 (follow benchmark). Order unchanged.
 
 Pruned and re-sorted 2026-12-03 (research p1, [research/2026-12-03.md](research/2026-12-03.md)): **new #1** (C02 mold on a parent dilemma). **Old #11 removed** (money news, household angle: ease 1, unbuilt since 2026-11-22, and its 3x+ evidence is investing and politics news, not household money). Everything else moved down one, so old #1-#10 are now #2-#11. Kill pass: old #9 tier list (now #10) gains its first own-data win in C02 (a worst-to-best ranking): 26.5 sends per 1,000 at 21 h.
