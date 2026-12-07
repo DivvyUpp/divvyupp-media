@@ -41,6 +41,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "3pm slot: Nothing approved to post."
+    },
+    {
+      "started_at": "2026-12-07T17:24:28-05:00",
+      "finished_at": "2026-12-07T17:27:33-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Manual early fire before the 6pm slot (Srini asked to post right away): posted 2026-12-07-x03-constant-fixing-couple to Instagram and YouTube Shorts via Postproxy. TikTok is paused, not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-07-x03-constant-fixing-couple",
+          "hook": "Sunday night. He's fixing their budget app. Again. \"Why is the car payment under Shopping?\" She fixed it yesterday.",
+          "status": "posted",
+          "file": "reels/2026-12-07-x03-constant-fixing-couple.mp4",
+          "permalink": "https://www.instagram.com/p/DgqfyNXhtJE"
+        }
+      ]
     }
   ]
 }
