@@ -5,3 +5,7 @@ S97 opening: "Couple one: he has a credit card she's never seen. Couple two: the
   Guess: couple one worse off (secrecy, not the money); alt: couple two. Confidence low-medium. Named Garbinsky, Gladstone et al. 2020 (JCR). -> direction of the reveal (one secret as bad as two): FAIL.
 C24 opening (artifact format, recorded only): '"We never waste money," he says. So she pulls up their last seven days.'
   Guess: small forgettable charges add up; review weekly together. Medium. Broadly right (not a gate for this format).
+
+Create pass 3 (2026-12-07 ~17:10 ET), guess test on the final opening before the voice (Contrast-pair rule 9):
+S127 opening: "'Stop checking your 401(k),' he tells her. 'You'll panic and sell.' She checks hers every Monday anyway. Then the market crashes. Who sells?"
+Guess: "he sells; how often you look doesn't predict panic-selling, overconfidence and gender do" (medium; named Elkind et al. 2022). It names the reveal's twist (checking didn't change the stock share), so FAIL. S127 dropped; row set gate1-fail.

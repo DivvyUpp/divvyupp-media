@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna do the top three thing tonight? Kinda curious what we'd both put."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna try the top-three thing tonight? Kinda curious what we'd both put down."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wanna do the top three thing tonight? Kinda curious what we'd both put."
+  },
+  {
+   "to": "my partner",
+   "message": "Wanna try the top-three thing tonight? Kinda curious what we'd both put down."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 3.5
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna try the three-goals thing tonight? No need to merge accounts lol."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna try the three goals thing tonight? Curious if we’d pick any of the same ones."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wanna try the three-goals thing tonight? No need to merge accounts lol."
+  },
+  {
+   "to": "my partner",
+   "message": "Wanna try the three goals thing tonight? Curious if we’d pick any of the same ones."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 4.0
+}

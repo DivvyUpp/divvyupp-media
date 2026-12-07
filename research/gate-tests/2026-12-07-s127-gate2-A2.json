@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This is our 401(k) argument lol. They checked more and traded more, but they didn’t bail."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, apparently checking the 401(k) isn't the problem. It's what I do after I check 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This is our 401(k) argument lol. They checked more and traded more, but they didn’t bail."
+  },
+  {
+   "to": "my partner",
+   "message": "Okay, apparently checking the 401(k) isn't the problem. It's what I do after I check 😂"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

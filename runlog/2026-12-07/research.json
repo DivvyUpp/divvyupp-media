@@ -73,6 +73,32 @@
      "path": "backlog.md"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-07T16:27:48-05:00",
+   "finished_at": "2026-12-07T17:02:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3 served the Create pass: couples money tests and checklists are 3x+ at 3 watchlist accounts, and outside the strongest couples beat is one question both partners answer separately, then two different answers (concept 02's step 3). Study bank: 2 of 5 new pitches passed the blind guess test (S126 wives out-earning husbands and divorce, 1990s cohort; S127 checking returns weekly vs twice a year); S125, S128, S129 were guessed. No backlog bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p3",
+     "path": "research/2026-12-07-p3.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pitch notes",
+     "path": "research/gate-tests/2026-12-07-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-07-p3-guess-tests.txt"
+    }
+   ]
   }
  ]
 }

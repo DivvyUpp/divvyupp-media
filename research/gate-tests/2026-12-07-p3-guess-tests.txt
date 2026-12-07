@@ -1,0 +1,8 @@
+Blind guess test, research 2026-12-07 pass 3 (PLAYBOOK Contrast-pair rule 9; never overridden).
+A fresh subagent that had never seen the studies got only each opening line plus "each video is about a real research study and ends with a suggestion". It used no search and opened no files.
+
+S125 (Busse, Israeli & Zettelmeyer, repair-shop price matching): guessed "the sister is more likely to hear yes" (medium) and named the paper. RIGHT, so the row fails.
+S126 (Schwartz & Gonalons-Pons, relative earnings and divorce): guessed "the marriage where she out-earns him is more likely to end; the link may be weaker in younger couples" (medium; named Bertrand, Kamenica & Pan 2015). WRONG on the main guess: for couples married in the 1990s there was no significant difference. The row passes. (The hedge about younger couples is noted; the stated direction is the wrong one.)
+S127 (Beshears, Choi, Laibson & Madrian, aggregated returns disclosure): guessed "he ends up with more in stocks" (high; named Thaler et al. 1997). WRONG: no significant difference in stock share; the weekly checker traded more. The row passes.
+S128 (Andreoni, Nikiforakis & Stoop, misdelivered letters): guessed "the envelope at the rich house comes back more" (high) and named the paper. RIGHT, so the row fails.
+S129 (Desai et al., price-transparency tool): guessed "her spending went up a little; the tool didn't lower it" (medium) and named the paper. RIGHT, so the row fails.

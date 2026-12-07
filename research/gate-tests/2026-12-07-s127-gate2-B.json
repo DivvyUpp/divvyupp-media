@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 24.3,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "My partner who checks their investing app a lot",
+    "message": "Apparently checking isn't the problem. It's the trading after you check."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner who checks their investing app a lot",
+    "message": "Apparently checking isn't the problem. It's the 'while I'm in here…' part."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My partner who checks their investing app a lot",
+   "message": "Apparently checking isn't the problem. It's the trading after you check."
+  },
+  {
+   "to": "My partner who checks their investing app a lot",
+   "message": "Apparently checking isn't the problem. It's the 'while I'm in here…' part."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

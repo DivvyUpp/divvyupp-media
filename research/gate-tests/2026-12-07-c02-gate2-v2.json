@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try the top-three thing tonight? No peeking till we both write ours."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wanna write down our top three money goals separately and compare tonight? I’m curious what we’d both put."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try the top-three thing tonight? No peeking till we both write ours."
+  },
+  {
+   "to": "my partner",
+   "message": "Wanna write down our top three money goals separately and compare tonight? I’m curious what we’d both put."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 3.0
+}
