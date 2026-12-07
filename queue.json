@@ -1684,7 +1684,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "approved",
     "post_date": "2026-12-06",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-06.md",
@@ -1697,6 +1697,8 @@
     "caption": "Daycare is $1,800 a month. \"Half each,\" he says. She does every pickup. After their other bills, he has $4,500 left and she has $1,500.\n\n3 ways to split it, worst to best (our ranking):\n3. Half each: $900 each. She keeps $600.\n2. By income: $1,200 and $600. She still keeps only $900.\n1. By what's left: he has 3 times more left, so he pays 3 times more. $1,350 and $450. Both keep 70%.\n\nSend this to your partner before the next daycare bill.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#couplesfinance #daycare #parenting #moneytalk #personalfinance",
     "tiktok_caption": "Daycare is $1,800 a month. \"Half each,\" he says. She does every pickup. After their other bills, he has $4,500 left and she has $1,500.\n\n3 ways to split it, worst to best (our ranking):\n3. Half each: $900 each. She keeps $600.\n2. By income: $1,200 and $600. She still keeps only $900.\n1. By what's left: he has 3 times more left, so he pays 3 times more. $1,350 and $450. Both keep 70%.\n\nSend this to your partner before the next daycare bill.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#couplesfinance #daycare #parenting #moneytalk #personalfinance",
     "note": "Backlog #2 alternative scene (income gap, monthly cost). Length test: 45 s vs C07 64 s, same couple format and ranking. Srini approved the script 2026-12-06. Whisper matches the script; zone check clean; Gate 3 combined 54.9 pass (weakest: story, reaction, turn).",
-    "gate3_score": 54.9
+    "gate3_score": 54.9,
+    "not_before": "21:30",
+    "approved_note": "Srini 2026-12-06: \"Yes, post at 10\" (10 pm slot, manual post-routine fire at 21:57)."
   }
 ]
