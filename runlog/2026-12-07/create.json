@@ -1,0 +1,33 @@
+{
+ "run": "create",
+ "date": "2026-12-07",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-07T06:28:00-05:00",
+   "finished_at": "2026-12-07T07:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Weekly review W49: 26 Reels, avg 1,367 views (ahead), 2 Instagram landings (target 20, behind), 2 sign-ups / 2 bank links; Growth Tracker updated. Postmortems: a-no-questions, c-money-date and P01 refuted, b-one-income supported on one share. Nothing queued: S115 and S97 dropped on the blind guess test; concept 24 (forgettable spending) passed Gates 2-3 (64.3 / 56.8) but failed the fresh check twice (54.9 s, card breaks off mid-Reel, term drift), sent to Srini as your call.",
+   "outputs": [
+    {
+     "label": "Hypothesis card and weekly review",
+     "path": "hypotheses/2026-12-07.md"
+    },
+    {
+     "label": "Weekly funnel",
+     "path": "funnel/2026-W49.json"
+    },
+    {
+     "label": "Learnings",
+     "path": "learnings.md"
+    },
+    {
+     "label": "Gate 3 (C24)",
+     "path": "research/gate-tests/2026-12-07-c24-gate3-r2.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}

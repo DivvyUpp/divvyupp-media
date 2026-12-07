@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 15.7,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try this with last week's spending? I bet the delivery fees are the part we'd actually want to cut."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try this together? I'm curious how much we spend on delivery fees alone."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try this with last week's spending? I bet the delivery fees are the part we'd actually want to cut."
+  },
+  {
+   "to": "my partner",
+   "message": "Want to try this together? I'm curious how much we spend on delivery fees alone."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 5.0
+}

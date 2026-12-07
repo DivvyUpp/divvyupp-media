@@ -89,6 +89,23 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
   Among D01-D04 the order was inverse: D02 scored highest (45.8) with 0 sends, D01 lowest (31.4) with the most (5.2/1k).
 - **Goal layer:** 0 Instagram landings on divvyupp.com on 2026-12-05 (`funnel/custom-2026-12-05_2026-12-05.json`).
 
+## Update 2026-12-07 (weekly review W49, 72 h reads)
+- **W49 scorecard** (`funnel/2026-W49.json`, targets W49): 26 Reels posted (target 5); avg 1,367 views per Reel
+  (target 400, ahead; C02 split-ranked alone 11,117); mean skip 38.1% (target ≤ 65%, on track); Instagram landings on
+  divvyupp.com **2** (target 20, behind); sign-ups 2 and bank links 2, all sources (targets 2 and 1, on track / ahead);
+  followers 6 → 10. Views grew ~7x week on week; the bridge to the site still doesn't move.
+- **Refuted at 72 h:** 2026-12-03-p01-birthdays (C02 mold on a parent dilemma, 0 sends on 1,118 reached): one more
+  Reel for the existing rule "the C02 mold off the income gap is watched but not sent". 2026-12-02-a-no-questions
+  (couples artifact, 7.4 sends/1k, skip 36.3%, a narrow miss on every bar; 68 s, avg watch 0.33 of length) and
+  2026-12-02-c-money-date (0 sends, skip 47.9%, saves 11.2/1k: a ritual card gets saved, not sent).
+  **Supported, exploratory:** 2026-12-02-b-one-income (1 share on 109 reached): too thin to count.
+- **Early reads (d1) on the income gap with a new shared cost are well under C02:** c07-flights 2.0, c08-daycare 2.4,
+  c19-one-paycheck 1.0 sends/1k, all with skip 25-42%. If they stay there at 72 h, the income-gap rule needs
+  narrowing to C02's exact frame (who pays what of the same bills), not any cost on an income-gap couple.
+- **Grader calibration (n = 31, 100+ reached):** experience score vs sends/1k Spearman +0.19 (t 1.06, no signal), vs
+  skip -0.40 (t -2.34, p ~0.03). Still a weak skip predictor and no sends predictor. n < 50: the YouTube-trained
+  weights are not re-tested yet.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

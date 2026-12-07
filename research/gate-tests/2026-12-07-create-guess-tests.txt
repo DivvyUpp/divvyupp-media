@@ -1,0 +1,7 @@
+Create p1 2026-12-07, fresh blind readers (opening line only + "real study, ends with a suggestion").
+S115 opening B: "'You need a budget,' she tells him. She has one. He doesn't. Thirteen weeks later, who spent less?"
+  Guess: having a budget made little or no difference; they spent about the same (alt: less only in budgeted categories). Confidence low. No study named. -> RIGHT direction: FAIL (rule 9).
+S97 opening: "Couple one: he has a credit card she's never seen. Couple two: they both have one. Which couple is worse off?"
+  Guess: couple one worse off (secrecy, not the money); alt: couple two. Confidence low-medium. Named Garbinsky, Gladstone et al. 2020 (JCR). -> direction of the reveal (one secret as bad as two): FAIL.
+C24 opening (artifact format, recorded only): '"We never waste money," he says. So she pulls up their last seven days.'
+  Guess: small forgettable charges add up; review weekly together. Medium. Broadly right (not a gate for this format).

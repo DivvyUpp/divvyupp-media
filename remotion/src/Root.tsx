@@ -4,6 +4,7 @@ import {X01PayingToFeelBad, X01Cover, END_X01} from './X01PayingToFeelBad';
 import {C20SurpriseBills, C20Cover, END_C20} from './C20SurpriseBills';
 import {C12Runway, C12Cover, END_C12} from './C12Runway';
 import {C25GuiltFree, C25Cover, END_C25} from './C25GuiltFree';
+import {C24Forgettable, C24Cover, END_C24} from './C24Forgettable';
 import {S44Sisters, S44Cover, END_S44} from './S44Sisters';
 import {Composition} from 'remotion';
 import {S10Person, END_S10P, S10Cover} from './S10Person';
@@ -121,6 +122,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="X01Cover" component={X01Cover} durationInFrames={1} {...V}/>
   <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>
   <Composition id="C25Cover" component={C25Cover} durationInFrames={1} {...V}/>
+  <Composition id="C24Forgettable" component={C24Forgettable} durationInFrames={END_C24} {...V}/>
+  <Composition id="C24Cover" component={C24Cover} durationInFrames={1} {...V}/>
   <Composition id="S44Sisters" component={S44Sisters} durationInFrames={END_S44} {...V}/>
   <Composition id="S44Cover" component={S44Cover} durationInFrames={1} {...V}/>
 </>);
