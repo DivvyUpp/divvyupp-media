@@ -4,7 +4,7 @@
   "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
   "speed": 1.2,
   "max_gap": 0.25,
-  "note": "EXPLORE: couple re-cut of x02 (budgeting-app complaint #4, constant fixing), Srini 2026-12-07 after x01's solo opening missed (157 reached, 52% skip vs couples Reels 1,000+ and 25-33%). Variable: two-person tension opening on the same complaint and the same product half. Product facts per Srini: DivvyUpp detects every income in checking (both paychecks) and sorts fixed vs flexible; user moves a wrong one. No shared-partner feature is implied (one household number). Illustrative numbers only.",
+  "note": "EXPLORE: couple re-cut of x02 (budgeting-app complaint #4, constant fixing), Srini 2026-12-07 after x01's solo opening missed (157 reached, 52% skip vs couples Reels 1,000+ and 25-33%). Variable: two-person tension opening on the same complaint and the same product half. Product facts per Srini: DivvyUpp detects every income in checking (both paychecks) and sorts fixed vs flexible; user moves a wrong one. No shared-partner feature is implied (one household number). Illustrative numbers only. Close changed 2026-12-07 17:03 to the new site headline ('We keep you on track.').",
   "scenes": [
     {
       "text": "[upbeat, quick pace] Sunday night. He's fixing their budget app. Again. \"Why is the car payment under shopping?\" She fixed it yesterday."
@@ -28,7 +28,7 @@
       "text": "[upbeat, quick pace] Spend smart every day. Hit your savings goal every month."
     },
     {
-      "text": "[upbeat, quick pace] You decide how much to save. We figure out how to get you there."
+      "text": "[upbeat, quick pace] You decide how much to save. We keep you on track."
     }
   ]
 }

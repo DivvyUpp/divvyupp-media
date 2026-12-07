@@ -14,7 +14,7 @@ const RAW = wordsJson as Word[];
 const W = makeWords(RAW, [[44, 44, 'DivvyUpp']]);
 const GROUPS = makeLines(W);
 const HL = makeHL(W, ['Again.', 'shopping?"', 'yesterday.', 'Forty-seven', 'Sunday.', 'okay', 'babysit', 'both', 'sorts', 'Bills', 'Flexible',
-  'wrong?', 'tap.', 'house,', 'safe', 'smart', 'day.', 'month.', 'decide', 'there.']);
+  'wrong?', 'tap.', 'house,', 'safe', 'smart', 'day.', 'month.', 'decide', 'track.']);
 const {at, ln, end} = clock(RAW);
 export const END_X03 = end + 60;
 const S2 = at(19) - 6, S3 = at(37) - 6, S4 = at(52) - 6, S5 = at(75) - 6, S6 = at(91) - 6, S7 = at(101) - 6;
@@ -175,7 +175,7 @@ const End: React.FC = () => {
     <AbsoluteFill>
       <At y={640} p={sp(f, S7 + 4, soft)}><div style={{display: 'flex', flexDirection: 'column', gap: 18}}>
         <Note title="You decide how much to save." p={sp(f, ln(101), bounce)}/>
-        <Note title="We figure out how to get you there." p={sp(f, ln(107), bounce)}/>
+        <Note title="We keep you on track." p={sp(f, ln(107), bounce)}/>
       </div></At>
       <Duo him="happy" her="happy" y0={960} h0={420}/>
       <Center y={1420}><Tag p={sp(f, ln(109), bounce)} t="divvyupp.com · free in beta" orange size={36}/></Center>
