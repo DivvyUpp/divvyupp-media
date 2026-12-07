@@ -81,6 +81,13 @@
           "permalink": "https://www.instagram.com/p/DgoFvn3hFAv"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-06T20:57:48-05:00",
+      "finished_at": "2026-12-06T20:57:59-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing approved to post yet (9pm slot): the only approved entry, 2026-12-06-c08-daycare, has not_before 21:30 ET and this slot ran at 20:57 ET, so it was left for a later slot."
     }
   ]
 }
