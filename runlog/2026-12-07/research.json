@@ -1,0 +1,78 @@
+{
+ "run": "research",
+ "date": "2026-12-07",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-07T05:58:00-05:00",
+   "finished_at": "2026-12-07T06:12:59-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked whether complaint-mirror openings (Srini's new budgeting-app lane; x01 posts today) meet the proof bar: no watchlist Short with a complaint-led title reaches 3x, and the outside winners blame the struggle, not the app. Added explore bet #25 (self-blame mirror, read against x01) and removed old #20. Study bank: S115 (an app's budgeting feature didn't change spending) gate1-pass, S116-S119 guessed, and S97 now gate1-pass after its full text was found.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-07.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-07-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-07.csv"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-07/preflight-research-p1.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-07T11:27:58-05:00",
+   "finished_at": "2026-12-07T12:35:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2 checked the next Create concept's topic (18, baby budget rehearsal). Parent and one-income money titles are 3x+ at 4 watchlist accounts, but the direct 'can we afford a baby' Short ran 1.0x. Outside, the strongest beat is one couple's 'on paper vs real life'. Study bank: 0 of 5 new pitches pass (S120-S124 all guessed, 4 papers named). No backlog bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p2",
+     "path": "research/2026-12-07-p2.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-07-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-07-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    }
+   ]
+  }
+ ]
+}

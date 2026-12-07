@@ -1654,7 +1654,8 @@
     "posted_at": "2026-12-06T19:00:29-05:00",
     "youtube_postproxy_id": "3wtPwb4",
     "youtube_url": "https://www.youtube.com/watch?v=ZoqVyjtFjCs",
-    "youtube_id": "ZoqVyjtFjCs"
+    "youtube_id": "ZoqVyjtFjCs",
+    "media_id": "18651291385019606"
   },
   {
     "kind": "main",
@@ -1680,7 +1681,8 @@
     "posted_at": "2026-12-06T15:59:30-05:00",
     "youtube_postproxy_id": "6MtMzKW",
     "youtube_url": "https://www.youtube.com/watch?v=Irom4ZHrRBQ",
-    "youtube_id": "Irom4ZHrRBQ"
+    "youtube_id": "Irom4ZHrRBQ",
+    "media_id": "18121069571022590"
   },
   {
     "kind": "main",
@@ -1706,11 +1708,12 @@
     "posted_at": "2026-12-06T21:59:25-05:00",
     "youtube_postproxy_id": "w9tPvLv",
     "youtube_url": "https://www.youtube.com/watch?v=sR-FGpsqYcE",
-    "youtube_id": "sR-FGpsqYcE"
+    "youtube_id": "sR-FGpsqYcE",
+    "media_id": "18479458981139148"
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-07",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-07-x01.md",
@@ -1722,6 +1725,13 @@
     "hook": "\"I pay this app $10 a month... and every week it just goes, 'you went over.'\"",
     "caption": "\"So I pay this app $10 a month... and every week it just goes, 'you went over.'\"\n\nBeing told you overspent doesn't put a dollar in savings. Flip the order:\n1. Set your savings goal first.\n2. Your bills are already counted.\n3. What's left is your spending money, day by day.\n\nGo over one day? The rest of the week adjusts. Your goal doesn't. (Illustrative example: a $45-a-day plan, a $60 dinner, the rest of the week drops to $40, and a quiet day lifts it back up.)\n\nSpend smart every day. Hit your savings goal every month.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#budgeting #personalfinance #savingmoney #moneytips #budgetapp",
     "tiktok_caption": "\"So I pay this app $10 a month... and every week it just goes, 'you went over.'\"\n\nBeing told you overspent doesn't put a dollar in savings. Flip the order:\n1. Set your savings goal first.\n2. Your bills are already counted.\n3. What's left is your spending money, day by day.\n\nGo over one day? The rest of the week adjusts. Your goal doesn't. (Illustrative example: a $45-a-day plan, a $60 dinner, the rest of the week drops to $40, and a quiet day lifts it back up.)\n\nSpend smart every day. Hit your savings goal every month.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#budgeting #personalfinance #savingmoney #moneytips #budgetapp",
-    "approved_note": "Srini approved v3 in chat 2026-12-07 02:09 ET: post the morning of 2026-12-07 (first slot, about 9am)."
+    "approved_note": "Srini approved v3 in chat 2026-12-07 02:09 ET: post the morning of 2026-12-07 (first slot, about 9am).",
+    "instagram_postproxy_id": "xltkqen",
+    "instagram_url": "https://www.instagram.com/p/Dgpl4MihN6W",
+    "instagram_id": "Dgpl4MihN6W",
+    "posted_at": "2026-12-07T09:00:24-05:00",
+    "youtube_postproxy_id": "54te6oR",
+    "youtube_url": "https://www.youtube.com/watch?v=hjDwjKclKUA",
+    "youtube_id": "hjDwjKclKUA"
   }
 ]

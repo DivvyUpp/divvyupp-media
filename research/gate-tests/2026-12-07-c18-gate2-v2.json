@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 65.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try this for a month and see what our budget actually feels like?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "What do you think about trying this for a month before we start trying for a baby?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Could we try this for a month and see what our budget actually feels like?"
+  },
+  {
+   "to": "my partner",
+   "message": "What do you think about trying this for a month before we start trying for a baby?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

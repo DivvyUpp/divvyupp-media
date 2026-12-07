@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Should we try this with last week? I'm curious what we paid for and already forgot about."
+   },
+   "visual_hook": 1
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Should we try this on our last week? I like that dinner out isn’t automatically the problem lol."
+   },
+   "visual_hook": 1
+  }
+ ],
+ "visual_hook": 1.0,
+ "combined": 56.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "Should we try this with last week? I'm curious what we paid for and already forgot about."
+  },
+  {
+   "to": "my partner",
+   "message": "Should we try this on our last week? I like that dinner out isn’t automatically the problem lol."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

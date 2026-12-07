@@ -1,0 +1,25 @@
+Blind guess tests, research 2026-12-07 pass 1 (PLAYBOOK Contrast-pair rule 9). One fresh subagent, no tools, given only
+the planned opening line of each pitch, told "it is about a real study and ends with a suggestion".
+
+S115 (budgeting feature in an app, Common Cents Lab x Clarity Money): "Same app, same habits. She sets a weekly budget and
+  gets told how she's tracking; he only sees a list of what he spent. Thirteen weeks later, who spent less?"
+  Guess: "the budget-setter spends less, but only by a little, fading over the 13 weeks" (low; no study named). WRONG (no
+  difference; budgeters spent 1.3-1.4x what they planned) -> PASS.
+S116 (paying a friend back vs paying the shop, Jung & Redden, JCR 2026): "Same $20 lunch, same friend. She taps her card
+  for her share at the till; he lets his friend cover the bill and pays her back after. Who felt better about the money
+  they spent?"
+  Guess: "he, the one who paid his friend back, felt better" (low). RIGHT -> FAIL.
+S117 (finfluencers, Kakhbod et al.): "Two friends take stock tips from social media. She follows an account with 50,000
+  followers; he follows one with 500. Whose tipster is more likely to actually know what they're doing?"
+  Guess: "the 500-follower account; antiskilled tipsters attract more followers; contrarian strategy pays" (medium-high;
+  named Kakhbod, Kazempour, Livdan & Schuerhoff). RIGHT -> FAIL.
+S118 (selective college pay edge, Mountjoy & Hickman): "Same grades, same two acceptance letters. She went to the
+  flagship; he went to the less selective state school down the road. Ten years out, who's earning more?"
+  Guess: "roughly the same earnings" (medium; named Dale & Krueger). RIGHT -> FAIL.
+S119 (bankruptcy flag removal, Dobbie et al.): "Both filed for bankruptcy years ago. This year the mark vanished from her
+  credit report; his stays on for three more years. A few years later, who is more likely to be employed and earning
+  more?"
+  Guess: "her credit improves, employment and earnings barely change" (medium-high; named Dobbie, Goldsmith-Pinkham,
+  Mahoney & Song). RIGHT -> FAIL.
+
+S97 was not re-tested: its guess test passed on 2026-12-05 p1 (`research/gate-tests/2026-12-05-guess-tests.txt`).

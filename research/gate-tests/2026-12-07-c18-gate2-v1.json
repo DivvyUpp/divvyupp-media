@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 32.8,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Should we try this for a month and see what our budget actually feels like?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "What if we tried this for a month with our actual daycare quote and saw how it felt?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Should we try this for a month and see what our budget actually feels like?"
+  },
+  {
+   "to": "my partner",
+   "message": "What if we tried this for a month with our actual daycare quote and saw how it felt?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 4.0
+}

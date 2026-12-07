@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Lol our grocery budget is definitely a guess. Wanna check what we actually spent last month?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The budgeters didn't spend any less lol. Wanna check what we actually spent last month before we set ours?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Lol our grocery budget is definitely a guess. Wanna check what we actually spent last month?"
+  },
+  {
+   "to": "my partner",
+   "message": "The budgeters didn't spend any less lol. Wanna check what we actually spent last month before we set ours?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

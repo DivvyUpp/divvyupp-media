@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-07-c24-forgettable",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Content-playbook concept 24, 'Find money you spend but don't enjoy' (calc, illustrative), built as written with the Spending Happiness Audit card (1 necessary, 2 meaningful, 3 forgettable, repeats redirected). $20 a day x 365 = $7,300 a year. The couple is illustrative. Gate 2 rewrite (scene) after v1 failed 15.7. v3 (after cold review): tighter, priced forgettable items $7 + $4 + $9 = $20 a day; Gate 2 64.3. v4 (fresh-check fix round): the forgettable items are shared (no blame on one partner), card = three piles + a total strip, explicit send line.",
+ "scenes": [
+  {
+   "text": "\"We never waste money,\" he says. So she pulls up their last seven days."
+  },
+  {
+   "text": "Three piles. Only one is where the money's hiding."
+  },
+  {
+   "text": "Necessary: rent, groceries, gas. Meaningful: her yoga. His dinner with his brother. Both stay."
+  },
+  {
+   "text": "So where's the waste? Neither can name a thing."
+  },
+  {
+   "text": "What's left: a seven-dollar delivery fee. A four-dollar snack. A nine-dollar add-on. Neither of them can picture one."
+  },
+  {
+   "text": "That's the forgettable pile. About twenty dollars, every day."
+  },
+  {
+   "text": "[surprised] Seven thousand three hundred dollars a year. They go quiet."
+  },
+  {
+   "text": "[warm] \"Okay,\" she says. \"We cut those. Not each other's meaningful.\""
+  },
+  {
+   "text": "Screenshot the three piles, and send this to your partner."
+  }
+ ]
+}

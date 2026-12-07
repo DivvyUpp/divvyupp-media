@@ -1,0 +1,8 @@
+Blind guess test, research 2026-12-07 pass 2 (PLAYBOOK Contrast-pair rule 9; never overridden).
+A fresh subagent that had never seen the studies got only each opening line plus "it is about a real study and ends with a suggestion". It used no search and opened no files.
+
+S120 (Bailey, Byker, Patel & Ramnath, California paid family leave): guessed "the sister who returned early has the bigger paycheck; the leave-taker works and earns less" (medium-high) and named the paper. RIGHT, so the row fails.
+S121 (Avdic & Karimi, Swedish daddy month): guessed "the couple where the dad took the month is more likely to split" (low-medium) and named the paper. RIGHT, so the row fails.
+S122 (Choukhmane, auto-enrollment): guessed "the auto-enrolled coworker isn't clearly ahead; about the same" (low). RIGHT: the gap was 5% at 36 months and not significant. The row fails.
+S123 (Kivetz & Keinan, regret over frugality): guessed "the cheap-cabin sister regrets more" (high) and named the paper. RIGHT, so the row fails.
+S124 (Kleven, Landais & Søgaard, adoptive vs birth mothers): guessed "about the same hit" (high) and named the paper. RIGHT, so the row fails.

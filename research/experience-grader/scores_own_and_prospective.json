@@ -228,6 +228,38 @@
    "skip": 0.405,
    "sends_per_1k": 1.8,
    "read": "72h 2026-12-06 (scored 2026-12-06 on the posted audio, Whisper transcript)"
+  },
+  {
+   "id": "2026-12-02-a-no-questions",
+   "experience_score": 54.3,
+   "reach": 1076,
+   "skip": 0.363,
+   "sends_per_1k": 7.4,
+   "read": "72h 2026-12-07 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-02-c-money-date",
+   "experience_score": 48.6,
+   "reach": 267,
+   "skip": 0.479,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-07 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-03-p01-birthdays",
+   "experience_score": 47.2,
+   "reach": 1118,
+   "skip": 0.325,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-07 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-02-b-one-income",
+   "experience_score": 50.0,
+   "reach": 109,
+   "skip": 0.385,
+   "sends_per_1k": 9.2,
+   "read": "72h 2026-12-07 (Gate 3 experience score from the card, not re-graded on posted audio)"
   }
  ],
  "prospective_logged_2026-11-30": [

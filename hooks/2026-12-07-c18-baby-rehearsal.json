@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-07-c18-baby-rehearsal",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Content-playbook concept 18 (Financially rehearse having a baby), calc, illustrative. The couple, the $1,450 daycare quote, $550 other costs, tires and wedding are our example; the four-step rehearsal is the playbook's editorial tool. $2,000 x 6 = $12,000. Gate 2 v1 32.8 fail (instruction-led); v2 scene rewrite 65.8 pass. v1 voice ran 75 s; v3 tightened script 58.5 pass.",
+  "scenes": [
+    {
+      "text": "[confident] \"We make good money. We're ready for a baby,\" he says. [skeptical] She says: prove it. Six months, living like the baby's already here."
+    },
+    {
+      "text": "Their four-step baby budget rehearsal. Step four settles it."
+    },
+    {
+      "text": "One: price the baby. Daycare, fourteen fifty. Diapers, formula, insurance, five fifty. Two thousand a month."
+    },
+    {
+      "text": "Two: every payday, it moves to savings first."
+    },
+    {
+      "text": "[happy] Three: live on what's left. Month one, easy. Month two, he's picking out names."
+    },
+    {
+      "text": "[tense] Month three, new tires: four hundred comes back out of the baby money. Month five, a wedding weekend goes on the credit card."
+    },
+    {
+      "text": "[serious] Four: count every dip. Two. On paper, ready. In real life, not yet."
+    },
+    {
+      "text": "\"Okay,\" he says. \"What do we cut?\" Takeout once a week, fifty a month for the car. Second run: zero dips."
+    },
+    {
+      "text": "[warm] Send this to your partner if you're planning a family."
+    }
+  ]
+}
