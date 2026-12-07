@@ -102,29 +102,76 @@ const How: React.FC = () => {
   );
 };
 
-// 19-31 s: the example. $45 today, a $60 dinner, tomorrow dips to $41, a quiet day brings it back.
+// 19-31 s: the example, as the landing page's phone shows it: a savings goal, a week of daily limits, one day over,
+// and the rest of the week adjusting. Illustrative: $45/day plan; Wed dinner $60 ($15 over); Thu-Sat drop to $40;
+// a quiet Thursday ($20) lifts Fri and Sat to $50. The savings goal never moves.
+const DAYS = ['Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const BAR_H = 300, MAXV = 62;
+const Phone: React.FC = () => {
+  const f = useCurrentFrame();
+  const kDinner = sp(f, ln(66), soft), kDrop = sp(f, ln(72), soft), kQuiet = sp(f, ln(80), soft), kUp = sp(f, ln(84), soft);
+  const lim = (i: number) => i < 2 ? 45 : 45 - 5 * Math.min(kDrop, 1) + (i >= 3 ? 10 * Math.min(kUp, 1) : 0);
+  const spent = (i: number) => i === 0 ? 45 : i === 1 ? 60 * Math.min(kDinner, 1) : i === 2 ? 20 * Math.min(kQuiet, 1) : 0;
+  const day = f >= ln(84) ? 3 : f >= ln(72) ? 2 : f >= ln(66) ? 1 : 0;
+  const status = f >= ln(84) ? 'Back on track' : f >= ln(66) ? 'Adjusting your plan' : 'On track';
+  const caption = f >= ln(84) ? 'Friday · now $50 safe to spend' : f >= ln(80) ? 'Thursday · spent $20 of $40' : f >= ln(72) ? 'Thursday · now $40 safe to spend'
+    : f >= ln(66) ? 'Wednesday · spent $60, $15 over' : 'Tuesday · $45 safe to spend';
+  const note = f >= ln(72) ? 'The rest of the week adjusts. Your goal doesn’t.' : f >= ln(66) ? 'Wednesday, dinner goes $15 over your number.'
+    : 'You set the goal. We work out what’s safe each day.';
+  const pin = sp(f, S4 + 2, bounce);
+  return (
+    <div style={{width: 600, background: C.ink, borderRadius: 70, padding: 16, boxShadow: '0 30px 60px rgba(40,20,10,0.25)',
+      opacity: Math.min(pin * 1.6, 1), transform: `translateY(${(1 - Math.min(pin, 1)) * 80}px)`}}>
+      <div style={{background: '#F4F1EC', borderRadius: 56, padding: '34px 26px 26px', position: 'relative'}}>
+        <div style={{position: 'absolute', top: 14, left: '50%', marginLeft: -60, width: 120, height: 30, borderRadius: 15, background: C.ink}}/>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 20, marginBottom: 16}}>
+          <div style={{display: 'flex', alignItems: 'center', gap: 10, fontSize: 30, fontWeight: 800}}>
+            <div style={{width: 38, height: 38, borderRadius: 10, background: C.orange}}/>DivvyUpp</div>
+          <div style={{fontSize: 24, fontWeight: 700, background: WHITE, borderRadius: 999, padding: '6px 16px'}}>{['Tue, Dec 1', 'Wed, Dec 2', 'Thu, Dec 3', 'Fri, Dec 4'][day]}</div>
+        </div>
+        <div style={{background: WHITE, borderRadius: 26, padding: '18px 22px', marginBottom: 14}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <span style={{fontSize: 26, fontWeight: 600, color: GREY}}>Savings goal</span>
+            <span style={{fontSize: 22, fontWeight: 800, borderRadius: 999, padding: '4px 14px', color: status === 'Adjusting your plan' ? C.orange : C.ink,
+              background: status === 'Adjusting your plan' ? C.tint : '#EEE7DF'}}>{status}</span>
+          </div>
+          <div style={{fontSize: 76, fontWeight: 800, letterSpacing: -2, lineHeight: 1.05}}>$1,000</div>
+          <div style={{fontSize: 24, fontWeight: 600, color: GREY}}>For December</div>
+        </div>
+        <div style={{background: WHITE, borderRadius: 26, padding: '18px 22px 16px'}}>
+          <div style={{fontSize: 22, fontWeight: 700, color: GREY, marginBottom: 6}}>Spent · Limit · $45/day plan</div>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', height: BAR_H + 80}}>
+            {DAYS.map((d, i) => {
+              const L = lim(i), S = spent(i), over = S > L + 0.5;
+              return (
+                <div key={d} style={{width: 88, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+                  <div style={{fontSize: 24, fontWeight: 800, color: over ? C.orange : C.ink, marginBottom: 4}}>${Math.round(i <= 2 && S > 0 ? (i === 2 && kQuiet < 0.05 ? L : S) : L)}</div>
+                  <div style={{position: 'relative', width: 64, height: BAR_H * Math.max(L, S) / MAXV}}>
+                    <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: BAR_H * L / MAXV, borderRadius: 12, border: `3px solid ${i === day ? C.ink : '#D9D1C8'}`,
+                      boxSizing: 'border-box', background: '#F4F1EC'}}/>
+                    <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: BAR_H * S / MAXV, borderRadius: 12, background: over ? C.orange : C.ink}}/>
+                  </div>
+                  <div style={{marginTop: 8, fontSize: 22, fontWeight: 800, borderRadius: 999, padding: '2px 10px', color: i === day ? WHITE : GREY,
+                    background: i === day ? C.ink : 'transparent'}}>{d}</div>
+                </div>
+              );
+            })}
+          </div>
+          <div style={{textAlign: 'center', fontSize: 26, fontWeight: 800, marginTop: 12, color: f >= ln(66) && f < ln(72) ? C.orange : C.ink}}>{caption}</div>
+        </div>
+        <div style={{marginTop: 14, background: C.ink, color: WHITE, borderRadius: 22, padding: '16px 20px', fontSize: 26, fontWeight: 700, lineHeight: 1.25}}>{note}</div>
+      </div>
+    </div>
+  );
+};
 const Example: React.FC = () => {
   const f = useCurrentFrame();
-  const dinner = sp(f, ln(66), bounce), tmr = sp(f, ln(70), bounce);
-  const tmrVal = f >= ln(84) ? '$45' : f >= ln(72) ? '$41' : '$45';
   return (
     <AbsoluteFill>
       <TopLabel t="ILLUSTRATIVE EXAMPLE"/>
-      <At y={640}><div style={{display: 'flex', gap: 24}}>
-        <Stat label="Safe to spend today" value="$45"/>
-        <div style={{flex: 1, opacity: Math.min(dinner * 1.6, 1), transform: `translateY(${(1 - Math.min(dinner, 1)) * 40}px)`, display: 'flex'}}>
-          <Stat label="Dinner" value="$60" sub="$15 over" orange/></div>
-      </div></At>
-      <At y={920} p={tmr}><Float amp={3} period={90}><div style={{background: WHITE, borderRadius: 26, padding: '22px 28px', boxShadow: SHADOW}}>
-        <div style={{fontSize: 30, fontWeight: 600, color: GREY}}>{f >= ln(80) ? 'After a quiet day' : 'Tomorrow'}</div>
-        <div style={{fontSize: 96, fontWeight: 800, letterSpacing: -2, color: tmrVal === '$41' ? C.orange : C.ink, lineHeight: 1.05}}>{tmrVal}</div>
-        <div style={{fontSize: 30, fontWeight: 500, color: GREY}}>{f >= ln(80) ? 'back where it was' : 'a little lower, to cover dinner'}</div>
-      </div></Float></At>
-      <div style={{position: 'absolute', left: GRID.l, top: 1215, display: 'flex', flexDirection: 'column', gap: 14, alignItems: 'flex-start'}}>
-        <Tag p={sp(f, ln(86), bounce)} t="No red bars" size={34}/>
-        <Tag p={sp(f, ln(89), bounce)} t="Just tomorrow’s plan" orange size={34}/>
-      </div>
-      <One who="her" mood={f >= ln(80) ? 'happy' : f >= ln(66) ? 'worried' : 'neutral'} y={1220} h={400} x={600} changedAt={f >= ln(80) ? ln(80) : ln(66)}/>
+      <div style={{position: 'absolute', left: GRID.l, top: 620}}><Phone/></div>
+      <div style={{position: 'absolute', left: 700, top: 760}}><Tag p={sp(f, ln(89), bounce)} t="Just tomorrow’s plan" orange size={30}/></div>
+      <One who="her" mood={f >= ln(84) ? 'happy' : f >= ln(66) ? 'worried' : 'neutral'} y={880} h={300} x={710} changedAt={f >= ln(84) ? ln(84) : ln(66)}/>
     </AbsoluteFill>
   );
 };
