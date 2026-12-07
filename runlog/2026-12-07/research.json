@@ -1,0 +1,44 @@
+{
+  "run": "research",
+  "date": "2026-12-07",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-07T05:58:00-05:00",
+      "finished_at": "2026-12-07T06:12:59-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Asked whether complaint-mirror openings (Srini's new budgeting-app lane; x01 posts today) meet the proof bar: no watchlist Short with a complaint-led title reaches 3x, and the outside winners blame the struggle, not the app. Added explore bet #25 (self-blame mirror, read against x01) and removed old #20. Study bank: S115 (an app's budgeting feature didn't change spending) gate1-pass, S116-S119 guessed, and S97 now gate1-pass after its full text was found.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-07.md"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-07-guess-tests.txt"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-07.csv"
+        },
+        {
+          "label": "Pain language",
+          "path": "research/pain-language.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-07/preflight-research-p1.json"
+        }
+      ]
+    }
+  ]
+}
