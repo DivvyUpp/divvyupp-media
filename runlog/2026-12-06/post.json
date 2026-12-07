@@ -55,6 +55,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post yet (6pm slot): the only approved entry, 2026-12-06-c07-flights, has not_before 18:30 ET and this slot ran at 17:57 ET, so it was left for a later slot."
+    },
+    {
+      "started_at": "2026-12-06T18:57:00-05:00",
+      "finished_at": "2026-12-06T19:03:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted 2026-12-06-c07-flights (approved, not_before 18:30) to Instagram and YouTube Shorts via Postproxy. TikTok is paused in post_postproxy.ENABLED, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-06-c07-flights",
+          "hook": "\"Half each,\" he says about the flights home. He'll have $3,100 left. She'll be $400 short.",
+          "status": "posted",
+          "file": "reels/2026-12-06-c07-flights.mp4",
+          "permalink": "https://www.instagram.com/p/DgoFvn3hFAv"
+        }
+      ]
     }
   ]
 }
