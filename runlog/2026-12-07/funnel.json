@@ -14,6 +14,19 @@
      "path": "funnel/2026-W49.json"
     }
    ]
+  },
+  {
+   "started_at": "2026-12-07T06:34:17-05:00",
+   "finished_at": "2026-12-07T06:34:17-05:00",
+   "status": "ok",
+   "trigger": "manual",
+   "summary": "Funnel one-day export for 2026-12-06: wrote funnel/custom-2026-12-06_2026-12-06.json.",
+   "outputs": [
+    {
+     "label": "Funnel export",
+     "path": "funnel/custom-2026-12-06_2026-12-06.json"
+    }
+   ]
   }
  ]
 }
