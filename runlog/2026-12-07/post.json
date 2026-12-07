@@ -1,0 +1,32 @@
+{
+  "run": "post",
+  "date": "2026-12-07",
+  "attempts": [
+    {
+      "started_at": "2026-12-07T08:58:00-05:00",
+      "finished_at": "2026-12-07T09:03:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9am slot: posted 2026-12-07-x01-paying-to-feel-bad to Instagram and YouTube Shorts via Postproxy. TikTok is paused, not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-07-x01-paying-to-feel-bad",
+          "hook": "\"I pay this app $10 a month... and every week it just goes, 'you went over.'\"",
+          "status": "posted",
+          "file": "reels/2026-12-07-x01-paying-to-feel-bad.mp4",
+          "permalink": "https://www.instagram.com/p/Dgpl4MihN6W"
+        }
+      ]
+    }
+  ]
+}
