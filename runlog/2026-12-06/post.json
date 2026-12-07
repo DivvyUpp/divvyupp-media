@@ -88,6 +88,32 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "Nothing approved to post yet (9pm slot): the only approved entry, 2026-12-06-c08-daycare, has not_before 21:30 ET and this slot ran at 20:57 ET, so it was left for a later slot."
+    },
+    {
+      "started_at": "2026-12-06T21:57:21-05:00",
+      "finished_at": "2026-12-06T22:02:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Posted 2026-12-06-c08-daycare (approved, not_before 21:30) to Instagram and YouTube Shorts via Postproxy. TikTok is paused in post_postproxy.ENABLED, so not sent.",
+      "outputs": [
+        {
+          "label": "Queue",
+          "path": "queue.json"
+        },
+        {
+          "label": "Experiment log",
+          "path": "experiment-log.csv"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-06-c08-daycare",
+          "hook": "Daycare: $1,800 a month. \"Half each,\" he says. She does every pickup.",
+          "status": "posted",
+          "file": "reels/2026-12-06-c08-daycare.mp4",
+          "permalink": "https://www.instagram.com/p/DgoaPLFpSb2"
+        }
+      ]
     }
   ]
 }

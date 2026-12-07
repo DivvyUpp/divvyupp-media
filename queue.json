@@ -1684,7 +1684,7 @@
   },
   {
     "kind": "main",
-    "status": "approved",
+    "status": "posted",
     "post_date": "2026-12-06",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-06.md",
@@ -1699,6 +1699,13 @@
     "note": "Backlog #2 alternative scene (income gap, monthly cost). Length test: 45 s vs C07 64 s, same couple format and ranking. Srini approved the script 2026-12-06. Whisper matches the script; zone check clean; Gate 3 combined 54.9 pass (weakest: story, reaction, turn).",
     "gate3_score": 54.9,
     "not_before": "21:30",
-    "approved_note": "Srini 2026-12-06: \"Yes, post at 10\" (10 pm slot, manual post-routine fire at 21:57)."
+    "approved_note": "Srini 2026-12-06: \"Yes, post at 10\" (10 pm slot, manual post-routine fire at 21:57).",
+    "instagram_postproxy_id": "6MtM3oP",
+    "instagram_url": "https://www.instagram.com/p/DgoaPLFpSb2",
+    "instagram_id": "DgoaPLFpSb2",
+    "posted_at": "2026-12-06T21:59:25-05:00",
+    "youtube_postproxy_id": "w9tPvLv",
+    "youtube_url": "https://www.youtube.com/watch?v=sR-FGpsqYcE",
+    "youtube_id": "sR-FGpsqYcE"
   }
 ]
