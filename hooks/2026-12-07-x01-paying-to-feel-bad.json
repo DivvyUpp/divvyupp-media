@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-07-x01-paying-to-feel-bad",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.15,
+  "max_gap": 0.4,
+  "note": "EXPLORE slot (not a proven bet): budgeting-app complaint mirror, Srini 2026-12-07. Source: recurring 1-3 star review themes across budgeting apps ('paying to be told I overspent'); paraphrased, no competitor named. Solo version first; a couple version follows only after this one's numbers are in. Character: Style C 'her', annoyed (frustrated) resting face in the mirror (Srini picked annoyed over deadpan), happy on the payoff. Wording per Srini: 'you set your savings goal first' (DivvyUpp is read-only, never 'moves' money). Illustrative numbers: $45 safe today, $60 dinner, tomorrow's number dips, a quiet day brings it back. Close updated 2026-12-07 to the new tagline (payoff) and the new site headline (end line).",
+  "scenes": [
+    {
+      "text": "[sarcastic] So I pay this app ten bucks a month... and every week it just goes, \"you went over.\""
+    },
+    {
+      "text": "[sighs] Like... I know. I know. That's why I downloaded you."
+    },
+    {
+      "text": "[reassuring] Being told you overspent doesn't put a dollar in savings. So flip the order."
+    },
+    {
+      "text": "You set your savings goal first. Your bills are already counted. What's left is your spending money."
+    },
+    {
+      "text": "Say today's safe-to-spend is forty-five dollars, and dinner comes to sixty."
+    },
+    {
+      "text": "Tomorrow's number drops a little to cover it. Have a quiet day, and it climbs back. No red bars. Just tomorrow's plan."
+    },
+    {
+      "text": "[happy] Spend smart every day. Hit your savings goal every month."
+    },
+    {
+      "text": "You decide how much to save. We figure out how to get you there."
+    }
+  ]
+}
