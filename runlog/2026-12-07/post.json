@@ -67,6 +67,13 @@
           "permalink": "https://www.instagram.com/p/DgqfyNXhtJE"
         }
       ]
+    },
+    {
+      "started_at": "2026-12-07T17:57:43-05:00",
+      "finished_at": "2026-12-07T17:57:48-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "6pm slot: Nothing approved to post (the 6pm Reel, x03, already went out in the manual early fire at 5:24pm)."
     }
   ]
 }
