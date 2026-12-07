@@ -16,9 +16,9 @@ const GROUPS = makeLines(W);
 const HL = makeHL(W, ['money.', 'ready', 'prove', 'months,', 'four-step', 'rehearsal.', 'settles', 'price', '$1,450.', '$550.', '$2,000', 'savings', 'first.',
   'left.', 'easy.', 'names.', 'tires:', '$400', 'wedding', 'credit', 'dip.', 'Two.', 'paper,', 'not', 'yet.', 'cut?"', 'Takeout', '$50', 'zero', 'dips.', 'partner']);
 const {at, ln, end} = clock(RAW);
-export const END_C18 = end + 66;
+export const END_C18 = end + 120;
 const S2 = at(23) - 6, S3 = at(32) - 6, S4 = at(48) - 6, S5 = at(56) - 6, S6 = at(93) - 6, S7 = at(106) - 6, S8 = at(127) - 6;
-const SHEET = at(134) - 2, TAP = at(136) + 18;
+const SHEET = at(131) - 2, TAP = at(136) + 6, BACK = TAP + 24;
 
 const TITLE = 'Baby Budget Rehearsal';
 const ROWS: RowSpec[] = [
@@ -32,7 +32,7 @@ const fillsAt = (f: number) => [f >= ln(44) ? 1 : f >= ln(32) ? 0.6 : 0, f >= ln
   f >= ln(57) ? 1 : f >= ln(56) ? 0.6 : 0, f >= ln(97) ? 1 : f >= ln(93) ? 0.6 : 0];
 const hotAt = (f: number) => (f >= ln(93) ? 3 : f >= ln(56) ? 2 : f >= ln(48) ? 1 : f >= ln(32) ? 0 : -1);
 const stripAt = (f: number, done?: boolean) => (done || f >= ln(125) ? 'Run 2: 0 dips. Ready.' : f >= ln(101) ? 'Run 1: 2 dips. Not yet.'
-  : f >= ln(93) ? 'Run 1: counting dips…' : 'Step 4 settles it');
+  : f >= ln(93) ? 'A dip: savings pulled back, or a card used' : 'Step 4 settles it');
 
 // the card: arrives with its four empty slots already in it (no empty body), fills step by step
 const Card: React.FC<{arrive?: number; done?: boolean}> = ({arrive, done}) => {
@@ -120,12 +120,12 @@ const Price: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Card/></At>
-      <At y={1195} p={sp(f, ln(36), soft)}><Panel>
+      <At y={1250} p={sp(f, ln(36), soft)}><Panel>
         <Line t="Daycare quote" v="$1,450" p={sp(f, ln(36), bounce)}/>
-        <Line t="Diapers, formula, insurance" v="$550" p={sp(f, ln(39), bounce)}/>
+        <Line t="Diapers, formula, insurance" v="$550" p={sp(f, ln(42), bounce)}/>
         <Line t="Every month" v="$2,000" p={sp(f, ln(44), bounce)} total/>
       </Panel></At>
-      <Duo m={1} him="neutral" her="neutral" y1={1440} h1={220}/>
+      <Duo m={1} him="neutral" her="neutral" y1={1490} h1={170}/>
     </AbsoluteFill>
   );
 };
@@ -136,7 +136,7 @@ const Move: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Card/></At>
-      <At y={1195} p={sp(f, S4 + 2, soft)}><Panel pad="18px 28px">
+      <At y={1250} p={sp(f, S4 + 2, soft)}><Panel pad="18px 28px">
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
           <span style={{fontSize: 30, fontWeight: 800, color: C.ink}}>Payday</span>
           <span style={{fontSize: 28, fontWeight: 700, color: GREY}}>before anything else</span>
@@ -150,7 +150,7 @@ const Move: React.FC = () => {
             fontSize: 32, fontWeight: 700, color: f >= ln(54) ? WHITE : GREY}}>Savings {f >= ln(54) ? '+$2,000' : ''}</div>
         </div>
       </Panel></At>
-      <Duo m={1} him="neutral" her="happy" changedAt={ln(54)} y1={1440} h1={220}/>
+      <Duo m={1} him="neutral" her="happy" changedAt={ln(54)} y1={1460} h1={200}/>
     </AbsoluteFill>
   );
 };
@@ -161,10 +161,10 @@ const Live: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Card/></At>
-      <At y={1195} p={sp(f, S5 + 2, soft)}><Months cells={RUN1} label="Run 1" saved={SAVED1}/></At>
-      {f < ln(70) && <Say p={sp(f, ln(66), bounce)} who="him" text={'"Ava? Or Leo?"'} y={1395} size={34}/>}
-      {dip && <Center y={1400}><Tag p={sp(f, f >= ln(85) ? ln(85) : ln(72), bounce)} t={f >= ln(85) ? 'Month 5: wedding weekend on the card' : 'Month 3: new tires, $400 back out'} orange size={30}/></Center>}
-      <Duo m={1} him={dip ? 'worried' : 'happy'} her={dip ? 'worried' : 'happy'} changedAt={ln(72)} y1={1490} h1={160}/>
+      <At y={1250} p={sp(f, S5 + 2, soft)}><Months cells={RUN1} label="Run 1" saved={SAVED1}/></At>
+      {f < ln(70) && <Say p={sp(f, ln(66), bounce)} who="him" text={'"Ava? Or Leo?"'} y={1462} size={32}/>}
+      {dip && <Center y={1462}><Tag p={sp(f, f >= ln(85) ? ln(85) : ln(72), bounce)} t={f >= ln(85) ? 'Month 5: wedding weekend, $600 on the card' : 'Month 3: new tires, $400 back out'} orange size={30}/></Center>}
+      <Duo m={1} him={dip ? 'worried' : 'happy'} her={dip ? 'worried' : 'happy'} changedAt={ln(72)} y1={1530} h1={130}/>
     </AbsoluteFill>
   );
 };
@@ -174,12 +174,12 @@ const Count: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Card/></At>
-      <At y={1195}><Months cells={RUN1} label="Run 1" saved={SAVED1}/></At>
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1400, display: 'flex', gap: 16, justifyContent: 'center'}}>
+      <At y={1250}><Months cells={RUN1} label="Run 1" saved={SAVED1}/></At>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1462, display: 'flex', gap: 16, justifyContent: 'center'}}>
         <Tag p={sp(f, ln(98), bounce)} t="On paper: ready" size={30}/>
         <Tag p={sp(f, ln(101), bounce)} t="Real life: not yet" orange size={30}/>
       </div>
-      <Duo m={1} him={f >= ln(101) ? 'sad' : 'worried'} her="worried" changedAt={ln(101)} y1={1490} h1={160}/>
+      <Duo m={1} him={f >= ln(101) ? 'sad' : 'worried'} her="worried" changedAt={ln(101)} y1={1530} h1={130}/>
     </AbsoluteFill>
   );
 };
@@ -191,36 +191,37 @@ const Fix: React.FC = () => {
   return (
     <AbsoluteFill>
       <At y={640}><Card/></At>
-      {!second && <Say p={sp(f, ln(106), bounce)} who="him" text={'"Okay. What do we cut?"'} y={1215} size={40}/>}
-      {second && <At y={1195} p={sp(f, ln(123), soft)}><Months cells={RUN2} label="Run 2" saved={SAVED2}/></At>}
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: second ? 1400 : 1330, display: 'flex', gap: 14, justifyContent: 'center'}}>
+      {!second && <Say p={sp(f, ln(106), bounce)} who="him" text={'"Okay. What do we cut?"'} y={1250} size={40}/>}
+      {second && <At y={1250} p={sp(f, ln(123), soft)}><Months cells={RUN2} label="Run 2" saved={SAVED2}/></At>}
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: second ? 1462 : 1380, display: 'flex', gap: 14, justifyContent: 'center'}}>
         <Tag p={sp(f, ln(113), bounce)} t="Takeout: once a week" size={30}/>
         <Tag p={sp(f, ln(117), bounce)} t="Car fund: $50 a month" size={30}/>
       </div>
-      <Duo m={1} him={second ? 'happy' : 'neutral'} her={second ? 'happy' : 'neutral'} changedAt={ln(123)} y1={1490} h1={160}/>
+      <Duo m={1} him={second ? 'happy' : 'neutral'} her={second ? 'happy' : 'neutral'} changedAt={ln(123)} y1={1530} h1={130}/>
     </AbsoluteFill>
   );
 };
 // 59 s to the end: the finished card held, the send line, then the share sheet with a tap on Send
 const End: React.FC = () => {
   const f = useCurrentFrame();
-  const fade = interpolate(f, [SHEET - 4, SHEET + 6], [1, 0], CL);
+  const out = interpolate(f, [SHEET - 4, SHEET + 6], [1, 0], CL) + interpolate(f, [BACK, BACK + 10], [0, 1], CL);
   return (
     <AbsoluteFill>
-      {f >= SHEET - 4 && <ShareSheet start={SHEET} tap={TAP} title={TITLE} sub="4 steps · illustrative" thumbTop="6 months" thumbBottom="0 dips"
-        who="Your partner" whoSub="if you're planning a family" initials="US" w={880}/>}
-      <div style={{opacity: fade}}>
+      {f >= SHEET - 4 && f < BACK + 10 && <div style={{opacity: interpolate(f, [BACK, BACK + 8], [1, 0], CL)}}>
+        <ShareSheet start={SHEET} tap={TAP} title={TITLE} sub="4 steps · illustrative" thumbTop="Run 2" thumbBottom="0 dips"
+          who="Your partner" whoSub="if you're planning a family" initials="US" w={880}/></div>}
+      <div style={{opacity: Math.min(out, 1)}}>
         <At y={640}><Card done/></At>
-        <Center y={1230}><Tag p={sp(f, ln(127), bounce)} t="Send this to your partner" orange size={34}/></Center>
+        <Center y={1250}><Tag p={sp(f, ln(127), bounce)} t={f >= BACK ? 'Screenshot the four steps' : 'Send this to your partner'} orange size={34}/></Center>
       </div>
-      <Duo m={1} him="happy" her="happy" y1={1340} h1={300}/>
+      <Duo m={1} him="happy" her="happy" y1={1360} h1={290}/>
     </AbsoluteFill>
   );
 };
 
 const SFX: [string, number, number][] = ([
   ['pop', 2, 0.3], ['pop', ln(11), 0.4], ['pop', ln(15), 0.3], ['whoosh', S2, 0.4], ['pop', ln(28), 0.35], ['whoosh', S3, 0.3], ['pop', ln(36), 0.35],
-  ['pop', ln(39), 0.35], ['thud', ln(44), 0.4], ['whoosh', S4, 0.3], ['whoosh', ln(52), 0.35], ['whoosh', S5, 0.3], ['pop', ln(62), 0.35], ['pop', ln(65), 0.35],
+  ['pop', ln(42), 0.35], ['thud', ln(44), 0.4], ['whoosh', S4, 0.3], ['whoosh', ln(52), 0.35], ['whoosh', S5, 0.3], ['pop', ln(62), 0.35], ['pop', ln(65), 0.35],
   ['pop', ln(66), 0.3], ['thud', ln(72), 0.45], ['pop', ln(83), 0.3], ['thud', ln(86), 0.45], ['pop', ln(94), 0.3], ['thud', ln(97), 0.4], ['pop', ln(98), 0.3],
   ['pop', ln(101), 0.35], ['pop', ln(106), 0.3], ['pop', ln(113), 0.35], ['pop', ln(117), 0.35], ['whoosh', ln(123), 0.35], ['pop', ln(125), 0.45],
   ['pop', ln(127), 0.35], ['whoosh', SHEET, 0.35], ['pop', TAP, 0.45],
@@ -251,8 +252,8 @@ export const C18Cover: React.FC = () => (
       <div>"We're ready for a baby."</div><div>She said: <span style={{color: C.orange}}>prove it.</span></div>
     </div>
     <div style={{position: 'absolute', left: GRID.l, width: CW, top: 520}}>
-      <Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 0]} tight side="illustrative">
-        <Strip title="6 months. Step 4 settles it."/>
+      <Formula title={TITLE} rows={rowsAt(0, true)} fills={[1, 1, 1, 1]} tight side="illustrative">
+        <Strip title="Run 1: 2 dips. Run 2: 0 dips."/>
       </Formula>
     </div>
     <Duo m={1} him="confused" her="neutral" y1={1160} h1={420}/>
