@@ -139,7 +139,11 @@ const Phone: React.FC = () => {
           <div style={{fontSize: 24, fontWeight: 600, color: GREY}}>For December</div>
         </div>
         <div style={{background: WHITE, borderRadius: 26, padding: '18px 22px 16px'}}>
-          <div style={{fontSize: 22, fontWeight: 700, color: GREY, marginBottom: 6}}>Spent · Limit · $45/day plan</div>
+          <div style={{display: 'flex', gap: 22, alignItems: 'center', fontSize: 22, fontWeight: 700, color: GREY, marginBottom: 6}}>
+            <span style={{display: 'flex', alignItems: 'center', gap: 8}}><span style={{width: 18, height: 18, borderRadius: 5, background: C.ink}}/>Spent</span>
+            <span style={{display: 'flex', alignItems: 'center', gap: 8}}><span style={{width: 18, height: 18, borderRadius: 5, border: '3px solid #D9D1C8', boxSizing: 'border-box'}}/>Limit</span>
+            <span style={{display: 'flex', alignItems: 'center', gap: 8}}><span style={{width: 34, borderTop: `3px dashed ${C.grey}`}}/>$45/day plan</span>
+          </div>
           <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', height: BAR_H + 80}}>
             {DAYS.map((d, i) => {
               const L = lim(i), S = spent(i), over = S > L + 0.5;
@@ -150,6 +154,7 @@ const Phone: React.FC = () => {
                     <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: BAR_H * L / MAXV, borderRadius: 12, border: `3px solid ${i === day ? C.ink : '#D9D1C8'}`,
                       boxSizing: 'border-box', background: '#F4F1EC'}}/>
                     <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: BAR_H * S / MAXV, borderRadius: 12, background: over ? C.orange : C.ink}}/>
+                    <div style={{position: 'absolute', bottom: BAR_H * 45 / MAXV, left: -16, right: -16, borderTop: `3px dashed ${C.grey}`, opacity: 0.85}}/>
                   </div>
                   <div style={{marginTop: 8, fontSize: 22, fontWeight: 800, borderRadius: 999, padding: '2px 10px', color: i === day ? WHITE : GREY,
                     background: i === day ? C.ink : 'transparent'}}>{d}</div>
