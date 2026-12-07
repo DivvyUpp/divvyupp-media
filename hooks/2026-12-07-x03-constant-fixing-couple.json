@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-07-x03-constant-fixing-couple",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.25,
+  "note": "EXPLORE: couple re-cut of x02 (budgeting-app complaint #4, constant fixing), Srini 2026-12-07 after x01's solo opening missed (157 reached, 52% skip vs couples Reels 1,000+ and 25-33%). Variable: two-person tension opening on the same complaint and the same product half. Product facts per Srini: DivvyUpp detects every income in checking (both paychecks) and sorts fixed vs flexible; user moves a wrong one. No shared-partner feature is implied (one household number). Illustrative numbers only. Close changed 2026-12-07 17:03 to the new site headline ('We keep you on track.').",
+  "scenes": [
+    {
+      "text": "[upbeat, quick pace] Sunday night. He's fixing their budget app. Again. \"Why is the car payment under shopping?\" She fixed it yesterday."
+    },
+    {
+      "text": "[upbeat, quick pace] Forty-seven transactions to check, every Sunday. And they still can't answer one question: are we okay this month?"
+    },
+    {
+      "text": "[upbeat, quick pace] You shouldn't have to babysit your budget. Divvyup reads your bank and finds both paychecks."
+    },
+    {
+      "text": "[upbeat, quick pace] Then it sorts everything for you. Bills on one side. Flexible spending on the other."
+    },
+    {
+      "text": "[upbeat, quick pace] Got one wrong? Move it with a tap."
+    },
+    {
+      "text": "[upbeat, quick pace] Set one savings goal for the house, and it tells you what's safe to spend today."
+    },
+    {
+      "text": "[upbeat, quick pace] Spend smart every day. Hit your savings goal every month."
+    },
+    {
+      "text": "[upbeat, quick pace] You decide how much to save. We keep you on track."
+    }
+  ]
+}
