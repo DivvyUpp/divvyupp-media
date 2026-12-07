@@ -91,14 +91,15 @@ moments waiting for proof sit in `backlog.md` under "Pain moments needing proof"
 first, then spend what's safe today, guilt-free. Built by one of you 👇" with divvyupp.com below it. The last line
 of a Reel may echo its promise.
 
-**End line = the landing page's promise (Srini, 2026-11-24).** Someone who taps through from a Reel should land on
-the same promise they just heard. The site headline is "Know what you can safely spend — before you spend it." (with
-"Save first. Then see exactly what's safe to spend, every day." under it), so a Reel's closing line or end card is
-**"Know what you can safely spend — before you spend it."** (word for word as the site; Srini corrected the shortened
-"what's safe to spend" version on 2026-11-28) "Save first" is the mechanism: say it inside the Reel, never
-as the closing promise, and never in a way that implies DivvyUpp moves or holds money (it's read-only). Study Reels
-have no product line at all; this applies to formats that end on DivvyUpp. If the site headline changes, change
-this line to match.
+**End line = the landing page's promise (Srini, 2026-11-24; updated 2026-12-07).** Someone who taps through from a Reel
+should land on the same promise they just heard. The site headline is now "You decide how much to save. We figure out
+how to get you there." (checked on divvyupp.com 2026-12-07), so a Reel's closing line or end card is **"You decide how
+much to save. We figure out how to get you there."** (word for word as the site). The brand tagline (Srini,
+2026-12-07) is **"Spend smart every day. Hit your savings goal every month."**: use it as the payoff line just before
+the close. "Save first" is the mechanism: say it inside the Reel, never in a way that implies DivvyUpp moves or holds
+money (it's read-only). Study Reels have no product line at all; this applies to formats that end on DivvyUpp. If the
+site headline changes, change this line to match. (Old close, retired 2026-12-07: "Know what you can safely spend —
+before you spend it.")
 
 ## Founder series (Srini, 2026-11-28; master story 2026-11-29)
 A founder-led series in Srini's own voice. It runs alongside the other formats; it does not replace them. It is exempt
@@ -232,7 +233,7 @@ Current template (approved 2026-11-16), copy `hooks/2026-11-19-a.json`:
 - hook → **four-numbers `plan` scene** (income and fixed bills checked against bank history, savings you pick,
   safe-to-spend; replaces the old "flips the order" body section, `skip_flip: true`) → guide with **two `spends`**
   → payoff → `"ending": "rendered"` (guarantee + CTA in the same voice, new guarantee wording; the CTA line is
-  "Know what you can safely spend, before you spend it. Try it at Divvyup dot com." (changed 2026-11-24 to match the site headline) (in voice scripts always write the name "Divvyup": the voice spells out "divvyupp" as U-P-P; Srini chose this spelling 2026-11-20. On screen the brand is "DivvyUpp" and the web address is all lowercase, "divvyupp.com" (Srini, 2026-11-20).), which Srini prefers to the bare URL).
+  "You decide how much to save. We figure out how to get you there. Try it at Divvyup dot com." (changed 2026-12-07 to match the new site headline) (in voice scripts always write the name "Divvyup": the voice spells out "divvyupp" as U-P-P; Srini chose this spelling 2026-11-20. On screen the brand is "DivvyUpp" and the web address is all lowercase, "divvyupp.com" (Srini, 2026-11-20).), which Srini prefers to the bare URL).
 - Optional data-backed `stat` card in the hook (guess vs actual, or a %), only from a real, checked source shown
   on screen (e.g. C+R Research 2022: subscriptions guessed $86 vs actual $219; PYMNTS/LendingClub Sept 2023: 44% of
   >$100K earners live paycheck to paycheck). Never invent a statistic.
