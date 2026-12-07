@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, I kinda like the idea of test-driving a baby budget. Would you try this with me?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The trial run actually makes sense. Could we try it with our numbers?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 53.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, I kinda like the idea of test-driving a baby budget. Would you try this with me?"
+  },
+  {
+   "to": "my partner",
+   "message": "The trial run actually makes sense. Could we try it with our numbers?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.0
+}

@@ -28,6 +28,39 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-07T11:27:58-05:00",
+   "finished_at": "2026-12-07T13:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 18 (Baby Budget Rehearsal) as one couple's two runs. Gate 2 58.5, Gate 3 53.8 after the one fix round, zones clean, numbers checked, and it won the payoff comparison. The playbook quality score is 84/100 against the 85 bar, so it is borderline: sent to Srini as his call and not queued. No Study Reel: no gate1-pass row is left (S120-S124 all failed the guess test in research p2).",
+   "outputs": [
+    {
+     "label": "Hypothesis card (Pass 2)",
+     "path": "hypotheses/2026-12-07.md"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/C18BabyRehearsal.tsx"
+    },
+    {
+     "label": "Gate 3 r2",
+     "path": "research/gate-tests/2026-12-07-c18-gate3-r2.json"
+    },
+    {
+     "label": "Zone sheet",
+     "path": "runlog/2026-12-07/2026-12-07-c18-baby-rehearsal-zones.png"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-07-c18-baby-rehearsal",
+     "hook": "\"We make good money. We're ready for a baby,\" he says. She says: prove it.",
+     "status": "borderline_your_call"
+    }
+   ]
   }
  ]
 }
