@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-07-c02-alignment",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Content-playbook concept 02 (What researchers discovered about shared money; research: Olson, Rick, Small & Finkel, 'Common Cents', JCR 50(4) 2023, our S10 study; 230 engaged or newlywed couples randomized, two years). The couple, the rules, the goals and the truck are illustrative; the three-habit Financial Alignment Test is the playbook's editorial tool. Goal alignment is one of the three mechanisms the paper's abstract names. Gate 2 v1 41.5, v2 51.4 pass; v2 voice ran 66 s, tightened to v3.",
+  "scenes": [
+    {
+      "text": "[confident] \"We share one account! We're fine,\" he says. And research backs him: newlyweds told to merge their money were still as happy two years later. The others got less happy."
+    },
+    {
+      "text": "[curious] But one account didn't save these two. Three habits, with or without one. Number three is where they split."
+    },
+    {
+      "text": "One: you both see every bill. Two: one rule. Under a hundred, just buy it. Over, text first."
+    },
+    {
+      "text": "[playful] Three: each of you writes your top three goals. Alone. Then flip."
+    },
+    {
+      "text": "Hers: a house, a rainy-day fund, Japan. His: a new truck, retire at fifty-five, Japan."
+    },
+    {
+      "text": "[tense] That truck payment is her down payment. Same account, two different futures."
+    },
+    {
+      "text": "[warm] \"Okay,\" he says. \"Japan first. Then we talk truck.\""
+    },
+    {
+      "text": "Send this to your partner. Write your three tonight, then flip."
+    }
+  ]
+}

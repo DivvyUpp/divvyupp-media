@@ -61,6 +61,33 @@
      "status": "borderline_your_call"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-07T16:27:48-05:00",
+   "finished_at": "2026-12-07T17:10:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 02 (shared money: one account, two different top-3 goal lists). Gate 2 51.4, Gate 3 55.2 after a cover fix, zones clean, and it won the payoff comparison. Its playbook quality score was 80/100 after the one fix round (bar 85, all five gates pass), so it went to Srini as borderline and was not queued. Study Reel S127 passed Gate 2 (50.0) but its built opening failed the blind guess test, so it was dropped before the voice; S126 is left for the next pass (sample to confirm).",
+   "outputs": [
+    {
+     "label": "Hypotheses (pass 3)",
+     "path": "hypotheses/2026-12-07.md"
+    },
+    {
+     "label": "C02 composition",
+     "path": "remotion/src/C02Alignment.tsx"
+    },
+    {
+     "label": "C02 Gate 3",
+     "path": "research/gate-tests/2026-12-07-c02-gate3-r2.json"
+    },
+    {
+     "label": "C02 zone sheet",
+     "path": "runlog/2026-12-07/2026-12-07-c02-alignment-zones.png"
+    }
+   ],
+   "reels": []
   }
  ]
 }
