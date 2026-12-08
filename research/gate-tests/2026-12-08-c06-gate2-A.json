@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who just got promoted",
+    "message": "Saw this and thought of your promotion. The bit about not turning your whole raise into monthly payments is actually useful."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who just got promoted",
+    "message": "This made me think of your promotion—the part about enjoying the raise without adding another monthly bill is actually useful."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "a friend who just got promoted",
+   "message": "Saw this and thought of your promotion. The bit about not turning your whole raise into monthly payments is actually useful."
+  },
+  {
+   "to": "a friend who just got promoted",
+   "message": "This made me think of your promotion—the part about enjoying the raise without adding another monthly bill is actually useful."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

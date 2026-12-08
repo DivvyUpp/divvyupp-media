@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 37.1,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my friend who just got promoted",
+    "message": "Congrats again! The bit about not turning your whole raise into new bills was actually pretty smart."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who just got promoted",
+    "message": "Congrats again! The bit about keeping some of the raise for fun without turning it into another monthly bill was actually smart."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my friend who just got promoted",
+   "message": "Congrats again! The bit about not turning your whole raise into new bills was actually pretty smart."
+  },
+  {
+   "to": "a friend who just got promoted",
+   "message": "Congrats again! The bit about keeping some of the raise for fun without turning it into another monthly bill was actually smart."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

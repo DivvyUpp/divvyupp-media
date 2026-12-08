@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who just got promoted",
+    "message": "Congrats again! That bit about moving some of the raise to savings on payday actually seems useful."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my friend who just got promoted",
+    "message": "Congrats again! The part about setting up the transfer before the first bigger paycheck is actually smart."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who just got promoted",
+   "message": "Congrats again! That bit about moving some of the raise to savings on payday actually seems useful."
+  },
+  {
+   "to": "my friend who just got promoted",
+   "message": "Congrats again! The part about setting up the transfer before the first bigger paycheck is actually smart."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 3.0
+}
