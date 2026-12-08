@@ -1,0 +1,27 @@
+Blind guess tests, research 2026-12-08 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh subagent, no tools, given only the opening line and 'it is about a real study and ends with a suggestion'.
+
+S140
+Opening: Two friends buy their best friends the same $40 earbuds. Maya spends $12 more on paper and ribbon and wraps hers perfectly. Sam shoves his in a crumpled gift bag. Whose best friend likes the earbuds more?
+Guess: Sam's friend (crumpled bag) (high); named Rixom, Mas & Rixom (2020), named.
+Actual: see pitch file. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S141
+Opening: Twins graduate the same spring, same school, each owing $14,000 in student loans. Four years later, whose loan is more likely to have pushed back a wedding: the brother's or the sister's?
+Guess: the sister's (medium); named Bozick & Estacion (2014), named.
+Actual: see pitch file. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S142
+Opening: Two new moms, babies born the same year. The state opens a college savings account for Ava's baby, with money in it nobody can spend for 18 years. Jen's baby gets nothing. A few years later, which mom shows fewer signs of depression?
+Guess: Ava (the account mom) (high); named SEED for Oklahoma Kids, Huang & Sherraden, named.
+Actual: see pitch file. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S143
+Opening: Two brothers at the same state college. Mom and Dad cover Jake's $12,000 a year. Ryan pays his own way with loans and a 20-hour-a-week job. Who's more likely to actually finish the degree?
+Guess: Jake finishes, with lower grades (medium); named Hamilton (2013), named.
+Actual: see pitch file. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S144
+Opening: Two couples in their 60s, both with enough in the 401(k) to stop. Dan retires in June while Lisa keeps her job two more years. Mike and Ann both retire that same June, home together every day. Which marriage hits the rougher patch?
+Guess: Dan and Lisa (his retirement, her job) (medium); named Moen, Kim & Hofmeister (2001), named.
+Actual: see pitch file. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+

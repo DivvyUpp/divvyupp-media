@@ -73,6 +73,32 @@
      "path": "runlog/2026-12-08/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-08T16:27:40-05:00",
+   "finished_at": "2026-12-08T17:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Asked what renews the question at 4-5 s, since C26 and S136 failed Gate 3 on a late rehook. In three couples-money outliers (Gump), the 4 s beat is a second concrete fact, not a teaser line; there are no baselines, so it is not proven. Study bank: 0 of 5 pitches pass (S140-S144 all guessed, with the paper named). No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p3",
+     "path": "research/2026-12-08-p3.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-08-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-08-p3-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-08/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
