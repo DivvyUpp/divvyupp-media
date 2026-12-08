@@ -1,0 +1,37 @@
+{
+ "run": "create",
+ "date": "2026-12-08",
+ "attempts": [
+  {
+   "started_at": "2026-12-08T06:27:00-05:00",
+   "finished_at": "2026-12-08T07:07:19-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Postmortem: C25 guilt-free supported on sends and saves (13.7/1k each) but 61.5% skip. Nothing queued: S131 and S126 failed the blind guess test; content-playbook concept 04 passed Gates 2-3 (Gate 3 58.6, playbook 86/100) but failed the fresh check twice on house rules; C25 hook variant B failed the grader like A. C04 and C25B sent to Srini as 'your call'.",
+   "outputs": [
+    {
+     "label": "Hypotheses and cards",
+     "path": "hypotheses/2026-12-08.md"
+    },
+    {
+     "label": "C25 postmortem",
+     "path": "hypotheses/2026-12-01.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-08-create-p1-guess-tests.txt"
+    },
+    {
+     "label": "C04 cold review",
+     "path": "research/gate-tests/2026-12-08-c04-cold-review.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-08/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}
