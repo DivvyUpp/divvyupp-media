@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.9,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Hey, does the way we split bills feel fair to you? I realized we haven't talked about it in a while."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Do you feel like our bill split is fair? I want to hear what you think."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Hey, does the way we split bills feel fair to you? I realized we haven't talked about it in a while."
+  },
+  {
+   "to": "my partner",
+   "message": "Do you feel like our bill split is fair? I want to hear what you think."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

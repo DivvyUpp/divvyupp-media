@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-08-s136-bills-or-chores",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Study Reel S136. Gillespie, Peterson & Lever (2019), PLoS ONE 14(3) e0214204: 10,236 US adults in married or cohabiting different-gender relationships, 2008 online survey. Feeling shortchanged on shared expenses went with lower relationship satisfaction (standardized beta -0.25 / -0.26) than feeling shortchanged on housework (-0.16 / -0.18). Correlational; self-selected NBCNews.com readers. Maya, Jess and the evening scene are an illustrative example; the question is our tip, not the study's. 'Ten thousand' = 10,236 (said down, not up).",
+ "scenes": [
+  {
+   "text": "[playful] Maya says, \"I do all the cleaning.\" Jess says, \"I pay all the bills.\" Which one is in the unhappier relationship?"
+  },
+  {
+   "text": "[curious] It's not the one you'd guess."
+  },
+  {
+   "text": "A survey of ten thousand people in couples: feeling shortchanged on the bills went with a less happy relationship than feeling shortchanged on the chores."
+  },
+  {
+   "text": "So in that survey, people in Jess's shoes were less happy. Not because they paid more. Because it felt unfair."
+  },
+  {
+   "text": "That night, Jess asks him: \"Does the way we split the bills feel fair to you?\" He says: \"Honestly? No. Let's fix it.\""
+  },
+  {
+   "text": "[warm] Send this to your partner, and ask them too."
+  }
+ ]
+}

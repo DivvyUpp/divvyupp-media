@@ -1,0 +1,57 @@
+[
+ {
+  "understood_at_2s": "One woman feels stuck with the cleaning; the other feels stuck with the bills.",
+  "changed_by_5s": "Now I want to know why the bills might be the bigger fight. That's the one we keep having.",
+  "scroll_away_at": "I\u2019d finish it. The 2008 survey label makes me skeptical, but I want to hear how she brings it up.",
+  "would_share": "yes",
+  "dm": "Can we look at last month\u2019s spending together this weekend? I feel like we both earn enough that we shouldn\u2019t be this confused about where it all goes. I want to see whether the split feels fair to both of us.",
+  "to": "My partner",
+  "why": "The fairness question feels like a better opener than our usual \u2018where did all the money go?\u2019 But \u2018so it\u2019s Jess\u2019 makes one old survey sound like it can tell us who\u2019s unhappier.",
+  "fix": "Replace \u2018So it\u2019s Jess\u2019 with \u2018In that survey, people who felt shortchanged on bills reported less happy relationships than people who felt shortchanged on chores.\u2019",
+  "persona": "a two-income couple who earn well together and still argue about where the money went"
+ },
+ {
+  "understood_at_2s": "One woman does all the cleaning; the other pays all the bills.",
+  "changed_by_5s": "I thought it was a chores-versus-money debate. The question about who\u2019s unhappier made me want the answer. I guessed Maya.",
+  "scroll_away_at": "Around 31s, after he says \u2018Let\u2019s fix it.\u2019 I\u2019d already gotten the point.",
+  "would_share": "yes",
+  "dm": "This made me realize I don\u2019t actually know if our bill split feels fair to both of us. Can we look at it together this weekend?",
+  "to": "My partner",
+  "why": "I make good money, so I feel like I shouldn\u2019t complain about what I cover. But I\u2019m saving less than I expected, and I\u2019ve been doing the math in my head instead of talking about it.",
+  "fix": "Keep \u2018felt unfair\u2019 in the headline so it doesn\u2019t sound like paying more automatically makes you unhappier.",
+  "persona": "a high earner who 'should have more saved' at your income and age"
+ },
+ {
+  "understood_at_2s": "One person does all the cleaning, the other pays all the bills. I figured it was asking which gets old faster.",
+  "changed_by_5s": "Not yet. The 'not the one you'd guess' line kept me watching, but I already figured it was the bills. Our bills get paid, but there's barely anything left to save.",
+  "scroll_away_at": "I stayed to the end, though I almost scrolled at 'So it's Jess.' A survey can't tell me which of those two people is unhappier.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "why": "We live on one paycheck, so sending a Reel about who pays more would feel like a dig. What I actually want to talk about is how tight things feel for both of us.",
+  "fix": "Swap the closing question for: 'Does the way we handle money and chores feel fair to both of us?'",
+  "persona": "a single-income family with one good salary that doesn't leave much saved"
+ },
+ {
+  "understood_at_2s": "One woman does all the cleaning; the other pays all the bills. I figured I was supposed to pick who had it worse.",
+  "changed_by_5s": "I was still Team Maya. After getting the kids to bed, the last thing I want is to be the only one cleaning up.",
+  "scroll_away_at": "I almost swiped at the bar chart, but I stayed to hear how she brought it up.",
+  "would_share": "yes",
+  "dm": "Can we talk after bedtime about whether the bills AND the chores feel fair to both of us? Not trying to start a fight. I just don\u2019t want us quietly keeping score.",
+  "to": "my partner",
+  "why": "I\u2019d send it for the question at the end, not because I think the survey can tell us which of us has it worse.",
+  "fix": "Replace \u201cSo it\u2019s Jess\u201d with \u201cIn that survey, people who felt shortchanged on bills reported lower relationship happiness.\u201d",
+  "persona": "a parent juggling childcare and household bills"
+ },
+ {
+  "understood_at_2s": "One woman does all the cleaning; the other pays all the bills.",
+  "changed_by_5s": "I thought it was about dividing chores, then realized it was asking which split makes people more unhappy.",
+  "scroll_away_at": "I\u2019d finish it. I wanted to see how he\u2019d answer.",
+  "would_share": "yes",
+  "dm": "This made me realize we never actually talked about whether our bill split still feels fair. Does it feel fair to you?",
+  "to": "my partner",
+  "why": "My income\u2019s gone up since we set our split, and we\u2019ve mostly left it on autopilot. The Reel gives me an easy way to bring it up without making it a fight.",
+  "fix": "Replace \u201cSo it\u2019s Jess\u201d with \u201cIn the survey, people in Jess\u2019s shoes reported being less happy.\u201d",
+  "persona": "an early-career professional earning over $100K a few years after starting"
+ }
+]
