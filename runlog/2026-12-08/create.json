@@ -32,6 +32,37 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-08T11:27:49-05:00",
+   "finished_at": "2026-12-08T13:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Nothing queued. C26 (backlog #16, 'Just send me your half') passed Gates 2-3 (58.6 / 66.2) but failed the fresh check twice (cover promises a shortfall, first rehook at 8.6 s, lost the payoff comparison to S10), so it goes to Srini as your call. S136 (bills vs chores study) passed Gates 2-3 but its opening was guessed at Gate 3, so it was dropped.",
+   "outputs": [
+    {
+     "label": "Hypotheses and cards (Pass 2)",
+     "path": "hypotheses/2026-12-08.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-08-create-p2-guess-tests.txt"
+    },
+    {
+     "label": "C26 cold review",
+     "path": "research/gate-tests/2026-12-08-c26-cold-review.json"
+    },
+    {
+     "label": "S136 cold review",
+     "path": "research/gate-tests/2026-12-08-s136-cold-review.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-08/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

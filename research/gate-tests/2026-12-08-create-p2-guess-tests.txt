@@ -1,0 +1,13 @@
+Blind guess tests, Create pass 2, 2026-12-08 (PLAYBOOK Contrast-pair rule 9; never overridden). Fresh subagents, no tools.
+
+C26 (backlog #16, "Just send me your half", income-gap couple, groceries; ranking ours)
+  Before voice (opening line only): "50/50 isn't fair; split in proportion to income" (medium-high).
+  At Gate 3 (opening + frame 0): "split in proportion to income" (medium).
+  Both name #2 of our ranking, not the ending (#1, by what's left after bills); judged wrong as at C07's Gate 3 (2026-12-06). PASS, near miss.
+S136 (Gillespie, Peterson & Lever 2019: unfair bills vs unfair chores)
+  Opening B ("Maya: 'He never does the dishes.' Jess: 'I always end up paying.' One of these complaints hurts a
+  relationship more."): "Jess's money complaint hurts more" (medium), named Dew, Britt & Huston 2012 -> FAIL (opening dropped).
+  Opening C ("Maya: 'I do all the cleaning.' Jess: 'I pay all the bills.' Which one is in the unhappier relationship?"):
+  "fairness matters more; if one person, Maya" (low) -> wrong -> PASS; built.
+  Gate 3 (opening C with "says" + frame 0): "Jess, the one who pays the bills" (low), named Dew, Britt & Huston 2012 ->
+  right -> FAIL. Reel dropped; row set gate1-fail.
