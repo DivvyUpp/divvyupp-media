@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder—does our split feel fair to you?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "Hey, do you feel like our split is fair? Chores too, not just bills."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me wonder—does our split feel fair to you?"
+  },
+  {
+   "to": "my partner",
+   "message": "Hey, do you feel like our split is fair? Chores too, not just bills."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}
