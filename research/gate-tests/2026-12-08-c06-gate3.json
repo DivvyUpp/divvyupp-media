@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who just got promoted",
+    "message": "Congrats again! The bit about keeping the fun half from turning into monthly bills actually stuck with me."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who just got promoted",
+    "message": "Congrats again! The automatic payday transfer part sounded pretty useful."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 64.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who just got promoted",
+   "message": "Congrats again! The bit about keeping the fun half from turning into monthly bills actually stuck with me."
+  },
+  {
+   "to": "A friend who just got promoted",
+   "message": "Congrats again! The automatic payday transfer part sounded pretty useful."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "tell_someone"
+ ],
+ "instruction": 3.0
+}

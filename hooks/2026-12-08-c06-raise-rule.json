@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-08-c06-raise-rule",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Content-playbook concept 06, 'The danger of your first $100K' (calc, illustrative): the Raise Protection Rule as written (1 after-tax raise $1,500/month; 2 a portion for savings or debt, $750; 3 enjoy the rest, $750; 4 automate savings and don't commit all lifestyle money to recurring bills). Told as one person's scene (Priya, her sister by text). $750 x 12 = $9,000 a year. Gate 2 A 40.0, A2 58.6/60.0, final 58.5; cold review applied (sister's line cut). v2 (first take 61.5 s with ~1.1-1.4 s of air after each spoken step number): the card keeps the step numbers, the voice drops them (C04 lesson); 'says her sister' dropped from the bills line. v3 (v2 take 57 s): 'Then she sends the raise rule' and 'Her sister takes the credit' cut.",
+ "scenes": [
+  {
+   "text": "[excited] Priya just hit a hundred thousand. Fifteen hundred more a month. Six months later, she has nothing extra saved."
+  },
+  {
+   "text": "[curious] A bigger apartment. A new car payment. By June, every dollar of the raise has a due date."
+  },
+  {
+   "text": "[confused] \"I got a raise,\" she texts her sister, \"so why am I more stuck?\""
+  },
+  {
+   "text": "[playful] Her sister: \"Because you skipped step four.\""
+  },
+  {
+   "text": "After tax, the raise is fifteen hundred a month."
+  },
+  {
+   "text": "Savings or debt gets the first cut: seven fifty."
+  },
+  {
+   "text": "The other seven fifty is hers to enjoy. \"I did enjoy it,\" Priya says."
+  },
+  {
+   "text": "[serious] \"You turned all of it into bills that never stop.\""
+  },
+  {
+   "text": "Step four: savings move on payday by themselves, and the fun money never becomes a bill."
+  },
+  {
+   "text": "[happy] Next raise, Priya keeps seven fifty a month. Nine thousand a year."
+  },
+  {
+   "text": "[warm] Screenshot the raise rule, and send it to whoever just got promoted."
+  }
+ ]
+}

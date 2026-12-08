@@ -1,0 +1,5 @@
+Guess test, Create 2026-12-08 pass 3 (information only for the Artifact format, PLAYBOOK "Artifact format" item 3).
+Reel 2026-12-08-c06-raise-rule. Fresh subagent, given only the opening line and frame 0 (remotion/out/c06/u0.1.png, not committed).
+Opening: "Priya just hit a hundred thousand. Fifteen hundred more a month. Six months later, she has nothing extra saved."
+Guess: lifestyle creep (nicer apartment, car payment, takeout, subscriptions); takeaway: decide where the raise goes before it arrives, automatically move a fixed part (e.g. half, $750/month) to savings on payday. Confidence: medium.
+Verdict: RIGHT on the story and the move (medium). Recorded as information; not a gate for this format.
