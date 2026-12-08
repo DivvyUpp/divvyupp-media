@@ -1,0 +1,23 @@
+Blind guess tests, research pass 1, 2026-12-08 (PLAYBOOK Contrast-pair rule 9; never overridden).
+Readers: fresh subagents with no tools and no study name or result; given only the pair + planned opening +
+"it is about a real study and ends with a suggestion". Full pitches: research/2026-12-08-pitches.md (gate-tests/).
+
+S130 (choice overload meta-analysis, Scheibehenne et al. 2010)
+  Guess: "Ben (24 jams) leaves without buying" (high), named Iyengar & Lepper 2000, AND named the Scheibehenne 2010
+  meta-analysis finding ~zero as the caveat. The reader knows the reversal itself -> FAIL (guessable).
+S131 (wives' earnings and housework, Killewald & Gough 2010)
+  Guess: "Priya, who out-earns her husband, does more housework" (medium-high), named Bertrand, Kamenica & Pan 2015.
+  Wrong: the share-of-income effect vanishes once her own pay is modelled flexibly; her own pay tracks housework.
+  Only a generic "later papers dispute it" -> PASS.
+S132 (marriage wage premium, Killewald & Lundberg 2017)
+  Planned opening (married twin vs single twin at 35): guess "Marcus, the married twin" (high), named Antonovics &
+  Town 2004. Wrong guess, BUT the paper excludes never-married men and says it can't answer married-vs-single
+  (rule 10), so that opening can't be used.
+  Re-test with an answerable opening ("Two coworkers... Marcus marries at 30, Dev at 33. Does either get a raise out of
+  the wedding?"): guess "neither gets a real raise; the premium is selection" (low-medium) -> right direction -> FAIL.
+S133 (present bias in money vs effort, Augenblick, Niederle & Sprenger 2015)
+  Guess: "Leo (effort) breaks the plan; money stays consistent" (high), named the paper -> FAIL.
+S134 (NYC cab drivers' labor supply, Farber 2015)
+  Guess: "Sal drives longer" (medium), named Camerer et al. 1997, AND named Farber 2015 as the reversal -> FAIL.
+
+Result: 1 of 5 passes (S131).

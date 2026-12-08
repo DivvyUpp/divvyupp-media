@@ -1,0 +1,14 @@
+{"run": "research", "date": "2026-12-08", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-08T05:57:38-05:00", "finished_at": "2026-12-08T06:10:15-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Asked why C02 got sent (36.7/1k) and the later income-gap Reels didn't (1.0-2.4/1k). Watchlist couples Shorts break out on a quoted partner line, not on split explainers; new backlog #16 tests the higher earner's minimizing line as the opening. Study bank: 1 of 5 pitches passes (S131, breadwinner wives and housework). nber.org blocked.",
+  "outputs": [
+    {"label": "Research brief", "path": "research/2026-12-08.md"},
+    {"label": "Shorts pull", "path": "research/shorts-2026-12-08.csv"},
+    {"label": "Study pitches", "path": "research/gate-tests/2026-12-08-pitches.md"},
+    {"label": "Guess tests", "path": "research/gate-tests/2026-12-08-guess-tests.txt"},
+    {"label": "Backlog", "path": "backlog.md"},
+    {"label": "Pre-flight", "path": "runlog/2026-12-08/preflight-research-p1.json"}
+  ]
+}]}
