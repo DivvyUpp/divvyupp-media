@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "What do you think of splitting groceries based on what we each have left after bills?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I hadn't thought about splitting groceries based on what's left after bills. What do you think?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "What do you think of splitting groceries based on what we each have left after bills?"
+  },
+  {
+   "to": "my partner",
+   "message": "I hadn't thought about splitting groceries based on what's left after bills. What do you think?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

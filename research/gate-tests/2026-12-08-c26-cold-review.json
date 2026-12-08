@@ -1,0 +1,57 @@
+[
+ {
+  "understood_at_2s": "One of them wants the other to pay half. I don't know what for yet.",
+  "changed_by_5s": "The $1,200 grocery bill got me. That's the kind of number we see and immediately ask each other, 'What did we even buy?'",
+  "scroll_away_at": "I stayed, but almost swiped during the second split. The dollar amounts were starting to blur.",
+  "would_share": "yes",
+  "dm": "Can we try that last split with our actual numbers? Not saying anyone's wrong. I'm just tired of us both feeling like the money disappeared.",
+  "to": "My spouse, in a private DM.",
+  "why": "The 80% part clicked. I'd never thought to ask what percentage of our leftover money each of us gives up, instead of whether we paid the same amount.",
+  "fix": "Put all three splits on one card so I can compare what each person keeps without remembering the previous numbers.",
+  "persona": "a two-income couple who earn well together and still argue about where the money went"
+ },
+ {
+  "understood_at_2s": "One partner is asking the other to pay half. I don\u2019t know what for yet.",
+  "changed_by_5s": "When she goes quiet looking at her bank app, I want to know what $600 means to each of them.",
+  "scroll_away_at": "I\u2019d finish it. I want to see how the last split works.",
+  "would_share": "yes",
+  "dm": "Could we try this for groceries next month? I know I make good money, but I\u2019m not saving what I thought I would. I\u2019d like us to look at what we each have left after bills.",
+  "to": "my partner",
+  "why": "The 80% on both sides made it click. I can bring up the math without making it about who\u2019s bad with money.",
+  "fix": "Put the 50/50 comparison on one card: he pays 13% of what he has left; she pays 40%.",
+  "persona": "a high earner who 'should have more saved' at your income and age"
+ },
+ {
+  "understood_at_2s": "He wants her to pay half. I figured it was going to be about splitting bills.",
+  "changed_by_5s": "When she went quiet looking at her bank app, I wanted to see what she was seeing.",
+  "scroll_away_at": "Around 10 seconds, when it became a two-paycheck example.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "why": "I know that feeling of checking the balance after groceries, even with a good salary coming in. But there's no 'my half' coming from a second paycheck in our house. We're trying to figure out what we can save after the bills, not who pays for the groceries.",
+  "fix": "Add a final card for one-income households: 'One paycheck? Cover shared bills first, then agree on what goes to savings and what each person can spend.'",
+  "persona": "a single-income family with one good salary that doesn't leave much saved"
+ },
+ {
+  "understood_at_2s": "A couple is splitting a bill 50/50. I don't know what bill yet.",
+  "changed_by_5s": "The $1,200 grocery total and her going quiet make it feel like a conversation we could have at home.",
+  "scroll_away_at": "I\u2019d stay to the end. Once they show what each person has left after bills, I want to see the difference.",
+  "would_share": "yes",
+  "dm": "Can we try that last split for groceries next month? Let\u2019s look at what we each have left after bills and daycare.",
+  "to": "my partner",
+  "why": "The last example gives me a way to bring it up without making it about who\u2019s being cheap. I\u2019d send it even though the \u2018he picked the worst one\u2019 line might put my partner on the defensive.",
+  "fix": "Replace \u2018Most couples pick the worst one, and he just did\u2019 with \u2018Same bill, very different hit to each budget.\u2019",
+  "persona": "a parent juggling childcare and household bills"
+ },
+ {
+  "understood_at_2s": "He wants her to Venmo him half. I don't know why that's a problem yet.",
+  "changed_by_5s": "The $1,200 grocery bill and her going quiet made me wonder whether $600 hits them differently.",
+  "scroll_away_at": "I stayed, but almost swiped at 'most couples pick the worst one.' It felt a little preachy before I'd seen the numbers.",
+  "would_share": "yes",
+  "dm": "Wait, I actually like this better than splitting by salary. Want to run our numbers before the next Costco trip?",
+  "to": "My partner",
+  "why": "I make good money, so $600 can feel like a normal expense to me. Seeing that the same bill takes 40% of her leftover cash and only 13% of his made it click.",
+  "fix": "Replace 'most couples pick the worst one' with a side-by-side card showing $4,500 and $1,500 left after bills.",
+  "persona": "an early-career professional earning over $100K a few years after starting"
+ }
+]

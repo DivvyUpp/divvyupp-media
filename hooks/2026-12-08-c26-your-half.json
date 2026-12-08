@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-08-c26-your-half",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Backlog #16 (opening = the higher earner's minimizing line, vs C07/C08's neutral 'half each'), C02 mold on the income-gap couple, monthly cost = groceries. Our example, illustrative: after their other bills he has $4,500 left, she has $1,500. Groceries $1,200 a month. 3) Half each: $600 each -> he keeps $3,900, she keeps $900. 2) By income (he earns 2/3): $800 / $400 -> he keeps $3,700, she keeps $1,100. 1) By what's left (3:1): $900 / $300 -> he keeps $3,600, she keeps $1,200; both keep 80%. Ranking is ours.",
+ "scenes": [
+  {
+   "text": "[upbeat, quick pace] \"Just send me your half,\" he says. Groceries were twelve hundred. She opens her bank app and goes quiet."
+  },
+  {
+   "text": "[upbeat, quick pace] Three ways to split it. Most couples pick the worst one."
+  },
+  {
+   "text": "[upbeat, quick pace] After their other bills, he has forty-five hundred left. She has fifteen hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] Three, the worst: half each. She keeps nine hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: by income. Fairer, but she still keeps only eleven hundred."
+  },
+  {
+   "text": "[upbeat, quick pace] One: by what's left. He has three times more left, so he pays three times more. Both keep eighty percent."
+  },
+  {
+   "text": "[upbeat, quick pace] She shows him. He says, \"Okay. That's actually fair.\""
+  },
+  {
+   "text": "[upbeat, quick pace] Send this to your partner before the next grocery run."
+  }
+ ]
+}

@@ -38,6 +38,7 @@ import {C02SplitRanked, C02Cover, END_C02} from './C02SplitRanked';
 import {C07Flights, C07Cover, END_C07} from './C07Flights';
 import {C19OnePaycheck, C19Cover, END_C19} from './C19OnePaycheck';
 import {C08Daycare, C08Cover, END_C08} from './C08Daycare';
+import {C26YourHalf, C26Cover, END_C26} from './C26YourHalf';
 import {S106Autopay, S106Cover, END_S106} from './S106Autopay';
 import {C03WhoseSide, C03Cover, END_C03} from './C03WhoseSide';
 import {D01, D02, D03, D04, D05, P01, F01} from './DRanked';
@@ -95,6 +96,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C19Cover" component={C19Cover} durationInFrames={1} {...V}/>
   <Composition id="C08Daycare" component={C08Daycare} durationInFrames={END_C08} {...V}/>
   <Composition id="C08Cover" component={C08Cover} durationInFrames={1} {...V}/>
+  <Composition id="C26YourHalf" component={C26YourHalf} durationInFrames={END_C26} {...V}/>
+  <Composition id="C26Cover" component={C26Cover} durationInFrames={1} {...V}/>
   <Composition id="S106Autopay" component={S106Autopay} durationInFrames={END_S106} {...V}/>
   <Composition id="S106Cover" component={S106Cover} durationInFrames={1} {...V}/>
   <Composition id="C03WhoseSide" component={C03WhoseSide} durationInFrames={END_C03} {...V}/>
