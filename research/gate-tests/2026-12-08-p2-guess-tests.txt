@@ -1,0 +1,18 @@
+Blind guess tests, research pass 2, 2026-12-08 (PLAYBOOK Contrast-pair rule 9; never overridden).
+Readers: five fresh subagents with no tools, one per pitch, given only the pair + planned opening +
+"it is about a real study and ends with a suggestion". Full pitches: research/gate-tests/2026-12-08-p2-pitches.md.
+
+S135 (sunk cost and product use, Ashraf, Berry & Shapiro 2010)
+  Guess: "about equally likely; the price actually paid made no difference" (high), named the paper -> FAIL.
+S136 (fairness in shared expenses vs housework, Gillespie, Peterson & Lever 2019)
+  Guess: "Maya, the chores friend, is in the unhappier relationship" (medium); named chore-fairness work and Pew 2007;
+  mentioned Bertrand, Kamenica & Pan only as a less likely alternative. Wrong direction -> PASS.
+S137 (Norway child care expansion, Havnes & Mogstad 2011)
+  Guess: "about equally likely to be working; the spots replaced informal care" (medium), named the paper -> FAIL.
+S138 (student loan limits, Black, Denning, Dettling, Goodman & Turner 2023)
+  Guess: "Ana, who borrowed more, defaults less" (high), named the paper -> FAIL.
+S139 (payday and cognition, Carvalho, Meier & Wang 2016)
+  Guess: "Dana scores lower" (medium-high; wrong) but named Carvalho, Meier & Wang and its null as the caveat ->
+  FAIL (reader knows the reversal itself, as S130 and S134 on 2026-12-08 p1).
+
+Result: 1 of 5 passes (S136).

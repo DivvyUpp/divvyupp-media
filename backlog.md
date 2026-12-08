@@ -41,6 +41,7 @@ Pruned 2026-12-08 (research p1, [research/2026-12-08.md](research/2026-12-08.md)
 
 Pruned 2026-12-07 (research p1, [research/2026-12-07.md](research/2026-12-07.md)): **new explore bet added (now #25)**, a self-blame budgeting mirror, to read against today's x01 app-complaint mirror; complaint-led titles have no 3x+ outlier in 1,066 watchlist Shorts. **Old #20 removed** (take-a-side "who's right?" ending: leaning miss on our data, C03 8.6 vs C02 37.4 sends/1k on the same topic, plus a second outside miss on 2026-12-04 p2) to keep the backlog at 25. Old #21-#26 are now #20-#25. Proven order unchanged.
 
+Checked 2026-12-08 (research p2, [research/2026-12-08-p2.md](research/2026-12-08-p2.md)): no bets added or removed. #16 gets two more accounts using a quoted partner line on Instagram (Rachel Cruze 1.5M, Ramit 105K; no baselines, C) and is built in Create p2 as 2026-12-08-c26-your-half. The "quoted partner line" title format still needs proof (data missing). Order unchanged.
 Checked 2026-12-07 (research p2, [research/2026-12-07-p2.md](research/2026-12-07-p2.md)): no bets added or removed. #19 kill pass: the 3x+ parent outliers are identity/opinion videos, not spend breakdowns; still needs proof (data missing). Order unchanged.
 
 Checked 2026-12-05 (research p1, [research/2026-12-05.md](research/2026-12-05.md)): no bets added or removed. Notes on #1 (P01 0 shares at its first read) and #15 (follow benchmark). Order unchanged.
