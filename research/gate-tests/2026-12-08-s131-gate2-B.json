@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 25.7,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The split-by-hours thing is interesting. Want to try it this week?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The split the hours, not the paychecks bit makes sense. Want to try it this week?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The split-by-hours thing is interesting. Want to try it this week?"
+  },
+  {
+   "to": "my partner",
+   "message": "The split the hours, not the paychecks bit makes sense. Want to try it this week?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

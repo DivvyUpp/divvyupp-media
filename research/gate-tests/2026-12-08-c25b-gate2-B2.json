@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 12.9,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we try this on payday? I like the idea of setting aside car and holiday money before deciding what we can spend."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The part about counting trips and car repairs before figuring out what's left makes sense. Want to try it with our numbers on payday?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we try this on payday? I like the idea of setting aside car and holiday money before deciding what we can spend."
+  },
+  {
+   "to": "my partner",
+   "message": "The part about counting trips and car repairs before figuring out what's left makes sense. Want to try it with our numbers on payday?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 5.0
+}

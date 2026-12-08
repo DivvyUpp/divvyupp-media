@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.4,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we do this quick check before we book our next weekend away?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Can we do this quick math before we book our next weekend away?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 53.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we do this quick check before we book our next weekend away?"
+  },
+  {
+   "to": "My partner",
+   "message": "Can we do this quick math before we book our next weekend away?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 2.0
+}

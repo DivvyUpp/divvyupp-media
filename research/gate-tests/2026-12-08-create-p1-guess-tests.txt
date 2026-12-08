@@ -1,0 +1,22 @@
+Create 2026-12-08 pass 1: guess tests on final openings, before voice (PLAYBOOK Contrast-pair rule 9). Fresh subagents,
+opening line only + "it is about a real study and ends with a suggestion".
+
+S131 (Killewald & Gough 2010), script A2 opening:
+  "'You earn more than him? Now you'll be doing his laundry.' Her friend means it as a joke. Is she right?"
+  Guess: "the friend is mostly wrong ... what matters is her absolute income, not whether she earns more than him. As
+  her pay rises, her housework falls" (medium); named Killewald & Gough (2010), the paper itself. Alternative: friend right.
+  -> FAIL (right direction and twist, paper named). S131 dropped; row set gate1-fail. Script B (pans at 10pm) had already
+  failed Gate 2 (25.7).
+
+S126 (Schwartz & Gonalons-Pons 2016). Note: this pass's prompt also asked each reader for "one alternative guess",
+which the research protocol does not ask for. Verdicts below go by what the readers knew, as in S130/S134 (a reader
+who names the reversal itself fails the study whichever slot it sits in).
+  Mom opening: "She just got the offer that puts her ahead of her husband. Her mom says, 'Be careful. Men don't like
+  that.' Is her mom right?"
+  Main guess: "mom is partly right" (Folke & Rickne 2020; medium). Alternative: "the effect has faded ... newer data
+  finds it doesn't hold up; take the offer" (named Binder & Lam). -> FAIL (the reader knows the reversal).
+  Sister opening: "She's about to earn more than her husband. Her sister says, 'Turn it down. It's not worth the
+  fights.' Should she?"
+  Main guess: "partly real, the risk sits in traditional couples" (medium). Alternative named Schwartz & Gonalons-Pons
+  (2016), the paper itself, and its finding for marriages since the 1990s. -> FAIL.
+  S126 dropped; row set gate1-fail. No script was voiced.

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just started earning more than her boyfriend",
+    "message": "The laundry line made me think of you 😂 Also, splitting chores by hours actually makes sense."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just started earning more than her boyfriend",
+    "message": "The laundry joke made me think of you 😂 Split the hours, not the paychecks."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who just started earning more than her boyfriend",
+   "message": "The laundry line made me think of you 😂 Also, splitting chores by hours actually makes sense."
+  },
+  {
+   "to": "My friend who just started earning more than her boyfriend",
+   "message": "The laundry joke made me think of you 😂 Split the hours, not the paychecks."
+  }
+ ],
+ "weakest": [
+  "story",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

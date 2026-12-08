@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-08-c25b-coffee",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Hook A/B variant B of 2026-12-01-c25-guilt-free (PLAYBOOK 'Hook A/B pairs as main posts'): only the opening line, first frame and cover change. This spec voices the opening only; scripts/../splice joins it to A's mixed track at A's pause before 'Here's' (word 17), so the body audio is A's own take. Body text = hooks/2026-12-01-c25-guilt-free.json scenes 2-11. Numbers as A: $8,000 - $4,500 - $1,500 - $800 = $1,200/month; $277/week; $39/day (illustrative).",
+ "scenes": [
+  {"text": "[matter-of-fact] Eight thousand a month comes in. She still checks her balance before every coffee. She's missing one number."}
+ ],
+ "body_from": {"spec": "hooks/2026-12-01-c25-guilt-free.json", "audio": "remotion/public/c25.wav", "first_word_index": 17}
+}

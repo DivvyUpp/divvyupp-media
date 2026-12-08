@@ -6,6 +6,8 @@ import {X03ConstantFixingCouple, X03Cover, END_X03} from './X03ConstantFixingCou
 import {C20SurpriseBills, C20Cover, END_C20} from './C20SurpriseBills';
 import {C12Runway, C12Cover, END_C12} from './C12Runway';
 import {C25GuiltFree, C25Cover, END_C25} from './C25GuiltFree';
+import {C25BCoffee, C25BCover, END_C25B} from './C25BCoffee';
+import {C04ThreeNumbers, C04Cover, END_C04} from './C04ThreeNumbers';
 import {C24Forgettable, C24Cover, END_C24} from './C24Forgettable';
 import {C18BabyRehearsal, C18Cover, END_C18} from './C18BabyRehearsal';
 import {C02Alignment, C02ACover, END_C02A} from './C02Alignment';
@@ -130,6 +132,10 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="X03Cover" component={X03Cover} durationInFrames={1} {...V}/>
   <Composition id="C25GuiltFree" component={C25GuiltFree} durationInFrames={END_C25} {...V}/>
   <Composition id="C25Cover" component={C25Cover} durationInFrames={1} {...V}/>
+  <Composition id="C25BCoffee" component={C25BCoffee} durationInFrames={END_C25B} {...V}/>
+  <Composition id="C25BCover" component={C25BCover} durationInFrames={1} {...V}/>
+  <Composition id="C04ThreeNumbers" component={C04ThreeNumbers} durationInFrames={END_C04} {...V}/>
+  <Composition id="C04Cover" component={C04Cover} durationInFrames={1} {...V}/>
   <Composition id="C24Forgettable" component={C24Forgettable} durationInFrames={END_C24} {...V}/>
   <Composition id="C24Cover" component={C24Cover} durationInFrames={1} {...V}/>
   <Composition id="C18BabyRehearsal" component={C18BabyRehearsal} durationInFrames={END_C18} {...V}/>

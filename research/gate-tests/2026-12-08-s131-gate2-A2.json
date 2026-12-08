@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just started earning more than her boyfriend",
+    "message": "lol apparently your raise did not come with a laundry shift"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who just got a raise and now makes more than her boyfriend",
+    "message": "Lol apparently your raise did not come with a laundry subscription."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who just started earning more than her boyfriend",
+   "message": "lol apparently your raise did not come with a laundry shift"
+  },
+  {
+   "to": "My friend who just got a raise and now makes more than her boyfriend",
+   "message": "Lol apparently your raise did not come with a laundry subscription."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

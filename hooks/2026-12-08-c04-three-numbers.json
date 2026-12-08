@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-08-c04-three-numbers",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "note": "Content-playbook concept 04, 'Three numbers every couple should know' (calc, illustrative), the card as written: 1 available cash $8,000; 2 committed before payday (bills, essentials, savings) $7,300; 3 safe to spend $700; plus the next payday. Told as a couple's scene (Gate 2 v1 58.6). Committed before payday (the 15th): mortgage $2,900 + card bill $2,100 + car $450 + groceries and gas until payday $850 + savings moved before payday $1,000 = $7,300. $8,000 - $7,300 = $700. Weekend $900 > $700. Every figure is 'until payday' (C21 lesson, 2026-12-04). Roles: she books, he asks; she laughs at the end, nobody is the problem. Next payday: in 12 days (groceries and gas for those 12 days: $850). v3 (cold review, 2026-12-08): payday timeframe spoken and on the card, every committed bill itemised on the card, ending resolved without blame (same trip, the weekend after payday). v4 (takes ran 55 s with ~1 s of air after each spoken \"One,\"/\"Two,\"/\"Three,\"): the card keeps the numbers, the voice drops them. v4 take 1: Whisper heard \"move to savings\" as \"moved to\" (past tense would mean it already left the $8,000), so the line became \"the thousand going to savings\".",
+ "scenes": [
+  {
+   "text": "[upbeat] Eight thousand dollars in checking. \"We're fine,\" she says, booking a nine-hundred-dollar weekend away."
+  },
+  {
+   "text": "[curious] He asks, how much of that already has a job?"
+  },
+  {
+   "text": "Three numbers every couple should know. The third is the one your balance can't show you."
+  },
+  {
+   "text": "In the account, eight thousand."
+  },
+  {
+   "text": "Leaving in the twelve days before payday, the mortgage, card bill, car, groceries, and the thousand going to savings. Seventy-three hundred."
+  },
+  {
+   "text": "[surprised] So eight thousand was never eight thousand."
+  },
+  {
+   "text": "Safe to spend until payday, seven hundred. The weekend is nine hundred."
+  },
+  {
+   "text": "[happy] So they move it to the weekend after payday. Same trip."
+  },
+  {
+   "text": "[warm] Screenshot this. Then ask your partner, what's our third number?"
+  }
+ ]
+}

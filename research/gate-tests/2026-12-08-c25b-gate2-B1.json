@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 14.2,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we try this on payday? I don’t think we’ve been counting stuff like Christmas and car repairs in what we can spend."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try this on payday? I don’t think we’ve been counting stuff like Christmas and car repairs in our monthly budget."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we try this on payday? I don’t think we’ve been counting stuff like Christmas and car repairs in what we can spend."
+  },
+  {
+   "to": "my partner",
+   "message": "Want to try this on payday? I don’t think we’ve been counting stuff like Christmas and car repairs in our monthly budget."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 5.0
+}

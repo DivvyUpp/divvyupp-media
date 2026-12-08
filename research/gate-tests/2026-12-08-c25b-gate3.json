@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 11.4,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The bit about counting holiday spending and car repairs before we call anything extra actually makes sense. Wanna try it on payday?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The bit about setting aside money for car repairs and trips makes sense. Wanna try this with our numbers on payday?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 23.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The bit about counting holiday spending and car repairs before we call anything extra actually makes sense. Wanna try it on payday?"
+  },
+  {
+   "to": "my partner",
+   "message": "The bit about setting aside money for car repairs and trips makes sense. Wanna try this with our numbers on payday?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 5.0
+}
