@@ -8,7 +8,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from './kit';
-import {Box, Frost, Headline} from './reelkit';
+import {Box, Frost, Headline, ShareSheet} from './reelkit';
 import wordsJson from './words_c26.json';
 import {makeWords, makeLines, makeHL, clock, Duo, Pair, Say, Scene, Tag, Center, At, CW, WHITE, GREY, DIV, SOFT, usd,
   bounce, soft, sp, useCurrentFrame, interpolate, CL, ease, Float, C, fontFamily, GRID, Word} from './artifactkit';
@@ -19,14 +19,14 @@ const W = makeWords(RAW, [[9, 10, '$1,200.'], [36, 37, '$4,500'], [41, 42, '$1,5
 const GROUPS = makeLines(W);
 const HL = makeHL(W, ['half,"', '$1,200.', 'quiet.', 'worst', '$4,500', '$1,500.', 'worst:', '$900.', 'income.', '$1,100.', '80%.', 'fair."', 'partner']);
 const {at, ln, end} = clock(RAW);
-export const END_C26 = end + 60;   // hold the finished ranking 2 extra seconds for a screenshot
+export const END_C26 = end + 12;   // short hold after the Send tap
 const S2 = at(19) - 6, S3 = at(30) - 6, S4 = at(43) - 6, S5 = at(52) - 6, S6 = at(63) - 6, S7 = at(83) - 6, S8 = at(92) - 6;
 const BAR = CW - 52;
 
 // ---------------- the ranking card (worst at the bottom) ----------------
 type Rank = {n: number; label: string; keeps: string};
 const RANKS: Rank[] = [
-  {n: 1, label: "By what's left", keeps: 'He pays $900 · She pays $300'},
+  {n: 1, label: "By what's left", keeps: 'She keeps $1,200 · He keeps $3,600'},
   {n: 2, label: 'By income', keeps: 'She keeps $1,100'},
   {n: 3, label: 'Half each', keeps: 'She keeps $900'},
 ];
@@ -68,7 +68,7 @@ const Share: React.FC<{who: string; free: number; pay: number; pIn: number; pPay
         <div><div style={{fontSize: 30, fontWeight: 600, color: GREY}}>{who} · left after bills {usd(free)}</div>
           <div style={{fontSize: 44, fontWeight: 700, letterSpacing: -1, color: C.ink}}>pays {pPay > 0.02 ? usd(pay) : '?'}</div></div>
         <div style={{textAlign: 'right', opacity: Math.min(pRes * 1.6, 1), transform: `scale(${0.85 + 0.15 * Math.min(pRes, 1.05)})`, transformOrigin: 'right bottom'}}>
-          <div style={{fontSize: 30, fontWeight: 600, color: GREY}}>{short ? 'short' : 'left'}</div>
+          <div style={{fontSize: 30, fontWeight: 600, color: GREY}}>{short ? 'short' : 'keeps'}</div>
           <div style={{fontSize: 52, fontWeight: 700, letterSpacing: -1.5, color: short ? C.orange : C.ink}}>{short ? '−' : ''}{res}</div></div>
       </div>
       <div style={{position: 'relative', height: 44, marginTop: 10}}>
@@ -102,7 +102,7 @@ const Under: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, 
 // ---------------- scene 1: "Just send me your half," he says; groceries $1,200; she opens her bank app ----------------
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
-  const say = sp(f, -4, bounce), card = sp(f, 6, bounce), him = sp(f, ln(5), bounce), her = sp(f, ln(5) + 6, bounce), app = sp(f, ln(14), bounce);
+  const say = sp(f, -4, bounce), card = 1, him = sp(f, ln(5), bounce), her = sp(f, ln(5) + 6, bounce), app = sp(f, ln(14), bounce);
   return (
     <AbsoluteFill>
       <Say p={say} who="him" text="“Just send me your half.”" y={650}/>
@@ -112,7 +112,7 @@ const Hook: React.FC = () => {
           <div style={{fontSize: 52, fontWeight: 700, letterSpacing: -1.5, color: C.ink}}>$1,200</div>
         </div>
       </div>
-      <Float amp={5} period={80}><Duo him="happy" her={f >= ln(18) ? 'worried' : 'neutral'} changedAt={ln(18)}/></Float>
+      <Float amp={5} period={80}><Duo him="happy" her={f >= ln(15) ? 'worried' : 'neutral'} changedAt={ln(15)}/></Float>
       <Under x={540 - 40 - hw / 2} y={1380}><Tag p={him} t="$600 · fine" size={36}/></Under>
       <Under x={540 + 40 + hw / 2} y={1380}><Tag p={her} t="$600 · ?" orange size={36}/></Under>
       <Under x={540 + 40 + hw / 2} y={1460}><Tag p={app} t="checks her bank app" size={30}/></Under>
@@ -123,12 +123,12 @@ const Hook: React.FC = () => {
 // ---------------- scene 2: three ways; only one is fair ----------------
 const Intro: React.FC = () => {
   const f = useCurrentFrame();
-  const card = sp(f, S2 + 2, soft), slots = [0, 1, 2].map(i => sp(f, S2 + 6 + (2 - i) * 4, soft));
+  const card = 1, slots = [0, 1, 2].map(i => sp(f, S2 + (2 - i) * 4, soft));
   return (
     <AbsoluteFill>
       <At y={650} p={card}><Ranking shown={[0, 0, 0]} values={[0, 0, 0]} slots={slots}/></At>
-      <Center y={1100}><Tag p={sp(f, ln(26), bounce)} t="Most couples pick the worst one" orange size={36}/></Center>
-      <Pair y={1290} h={360} him="neutral" her="worried" from={S2 + 4}/>
+      <Center y={1100}><Tag p={sp(f, ln(26), bounce)} t="Only one is fair to both" orange size={36}/></Center>
+      <Pair y={1290} h={360} him="neutral" her="worried"/>
     </AbsoluteFill>
   );
 };
@@ -159,7 +159,7 @@ const Setup: React.FC = () => {
         <div style={{height: 26}}/>
         <Free who="She" free={1500} p={b} pNum={sp(f, ln(41), bounce)} alarm/>
       </Box></At>
-      <Pair y={1330} h={340} him="neutral" her="worried" from={S3 + 4}/>
+      <Pair y={1300} h={340} him="neutral" her="worried"/>
     </AbsoluteFill>
   );
 };
@@ -183,7 +183,7 @@ const Half: React.FC = () => {
   return (
     <AbsoluteFill>
       <Split n={3} t="Half each" sub="Groceries $1,200 · $600 each" subAt={S4 + 4} he={600} she={600} heAt={ln(46)} sheAt={ln(46) + 6} resAt={[ln(48) - 4, ln(50)]}/>
-      <Pair y={1330} h={340} him="happy" her={f >= ln(50) ? 'sad' : 'worried'} from={S4 + 4} changedAt={ln(50)}/>
+      <Pair y={1300} h={340} him="happy" her={f >= ln(50) ? 'sad' : 'worried'} changedAt={ln(50)}/>
     </AbsoluteFill>
   );
 };
@@ -193,7 +193,7 @@ const Income: React.FC = () => {
     <AbsoluteFill>
       <Split n={2} t="By income" sub="He earns 2/3 of their pay, so he pays 2/3" subAt={ln(53)} he={800} she={400} heAt={ln(54)} sheAt={ln(54) + 8} resAt={[ln(55), ln(61)]}/>
       <Center y={1200}><Tag p={sp(f, ln(60), bounce)} t="She still keeps only $1,100" orange size={32}/></Center>
-      <Pair y={1330} h={340} him="neutral" her={f >= ln(60) ? 'frustrated' : 'neutral'} from={S5 + 4} changedAt={ln(60)}/>
+      <Pair y={1300} h={340} him="neutral" her={f >= ln(60) ? 'frustrated' : 'neutral'} changedAt={ln(60)}/>
     </AbsoluteFill>
   );
 };
@@ -202,8 +202,8 @@ const Left: React.FC = () => {
   return (
     <AbsoluteFill>
       <Split n={1} t="By what's left" sub="He has 3× what she has left, so he pays 3×" subAt={ln(67)} he={900} she={300} heAt={ln(75)} sheAt={ln(76) + 4} resAt={[ln(77), ln(79)]}/>
-      <Center y={1200}><Tag p={sp(f, ln(81), bounce)} t="Both keep 80% of what's left" orange size={34}/></Center>
-      <Pair y={1330} h={340} him="happy" her={f >= ln(79) ? 'happy' : 'neutral'} from={S6 + 4} changedAt={ln(79)}/>
+      <Center y={1200}><Tag p={sp(f, ln(81), bounce)} t="Both keep 80% of what they had" orange size={34}/></Center>
+      <Pair y={1300} h={340} him="happy" her={f >= ln(79) ? 'happy' : 'neutral'} changedAt={ln(79)}/>
     </AbsoluteFill>
   );
 };
@@ -215,23 +215,19 @@ const Agree: React.FC = () => {
     <AbsoluteFill>
       <At y={650}><Ranking shown={[1, 1, 1]} values={[1, 1, 1]} hot={0}/></At>
       <Say p={sp(f, ln(88), bounce)} who="him" text="“Okay. That's actually fair.”" y={1150} size={40}/>
-      <Pair y={1330} h={330} him={f >= ln(88) ? 'happy' : 'neutral'} her="happy" from={S7 + 4} changedAt={ln(88)}/>
+      <Pair y={1300} h={330} him={f >= ln(88) ? 'happy' : 'neutral'} her="happy" changedAt={ln(88)}/>
     </AbsoluteFill>
   );
 };
 
-// ---------------- scene 8: one ask: send it before the next grocery run ----------------
-const End: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill>
-      <At y={650}><Ranking shown={[1, 1, 1]} values={[1, 1, 1]} hot={0}/></At>
-      <Center y={1110}><Tag p={sp(f, ln(92), bounce)} t="Send this to your partner" size={36}/></Center>
-      <Center y={1200}><Tag p={sp(f, ln(97), bounce)} t="before the next grocery run" orange size={36}/></Center>
-      <Pair y={1330} h={330} him="happy" her="happy" from={S8 + 4}/>
-    </AbsoluteFill>
-  );
-};
+// ---------------- scene 8: one ask: send it to your partner before the next grocery run (share sheet, Send tapped on "run") ----------------
+const End: React.FC = () => (
+  <AbsoluteFill>
+    <ShareSheet start={S8 + 2} tap={at(101)} w={835} title="3 ways to split groceries" sub="#1: both keep 80%" thumbTop="$1,200" thumbBottom="split?"
+      who="Your partner" whoSub="before the next grocery run" initials="YP"/>
+    <Pair y={1300} h={330} him="happy" her="happy"/>
+  </AbsoluteFill>
+);
 
 const Label: React.FC = () => {
   const f = useCurrentFrame();
@@ -240,27 +236,27 @@ const Label: React.FC = () => {
 };
 
 const SFX: [string, number, number][] = ([
-  ['pop', 2, 0.3], ["pop", 6, 0.3], ["pop", ln(5), 0.3], ['pop', ln(14), 0.3], ['thud', ln(18), 0.4],
+  ['pop', 2, 0.3], ["pop", ln(5), 0.3], ['pop', ln(14), 0.3], ['thud', ln(15), 0.4],
   ['whoosh', S2, 0.45], ['pop', ln(26), 0.35],
   ['whoosh', S3, 0.45], ['pop', ln(36), 0.3], ['thud', ln(41), 0.4],
   ['whoosh', S4, 0.45], ['pop', ln(46), 0.3], ['thud', ln(50), 0.5],
   ['whoosh', S5, 0.45], ['pop', ln(54), 0.3], ['thud', ln(60), 0.45],
   ['whoosh', S6, 0.45], ['pop', ln(75), 0.3], ['pop', ln(77), 0.3], ['pop', ln(81), 0.35],
   ['whoosh', S7, 0.4], ['pop', ln(88), 0.35],
-  ['whoosh', S8, 0.4], ['pop', ln(92), 0.35], ['pop', ln(97), 0.35],
+  ['whoosh', S8, 0.4], ['pop', at(101), 0.35],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const C26YourHalf: React.FC = () => (
   <AbsoluteFill style={{fontFamily}}>
     <Background/>
     <Scene from={0} to={S2} first><Hook/></Scene>
-    <Scene from={S2} to={S3}><Intro/></Scene>
-    <Scene from={S3} to={S4}><Setup/></Scene>
-    <Scene from={S4} to={S5}><Half/></Scene>
-    <Scene from={S5} to={S6}><Income/></Scene>
-    <Scene from={S6} to={S7}><Left/></Scene>
-    <Scene from={S7} to={S8}><Agree/></Scene>
-    <Scene from={S8} to={END_C26} last><End/></Scene>
+    <Scene from={S2} to={S3} cut><Intro/></Scene>
+    <Scene from={S3} to={S4} cut><Setup/></Scene>
+    <Scene from={S4} to={S5} cut><Half/></Scene>
+    <Scene from={S5} to={S6} cut><Income/></Scene>
+    <Scene from={S6} to={S7} cut><Left/></Scene>
+    <Scene from={S7} to={S8} cut><Agree/></Scene>
+    <Scene from={S8} to={END_C26} last cut><End/></Scene>
     <Frost/>
     <Headline W={W} groups={GROUPS} hl={HL}/>
     <Label/>
