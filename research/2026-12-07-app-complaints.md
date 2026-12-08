@@ -43,3 +43,12 @@ real reviews, not review-roundup articles.
 6. **Paying to save (10):** "A subscription for a budgeting app isn't in my budget." Only while the beta is free.
 
 Proof bar: none of these is a proven format yet. They are exploration-lane openings; judge each on skip rate and sends.
+
+## Result (2026-12-07 evening, Srini's read in Instagram)
+- x01 solo mirror ("paying to feel bad"): 177 views, 52.4% skip.
+- x03 couple re-cut ("constant fixing"): 135 views, 45.2% skip (about 3 h in).
+- Couples-tension Reels the same week: 1,000+ reached, 25-33% skip.
+- Read: the couple framing helped skip a little but the topic still fails the first 3 seconds. A complaint about a
+  budgeting app is a product-category topic; the scroll-stoppers are money between two people. Per the x03 card, the
+  couple re-cut of x01 is dropped. Use these complaints where people are already choosing an app (site copy,
+  comparison/SEO articles, pilot and partner conversations), not as Reel openings.
