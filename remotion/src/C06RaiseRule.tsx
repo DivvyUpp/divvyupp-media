@@ -14,14 +14,14 @@ import {makeWords, makeLines, makeHL, clock, One, Scene, Tag, At, Formula, Strip
 const Label30: React.FC<{y?: number}> = ({y = 572}) => <div style={{position: 'absolute', left: GRID.l, top: y, fontFamily, fontSize: 30, fontWeight: 800, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>;
 
 const RAW = wordsJson as Word[];
-const W = makeWords(RAW, [[3, 5, '$100,000.'], [6, 7, '$1,500'], [63, 64, '$1,500'], [74, 75, '$750.'], [78, 79, '$750'], [120, 121, '$750'], [124, 125, '$9,000']]);
+const W = makeWords(RAW, [[3, 5, '$100,000.'], [6, 7, '$1,500'], [49, 50, '$1,500'], [60, 61, '$750.'], [64, 65, '$750'], [111, 112, '$750'], [115, 116, '$9,000']]);
 const GROUPS = makeLines(W);
-const HL = makeHL(W, ['$100,000.', '$1,500', 'nothing', 'saved.', 'apartment.', 'car', 'due', 'date.', 'stuck?"', 'four."', 'skipped', '$750.', '$750',
-  'enjoy.', 'never', 'stop."', 'payday', 'bill.', '$9,000', 'Screenshot', 'promoted.']);
-const {at, ln, end} = clock(RAW);
-const TAP = ln(139) + 6;
+const HL = makeHL(W, ['$100,000.', '$1,500', 'nothing', 'saved.', 'apartment', 'car', 'all', 'four-step', 'rule.', 'four."', '$750.', '$750',
+  'plan,"', 'nothing', 'never', 'stop."', 'payday', 'bill.', '$9,000', 'Screenshot', 'promoted.']);
+const {at, ln} = clock(RAW);
+const TAP = ln(130) + 6;
 export const END_RAISE = TAP + 45;   // end ~1.5 s after the Send tap (C04 fresh check)
-const S2 = at(19) - 6, S3 = at(37) - 6, S4 = at(58) - 6, S5 = at(116) - 6, S6 = at(128) - 6;
+const S2 = at(19) - 6, S3 = at(31) - 6, S5 = at(107) - 6, S6 = at(119) - 6;
 
 const TITLE = 'The Raise Rule';
 const ROWS: RowSpec[] = [
@@ -63,7 +63,7 @@ const Line: React.FC<{p: number; what: string; sub?: string; amt: string; orange
   </div>
 );
 
-// 0-7.5 s: her raise, then six months later, nothing saved
+// 0-8 s: her raise, then six months later, nothing saved
 const Hook: React.FC = () => {
   const f = useCurrentFrame();
   return (
@@ -79,68 +79,64 @@ const Hook: React.FC = () => {
     </AbsoluteFill>
   );
 };
-// 7.5-14.5 s: where it went: two new bills, each with a due date, until nothing is left
+// 8-11.5 s: where it went: two new monthly bills, nothing left
 const Bills: React.FC = () => {
   const f = useCurrentFrame();
-  const due = f >= ln(35);
   return (
     <AbsoluteFill>
       <Label30/>
       <At y={640}><div style={{background: WHITE, borderRadius: 30, boxShadow: SHADOW, padding: '22px 32px 18px'}}>
         <Line first p={1} what="Her raise, after tax" sub="every month" amt="+$1,500"/>
-        <Line p={sp(f, ln(20), bounce)} what="Bigger apartment" sub={due ? 'Due the 1st, every month' : 'Rent, every month'} amt="−$800" orange/>
-        <Line p={sp(f, ln(23), bounce)} what="New car payment" sub={due ? 'Due the 15th, every month' : 'Every month'} amt="−$700" orange/>
-        <Line p={sp(f, ln(28), bounce)} what="Left to save" sub="by June" amt="$0" big orange/>
+        <Line p={sp(f, ln(20), bounce)} what="Bigger apartment" sub="more rent, every month" amt="−$800" orange/>
+        <Line p={sp(f, ln(24), bounce)} what="New car payment" sub="every month" amt="−$700" orange/>
+        <Line p={sp(f, ln(27), bounce)} what="Left to save" sub="every month" amt="$0" big orange/>
       </div></At>
-      <One who="her" mood={f >= ln(28) ? 'worried' : 'confused'} changedAt={ln(28)} y={1230} h={420}/>
+      <One who="her" mood={f >= ln(27) ? 'worried' : 'confused'} changedAt={ln(27)} y={1230} h={420}/>
     </AbsoluteFill>
   );
 };
-// 14.5-22 s: she texts her sister; the answer
-const Chat: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill>
-      <Label30/>
-      <Msg p={sp(f, ln(37), bounce)} who="her" text="I got a raise. So why am I more stuck?" y={650}/>
-      <Msg p={sp(f, ln(53), bounce)} who="sister" text="Because you skipped step four." y={900}/>
-      <One who="her" mood={f >= ln(53) ? 'worried' : 'confused'} changedAt={ln(53)} y={1120} h={520}/>
-    </AbsoluteFill>
-  );
-};
-// 22-43.5 s: the rule builds step by step; step three is where she went wrong; step four lands last
+// 11.5-38.5 s: her sister sends the four-step rule; it fills step by step; step four lands last
 const Rule: React.FC = () => {
   const f = useCurrentFrame();
-  const fills = [f >= ln(63) ? 1 : f >= ln(58) ? 0.6 : 0, f >= ln(74) ? 1 : f >= ln(67) ? 0.6 : 0, f >= ln(78) ? 1 : f >= ln(76) ? 0.6 : 0,
-    f >= ln(110) ? 1 : f >= ln(100) ? 0.6 : 0];
-  const hot = f >= ln(100) ? 3 : f >= ln(76) ? 2 : f >= ln(67) ? 1 : 0;
-  const talkOut = interpolate(f, [ln(100) - 6, ln(100) + 2], [1, 0], CL);
+  const fills = [f >= ln(49) ? 1 : f >= ln(44) ? 0.6 : 0, f >= ln(60) ? 1 : f >= ln(53) ? 0.6 : 0, f >= ln(64) ? 1 : f >= ln(62) ? 0.6 : 0,
+    f >= ln(99) ? 1 : f >= ln(91) ? 0.6 : 0];
+  const hot = f >= ln(91) ? 3 : f >= ln(62) ? 2 : f >= ln(53) ? 1 : f >= ln(44) ? 0 : -1;
+  const slots = [0, 1, 2, 3].map(i => sp(f, S3 + 3 + i * 3, soft));
+  const firstOut = interpolate(f, [ln(70) - 6, ln(70)], [1, 0], CL);
+  const talkOut = interpolate(f, [ln(91) - 6, ln(91) + 2], [1, 0], CL);
   return (
     <AbsoluteFill>
       <Label30/>
-      <At y={615}><Formula title={TITLE} rows={ROWS} fills={fills} hot={hot} ph="Step"
-        tags={[undefined, undefined, 'hers became bills', undefined]} tagO={[0, 0, f >= ln(96) ? sp(f, ln(96), bounce) : 0, 0]}
-        hints={[undefined, undefined, undefined, 'the one she skipped']} hintO={[0, 0, 0, sp(f, S4 + 8, soft)]}/></At>
-      <div style={{position: 'absolute', inset: 0, opacity: interpolate(f, [ln(84) - 6, ln(84)], [1, 0], CL)}}><One who="her" mood={f >= ln(63) ? 'neutral' : 'worried'} changedAt={ln(63)} y={1330} h={320}/></div>
-      <Msg p={sp(f, ln(84), bounce)} who="her" text="I did enjoy it!" y={1290} size={40} o={talkOut}/>
-      <Msg p={sp(f, ln(90), bounce)} who="sister" text="You turned all of it into bills that never stop." y={1450} size={40} o={talkOut}/>
-      {f >= ln(100) - 2 && <At y={1400} p={sp(f, ln(102), soft)}><div style={{display: 'flex', gap: 14, flexWrap: 'wrap'}}>
-        <Tag p={sp(f, ln(105), bounce)} t="Savings: automatic, on payday" size={32}/>
-        <Tag p={sp(f, ln(112), bounce)} t="Fun money: never a bill" size={32} orange/>
+      <At y={615}><Formula title={TITLE} rows={ROWS} fills={fills} slots={slots} hot={hot} ph="Step"
+        hints={[undefined, undefined, undefined, 'the one she never did']} hintO={[0, 0, 0, f >= ln(40) ? sp(f, ln(40), soft) : 0]}/></At>
+      <Msg p={sp(f, ln(31), bounce)} who="sister" text="Here's the 4-step raise rule." y={1280} size={42} o={firstOut}/>
+      <Msg p={sp(f, ln(39), bounce)} who="sister" text="You never did step four." y={1450} size={42} o={firstOut}/>
+      <Msg p={sp(f, ln(70), bounce)} who="her" text="That was my plan!" y={1270} size={40} o={talkOut}/>
+      <Msg p={sp(f, ln(76), bounce)} who="sister" text="But nothing moved on its own. It all turned into bills that never stop." y={1420} size={38} o={talkOut}/>
+      {f >= ln(91) - 2 && <At y={1330} p={sp(f, ln(91), soft)}><div style={{display: 'flex', gap: 14, flexWrap: 'wrap'}}>
+        <Tag p={sp(f, ln(93), bounce)} t="Savings: automatic, on payday" size={34}/>
+        <Tag p={sp(f, ln(103), bounce)} t="Fun money: never a bill" size={34} orange/>
       </div></At>}
     </AbsoluteFill>
   );
 };
-// 43.5-48 s: the result, next raise
+// 38.5-43.5 s: the result, next raise
 const Payoff: React.FC = () => {
   const f = useCurrentFrame();
+  const p = sp(f, ln(107), soft);
+  const big = (v: string, sub: string, o = false) => (
+    <div style={{flex: 1}}><div style={{fontSize: 64, fontWeight: 800, letterSpacing: -1.5, color: o ? C.orange : WHITE, lineHeight: 1.05}}>{v}</div>
+      <div style={{fontSize: 30, fontWeight: 600, color: '#CFC6BC'}}>{sub}</div></div>);
   return (
     <AbsoluteFill>
       <Label30/>
-      <At y={615}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 1]} hot={1} ph="Step">
-        <Strip title="Next raise, Priya keeps:" cells={[['$750', 'every month'], [f >= ln(124) ? '$9,000' : '…', 'a year']]} p={sp(f, ln(116), soft)}/>
-      </Formula></At>
-      <One who="her" mood="happy" changedAt={S5 + 4} y={1425} h={230} x={GRID.l}/>
+      <At y={615}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 1]} hot={3} ph="Step"/></At>
+      <div style={{position: 'absolute', left: GRID.l, top: 1290, width: 590, padding: '22px 28px', borderRadius: 26, background: C.ink, opacity: Math.min(p * 1.6, 1),
+        transform: `translateY(${(1 - Math.min(p, 1)) * 40}px)`}}>
+        <div style={{fontSize: 32, fontWeight: 700, color: WHITE, marginBottom: 8}}>Next raise, Priya keeps</div>
+        <div style={{display: 'flex', gap: 20}}>{big('$750', 'every month', true)}{f >= ln(115) ? big('$9,000', 'a year') : big('…', 'a year')}</div>
+      </div>
+      <One who="her" mood="happy" changedAt={S5 + 4} y={1300} h={340} x={680}/>
     </AbsoluteFill>
   );
 };
@@ -150,17 +146,17 @@ const End: React.FC = () => (
     <Label30/>
     <At y={615}><Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 1]} hot={1} ph="Step"/></At>
     <div style={{position: 'absolute', left: 0, top: 0, width: '100%', height: 1655, overflow: 'hidden'}}><div style={{position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', transform: 'translateY(572px)'}}>
-      <ShareSheet start={ln(132)} tap={TAP} w={835} title="The Raise Rule" sub="$1,500 raise · $750 saved · $750 to enjoy" thumbTop="Raise" thumbBottom="Rule"
+      <ShareSheet start={ln(123)} tap={TAP} w={835} title="The Raise Rule" sub="$1,500 raise · $750 saved · $750 to enjoy" thumbTop="Raise" thumbBottom="Rule"
         who="Friend who just got promoted" whoSub="“Do step four first!”" initials="J"/>
     </div></div>
   </AbsoluteFill>
 );
 
 const SFX: [string, number, number][] = ([
-  ['pop', 2, 0.3], ['pop', ln(11), 0.35], ['thud', ln(16), 0.4], ['whoosh', S2, 0.35], ['pop', ln(20), 0.3], ['pop', ln(23), 0.3], ['thud', ln(28), 0.4],
-  ['whoosh', S3, 0.35], ['pop', ln(37), 0.35], ['pop', ln(53), 0.35], ['whoosh', S4, 0.35], ['pop', ln(63), 0.3], ['pop', ln(74), 0.3], ['pop', ln(78), 0.3],
-  ['pop', ln(84), 0.3], ['thud', ln(90), 0.35], ['pop', ln(105), 0.3], ['pop', ln(112), 0.3], ['whoosh', S5, 0.35], ['thud', ln(124), 0.4],
-  ['whoosh', S6, 0.35], ['whoosh', ln(132), 0.35], ['pop', TAP, 0.45],
+  ['pop', 2, 0.3], ['pop', ln(6), 0.3], ['thud', ln(16), 0.4], ['whoosh', S2, 0.35], ['pop', ln(20), 0.3], ['pop', ln(24), 0.3], ['thud', ln(27), 0.4],
+  ['whoosh', S3, 0.35], ['pop', ln(31), 0.35], ['pop', ln(39), 0.35], ['pop', ln(49), 0.3], ['pop', ln(60), 0.3], ['pop', ln(64), 0.3],
+  ['pop', ln(70), 0.3], ['thud', ln(76), 0.35], ['pop', ln(93), 0.3], ['pop', ln(103), 0.3], ['whoosh', S5, 0.35], ['thud', ln(115), 0.4],
+  ['whoosh', S6, 0.35], ['whoosh', ln(123), 0.35], ['pop', TAP, 0.45],
 ] as [string, number, number][]).map(([n, fr, v]) => [`${n}.wav`, fr, v]);
 
 export const RaiseRule: React.FC = () => (
@@ -168,8 +164,7 @@ export const RaiseRule: React.FC = () => (
     <Background/>
     <Scene from={0} to={S2} first><Hook/></Scene>
     <Scene from={S2} to={S3}><Bills/></Scene>
-    <Scene from={S3} to={S4}><Chat/></Scene>
-    <Scene from={S4} to={S5} keep><Rule/></Scene>
+    <Scene from={S3} to={S5} keep><Rule/></Scene>
     <Scene from={S5} to={S6} keep cut><Payoff/></Scene>
     <Scene from={S6} to={END_RAISE} last cut><End/></Scene>
     <Frost/>
@@ -189,6 +184,6 @@ export const RaiseRuleCover: React.FC = () => (
     <div style={{position: 'absolute', left: GRID.l, width: CW, top: 590}}>
       <Formula title={TITLE} rows={ROWS} fills={[1, 1, 1, 1]} hot={3} ph="Step"/>
     </div>
-    <One who="her" mood="confused" y={1290} h={330}/>
+    <One who="her" mood="confused" y={1255} h={330}/>
   </AbsoluteFill>
 );

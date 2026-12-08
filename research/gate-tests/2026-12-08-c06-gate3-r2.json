@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just got promoted",
+    "message": "Congrats again! The bit about setting up the transfer before the first bigger paycheck is actually pretty smart."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just got promoted",
+    "message": "Congrats again on the promotion! The bit about setting up the transfer before you get used to the bigger paycheck actually seems useful."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.5,
+ "combined": 54.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who just got promoted",
+   "message": "Congrats again! The bit about setting up the transfer before the first bigger paycheck is actually pretty smart."
+  },
+  {
+   "to": "My friend who just got promoted",
+   "message": "Congrats again on the promotion! The bit about setting up the transfer before you get used to the bigger paycheck actually seems useful."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "conflict"
+ ],
+ "instruction": 3.0
+}
