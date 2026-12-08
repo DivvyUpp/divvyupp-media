@@ -63,6 +63,43 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-08T16:43:30-05:00",
+   "finished_at": "2026-12-08T17:30:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Nothing queued. No gate1-pass study row was left (research p3: S140-S144 all guessed). Content-playbook concept 06 (the Raise Rule) passed Gates 2-3 (Gate 3 r2 54.3) but failed the fresh check twice (round 1: promise not spoken, static stretches; round 2: a line drawn as the wrong speaker, playbook score 82/100, prefers S10's payoff). Sent to Srini as your call.",
+   "outputs": [
+    {
+     "label": "Hypothesis card (Pass 3)",
+     "path": "hypotheses/2026-12-08.md"
+    },
+    {
+     "label": "Gate 3 r2",
+     "path": "research/gate-tests/2026-12-08-c06-gate3-r2.json"
+    },
+    {
+     "label": "Cold review",
+     "path": "research/gate-tests/2026-12-08-c06-cold-review.txt"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-08/2026-12-08-c06-raise-rule-zones.png"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-08/preflight-create-p3.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-08-c06-raise-rule",
+     "hook": "Priya just hit a hundred thousand. Fifteen hundred more a month. Six months later, she has nothing extra saved.",
+     "status": "your_call"
+    }
+   ]
   }
  ]
 }
