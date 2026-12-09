@@ -1,0 +1,11 @@
+S151 guess test before voice (information for Srini's call; the script did not clear Gate 2). Fresh call to gpt-6.2-sol, no tools, only the opening line + 'it is about a real study and ends with a suggestion'.
+
+You have never seen this video. You see only its opening line (spoken and on screen). It is about a real study and ends with a suggestion.
+Opening: "One couple talks money every week. One barely does. Which is happier a month later?"
+Guess how the video ends: what is the reveal or twist, and what suggestion does it end on? Give one guess and your confidence (low, medium, high). Reply in 3 lines.
+
+--- answer ---
+My guess: The couple who talked about money every week was happier a month later—not because they had more money, but because there were fewer surprises.
+Suggestion: Set aside 15 minutes each week for a low-pressure money check-in.
+Confidence: low.
+Actual: how often couples talked money didn't predict later satisfaction; how well they talked did. Verdict: WRONG (picked the weekly couple) -> would pass rule 9.

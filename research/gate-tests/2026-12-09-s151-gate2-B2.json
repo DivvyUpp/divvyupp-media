@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 37.1,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try the 20-minute thing for our budget this week?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try a 20-minute budget chat this weekend? Just one thing to decide."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try the 20-minute thing for our budget this week?"
+  },
+  {
+   "to": "my partner",
+   "message": "Want to try a 20-minute budget chat this weekend? Just one thing to decide."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

@@ -1,0 +1,43 @@
+S151 hook review, Create pass 2 2026-12-09. Two blind persona reviewers, separate fresh calls to gpt-6.2-sol (scratchpad ask.py), each seeing only the 8 lines.
+
+## Candidates
+1. Two couples, same rent. Jess and Omar talk money every week. Nina and Theo, only when a bill shows up. A month later, which couple is happier with each other?
+2. "Weekly money meeting, seven o'clock," Jess texts Omar. Nina and Theo haven't talked money since March. A month from now, which couple is happier?
+3. Same rent, same incomes. One couple has a money check-in on the calendar every week. The other talks money only when they have to. Researchers asked both a month later.
+4. Jess and Omar talk money every few days. Nina and Theo, about once a month. Same rent. Only one thing decided which couple got happier.
+5. Two couples split the same $2,400 rent. One talks money all the time. One barely does. 136 couples showed which kind ends the month happier.
+6. "We need to talk about money more," Jess tells Omar. Their friends Nina and Theo almost never do. A month later, who's happier?
+7. Omar dreads the weekly money meeting Jess put on the calendar. Nina and Theo never schedule one. Which couple is happier in a month?
+8. Two couples, same paycheck dates. One talks budget every week, the other skips it. Bet on which one is happier a month later.
+
+## Reviewer 1: 34F, two-income couple (~$160K), renting
+| # | Gut call | Question in my head | At 2 seconds, I think it’s about… | By 5 seconds, I’d expect… | Who I’d send it to, and why |
+|---|---|---|---|---|---|
+| 1 | SCROLL | I’m supposed to guess the couple that talks more, right? | How two couples handle rent. | A split screen: one couple at the kitchen table, the other opening a bill. | Nobody. It sounds like advice I’ve already heard. |
+| 2 | STOP | Would I actually show up for a 7 p.m. money meeting, or would I suddenly need to do laundry? | A couple scheduling a money date. | The text bubble gives way to Omar’s reply. I want to see whether he’s into it. | My partner. I’d send it with “If I texted you this, what would you say?” |
+| 3 | SCROLL | Did they actually test weekly check-ins, or just ask happy couples what they do? | Why two households with the same income feel differently about money. | A side-by-side calendar: weekly reminders on one, a bill due date on the other. | Nobody. “Researchers asked” isn’t enough on its own to make me share it. |
+| 4 | SCROLL | What’s the “one thing,” and is it just going to be “communicate”? | How often couples talk about money. | A calendar showing “every few days” versus “once a month.” | Nobody. “Only one thing” makes me feel like I’m being baited. |
+| 5 | STOP | Happier with each other, or just less stressed about money? | How two couples split a $2,400 rent bill. | The rent figure shrinks and “136 couples” takes over the screen. | My friend Maya, who also rents with her partner. I’d send it if the study tells us something more useful than “talk more.” |
+| 6 | SCROLL | Okay, but what happens when “we need to talk” starts the same fight again? | A reenactment of a money argument. | A cut to Omar’s face as he hears “we need to talk.” | Nobody. The first line already sounds like a conversation I’d rather put off. |
+| 7 | STOP | Can a check-in help if one of you already resents having to do it? | The dread of a recurring money meeting. | Omar dismissing the calendar alert, then a cut to what happens when the other couple has an expense to deal with. | My partner. “I’m Omar” is a much easier text to send than “we need to talk.” |
+| 8 | SCROLL | Why do the paycheck dates matter? | Budgeting around payday. | Payday dots on a calendar, then a weekly budget reminder on one side. | Nobody. “Bet on it” doesn’t make the answer feel any less obvious. |
+
+**#7:** The dread feels real. I can’t tell whether the meeting helps or just gives them a standing appointment to fight.  
+**#2:** The 7 p.m. text feels like something that could actually land on my phone. I’d stick around for the reply.
+
+## Reviewer 2: 38M, single earner, two kids (~$120K), wife asks for budget sit-downs
+| # | Gut call | Question in my head | At 2 seconds, I think it’s about… | By 5 seconds, I expect to see… | Who I’d send it to, and why |
+|---|---|---|---|---|---|
+| 1 | SCROLL | Isn’t the answer obviously the couple that talks more? | A lesson about communicating better with your spouse. | A split screen: one couple calmly talking, the other opening a bill and fighting. | Nobody. It feels like I already got the point. |
+| 2 | SCROLL | Is this a skit, or did they actually follow these people? | A couple doing a budget meeting one of them probably doesn’t want to attend. | The text bubble cuts to Omar’s face when he reads it. | Nobody. “Weekly money meeting, seven o’clock” sounds like a calendar notification I’d swipe away. |
+| 3 | STOP | What did the researchers actually ask them? | A study comparing scheduled money talks with talks that happen when something comes up. | The setup clears and I get one actual finding, ideally with a number. | My wife, if there’s a real finding. I’d send it with “Okay, let’s pick a night,” not just drop the reel in her texts. |
+| 4 | SCROLL | What’s the “one thing”? Are they going to make me wait for it? | A relationship tip dressed up as a guessing game. | “ONLY ONE THING” gets bigger, but I still don’t know what it is. | Nobody. Feels like bait. |
+| 5 | STOP | Did the 136 couples get happier about money, or happier with each other? | A study about whether talking money more often helps couples. | The rent figure goes away and I see what the 136 couples actually reported. | My brother Matt, who says he and his wife only talk money when a big expense comes up. But I’d watch for the result first. |
+| 6 | STOP | Wait, do I hear “we need to talk” as criticism when she just wants help? | The conversation my wife keeps trying to start. | It cuts to Omar’s reaction. I want to see what he says back. | Nobody. This one feels more like a nudge to put my phone down and talk to my wife. |
+| 7 | STOP | Does the meeting help even if one person hates the idea? | Whether a budget sit-down is worth it when one spouse is already dreading it. | Omar actually sits down, and I see what Jess asks him first. | My wife, with “Yeah, I’m Omar. How’s Sunday after the kids go down?” |
+| 8 | SCROLL | What am I betting on? They’ve already told me which couple I’m supposed to pick. | A “do your weekly budget” video. | A check mark over the couple that talks and an X over the one that skips it. | Nobody. I don’t need to send my wife a reel telling us to do the thing she’s already asked me to do. |
+
+**#7:** “Omar dreads” gets me. I want to know if the sit-down is worth doing even when I’d rather put it off.  
+**#6:** I recognize that sentence before I even get to the second couple. I’d stick around to hear what Omar says back.
+
+Both STOP: #5 and #7. Kept #7 (script A) and #5 (script B).
