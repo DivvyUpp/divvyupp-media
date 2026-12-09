@@ -6,15 +6,17 @@ connectors) can read them from the repo. Data only: no postmortem, no verdicts, 
 1. `TZ=America/New_York date +%F` gives today.
 2. Windsor `get_data` (connector `instagram`, account `17841422626862357`; call `get_fields` first and use only
    fields it lists): `media_id, media_shortcode, media_permalink, media_views, media_reach, media_reel_skip_rate, media_reel_avg_watch_time,
-   media_shares, media_saved, media_like_count, media_reel_total_interactions` for every Reel posted in the last
+   media_shares, media_saved, media_like_count, media_comments_count, media_reel_total_interactions` for every Reel posted in the last
    8 days. Also `followers_count` (today's total) and account `views_non_followers` for yesterday.
 3. Write `metrics/<today>.json`:
    `{"date": "<today>", "pulled_at": "<ISO time ET>", "followers_count": N, "views_non_followers_yesterday": N,
    "reels": [{"media_id": "...", "permalink": "...", "posted": "<date>", "views": N, "reach": N, "skip_rate": N,
-   "avg_watch_s": N, "shares": N, "saves": N, "likes": N, "interactions": N, "sends_per_1k": N, "age_h": N}]}`.
+   "avg_watch_s": N, "shares": N, "saves": N, "likes": N, "comments": N, "interactions": N, "sends_per_1k": N, "age_h": N}]}`.
    `age_h` (2026-11-28) = hours from the post's publish time to `pulled_at`, so Reels are compared at the same age
    (`null` if the publish time is unknown).
    (`tiktok`, `youtube` and `combined` are added by step 3b.)
+   `comments` (2026-11-30) = `media_comments_count`; the engagement funnel (`engage/PLAN.md`) reads it. Counts
+   only: never pull or commit comment text or usernames (this repo is public).
    `sends_per_1k` = shares ÷ reach × 1000, rounded to 1 decimal (`null` when reach is 0 or missing). It is the
    primary metric (PLAYBOOK "Primary metric").
    Write exactly what Windsor returns; use `null` for anything it does not return. Never estimate a number.
