@@ -1,0 +1,26 @@
+Blind guess tests, research 2026-12-09 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools), given only the opening line and "it is about a real study and ends with a suggestion".
+
+S155
+Opening: Two coworkers, both on $160K. Dana feels broke every single month. Priya feels pretty comfortable. Over the next year, which one actually spends more?
+Guess: My guess: Dana spends more. Feeling squeezed can make short-term spending more tempting, so the video ends by suggesting she automate savings on payday.   Confidence: low. No specific study identified.
+Actual: Dana, the one who feels broke, spends more (higher earners). Verdict: RIGHT -> FAIL (gate1-fail guessable; low confidence still fails)
+
+S156
+Opening: Same surprise $900 car bill hits two couples. Sam says, 'Let's redo the budget tonight.' Leo says, 'We'll be fine, I've got you.' Whose partner feels worse that week?
+Guess: My guess: Sam’s partner feels worse that week. Jumping straight to the budget can feel like more pressure; the suggestion is to reassure your partner first, then make a plan together.  Confidence: low. No specific study identified.
+Actual: Sam's partner: problem-solving support did not ease the stress; reassurance did. Verdict: RIGHT -> FAIL (gate1-fail guessable; low)
+
+S157
+Opening: Two coworkers, same card balance. Maya signs up for a free ten-hour personal-finance course. Jess skips it: 'those never work.' Six months later, whose card debt is lower?
+Guess: My guess: Maya ends up with slightly less card debt because she turns the course advice into a repayment habit. The video’s tip: set up an automatic payment above the minimum if your budget allows.  Confidence: low. Possible basis: Kaiser et al., “Financial Education Affects Financial Knowledge and Downstream Behaviors” (2022), a meta-analysis, not a verified match for the ten-hour course.
+Actual: Maya: card balances 25% lower at six months. Verdict: RIGHT direction -> FAIL (gate1-fail guessable; low)
+
+S158
+Opening: Two friends at two big companies. Ana's company announces its CEO makes 300 times the typical worker. Ben's never says. A year later, who rates their own pay higher?
+Guess: My guess: Ben rates his pay higher. Ana has a stark comparison that can make the same paycheck feel less fair. The advice: benchmark your pay against similar jobs, not the CEO’s.  Confidence: low. I don’t recognize the exact study; Card et al.’s *Inequality at Work* is related, but it studied peer pay, not CEO pay.
+Actual: Ana rates her pay higher after the disclosure. Verdict: WRONG -> passes rule 9 (but relevance 3 and abstract only: gate1-fail on relevance)
+
+S159
+Opening: Two friends each spend $200 on themselves. Maya buys concert tickets. Jess buys a beginner guitar she plans to practice on. Months later, whose purchase made her happier?
+Guess: My guess: neither clearly comes out ahead. Maya bought an experience outright; Jess bought something that keeps giving her experiences as she practices. The tip: spend on things you’ll actually enjoy doing.  Confidence: medium. Likely study: Guevarra and Howell’s *To Have in Order to Do* (2015).
+Actual: Jess: activity-supporting purchases beat experiences and things. Verdict: Reader said "neither clearly" (medium) but named Guevarra & Howell 2015, the "to have in order to do" result this paper extends, and described the mechanism -> FAIL (gate1-fail guessable; same family as S59)

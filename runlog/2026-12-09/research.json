@@ -1,74 +1,104 @@
 {
- "run": "research",
- "date": "2026-12-09",
- "attempts": [
-  {
-   "pass": 1,
-   "started_at": "2026-12-09T05:57:45-05:00",
-   "finished_at": "2026-12-09T06:11:19-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Studies from the last 18 months beat the guess test (4 of 5 readers wrong vs 13 of 15 right yesterday): S147 (a dollar-cost interest text cut card debt 12%) and S149 (a better-paying job's mental-health benefit grew for years) are gate1-pass. The income-gap Reels on obligation costs (C07, C08, C19) sit at 2.3-3.7 sends/1k near 72 h; new explore bet #25 moves C02's fun-cost frame to two friends.",
-   "outputs": [
+  "run": "research",
+  "date": "2026-12-09",
+  "attempts": [
     {
-     "label": "Research brief",
-     "path": "research/2026-12-09.md"
+      "pass": 1,
+      "started_at": "2026-12-09T05:57:45-05:00",
+      "finished_at": "2026-12-09T06:11:19-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Studies from the last 18 months beat the guess test (4 of 5 readers wrong vs 13 of 15 right yesterday): S147 (a dollar-cost interest text cut card debt 12%) and S149 (a better-paying job's mental-health benefit grew for years) are gate1-pass. The income-gap Reels on obligation costs (C07, C08, C19) sit at 2.3-3.7 sends/1k near 72 h; new explore bet #25 moves C02's fun-cost frame to two friends.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-09.md"
+        },
+        {
+          "label": "Study pitches",
+          "path": "research/gate-tests/2026-12-09-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-09-guess-tests.txt"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-09.csv"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-09/preflight-research-p1.json"
+        }
+      ]
     },
     {
-     "label": "Study pitches",
-     "path": "research/gate-tests/2026-12-09-pitches.md"
+      "pass": 2,
+      "started_at": "2026-12-09T11:27:40-05:00",
+      "finished_at": "2026-12-09T11:58:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Pass 2: the Gate 3 payoff comparison against S10 doesn't track real sends (its two posted winners got 2.9-3.7 sends/1k; C02, 36.7, has the ranking payoff it rejects): proposed making it advisory. 1 of 5 new study pitches passes Gate 1 (S151, couples: how often you talk money didn't predict satisfaction, how well did); S150, S152, S153 guessed, S154 off-audience; S146 still blocked (Wiley).",
+      "outputs": [
+        {
+          "label": "Research brief p2",
+          "path": "research/2026-12-09-p2.md"
+        },
+        {
+          "label": "Study pitches p2",
+          "path": "research/gate-tests/2026-12-09-p2-pitches.md"
+        },
+        {
+          "label": "Guess tests p2",
+          "path": "research/gate-tests/2026-12-09-p2-guess-tests.txt"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-09/preflight-research-p2.json"
+        }
+      ]
     },
     {
-     "label": "Guess tests",
-     "path": "research/gate-tests/2026-12-09-guess-tests.txt"
-    },
-    {
-     "label": "Backlog",
-     "path": "backlog.md"
-    },
-    {
-     "label": "Shorts pull",
-     "path": "research/shorts-2026-12-09.csv"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-09/preflight-research-p1.json"
+      "pass": 3,
+      "started_at": "2026-12-09T16:27:40-05:00",
+      "finished_at": "2026-12-09T17:20:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Pass 3: ranking/tier-list payoffs (C02's shape) break out at one account only (Graham Stephan 75x/15x/9x, then 0.7-1.3x; others 0.3-1.5x), so no ranking bet. 0 of 5 new study pitches pass Gate 1 (S155-S157, S159 guessed; S158 off-audience); S146 still blocked (Wiley).",
+      "outputs": [
+        {
+          "label": "Research brief p3",
+          "path": "research/2026-12-09-p3.md"
+        },
+        {
+          "label": "Study pitches p3",
+          "path": "research/gate-tests/2026-12-09-p3-pitches.md"
+        },
+        {
+          "label": "Guess tests p3",
+          "path": "research/gate-tests/2026-12-09-p3-guess-tests.txt"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pain language",
+          "path": "research/pain-language.md"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "pass": 2,
-   "started_at": "2026-12-09T11:27:40-05:00",
-   "finished_at": "2026-12-09T11:58:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Pass 2: the Gate 3 payoff comparison against S10 doesn't track real sends (its two posted winners got 2.9-3.7 sends/1k; C02, 36.7, has the ranking payoff it rejects): proposed making it advisory. 1 of 5 new study pitches passes Gate 1 (S151, couples: how often you talk money didn't predict satisfaction, how well did); S150, S152, S153 guessed, S154 off-audience; S146 still blocked (Wiley).",
-   "outputs": [
-    {
-     "label": "Research brief p2",
-     "path": "research/2026-12-09-p2.md"
-    },
-    {
-     "label": "Study pitches p2",
-     "path": "research/gate-tests/2026-12-09-p2-pitches.md"
-    },
-    {
-     "label": "Guess tests p2",
-     "path": "research/gate-tests/2026-12-09-p2-guess-tests.txt"
-    },
-    {
-     "label": "Study bank",
-     "path": "research/study-bank.md"
-    },
-    {
-     "label": "Backlog",
-     "path": "backlog.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-09/preflight-research-p2.json"
-    }
-   ]
-  }
- ]
+  ]
 }
