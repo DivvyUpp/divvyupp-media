@@ -1761,7 +1761,7 @@
   },
   {
     "kind": "main",
-    "status": "pending_review",
+    "status": "approved",
     "post_date": "2026-12-09",
     "format": "remotion",
     "hypothesis": "hypotheses/2026-12-09-c08.md",
@@ -1770,8 +1770,9 @@
     "cover": "reels/2026-12-09-c08-49-a-day_cover.jpg",
     "spec": "hooks/2026-12-09-c08-49-a-day.json",
     "lane": "artifact",
-    "hook": "\"A hundred thousand! I can stop checking prices,\" Jordan tells his sister. Tomorrow he signs a $2,400 lease.",
+    "hook": "\"A hundred thousand! I can stop checking prices.\" Tomorrow he signs a $2,400 lease.",
     "caption": "\"A hundred thousand! I can stop checking prices.\" Tomorrow he signs a $2,400 lease.\n\nThe Salary-to-Lifestyle Calculator, four numbers before you sign:\n1. Take-home pay each month: $6,000 (not $100,000)\n2. Essentials, rent included: -$3,500\n3. Savings and goals, paid first: -$1,000\n4. What's left to spend: $1,500 a month = $18,000 a year = about $49 a day\n\nIllustrative example. Real take-home depends on taxes, benefits and retirement contributions. Run it with your own numbers before you sign.\n\nSpend smart every day. Hit your savings goal every month.\n\nSend this to whoever you're apartment hunting with.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #budgeting #firstapartment #moneytips #sixfigures",
-    "tiktok_caption": "\"A hundred thousand! I can stop checking prices.\" Tomorrow he signs a $2,400 lease.\n\nThe Salary-to-Lifestyle Calculator, four numbers before you sign:\n1. Take-home pay each month: $6,000 (not $100,000)\n2. Essentials, rent included: -$3,500\n3. Savings and goals, paid first: -$1,000\n4. What's left to spend: $1,500 a month = $18,000 a year = about $49 a day\n\nIllustrative example. Real take-home depends on taxes, benefits and retirement contributions. Run it with your own numbers before you sign.\n\nSpend smart every day. Hit your savings goal every month.\n\nSend this to whoever you're apartment hunting with.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #budgeting #firstapartment #moneytips #sixfigures"
+    "tiktok_caption": "\"A hundred thousand! I can stop checking prices.\" Tomorrow he signs a $2,400 lease.\n\nThe Salary-to-Lifestyle Calculator, four numbers before you sign:\n1. Take-home pay each month: $6,000 (not $100,000)\n2. Essentials, rent included: -$3,500\n3. Savings and goals, paid first: -$1,000\n4. What's left to spend: $1,500 a month = $18,000 a year = about $49 a day\n\nIllustrative example. Real take-home depends on taxes, benefits and retirement contributions. Run it with your own numbers before you sign.\n\nSpend smart every day. Hit your savings goal every month.\n\nSend this to whoever you're apartment hunting with.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #budgeting #firstapartment #moneytips #sixfigures",
+    "approved_note": "Srini approved in chat 2026-12-09 17:09 ET ('Post it')"
   }
 ]
