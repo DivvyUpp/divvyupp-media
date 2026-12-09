@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who I'm apartment hunting with",
+    "message": "“That’s one brunch” lol. Can we run our numbers before we apply for that place?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who I’m apartment hunting with",
+    "message": "The $49 brunch line got me 😂 Can we run our numbers before we apply for that place?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner, who I'm apartment hunting with",
+   "message": "“That’s one brunch” lol. Can we run our numbers before we apply for that place?"
+  },
+  {
+   "to": "My partner, who I’m apartment hunting with",
+   "message": "The $49 brunch line got me 😂 Can we run our numbers before we apply for that place?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "turn"
+ ],
+ "instruction": 2.0
+}

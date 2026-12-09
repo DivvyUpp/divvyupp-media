@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who I'm apartment hunting with",
+    "message": "Can we run this on the $2,400 place before we apply? The brunch line got me lol."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend I'm apartment hunting with",
+    "message": "Can we run these numbers on that $2,400 place before we apply?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 62.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner, who I'm apartment hunting with",
+   "message": "Can we run this on the $2,400 place before we apply? The brunch line got me lol."
+  },
+  {
+   "to": "the friend I'm apartment hunting with",
+   "message": "Can we run these numbers on that $2,400 place before we apply?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

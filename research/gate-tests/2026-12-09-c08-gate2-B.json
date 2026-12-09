@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's apartment hunting",
+    "message": "The brunch tip line got me lol. Might be worth running this math on that apartment you liked."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's apartment hunting",
+    "message": "The brunch tip line got me lol. Might be worth running this math on that apartment you liked."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's apartment hunting",
+   "message": "The brunch tip line got me lol. Might be worth running this math on that apartment you liked."
+  },
+  {
+   "to": "My friend who's apartment hunting",
+   "message": "The brunch tip line got me lol. Might be worth running this math on that apartment you liked."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "tell_someone"
+ ],
+ "instruction": 3.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's apartment hunting after a raise",
+    "message": "That $49/day part got me. Might be worth doing the math on that place you liked."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's apartment hunting after a raise",
+    "message": "The $49 a day part got me. Might be worth running your numbers before you sign."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's apartment hunting after a raise",
+   "message": "That $49/day part got me. Might be worth doing the math on that place you liked."
+  },
+  {
+   "to": "My friend who's apartment hunting after a raise",
+   "message": "The $49 a day part got me. Might be worth running your numbers before you sign."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

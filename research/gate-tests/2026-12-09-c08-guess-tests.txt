@@ -1,0 +1,6 @@
+C08 guess tests (information only for the Artifact format, PLAYBOOK Artifact item 3)
+
+Final opening before voice (grader-model call, no tools): My guess: The $100,000 is his gross salary. After taxes, he takes home about $6,000 a month, so the $2,400 lease eats up 40% of his take-home pay. Confidence: medium.
+Verdict: names the $6,000 take-home (step 1), not the reveal ($49 a day after savings first). Partial; information only.
+
+Gate 3, opening line + frame 0 (fresh subagent, no other files): reveal = $100K is ~$6,000/month take-home so the $2,400 rent is ~40%; suggestion = keep rent near 30% (~$1,800). Medium. Verdict: WRONG (the reveal is the daily number after savings; rent is never judged).

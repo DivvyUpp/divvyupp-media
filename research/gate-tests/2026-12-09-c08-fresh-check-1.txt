@@ -1,0 +1,40 @@
+Gate 3 fresh check #1 - 2026-12-09-c08-49-a-day ("Your $100K salary is a $49-a-day lifestyle")
+Reviewer: fresh subagent, no prior sight of the script. Video 47.55 s. Inputs: final_sheet (1.5 s), cover, frame 0,
+extra frames at 0.5/25.6/39.2/44.0/45.6/47.0 s and a crop of the share card at 47.0 s.
+
+VERDICT: FAIL (one must-fix; fix and re-render once). Score 85/100, all five mandatory gates PASS, wins the S10 comparison.
+
+1. HOUSE RULES
+- New on screen every 0.5-1 s, first 3 s not empty: PASS. 0 s offer-letter card ($100,000/yr, $2,400/mo), quote bubble, both characters, headline; headline words sharpen 0.1-2.5 s; "Tomorrow: sign the lease" pill 6 s; empty 4-row card 9 s; rows fill 14-36 s; tiles 33-36 s; brunch bubble 39 s; "Lease signed" 40.5 s; lock screen 42 s; share sheet 43.7 s; tap 45.6 s; "Sent" 47 s.
+- Word-timed Headline with highlight, never static: PASS (0-47 s; e.g. "stop" 3 s, "$2,400 lease." 7.5 s, "skipped" 13.5 s, "$49" 36 s, "apartment" 45 s).
+- Real UI: PASS (offer letter/lease card, chat bubbles, lock screen, share sheet with Send/Sent).
+- One term, one meaning: PASS ("take-home", "essentials", "what's left", "a day" kept throughout).
+- Style C characters, moods follow story: PASS (happy -> sister worried at 6-7.5 s -> both smile at 36-39 s).
+- No emoji, no green, no equations, dark text on white pills: PASS. Minus amounts are ledger lines, not equations.
+- "Illustrative example" label: PASS (above the card every frame from 0 s; cover says "illustrative").
+- One card style / grid: PASS (white cards, grey caps labels, orange/ink numbers, left edge 70, right edge 905).
+- Every money change visible: PASS (each row added with its amount as spoken). Note: no running "left" balance after row 2/3 on the card; $2,500 appears only in the 24 s bubble. Acceptable for a formula card.
+- Safe zones: PASS on the script; by eye the "Not yet." pill (25.5 s) ends at x~905, y~1320 - right on the line.
+- Text fits its card, incl. share card: FAIL at 43.7-47.5 s. The share sheet is cut flat at y~1660: the Sam row's grey box and the white card have no bottom padding or rounded corners, and the quote line "Four numbers before we sign?" sits on the cut edge. "Sam (apartment hunting with you)" wraps, leaving "you)" orphaned. The final, screenshot-held frame looks cropped.
+- No empty beats: PASS. 
+- Designed cover: PASS (hook + "His real number: about $49 a day" + full card, inside y 300-1600).
+- Send ending: PASS on content (share sheet, named recipient Sam, tap ripple on Send at 45.6 s on the last word "with.", Sent at 47 s); no citation needed (calc concept).
+
+2. NUMBERS (concept card: 6,000 / -3,500 incl. 2,400 rent / -1,000 / 1,500 = 18,000/yr = 49.32/day)
+- 6,000 - 3,500 - 1,000 = 1,500; x12 = 18,000; /365 = 49.32 -> "about $49": correct, matches card exactly.
+- $2,400 rent shown "in here" under essentials: correct.
+- Number timing: $6,000 spoken 16.0 s, on card by 16.5 s; -$3,500 spoken 21.1 s, on card at 21.0 s (0.1 s early, fine); -$1,000 29.7 s / 30.0 s; $1,500 32.8 / 33.0; $18,000 34.2 / 34.5; $49 36.0 / 36.0. PASS.
+- Misleading wording (should-fix, not fail): "Six thousand a month, not a hundred thousand" / on-screen "not $100,000" compares a monthly figure with an annual one. Better: "not eighty-three hundred" (100,000/12). $6,000 take-home from $100K is plausible (my rough 2026 single-filer estimate ~$5,900-6,300 depending on state and 401k) but the assumption is not stated; the concept card doesn't state it either.
+
+3. QUALITY SCORE v2
+Hook 13/15 (cold dialogue, stakes on frame 0; concept's "$49 a day" hidden, which keeps the reveal) | Promise 9/10 (spoken 8.4-12 s, a little late vs 3-7 s) | Open loop 9/10 ("He skipped number three" + row "the one he skipped") | Progressive value 9/10 | Final reveal 12/15 ("So $2,500 is mine? Not yet." -> $49/day; brunch line lands) | Payoff artifact 17/20 (complete, labelled, held ~11 s; unit-mix line) | Shareability 8/10 (card doesn't say whether the $2,400 rent is OK, so the apartment-hunting send is softer) | Credibility 8/10 (arithmetic exact, take-home assumption unstated). TOTAL 85/100 - exactly at the bar.
+Gates: promise spoken PASS; final step new info PASS ($1,500 -> $49/day first appears at 33-36 s); payoff delivers promise PASS; standalone screenshot PASS (36-47.5 s and cover); claims/calcs verified PASS.
+
+4. ARTIFACT FORMAT: spoken promise PASS; card built row by row and held 36.0-47.5 s PASS; illustrative label PASS; no DivvyUpp dependency PASS; no product pitch PASS (no brand line at all). Length 47.5 s vs ~40-43 s guide: acceptable, slightly long. Share line differs from concept ("Calculate your own number") but names a recipient as the playbook requires: OK.
+
+5. SEND LINE: "Send this to whoever you're apartment hunting with." Suggestion, not an insult; named recipient Sam on the share sheet with "Four numbers before we sign?". PASS.
+
+6. S10 COMPARISON: I would rather send this one, narrowly. S10's "try one shared account for shared bills" is study-backed but asks a partner to change banking; C08 hands the recipient a complete, reusable 4-line card for a decision they face right now (signing a lease), framed as "before we sign?". C08 wins.
+
+7. MUST-FIX: re-lay the share sheet so the whole card (with bottom padding and rounded corners) ends above y 1660 - shorten the label to e.g. "Sam - apartment hunting" (one line) and/or move the share card up / tighten it. Re-render, re-run zone_check.
+SHOULD-FIX (optional, not a fail): replace "not a hundred thousand" / "not $100,000" with a monthly comparison (~$8,300), or keep as-is if build-as-written is preferred.

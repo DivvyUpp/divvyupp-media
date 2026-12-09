@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-09-c08-49-a-day",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 08, 'Your $100K salary is a $49-a-day lifestyle' (calc; illustrative), Artifact format, the card as written: The Salary-to-Lifestyle Calculator: 1 take-home $6,000 a month; 2 essentials -$3,500 (rent $2,400 included); 3 savings and goals -$1,000; 4 discretionary $1,500 a month = $18,000 a year = $49.32 a day (365 days), 'about $49 a day'. Told as a scene: Jordan just hit $100,000 and is about to sign a $2,400 lease; his sister texts four numbers. Hook review: both personas stop on #1 (the $49 promise) and #7 (the lease + four numbers). Gate 2: A 51.4, B 54.3; cold review (all five 'nobody'): rehook pointed at the wrong step (the skipped one is savings, step 3), $1,500/30 = $50 (now 'eighteen thousand a year', no 30-day strip), the ending changed nothing (now the lock screen), the send read as a lecture (now to whoever you're apartment hunting with). Final 62.9. Take 1 ran 51.2 s; take 2 script trimmed (promise 'the four numbers that turn any salary into a daily spending number', 'He skipped number three', 'Jordan laughs' cut). Voice and words: remotion/public/c08f.wav, remotion/src/words_c08f.json (short name c08f; 'c08' is the daycare Reel).",
+ "scenes": [
+  {
+   "text": "[excited] \"A hundred thousand! I can stop checking prices,\" Jordan tells his sister."
+  },
+  {
+   "text": "[upbeat, quick pace] Tomorrow he signs a twenty-four hundred dollar lease."
+  },
+  {
+   "text": "[upbeat, quick pace] She texts back the four numbers that turn any salary into a daily spending number."
+  },
+  {
+   "text": "[curious, quick pace] He skipped number three."
+  },
+  {
+   "text": "[upbeat, quick pace] One: take-home. Six thousand a month, not a hundred thousand."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: essentials, rent included. Thirty-five hundred."
+  },
+  {
+   "text": "[hopeful, quick pace] \"So twenty-five hundred is mine?\" Not yet."
+  },
+  {
+   "text": "[upbeat, quick pace] Three: his future gets paid first. A thousand to savings."
+  },
+  {
+   "text": "[upbeat, quick pace] Four: what's left. Fifteen hundred a month, eighteen thousand a year. About forty-nine dollars a day."
+  },
+  {
+   "text": "[laughs] \"Forty-nine? That's one brunch.\""
+  },
+  {
+   "text": "[amused, quick pace] He signs the lease, and makes forty-nine his lock screen."
+  },
+  {
+   "text": "[warm, quick pace] Send this to whoever you're apartment hunting with."
+  }
+ ]
+}
