@@ -1,0 +1,31 @@
+{
+ "run": "metrics",
+ "date": "2026-12-09",
+ "attempts": [
+  {
+   "started_at": "2026-12-09T05:55:14-05:00",
+   "finished_at": "2026-12-09T05:56:43-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Read 22 Reels from the last 8 days via Windsor (fresh read, no cache). Followers: 10 (unchanged). Non-follower views yesterday: 262. No Reels posted yesterday, so no read_d1. Logged read_72h (by post date, about 56-62 h old) for 2026-12-06-c19-one-paycheck (2.9 sends per 1,000 reached, 1,164 views, skip 42.6%), -c07-flights (3.7, 1,826 views, skip 25.0%) and -c08-daycare (2.3, 1,461 views, skip 30.6%). No new media_id to fill: still no Windsor row for 2026-12-04-c06-she-earns-more (Dgh3hDXOcj2) or the archived c01-fair-split and a35-pay-order. TikTok/YouTube are added by the 06:05 run.",
+   "outputs": [
+    {
+     "label": "Instagram numbers",
+     "path": "metrics/2026-12-09.json"
+    },
+    {
+     "label": "Experiment log",
+     "path": "experiment-log.csv"
+    },
+    {
+     "label": "Followers",
+     "path": "followers.csv"
+    },
+    {
+     "label": "Run log",
+     "path": "runlog/2026-12-09/metrics.json"
+    }
+   ]
+  }
+ ]
+}
