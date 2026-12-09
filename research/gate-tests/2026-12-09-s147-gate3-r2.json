@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who splits the card bill with me",
+    "message": "Wait, how much did we pay in interest last month? Can we check tonight?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Do you know how much interest we paid on the card last month? I don't. Wanna check tonight?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 60.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner, who splits the card bill with me",
+   "message": "Wait, how much did we pay in interest last month? Can we check tonight?"
+  },
+  {
+   "to": "My partner",
+   "message": "Do you know how much interest we paid on the card last month? I don't. Wanna check tonight?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

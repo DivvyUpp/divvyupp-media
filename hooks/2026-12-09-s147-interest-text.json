@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-s147-interest-text",
+  "format": "remotion",
+  "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+  "speed": 1.2,
+  "max_gap": 0.4,
+  "note": "Study Reel, study-bank S147: Han (2025), 'Cost Misperception', HKUST working paper, ASSA 2026, AEARCTR-0010319. Text-alert RCT, 5,000 randomly selected cardholders at one major Chinese bank (July 2024), Table 9: debt -$315.75 at three months vs controls, baseline $2,646.94 ('a 12% decrease'); luxury spending -$76.39. One-time information was transitory (survey arm: debt began rising again four months after). Roommates and the $2,600 are an illustrative pair at the study's average balance. Move = our tip, not the study.",
+  "scenes": [
+    {
+      "text": "Her bank texts her what her interest will cost next month, in dollars. He gets nothing. Three months later, any difference?"
+    },
+    {
+      "text": "Same twenty-six hundred on both cards. \"Everybody knows cards are expensive,\" he says. He bets no."
+    },
+    {
+      "text": "In a real bank test, [surprised] the ones who got the text owed three hundred fifteen dollars less. Twelve percent. They cut back on luxuries."
+    },
+    {
+      "text": "Now he's opening his own statement."
+    },
+    {
+      "text": "The effect began to fade after four months, so make it monthly. Tonight, find \"interest charged\" together and set a reminder."
+    },
+    {
+      "text": "Send this to whoever you split the card bill with."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my friend who was venting about credit card interest",
+    "message": "Wait, just texting people what their interest would cost in dollars made a $315 difference? I kinda want to try the reminder thing."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my friend who was just complaining about credit card interest",
+    "message": "Wait, people owed $315 less after a text telling them what their interest would cost? Kinda want to check what mine is now."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my friend who was venting about credit card interest",
+   "message": "Wait, just texting people what their interest would cost in dollars made a $315 difference? I kinda want to try the reminder thing."
+  },
+  {
+   "to": "my friend who was just complaining about credit card interest",
+   "message": "Wait, people owed $315 less after a text telling them what their interest would cost? Kinda want to check what mine is now."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 2.0
+}

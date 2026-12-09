@@ -1,0 +1,19 @@
+**A. House rules — FAIL.** Frame 0 is populated; the bank notification, statement, and share sheet read as UI, and the white cards are aligned, with no visible emoji, overflow, or white-on-white pills. But several labels look under ~28 px at full scale, the citation sits below the safe zone, the cover gives the hook without the result, and the citation is already visible at 39 s, before the 40.5 s tap ripple. The headline changes between samples, but 1.5 s sampling can’t verify the 0.5–1 s cadence, exact word sync, or absence of brief empty beats.
+
+**B. Numbers and claims — FAIL.** One text, 5,000 cardholders, one bank in China, three months, 12%, and the 2025 citation match the row; the luxury-spending claim also matches. The result card correctly shows **$315.75**, while the voice and headline say **$315** without “about” (truncated down, not rounded up). **$2,600** is the approved illustrative setup, not the exact study baseline. **“About $42” is clearly illustrative in the Reel** under the example label, but the cover repeats it without that label. The decisive source overclaim is **“wore off within months”**: the effect **began to fade after four months**. The monthly reminder is correctly labeled as a tip, not a study finding.
+
+**C1. Two-person opening — FAIL.** Frame 0 shows both people and hides the winner, but only his balance is shown; the shared $2,600 stakes aren’t readable with sound off until later.
+
+**C2. Sendable pair — PASS.** The share sheet names “Your partner,” and the spoken line identifies the person you split the card bill with.
+
+**C3. Rehooks — FAIL.** By ~5 s the Reel is still setting up who got the text; the three-month question arrives around 9 s. The mid-Reel “He bets no” renews that question and the result answers it, but the early rehook misses its deadline.
+
+**C4. Send line — PASS.** Checking interest together is a useful suggestion, not a jab at the recipient.
+
+**C5. Length — FAIL.** At 43 s, it is 13 s over the 30 s maximum.
+
+**D. OTHER.** “Try one shared account, just for shared bills” gives both partners one concrete decision to make together. This Reel’s reminder is practical, but the share asks what they paid rather than inviting them to set it up together.
+
+**E. Broken frame — FAIL.** At 37.5 s, both characters visibly double up and overlap during the transition; no clear text cut-off is visible in the sampled frames.
+
+VERDICT: FAIL

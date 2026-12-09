@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my roommate",
+    "message": "Wait, people owed $315 less after a text that just told them what their card interest would cost? I’m checking mine tonight."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my roommate",
+    "message": "Wait, people who got one text about their card interest owed $315 less after three months? Kinda makes me want to check what I paid last month."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Wait, people owed $315 less after a text that just told them what their card interest would cost? I’m checking mine tonight."
+  },
+  {
+   "to": "my roommate",
+   "message": "Wait, people who got one text about their card interest owed $315 less after three months? Kinda makes me want to check what I paid last month."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 2.0
+}

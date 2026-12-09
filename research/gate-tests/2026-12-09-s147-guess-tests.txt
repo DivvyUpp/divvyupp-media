@@ -1,0 +1,47 @@
+=== Before voice, opening B (roommates)
+Opening line: "'Everybody knows cards are expensive,' he says. He and his roommate both owe about twenty-six hundred on a credit card. Her bank texts her one number: what her interest will cost next month, in dollars. He gets nothing. Three months later, any real difference?"
+--- guess:
+**My guess: little to no difference after three months.** The dollar figure may have made the cost of carrying a balance clearer, but I’d guess the people who got the text didn’t pay down meaningfully more debt than those who didn’t. I wouldn’t put a dollar estimate on the gap from the opening alone.
+
+**Likely suggestion:** Show interest in dollars, but pair it with an action: “If you pay an extra $50 this month, here’s what you’ll save.” A cost alert by itself doesn’t give someone more room in their budget.
+
+**Confidence: low.** The closest study I know is *Are Information Disclosures Effective? Evidence from the Credit Card Market* by Enrique Seira, Alan Elizondo, and Eduardo Laguna-Müggenburg, but I can’t tell whether it’s the one in the video.
+
+=== Before voice, opening D (text first, question)
+Opening line: "Her bank texts her one number: next month's interest, in dollars. He gets no text. Same twenty-six hundred on both their cards. Three months later, any real difference?"
+--- guess:
+
+=== Gate 3 r1, opening D + frame 0
+Opening line: "Her bank texts her one number: next month's interest, in dollars. He gets no text. Same twenty-six hundred on both their cards. Three months later, any real difference?"
+--- guess:
+**My guess: little or no detectable difference after three months.** If the text helped, I’d expect a small reduction in balances, not a big jump in repayment. The $42 is the projected interest in the example, not a measured saving.
+
+I’d guess the video ends by suggesting that you use the dollar figure as a cue to act: if you can afford it, set up a specific extra payment rather than relying on the alert alone.
+
+**Confidence: low.** A plausible match is *Are Information Disclosures Effective? Evidence from the Credit Card Market* by Enrique Seira, Alan Elizondo, and Eduardo Laguna-Müggenburg, but I can’t pin the exact text-message comparison to that study from the opening.
+
+=== Before re-voice, opening E draft
+Opening line: "Her bank texts her next month's interest, in dollars. He gets nothing. Three months later, any difference? Same twenty-six hundred on both cards."
+--- guess:
+
+=== Gate 3 r2, final opening + frame 0
+Opening line: "Her bank texts her what her interest will cost next month, in dollars. He gets nothing. Three months later, any difference?"
+--- guess:
+**My guess:** Three months later, the people who got the text carried slightly less credit-card debt than the people who got nothing, but the gap was small. I wouldn’t infer a percentage from the frame: the $42 is an example of the interest charge, not the savings.
+
+**Likely suggestion:** Show borrowers what carrying the balance will cost next month in dollars, not just as an APR, and give them an easy way to make an extra payment.
+
+**Confidence: Low.** A possible match is Seira, Elizondo, and Laguna-Müggenburg’s *Are Information Disclosures Effective? Evidence from the Credit Card Market*, but I don’t recognize the exact text-message experiment from this clip.
+
+=== Opening C (with 'It won't change a thing'), before voice
+Opening line: "Her bank texts her one number: next month's interest, in dollars. He gets no text. Same twenty-six hundred on both their cards. 'Everybody knows cards are expensive,' he says. 'It won't change a thing.'"
+My guess is that the text nudged people to pay down a little more of their balance than the no-text group did. It didn’t teach them that credit cards were expensive; it made the cost of carrying *their* balance for one more month concrete. I’d guess the effect was modest, but I don’t have a reliable percentage.
+
+The likely suggestion: turn on dollar-cost alerts if your bank offers them. If it doesn’t, estimate next month’s interest before deciding how much to pay, rather than looking only at the APR or minimum payment.
+
+**Confidence: low.** I don’t recognize the specific study from the opening line.
+
+(Outputs for D and E-draft were read from the console, quoted here)
+=== Before voice, opening D: guess = "the text nudged cardholders to pay down slightly more, but after three months there was little or no clear difference in balances" (low) -> WRONG, pass.
+=== Before re-voice, opening E draft ("Her bank texts her next month's interest, in dollars. He gets nothing. Three months later, any difference? Same twenty-six hundred on both cards."): guess = "the texts made little or no difference ... both groups still owed about $2,600" (medium) -> WRONG, pass.
+Verdicts: B wrong (pass); C RIGHT at low ("nudged people to pay down a little more") -> FAIL, opening C discarded before voice; D wrong (pass); Gate 3 r1 (D + frame 0) wrong (pass); E draft wrong (pass); Gate 3 r2 (final + frame 0) RIGHT at low ("slightly less credit-card debt ... gap was small") -> FAIL (rule 9: direction named; low confidence still fails). Reel dropped.

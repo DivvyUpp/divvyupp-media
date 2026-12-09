@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 37.1,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner, who shares the card bill with me",
+    "message": "$315 less from a text? Kinda wild. Want to try a monthly reminder with what we paid in interest?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner, who I split the card bill with",
+    "message": "$315 less owed from a text is more than I expected. Wanna try the monthly reminder for our card?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My partner, who shares the card bill with me",
+   "message": "$315 less from a text? Kinda wild. Want to try a monthly reminder with what we paid in interest?"
+  },
+  {
+   "to": "my partner, who I split the card bill with",
+   "message": "$315 less owed from a text is more than I expected. Wanna try the monthly reminder for our card?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 2.0
+}

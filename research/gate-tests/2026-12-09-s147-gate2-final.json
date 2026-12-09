@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner who splits the card bill with me",
+    "message": "Wait, $315 less from one text? Do we know how much interest we paid last month?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner, who splits the card bill with me",
+    "message": "Wait, $315 less owed from one text? Do you know what we paid in interest last month?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner who splits the card bill with me",
+   "message": "Wait, $315 less from one text? Do we know how much interest we paid last month?"
+  },
+  {
+   "to": "my partner, who splits the card bill with me",
+   "message": "Wait, $315 less owed from one text? Do you know what we paid in interest last month?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

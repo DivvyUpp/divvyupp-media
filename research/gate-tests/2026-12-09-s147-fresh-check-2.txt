@@ -1,0 +1,28 @@
+**A. House rules — FAIL**
+- **Opening and cadence — PASS for frame 0; timing unverified.** Both people, both balances, and the bank notification are already visible. Stills sampled every 1.5 s can’t verify a new beat every 0.5–1 s.
+- **Headline and transitions — FAIL.** The word-by-word blur and orange highlights are visible, but at 30.0 s and 36.0 s the top line is effectively unreadable in the sampled frames.
+- **UI and card style — PASS.** The bank notification, statement, reminder, and share sheet read as recognizable UI, with consistent white primary cards.
+- **Grid — FAIL.** The main cards align, but the opening balance pills are centered under their cards rather than left-aligned to the column edges.
+- **Emoji, fit, and pill contrast — PASS.** No emoji, card overflow, or white-on-white pills are visible in the supplied frames.
+- **Text size — FAIL.** The study caveat and share-message subline appear below the ~28 px floor at full size, independent of the intentionally small citation.
+- **Illustrative label and cover — PASS.** The fictional setup is labeled, and the separate cover fits the hook and result inside the profile crop.
+- **Send ending — PASS for the visible sequence; tap timing unverified.** The named partner’s share sheet goes from “Send” at 37.5 s to “Sent” with a small citation at 39.0 s; the stills don’t show the tap itself.
+
+**B. Numbers — FAIL**
+- **$315 in the voice and timed headline — FAIL.** The study reports **$315.75 less than controls**. The card and cover are exact; the unqualified $315 is truncated, not rounded up.
+- **$2,600 — PASS as illustration.** It’s the pair’s starting balance, not the study’s exact $2,646.94 base.
+- **“About $42” / $42 — PASS as illustration.** The opening and cover put it directly under “ILLUSTRATIVE EXAMPLE”; later uses carry it into the mock statement and reminder, not the study result.
+- **All other numbers — PASS.** One text, three months, 12%, 5,000 cardholders, one bank in China, fading after four months, and the 2025 citation match the row. Monthly repetition is labeled as a tip, not a tested result.
+
+**C. Contrast-pair rules — FAIL**
+- **C1 — PASS.** The actual frame 0—not the cover—shows both people, equal $2,600 balances, and her notification without revealing who ends up owing less.
+- **C2 — PASS.** “Whoever you split the card bill with” identifies a real recipient, and the share sheet names “Your partner.”
+- **C3 — FAIL.** The three-month question is visible at 6.0 s and answered by the result around 19.5–21.0 s; there’s no distinct midpoint question that the ending pays off. Him opening his statement is a transition to the tip.
+- **C4 — PASS.** “Let’s set ours up tonight?” is a shared suggestion, not a dig.
+- **C5 — FAIL.** At 42 s, it runs 12 s past the 30 s maximum.
+
+**D. OTHER.** “Try one shared account, just for shared bills” is a concrete proposal a partner can say yes to. The reminder is useful, but it’s less compelling as a reason to send the Reel.
+
+**E. FAIL —** No overlap or cut-off text is visible, but the 30.0 s headline is almost entirely blurred, and at 36.0 s both the headline and incoming share sheet look washed out. Check those transitions in motion.
+
+VERDICT: FAIL

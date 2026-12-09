@@ -1,0 +1,201 @@
+=== JUDGE 1
+**I’d scroll at 5.0 seconds. Payoff if I stay: 3/5. Actual send: nobody.**
+
+At **2 seconds**, I understand that two people each owe $2,600 and he thinks everyone already knows credit cards are expensive. I recognize the bill, but I don’t yet know what I’m watching to find out.
+
+By **5 seconds**, the headline has moved to the matching $2,600 balances and a “Roommates · same balance” label has appeared. The two cards are still side by side. I’ve learned who they are, but nothing has happened to either of them. The first thing that might make me stay—the bank putting next month’s interest in dollars—doesn’t show up until **7.9 seconds**.
+
+### Story spine
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | **4.6** | Two roommates start with the same balance; I can see I’m being set up for a comparison, but I don’t know what’s being compared yet. |
+| Tension | **7.9** | Her $42 text breaks the symmetry; at **14.3**, “Three months later” turns it into a question about what they’ll owe. |
+| Reveal | **23.6** | The people who got the text owed $315.75 less after three months; that’s a real answer to “any difference?” |
+| Mirror | **27.6** | I see the $42 on his own statement and think of mine; at **34.2**, the Reel tells me exactly which line to look for. |
+
+**What’s unexplained:** The Reel shows that the text recipients owed less, but not what they did differently. Did they spend less, pay more, or both? The result answers *whether* the balances differed, not *how* they got there. The monthly reminder is labeled as a tip, not a study result, so I don’t take it as a proven way to sustain the effect.
+
+**What’s unfinished:** The Reel puts “he owes $?” and “she owes $?” on screen, then answers with a group average. When it returns to the illustrative roommates, I see him open his statement, but I never see what happened to her balance or what either of them did next. The experiment gets an ending; the roommates don’t.
+
+### Save, send, and the last three seconds
+
+I wouldn’t save it. “Find ‘interest charged’” is useful, but I can remember that without bookmarking a 39-second Reel.
+
+I wouldn’t share it. My spouse is the only person who comes to mind, and after another argument about where the money went, sending this could read as “you need to check your card” even if I meant “let’s look at ours.” **Recipient and exact DM: nobody.**
+
+In the last three seconds I feel **mildly exposed, not sad**. The cheerful “Send this to your roommate” lands awkwardly for me: sending it would mostly reveal that we earn well and still aren’t sure how much our balances are costing us. It wouldn’t feel like I was passing along a clever tip.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | **3/5** | At **27.6**, “Interest charged $42” puts a dollar figure on a cost I might miss when we ask where the money went, but it’s only one piece of that argument. |
+| Scroll-stopping power | **2/5** | By **1.5**, the matching $2,600 cards catch my eye, but “Everybody knows cards are expensive” tells me something I already know. |
+| Retention incentive | **2/5** | At **4.6**, I still have two matching balances and a relationship label, not the text-versus-no-text comparison that would make me wait for an answer. |
+| Payoff | **3/5** | At **23.6**, “$315.75 less owed” gives me a concrete result, but by **27.6** the story is back at his statement without showing how the lower balance happened or closing the roommates’ comparison. |
+| Saveability | **2/5** | At **36.0**, “Find ‘interest charged’ tonight and set a reminder” is actionable but short enough that I don’t need the Reel again. |
+| Shareability | **1/5** | At **39.4**, “Send this to your roommate” makes me think of my spouse, but forwarding it would feel more like a sideways accusation than a useful nudge. |
+| Originality | **3/5** | At **11.0**, “about $42” makes next month’s interest feel like an actual bill rather than an abstract rate, which is fresher than the opening warning. |
+| Visual experience | **4/5** | By **12.7**, seeing “No new texts” beside “about $42” lets me understand the difference between their experiences at a glance. |
+
+**Weighted score: 47/100. Stranger Test: fail.** The $42 text gives me a reason to keep watching, but it arrives after I’d scroll, and the ending gives me no strong reason to save or send it.
+=== JUDGE 2
+**I’d scroll at 0:03.** At 38 and making about $140K, I’m sensitive to anything that might explain why I haven’t saved more. But by **0:02**, all I’ve understood is “credit cards are expensive” and that two people each owe $2,600. I already know the first part, and I don’t yet know why the matching balances matter.
+
+**By 0:05**, the screen has labeled them as roommates with the same balance. The two balance cards are still there; neither has gotten a text yet. The first thing that would make me pause is at **0:07.9**, when her balance card becomes a bank text saying next month’s interest will be about **$42**. I’d already be gone.
+
+### If I stayed: payoff and story
+
+**Payoff: 3/5.** “$315.75 less owed” at **0:23.6** is a real surprise. But I was waiting to see what happened to the two roommates, and I got a study average instead. That answers whether the text made a difference across groups, not what happened to the two people I was following.
+
+- **Unexplained premise:** Why does she get the text and he doesn’t? The study card eventually says “randomized,” but the roommate example never connects that assignment to their two phones.
+- **Unfinished story:** The “he owes $?” and “she owes $?” cards at **0:16.9** never get answered for the pair. He opens his statement and sees $42 in interest, but I never learn what she did differently or whether seeing the charge changes what he does.
+- **Would I save it?** No. “Find ‘interest charged’ and set a reminder” is useful, but I can do it or remember it without reopening the Reel.
+
+| Spine beat | Second | What I experience |
+|---|---:|---|
+| Commit | **0:07.9** | The $42 text gives me the first reason to wonder whether seeing the cost in dollars changes anything. |
+| Tension | **0:16.9** | The two unknown balances and “He bets no” make me want to see who’s right. |
+| Reveal | **0:23.6** | The text group owes $315.75 less after three months. |
+| Mirror | **0:34.2** | “Find ‘interest charged’” makes me picture opening my own statement. |
+
+### Share test
+
+**Would I share it? No. Recipient: nobody. Exact DM: nobody.** I don’t have a roommate I’d naturally send this to, and sending it to a friend would either sound like I’m guessing about their debt or mostly reveal that I’m worried about my own money.
+
+**Last three seconds:** Mild embarrassment, with a little sadness underneath. The mock “Let’s both set the reminder” DM makes a private worry feel like something I’m being asked to announce. Sending it would say, “I make good money and still don’t like looking at what my card costs me,” more than it would make me look helpful.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | **4/5** | At **0:27.6**, the statement’s “Interest charged: $42” gives me a concrete expense to check when I’m wondering where my paycheck went. |
+| Scroll-stopping power | **1/5** | At **0:01.5**, “Everybody knows cards are expensive” tells me something I already know, and the two $2,600 cards don’t yet pose a question. |
+| Retention incentive | **2/5** | At **0:04.6**, “Roommates · same balance” sets up a comparison, but I don’t see what’s different about their situations until **0:07.9**. |
+| Payoff | **3/5** | At **0:23.6**, the $315.75 study result surprises me, but it replaces rather than resolves the roommates’ two “$?” balances from **0:16.9**. |
+| Saveability | **2/5** | At **0:36.0**, “Find ‘interest charged’ tonight and set a reminder” is actionable but simple enough that I don’t need to save the video. |
+| Shareability | **1/5** | At **0:39.4**, “Send this to your roommate” and the mock “Let’s both set the reminder” DM give me no natural recipient and make forwarding it feel confessional. |
+| Originality | **4/5** | At **0:11.0**, “The cost in dollars, not a rate” makes a familiar problem feel different by showing me a $42 bill instead of an APR. |
+| Visual experience | **4/5** | At **0:12.7**, “No new texts” beside “Your interest next month: about $42” lets me see the entire difference between their situations at a glance. |
+
+**Weighted score: 48/100. Fails the Stranger Test.** The experiment gives me a reason to keep watching once I see it, but it arrives after I’d swipe, and the ending gives me no specific reason to save or send it.
+=== JUDGE 3
+**I’d scroll at 0:05.** At 0:02, I understand that two people each owe $2,600 on a credit card and one of them thinks everyone already knows cards are expensive. I don’t know what I’m supposed to be curious about. By 0:05, the headline has moved on to the matching balances and the screen identifies them as roommates. Same two people, same two numbers. The bank text—the first thing I haven’t seen before—doesn’t show up until 0:07.9.
+
+**Payoff on a full watch: 3/5.** At 0:23.6, “$315.75 less owed” gets my attention. On one income with two kids and not much left over, that’s real money. But I want to know what those people did differently. Did they spend less, pay more, or both? The Reel doesn’t tell me, and “set a reminder” feels like a smaller payoff than the number promised. I see the “Our tip, not the study” label, so I don’t take the monthly reminder as a tested result.
+
+### Spine and closure
+
+| Beat | Second | What I experience |
+|---|---:|---|
+| Commit | 0:07.9 | Her $2,600 balance card becomes a bank text showing about $42 in upcoming interest; now I have a reason to compare the two people. |
+| Tension | 0:16.9 | “He bets no” and the two “$?” balances make me want to see who’s right. |
+| Reveal | 0:23.6 | The study card shows $315.75 less owed by the group that got the text. |
+| Mirror | 0:34.2 | “Find ‘interest charged’” turns his statement into something I can check on mine. |
+
+**Unexplained premise:** Why does her bank text her and he gets nothing? The small “randomized” label explains how the study groups were formed, but the Reel leaves me to connect that to the roommate setup.
+
+**Unfinished story:** At 0:16.9, the Reel puts up two unknown roommate balances. It answers with a group result, not their outcome. He opens his statement and sees $42 in interest, but I never see what she did after getting the text or what he does after opening the statement. I get the study’s answer, not the roommates’ ending.
+
+### Stranger test
+
+- **Why stop?** The $2,600 balances are familiar enough for a glance, but “Everybody knows cards are expensive” tells me something I already know.
+- **Why keep watching?** The $42 text and his “no difference” bet give me a real question, but both arrive after I’d have left.
+- **Why save?** I wouldn’t. “Check ‘interest charged’” is easy to remember, and the reminder belongs in my phone, not my saved Reels.
+- **Why send, and to whom?** **Nobody.** My spouse is the only person I think of, and I’d rather open our statement together than send a Reel telling us to do it.
+
+**Exact DM:** nobody.
+
+**Last three seconds:** A little sad, not motivated. The cheery “send this to your roommate” lands right after I’ve thought about what another $42 charge would mean for us. Sending it to a friend would mostly expose my own situation: “We make a good salary, and I’m still worried about what’s left at the end of the month.”
+
+### Scorecard
+
+| Dimension | Points | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At 0:27.6, the $42 “Interest charged” line shows a concrete expense that matters when there’s little room in the family budget. |
+| Scroll-stopping power | 1/5 | At 0:01.5, “Everybody knows cards are expensive” confirms what I already know without giving me a question I want answered. |
+| Retention incentive | 2/5 | The matching balances at 0:04.6 are static setup, and the “no difference” bet doesn’t appear until 0:16.9. |
+| Payoff | 3/5 | At 0:23.6, $315.75 less owed is a meaningful answer at the study level, but it never resolves the two “$?” balances the story put in front of me. |
+| Saveability | 2/5 | At 0:36.0, “Find ‘interest charged’ tonight and set a reminder” is useful once, but I don’t need to replay the Reel to do it. |
+| Shareability | 1/5 | At 0:39.4, “Send this to your roommate” names someone I don’t have, while sending it to a friend would feel more confessional than helpful. |
+| Originality | 4/5 | At 0:11.0, “The cost in dollars, not a rate” gives me a fresh distinction: a $42 bill feels different from an APR. |
+| Visual experience | 3/5 | At 0:12.7, the side-by-side “No new texts” and “about $42” cards make the comparison legible before the results arrive. |
+
+**Weighted score: 47/100. Fails the Stranger Test:** the question worth staying for arrives after I’d scroll, and I have no reason to save or send it.
+=== JUDGE 4
+**I’d scroll at 0:05.** At 0:02, I understood that two people owe $2,600 each and one is saying credit cards are expensive. With childcare and bills on my mind, the dollar amount gets a glance; the line tells me something I already know. By 0:05, the screen has labeled them roommates with the same balance, but I’m still looking at the same two cards. The bank text—the first thing I’d actually want to know more about—doesn’t show up until around 0:08.
+
+### What lands if I watch to the end
+
+- **Payoff: 3/5.** “$315.75 less owed” surprises me. My next question is whether people paid more, spent less, or both. The Reel gives me the difference without showing what people did differently.
+- **Unexplained premise:** The spoken “so make it monthly” makes a recurring reminder sound like the answer to the effect wearing off. The small “Our tip, not the study” label distinguishes the advice from the finding, but the Reel doesn’t establish that checking last month’s interest recreates the effect of a bank text forecasting next month’s.
+- **Unfinished story:** I’m shown two mystery balances at 0:16.9, but I never see what either roommate owes three months later. The study result answers the group-level question; the guy opening his statement shows that he noticed the charge, not what he did about it.
+- **Save?** No. “Look for ‘interest charged’” is useful, but I can remember it without saving the Reel.
+- **Send?** No. “Send this to your roommate” doesn’t bring anyone to mind, and sending unsolicited debt advice could sound like a comment on someone else’s finances.
+- **Recipient / exact DM:** nobody.
+- **Last three seconds:** A little sad, then mildly annoyed at the share prompt. I’m thinking about another bill to check after bedtime. Sending it would mostly tell someone I’m worried about my own card balance, not that I found something I knew they’d want.
+
+### Spine beats
+
+| Beat | Second | What I experience |
+|---|---:|---|
+| Commit | 0:07.9 | Her bank text shows “about $42” in interest; now there’s a concrete difference worth following. |
+| Tension | 0:16.9 | Two unknown balances and “He bets no” make me want to see who’s right. |
+| Reveal | 0:23.6 | The study card shows that the group who got the text owed $315.75 less after three months. |
+| Mirror | 0:27.6 | The highlighted “Interest charged” line looks like something I could find on my own statement; the instruction makes that explicit at 0:34.2. |
+
+### Scorecard
+
+| Dimension | Score | Weighted | Evidence |
+|---|---:|---:|---|
+| Audience relevance | 5/5 | 15/15 | At 0:07.9, “about $42” turns a card balance into a monthly cost I can picture coming out of the household budget. |
+| Scroll-stopping power | 2/5 | 6/15 | At 0:01.5, the matching $2,600 balances catch my eye, but “Everybody knows cards are expensive” gives me no reason to stop. |
+| Retention incentive | 2/5 | 6/15 | At 0:04.6, “Roommates · same balance” repeats what I can already see instead of giving me a question to stick around for. |
+| Payoff | 3/5 | 12/20 | At 0:23.6, “$315.75 less owed” gives me a surprising answer for the study group, but it never tells me what the roommates actually did or ended up owing. |
+| Saveability | 2/5 | 4/10 | At 0:34.2, “Find ‘interest charged’ tonight” gives me one useful action that’s easy enough to remember. |
+| Shareability | 1/5 | 3/15 | At 0:39.4, “Send this to your roommate” feels like an instruction from the Reel rather than something I’d naturally say to anyone. |
+| Originality | 4/5 | 4/5 | At 0:11.0, “The cost in dollars, not a rate” gives me a fresher idea than the opening’s familiar warning about expensive credit cards. |
+| Visual experience | 3/5 | 3/5 | At 0:12.7, the side-by-side “No new texts” and “about $42” make the comparison clear at a glance, but that useful contrast arrives after I’d have left. |
+| **Total** | | **53/100** | |
+
+**Stranger Test: fails.** The $42 text and the $315.75 result are the parts I’d care about, but neither arrives before I’d swipe, and the ending doesn’t give me a reason to save or send it.
+=== JUDGE 5
+**I’d scroll at 0:05. Payoff: 3/5 if I stay. Send to: nobody.**
+
+At **0:02**, I understand that two people each owe $2,600 on a credit card. “Everybody knows cards are expensive” feels like the start of a lecture, but the matching balances buy it another few seconds. By **0:05**, a “Roommates · same balance” label has appeared under the same two cards. I know who they are now, but nothing has happened to either of them. That’s where I swipe. The first thing I’d actually want to know more about—the bank text saying **“about $42”**—is on screen by 0:07.9, after I’m gone.
+
+### Story beats
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:07.9 | Her bank puts next month’s interest in dollars; now I want to know whether seeing $42 makes her do anything differently. |
+| Tension | 0:16.9 | “He bets no” and the two “$?” balances make a specific promise: show me who owes what three months later. |
+| Reveal | 0:23.6 | The text group owed $315.75 less in the study; that’s a meaningful result, but it isn’t the two balances I was waiting for. |
+| Mirror | 0:27.6 | He opens his statement and sees “Interest charged: $42”; I can picture finding that line on my own statement. |
+
+**Unexplained premise:** Why does her bank text her while he gets nothing? The study graphic says the experiment was randomized, but the illustrative story never makes clear whether the roommates are supposed to represent two randomly assigned customers or just have different bank alerts.
+
+**Unfinished story:** The Reel puts a question mark over each roommate’s balance and never fills either in. He opens his statement, but I don’t see what she did after the text, what he does after seeing the charge, or where either of them ends up. The study answers whether the text made a difference on average; it doesn’t finish their story. The monthly reminder is easy to try, but the Reel labels it as a tip, not something the study tested.
+
+### Save, send, and final feeling
+
+I wouldn’t save it: **“Find ‘interest charged’ and set a reminder”** is useful enough to do once without needing the Reel again. I wouldn’t send it to my roommate: sharing rent doesn’t make our credit card balances a shared problem. It would mostly sound like I’m hinting that I carry a balance or guessing that they do.
+
+**Exact DM / recipient:** nobody.  
+**Emotion in the last three seconds:** mild awkwardness, not sadness. The mock “Sent” screen makes a private money check feel like something I’m supposed to bring up with my roommate.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | The $42 “Interest charged” line at 0:27.6 is a real expense I can check, but having a roommate doesn’t make revolving credit card debt a shared concern. |
+| Scroll-stopping power | 2/5 | At 0:01.5, the matching $2,600 balances catch my eye, but “Everybody knows cards are expensive” gives me nothing new. |
+| Retention incentive | 2/5 | At 0:04.6, “Roommates · same balance” clarifies the setup without giving me a reason to wait for what happens next. |
+| Payoff | 3/5 | At 0:23.6, “$315.75 less owed” is a concrete answer for the study group, but it never fills the two balance boxes the Reel showed me at 0:16.9. |
+| Saveability | 2/5 | At 0:36.0, “Find ‘interest charged’ tonight and set a reminder” is actionable, but there’s nothing I need to replay to do it. |
+| Shareability | 1/5 | At 0:39.4, “Let’s both set the reminder” would sound like an unsolicited comment on my roommate’s finances. |
+| Originality | 4/5 | At 0:07.9, “Your interest next month: about $42” turns a cost I tend to tune out into an actual bill. |
+| Visual experience | 4/5 | At 0:12.7, putting “No new texts” beside the $42 bank alert makes the difference between the two roommates readable at a glance. |
+
+**Weighted score: 48/100. Stranger Test: fail.** The matching balances earn a glance, not a stop; the most interesting detail comes after I’ve swiped, and the ending gives me a task, not a reason to save or send the Reel.
