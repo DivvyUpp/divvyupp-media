@@ -1,0 +1,73 @@
+C08 "$100K salary is a $49-a-day lifestyle": Gate 3 fresh check #2 (independent reviewer, 2026-12-09)
+Video: 2026-12-09-c08-49-a-day.mp4 (1080x1920, 47.55 s; voice ends 45.84 s). Frames checked: sheet every 1.5 s,
+360 px frames at 0/0.5/1/2/5/23/26 s, full-size at 44.3, 45.6 and 47.45 s (last frame), plus the cover.
+
+VERDICT: PASS (no must-fix). Score v2 88/100, all five mandatory gates met.
+
+1) HOUSE RULES
+- New thing every 0.5-1 s / first frame not empty: PASS. 0.0 s already shows the offer-letter card ($100,000 / $2,400/mo),
+  the quote bubble and both characters; the headline words and the highlight on "$100,000!" change at 0.5 s, the "stop"
+  highlight at 2 s, a mood change at ~4.5 s, the "Tomorrow: sign the lease" pill at 6 s, the calculator at 9 s, then one row or chip per 1-2 s.
+  Nice-to-have: 1.0-3.0 s changes only the headline; a spring pop-in for the characters or the card would make the open busier.
+- Word-timed headline (Headline, y ~300-575): PASS. Upcoming words faint, each sharpens as spoken, highlight boxes on key words
+  ($100,000, stop, $2,400 lease, daily, skipped, take-home, $6,000, essentials, $3,500, $2,500, Not, future, $1,000, $1,500,
+  $18,000, $49, lock, apartment). Numbers in the headline match the spoken words.
+- Real UI: PASS. Offer-letter/lease card, chat bubbles, a lock screen ("Wednesday 9:41 / $49 a day", 42-44 s), a share sheet.
+- Contrast stated plainly, one term: PASS. "$6,000, not $100,000" in words and on the card; "$2,500 is mine? / Not yet."
+  The daily number is called "daily spending number" -> "what's left to spend"; consistent enough.
+- Style C characters with moods: PASS. Jordan grins (0 s), goes doubtful after "$2,400 lease" / "Not yet", sister smiles; small bounce on change.
+- Polish (no emoji, no green, dark text on white pills, one card style, grid, no equations): PASS. Deductions show as
+  "-$3,500" / "-$1,000" lines (ledger style, not an equation). Orange is used for money lines and the row-4 accent only.
+- Every money change visible / card numbers appear as spoken: PASS. $6,000 at 16.5 s ("Six thousand" 15.99 s), $3,500 at
+  ~21.5 s (21.10 s), $1,000 at ~30 s (29.73 s), $1,500 at 33 s (32.77 s), $18,000 at 34.5 s (34.22 s), ~$49 at 36 s (35.97 s).
+- Text fits its card: PASS. Every label checked at full size is on one line, including "Sam · apartment hunting",
+  "Four numbers before we sign?", "Salary-to-Lifestyle Calculator / 4 numbers before you sign" and "$49 a day" on the thumbnail.
+- No empty beats: PASS. The calculator appears with its 4 placeholder rows; the headline briefly goes faint before a word
+  (e.g. 21.0 s "$3,500", 39.0 s "That's"), about 0.1 s, which is normal Headline behaviour.
+- Safe zones: PASS. The zone script passed. At full size the share sheet runs y ~1215-1638 (shadow fades by 1660) and
+  x 70-905; the headline starts at y ~310; nothing is in the top 255 px.
+- Send ending (share sheet, named recipient, tap on Send on the last word): PASS. The share sheet appears at ~44.0 s, the recipient
+  is "Sam · apartment hunting", a ripple taps an orange "Send" at ~45.5 s on "with." (45.50-45.84 s), the button becomes black "Sent"
+  and holds to 47.55 s. No citation is needed (calculation Reel).
+- Final frames complete above y 1660, no cropped card: PASS with a note. The share sheet is complete (bottom 1638, all
+  corners visible). It slides over the bottom ~45 px of the calculator card (y ~1210-1260). That hides the
+  calculator's bottom border and rounded corners, and the row-4 orange accent bar stops at y ~1205. No calculator content is hidden
+  (row 4's "$1,500 a month · $18,000 a year" ends at ~1200 and is fully legible). It reads as a sheet stacked on the card.
+  Nice-to-have: shift the calculator up ~45 px or the sheet down to the 1660 limit to leave a clean gap.
+- Designed cover: PASS. Hook quote and result ("His real number: about $49 a day"), the full calculator and "illustrative" all sit inside
+  y ~300-1595.
+
+2) NUMBERS vs CARD (all PASS)
+Take-home $6,000/mo (card row 1, "not $100,000"). Essentials -$3,500, "the $2,400 rent is in here" (row 2; lease card $2,400/mo).
+Savings and goals -$1,000 (row 3). 6,000-3,500-1,000 = 1,500/mo; x12 = 18,000/yr; /365 = 49.32/day -> "about $49 a day",
+"~$49". The spoken "So twenty-five hundred is mine?" = 6,000-3,500. All spoken numbers match the screen.
+Plausibility: $100K gross -> $6,000/mo net means ~28% to tax and deductions, plausible for a single filer; rent is 28.8% of gross.
+It is labelled illustrative.
+Nit: the spoken "A thousand to savings" vs the card's "Savings and goals" (the concept's wording). Harmless.
+
+3) QUALITY SCORE v2
+Hook 13/15 (concrete moment, $100K plus a lease tomorrow, answer not given away). Promise 9/10 (spoken clearly at 8.4-12.7 s,
+a little after the 3-7 s guide). Open loop 9/10 ("He skipped number three" plus a visible "Number 3 - the one he skipped" row).
+Progressive value 9/10 (one row per beat). Final reveal 13/15 ("So $2,500 is mine?" "Not yet." -> savings first -> $49).
+Payoff artifact 18/20 (reusable 4-row calculator, held ~11.5 s). Shareability 8/10. Credibility 9/10.
+TOTAL 88/100 (threshold 85).
+Gates: promise spoken YES; final step adds new information YES (paying savings first turns $2,500 into $1,500 -> $49/day);
+payoff delivers the promise YES (four numbers -> daily number); standalone screenshot YES (the last frame shows all four labelled
+rows, the result and "ILLUSTRATIVE EXAMPLE"); calculations verified YES.
+
+4) ARTIFACT FORMAT: spoken promise PASS; card built step by step (placeholders -> rows 1-4) and held from 36.0 to 47.55 s PASS;
+"ILLUSTRATIVE EXAMPLE" label on every calculator frame PASS; no dependence on downloading DivvyUpp, no app name or pitch anywhere PASS.
+Length 47.6 s is within "adapted to the story" (guide ~40-43 s). Note: rule 4 says the "first $100K" pillar speaks to one person.
+Here the money is one person's and the sister acts as the guide, which is acceptable but worth recording.
+The share line changed from the concept's "Calculate your own number" to a send line. The house rules require that, so it is acceptable.
+
+5) SEND LINE: a suggestion with a named recipient. PASS. "Send this to whoever you're apartment hunting with" + Sam · apartment
+hunting + "Four numbers before we sign?". It gives a natural reason (deciding on a lease together) and it is not a demand.
+
+6) C08 vs S10 PAYOFF: I'd rather send C08. S10's payoff is advice ("try one shared account for shared bills") backed by a study.
+It is useful only to couples and it can't be applied as a screenshot. C08 hands over a tool: four labelled rows that anyone
+can redo with their own salary tonight, tied to a real decision (signing a lease), with a clear result ($49/day). C08 wins.
+
+7) VERDICT: PASS. Must-fix: none.
+Nice-to-have: (a) clear the ~45 px overlap of the share sheet on the calculator's bottom edge; (b) add a pop-in or motion
+in 1-3 s; (c) say "savings and goals" in the voice to match the card.

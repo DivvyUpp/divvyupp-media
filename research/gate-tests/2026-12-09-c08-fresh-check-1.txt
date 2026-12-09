@@ -1,5 +1,5 @@
 Gate 3 fresh check #1 - 2026-12-09-c08-49-a-day ("Your $100K salary is a $49-a-day lifestyle")
-Reviewer: fresh subagent, no prior sight of the script. Video 47.55 s. Inputs: final_sheet (1.5 s), cover, frame 0,
+Reviewer: fresh subagent, no prior sight of the script. Video 47.55 s. Word timings: remotion/src/words_c08f.json (coordinator correction; every word start time is identical to the older words_c08.json I first read, so the timing checks below stand). Inputs: final_sheet (1.5 s), cover, frame 0,
 extra frames at 0.5/25.6/39.2/44.0/45.6/47.0 s and a crop of the share card at 47.0 s.
 
 VERDICT: FAIL (one must-fix; fix and re-render once). Score 85/100, all five mandatory gates PASS, wins the S10 comparison.

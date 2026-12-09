@@ -186,9 +186,9 @@ const EndScene: React.FC = () => {
       </div>
       {/* clipped at y 1660 so the sheet never crosses Instagram's bottom zone while it slides up */}
       <div style={{position: 'absolute', left: 0, top: 0, width: '100%', height: 1660, overflow: 'hidden'}}>
-        <div style={{position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', transform: 'translateY(592px)'}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', transform: 'translateY(556px)'}}>
           <ShareSheet start={SHEET} tap={TAP} w={835} title="Salary-to-Lifestyle Calculator" sub="4 numbers before you sign" thumbTop="$49" thumbBottom="a day"
-            who="Sam (apartment hunting with you)" whoSub="“Four numbers before we sign?”" initials="S"/>
+            who="Sam · apartment hunting" whoSub="“Four numbers before we sign?”" initials="S"/>
         </div>
       </div>
     </AbsoluteFill>
