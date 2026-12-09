@@ -1,0 +1,85 @@
+## 1. House rules
+
+| Rule | Result | Timestamp and evidence |
+|---|---|---|
+| New visual beat every 0.5–1 s; opening is not empty | **FAIL** | **0.0 s** is populated, but through **1.5 s** the dealership card, quote and characters are essentially unchanged; the visible changes are headline highlights. The characters shift at **2.0 s** and the signature line draws by **3.0 s**. The placeholder card is another long visual hold at **8.0–11.0 s**. |
+| Frosted top headline; words sharpen as spoken with orange key-word highlights | **FAIL** | At **0.0 s** the entire opening line is already sharp, before “It’s” at **0.1 s** and “month” at **1.5 s**. At **0.5–1.5 s**, highlights accumulate on already readable words. Later lines show the intended behavior, e.g. **9.0–10.0 s** and **28.0–29.0 s**. The render can demonstrate the behavior, not prove that `reelkit.tsx`’s `Headline` was used. |
+| Real UI; charts draw to true scale | **PASS** | Dealership form at **0.0 s**, segmented year tracker at **17.5–22.0 s**, and recognizable share sheet at **43.0 s**. The investment bar draws at **31.5–32.0 s**; once settled, the $288,000 bar is about **46%** of the $625,000 bar, as it should be. |
+| Plain contrast; same terms mean the same thing throughout | **FAIL** | **4.0–7.0 s** establishes equal salary and different car choices. But the chart at **29.5–37.5 s** calls 20 years of incremental payments the “price tag,” and the voice repeats that at **36.4–37.5 s**. The cover then calls the invested balance “the true cost.” Use **extra payments** versus **potential invested value**. Neither is the dealer’s sticker price. |
+| Style C characters; story-driven moods and small bounce | **PASS** | Visible mood and pose changes around **5.5–6.0 s**, **24.5–27.0 s**, and **40.0–40.5 s**. The sampled frames support a small pose/position change; they cannot establish the exact spring timing. |
+| Clean callouts, dark text on white pills, brand colors, no equations, illustrative label | **FAIL** | The pills are legible, “ILLUSTRATIVE EXAMPLE” is present from **0.0 s**, and there are no visible equations, green elements, or stamps. But the settled comparison at **32.0–37.5 s** uses near-black for spending and orange for money invested instead—the reverse of the house color meanings. |
+| No emoji; use drawn shapes and a tap ripple | **PASS** | Drawn characters throughout; a circular tap indicator is visible on Send at **44.0 s**, with no pointing-hand emoji. |
+| One card style; white cards, gray caps labels, ink/orange numbers | **FAIL** | The main cards are white and the numbers use approved colors, but stat labels are sentence case at **0.0 s** and **13.0–37.5 s**, rather than gray caps. Apply the house stat styling to the financial rows. |
+| One grid; aligned columns and tidy chip rows | **PASS** | Main card and supporting panels share edges at **17.5–24.0 s**, **29.5–37.5 s**, and **43.0–46.0 s**. Salary chips at **4.0–7.0 s** are in a tidy row. |
+| Every money change visible and readable | **FAIL** | **18.5–22.0 s** increments a year counter, not a money total. The tiles show no dated deduction, amount or running balance; **22.5 s** jumps straight to $288,000. If summarizing by year, identify each increment as a year of monthly payments and show the dollar change and running total at a readable pace. |
+| Text fits cards, including share card | **PASS** | The assumption line wraps inside the payoff card at **33.5 s**. The recipient message and Send button fit in the settled share sheet at **43.0–46.0 s**. |
+| No empty card beats; first row arrives with content | **FAIL** | The payoff card enters at **7.5 s** with a faint “Step 1.” Generic placeholders persist through **12.5 s**; the first substantive row isn’t visible until **13.0 s**. Bring in the card with the already-established monthly-cost row. |
+| Instagram safe zones | **PASS** | No clear breach in the sampled frames. The low characters at **0.0 s** and the chart/share panels at **37.5 s** and **44.5 s** appear inside the lower boundary, with the panels at approximately the x=905 limit. Verify exact bounds on the export. |
+| Designed cover with hook and result in the profile crop | **PASS** | The separate cover contains both the $1,200 hook and ~$625,000 result, with the card and characters in the intended crop. The **layout** passes; the headline’s description of $625,000 does not. |
+| Share sheet, named recipient, last-word Send tap, study citation where applicable | **FAIL** | The sheet at **43.0 s** says “Your partner,” not a named contact. The ripple is already visible at **44.0 s**, while “loan” starts at **44.3 s**; the sheet shows “Sent” at **44.5 s**. The sampled frames do not establish an on-word activation. No study is cited or needed for this illustrative calculation. |
+
+**Must-fix:** Opening visual cadence and headline reveal; empty opening rows; card styling and color semantics; readable money changes; consistent comparison labels; named recipient and verified Send timing.  
+**Should-fix:** Give Maya a clearer visual reaction to the reveal and show the pen-down action at **38.3–39.0 s** if that line remains. Check motion, sync and pixel bounds against the full-rate export before re-review.
+
+## 2. Numbers
+
+| Number or claim | On screen vs. voice vs. source | Result |
+|---|---|---|
+| **$100,000 each** | Both salary chips appear at **4.0 s**; “Same hundred-thousand salary” starts at **4.1 s**. Matches the source. The chips lead the number’s spoken onset at **4.2 s**. | **PASS** for value |
+| **Over $600,000 more after 20 years** | The source’s opening contrast is absent from the spoken and on-screen opening at **0.0–7.5 s**. The later ~$625,000 is shown as an invested balance, not explicitly as the source’s hypothetical difference between the two outcomes. | **FAIL** for source fidelity |
+| **Extra $1,200/month** | Dealership card and quote at **0.0 s**; voice at **0.6–1.5 s**. Step 1 at **13.0 s**, voice at **12.9–14.1 s**. Rehook repeats it at **27.5–28.8 s**; share preview and cover repeat it. Matches. | **PASS** |
+| **$14,400/year** | Step 1 at **15.0 s**, voice at **14.9–16.6 s**, also on the cover. $1,200 × 12 = $14,400. | **PASS** |
+| **20 years / $288,000** | The horizon is on the card by **17.0 s** and spoken at **21.0–21.8 s**. The amount is on the card at **22.5 s**, before it starts in voice at **22.8 s**. It repeats in the chart and cover. $14,400 × 20 = $288,000. | **PASS** for value |
+| **Year counter: 0, 3, 6, 9, 12, 15, 18, 20 out of 20** | Sampled at **17.5–22.0 s**. The counter is consistent with 20 years, but “A payment every year” describes a different payment cadence from the monthly scenario. Relabel it as years of monthly payments; “payment never ends” at **19.3–20.2 s** should be scoped to the modeled scenario. | **FAIL** for cadence wording |
+| **7%/year, monthly compounding; about $625,000** | Rate spoken at **30.2–30.8 s**; amount at **31.5–32.7 s** and visible from **31.5 s**. The completed card at **33.5 s** and the cover specify monthly compounding and the caveat; the voice gives the caveat at **33.6–35.6 s**, but does not say “monthly compounding.” Using 240 end-of-month contributions at 7%/12 gives about **$625,112**, which rounds correctly. | **PASS** |
+| **“More than double the price tag”** | Voice at **36.4–37.5 s**, chart callout from **36.5 s**. $625,000 is about **2.17×** $288,000, but $288,000 is the modeled total of extra payments, not the sticker price. | **FAIL** as stated |
+| **Three steps; three more years** | “Three numbers” at **9.6–9.8 s** matches rows **1–3** on the card and cover; the share note references Step 3. “Three more years” at **41.0–41.4 s** also appears in the quote from **40.0 s**. It’s an added fictional decision, not a source calculation. | **PASS** as step count / labeled fiction |
+
+**Bottom line:** The core arithmetic passes. The missing opening contrast and the labels attached to the numbers do not.
+
+## 3. Artifact format rules
+
+| Requirement | Result | Evidence |
+|---|---|---|
+| Explicit spoken promise | **FAIL** | **7.6–9.8 s** says Dan shows Maya the true cost “in three numbers.” It previews the scene but does not explicitly promise the viewer a three-step calculation to use before upgrading. The application line arrives only at **42.7 s**. |
+| Card built step by step and held for a screenshot | **PASS** | Values appear at **13.0**, **15.0**, **22.5**, and **31.5 s**. The full card with assumptions is stable from **33.5 s** through the last sampled frame at **46.0 s**. This passes the build-and-hold test, not the standalone-tool test. |
+| House word-timed headline | **FAIL** | Entire opening line is sharp at **0.0 s**. Some body numbers also lead their spoken onset, notably **$100,000 at 4.0 s** and **$288,000 at 22.5 s**. |
+| Illustrative label | **PASS** | Visible from **0.0 s**, retained with the completed card, and present on the cover. |
+| No guarantee-sounding investment claim | **PASS** | The reveal is conditional at **27.0–32.7 s** and explicitly hypothetical before taxes and fees at **33.6–35.6 s**. Keep those qualifiers; fix the cover’s “true cost” wording separately. |
+| No DivvyUpp dependence | **PASS** | No app, download or signup is required in the payoff or the **42.7–46.0 s** close. |
+| Length follows the 40–43 s guide, adapted to the story | **FAIL** | **46.4 s** is 3.4 s beyond the upper guide. The placeholder hold at **7.5–12.5 s** and static Sent tail from **44.5 s** offer room to tighten without losing the screenshot hold or caveat. |
+
+## 4. Playbook quality score v2
+
+| Criterion | Score | Rationale |
+|---|---:|---|
+| Hook | 10/15 | Recognizable dealership line at **0.1 s**, but it drops the source’s stronger same-salary, different-outcomes hook. |
+| Explicit promise | 4/10 | “Three numbers” at **9.6 s** gives structure, not an explicit viewer takeaway. |
+| Open loop | 9/10 | “The third isn’t on the price tag” at **10.7–12.2 s** sets up a specific missing step. |
+| Progressive value | 8/10 | Monthly, annual and long-run totals build clearly from **13.0–23.7 s**, after a slow placeholder beat. |
+| Final reveal | 13/15 | The investment counterfactual at **27.0–32.7 s** adds real insight; the closing comparison misnames its baseline. |
+| Payoff artifact | 13/20 | Readable, stable worked example from **33.5 s**, but not yet a reusable calculation card. |
+| Shareability | 6/10 | The pre-signing use case is clear at **42.7–44.3 s**. The card does not tell the recipient how to run their own numbers. |
+| Credibility | 8/10 | Correct arithmetic and visible caveats; misleading payment cadence and “price tag” labels weaken the claim. |
+| **Total** | **71/100** | **Below 85.** |
+
+| Mandatory gate | Result | Evidence |
+|---|---|---|
+| Promise explicitly spoken | **FAIL** | **7.6–9.8 s** describes what Dan shows Maya, not what calculation the viewer will get to use. |
+| Final step adds genuinely new information | **PASS** | **27.0–32.7 s** adds the potential value of investing instead, not another restatement of cash cost. |
+| Payoff fully delivers the opening promise | **FAIL** | Judged against the source’s promised three-step calculation, the **33.5 s** card delivers three outputs but does not tell viewers how to substitute their own payment difference and horizon. |
+| Final artifact works as a standalone screenshot | **FAIL** | It works as a screenshot of a **worked example**, not as the promised tool. At **33.5–46.0 s**, Step 3 does not explicitly say to invest the *same monthly difference for the same 20 years*, and the card offers no instruction for rerunning the comparison. |
+| Every factual claim and calculation verified | **FAIL** | The numerical calculations check out. The chart and **36.4–37.5 s** voice claim do not verify a dealer “price tag,” and the tracker labels monthly outflows as “a payment every year.” |
+
+## 5. Payoff comparison
+
+I’d send the **joint-account Reel**.  
+“Try one shared account just for shared bills” is a concrete proposal my partner can act on; this cut gives us Maya’s numbers but not a clear way to run ours. **Comparison: FAIL.**
+
+## 6. Overall verdict: FAIL — do not queue
+
+1. **Restore the source hook and explicitly promise the viewer a three-step calculation** before the open loop. Frame the over-$600,000 contrast as hypothetical.
+2. **Make the payoff reusable.** In plain language, tell the viewer to find their extra monthly payment, total it over a chosen horizon, then estimate what investing that same monthly amount for the same horizon could produce. Keep the worked example, monthly-compounding assumption, caveat and screenshot hold.
+3. **Correct the comparison in the voice, chart and cover.** Use “total extra payments” versus “potential invested value”; label the year tracker as years of monthly payments and show readable dollar changes. Restore orange for spending and ink for the invested alternative.
+4. **Fix the render and ending.** Use the required word-sharpening headline from frame one, sync body numbers, add opening visual beats, populate row one on entry, apply the house card style, and use a named recipient with Send verified on the final word. Tighten toward **40–43 s** without cutting the caveat or screenshot hold.
+5. **Recheck the revised export and rescore it.** It needs **85/100, all five mandatory gates, and a winning payoff comparison** before queueing.

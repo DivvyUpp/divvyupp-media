@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who's car shopping",
+    "message": "That $1,200 car payment turning into $625k over 20 years caught me off guard. Worth a watch before you go back to the dealership."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's shopping for a car",
+    "message": "This made me rethink looking at cars by monthly payment. The $625k is hypothetical, but the $288k in payments got me."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who's car shopping",
+   "message": "That $1,200 car payment turning into $625k over 20 years caught me off guard. Worth a watch before you go back to the dealership."
+  },
+  {
+   "to": "My friend who's shopping for a car",
+   "message": "This made me rethink looking at cars by monthly payment. The $625k is hypothetical, but the $288k in payments got me."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

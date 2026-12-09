@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who's shopping for a car",
+    "message": "This made me think of your car search. The $625k assumes you keep paying $1,200 a month for 20 years, but seeing the yearly cost laid out like that got me."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's shopping for a new car",
+    "message": "That $625k number caught me off guard. Made me think of our car payment convo."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "a friend who's shopping for a car",
+   "message": "This made me think of your car search. The $625k assumes you keep paying $1,200 a month for 20 years, but seeing the yearly cost laid out like that got me."
+  },
+  {
+   "to": "My friend who's shopping for a new car",
+   "message": "That $625k number caught me off guard. Made me think of our car payment convo."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

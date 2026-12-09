@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who's thinking about trading in their car",
+    "message": "This made me think of your car search. The $1,200 example is wild, but I'd be curious what the math looks like with your actual payment difference."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s shopping for a car",
+    "message": "This made me think of your car search. The $1,200 example is wild, but I’d run the math with the payment they actually quoted you."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "a friend who's thinking about trading in their car",
+   "message": "This made me think of your car search. The $1,200 example is wild, but I'd be curious what the math looks like with your actual payment difference."
+  },
+  {
+   "to": "My friend who’s shopping for a car",
+   "message": "This made me think of your car search. The $1,200 example is wild, but I’d run the math with the payment they actually quoted you."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

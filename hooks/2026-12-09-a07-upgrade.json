@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-09-a07-upgrade",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 07, 'Same salary, different futures' (calc; illustrative), Artifact format, the card as written: The True Cost of an Upgrade: 1 monthly cost $1,200; 2 total cash cost over 20 years $288,000 ($1,200 x 12 = $14,400 a year x 20); 3 potential invested value about $625,000 at 7% a year, monthly compounding (FV of $1,200 a month for 240 months at 0.07/12 = $625,112, end-of-month deposits); hypothetical, before taxes and fees. Told as a scene: Maya and Dan, same job, same $100,000 salary; she is about to sign a trade-up that costs $1,200 more a month; Dan kept his old car. Gate 2: A 51.5, B 58.5, C (after the five-judge cold review: the $1,200 is the extra cost of the upgrade, Dan is the other future, Maya decides) 67.2. v2 (Gate 3 fresh check 1 fix round): the source hook restored (same salary, one of them could have six hundred thousand more, hypothetical), an explicit spoken promise ('three steps to run before any upgrade'), steps 1-2 not numbered in the voice (C04 lesson: spoken step numbers leave air), 'Step three' kept, the $288,000 called what she'd pay (not 'the price tag'), $14,400 dropped from the voice and card.",
+ "scenes": [
+  {
+   "text": "[upbeat, quick pace] \"It's only twelve hundred more a month,\" Maya tells Dan at the dealership."
+  },
+  {
+   "text": "[upbeat, quick pace] Same salary. Dan kept his old car. In twenty years, one of them could have six hundred thousand more."
+  },
+  {
+   "text": "[curious, quick pace] Three steps to run before any upgrade. The third isn't on the price tag."
+  },
+  {
+   "text": "[upbeat, quick pace] The extra cost: twelve hundred a month."
+  },
+  {
+   "text": "[upbeat, quick pace] She trades up every few years, so the payment never ends. Twenty years: two hundred eighty-eight thousand."
+  },
+  {
+   "text": "[playful] Maya shrugs. \"Worth it.\""
+  },
+  {
+   "text": "[curious, quick pace] Step three: what if that twelve hundred were invested instead?"
+  },
+  {
+   "text": "[upbeat, quick pace] At seven percent a year, about six hundred twenty-five thousand. Hypothetical, before taxes and fees."
+  },
+  {
+   "text": "[surprised] More than double what she'd pay."
+  },
+  {
+   "text": "[amused] Maya: \"My old car gets three more years.\""
+  },
+  {
+   "text": "[warm] Use this before signing your next car loan."
+  }
+ ]
+}

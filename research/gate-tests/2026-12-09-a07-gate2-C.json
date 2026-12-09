@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 67.2,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's been debating whether to trade in their car",
+    "message": "This made me think of your car search. The $625k number surprised me, even if it's hypothetical."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's thinking about trading in their car",
+    "message": "That $625k number got me. What’s the actual monthly difference on the car you’re looking at?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's been debating whether to trade in their car",
+   "message": "This made me think of your car search. The $625k number surprised me, even if it's hypothetical."
+  },
+  {
+   "to": "My friend who's thinking about trading in their car",
+   "message": "That $625k number got me. What’s the actual monthly difference on the car you’re looking at?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

@@ -49,6 +49,7 @@ import {D01, D02, D03, D04, D05, P01, F01} from './DRanked';
 import {C06, C06Cover, C06Raccoon, END_C06} from './C06SheEarnsMore';
 import {A32PutBack, A32Cover, END_A32} from './A32PutBack';
 import {X25Bachelorette, X25Cover, END_X25} from './X25Bachelorette';
+import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -162,4 +163,6 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S44Cover" component={S44Cover} durationInFrames={1} {...V}/>
   <Composition id="X25Bachelorette" component={X25Bachelorette} durationInFrames={END_X25} {...V}/>
   <Composition id="X25Cover" component={X25Cover} durationInFrames={1} {...V}/>
+  <Composition id="A07Upgrade" component={A07Upgrade} durationInFrames={END_A07} {...V}/>
+  <Composition id="A07Cover" component={A07Cover} durationInFrames={1} {...V}/>
 </>);

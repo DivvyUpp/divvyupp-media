@@ -1,0 +1,24 @@
+# 2026-12-09-a07 guess tests (information only for the Artifact format, PLAYBOOK Artifact item 3)
+
+## Before voice (final opening line, script C)
+You have never seen this video. You see only its opening line (spoken and on screen). It is a short money video built around an illustrative calculation and it ends with a card the viewer can use.
+Opening: "It's only twelve hundred more a month," Maya tells Dan at the dealership. Same hundred-thousand salary. Dan kept his old car.
+Guess how the video ends: what is the reveal or twist, and what number or move does it end on? Give one guess and your confidence (low, medium, high). Reply in 3 lines.
+
+-> My guess: Dan’s old car quietly makes him a millionaire because he invests the $1,200 monthly difference.
+The end card: “Invest $1,200/month for 30 years at an assumed 7% annual return → about $1.46 million.”
+Confidence: low.
+
+Verdict: right direction (invest the monthly difference), LOW confidence.
+
+## Gate 3 round 1 (opening line + frame 0)
+My guess: Dan turns the monthly bump into a total—$1,200 more a month is $72,000 extra over a five-year loan.
+End card: Multiply the monthly increase by the number of payments before you sign.
+Confidence: medium.
+Verdict: wrong (guessed a 5-year loan total, $72,000), medium.
+
+## Gate 3 round 2 (opening line + frame 0)
+My guess: Dan turns “only $1,200 more a month” into $72,000 extra over a five-year loan.
+End card: Multiply the monthly increase by the number of payments before you sign.
+Confidence: medium.
+Verdict: wrong, medium.
