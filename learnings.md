@@ -106,6 +106,17 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
   skip -0.40 (t -2.34, p ~0.03). Still a weak skip predictor and no sends predictor. n < 50: the YouTube-trained
   weights are not re-tested yet.
 
+## Update 2026-12-09 (72 h reads)
+- **Rule leaves (contradicted by three Reels): "an income-gap couple with a payoff the sender hands to their partner gets
+  sent" (entered 2026-12-05).** 2026-12-06-c07-flights 3.7 sends/1k (1,612 reached), c08-daycare 2.3 (1,283) and
+  c19-one-paycheck 2.9 (1,048), all far under the 10/1k bar, all with skip 25-43%. What remains is a **promising signal
+  from one Reel (C02, 37.2/1k):** a *fun, optional* cost the higher earner proposes, said with a minimizing line ("It's
+  *only* $500 each"). Obligations (flights home, daycare, a pharmacy bill) on the same couple are watched, not sent.
+  Backlog #1 is refuted; explore #25 (same frame, two friends) is the next test of the frame.
+- **Holding is not sending, again:** C07 held better than any Reel on 1,600+ reached (skip 25.0%) and was barely sent.
+- **Grader calibration:** C07 and C19 scored 55.7 experience at Gate 3, C08 42.9; none was sent. No change to the
+  read (weak skip predictor, no sends predictor).
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

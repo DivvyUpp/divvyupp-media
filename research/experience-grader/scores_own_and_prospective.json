@@ -268,6 +268,30 @@
    "skip": 0.615,
    "sends_per_1k": 13.7,
    "read": "72h 2026-12-08 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-06-c07-flights",
+   "experience_score": 55.7,
+   "reach": 1612,
+   "skip": 0.25,
+   "sends_per_1k": 3.7,
+   "read": "72h 2026-12-09 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-06-c08-daycare",
+   "experience_score": 42.9,
+   "reach": 1283,
+   "skip": 0.306,
+   "sends_per_1k": 2.3,
+   "read": "72h 2026-12-09 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-06-c19-one-paycheck",
+   "experience_score": 55.7,
+   "reach": 1048,
+   "skip": 0.426,
+   "sends_per_1k": 2.9,
+   "read": "72h 2026-12-09 (Gate 3 experience score from the card, not re-graded on posted audio)"
   }
  ],
  "prospective_logged_2026-11-30": [
