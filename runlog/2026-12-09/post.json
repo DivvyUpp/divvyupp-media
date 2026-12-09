@@ -22,6 +22,22 @@
       "status": "ok",
       "trigger": "scheduled",
       "summary": "3pm slot: Nothing approved to post (no queue entry has status approved)."
+    },
+    {
+      "started_at": "2026-12-09T17:10:30-05:00",
+      "finished_at": "2026-12-09T17:14:00-05:00",
+      "status": "ok",
+      "trigger": "manual",
+      "summary": "Manual post at Srini's request ('Post it'): 2026-12-09-c08-49-a-day live on Instagram and YouTube; TikTok paused (not sent, by design).",
+      "reels": [
+        {
+          "id": "2026-12-09-c08-49-a-day",
+          "hook": "\"A hundred thousand! I can stop checking prices.\" Tomorrow he signs a $2,400 lease.",
+          "status": "posted",
+          "file": "reels/2026-12-09-c08-49-a-day.mp4",
+          "permalink": "https://www.instagram.com/p/Dgvns22BzWu"
+        }
+      ]
     }
   ]
 }
