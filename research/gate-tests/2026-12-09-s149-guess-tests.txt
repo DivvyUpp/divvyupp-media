@@ -1,0 +1,37 @@
+Blind guess tests, S149 (Create p1, 2026-12-09; fresh grader-model calls, opening only + 'it is about a real study and ends with a suggestion')
+--- guess1
+**Guess:** Priya got a bigger boost in job satisfaction at first, but by year five she and Marcus were about equally satisfied, so the video ends by suggesting you weigh what the job is like day to day, not just what it pays.
+
+**Confidence:** Low.
+
+**Possible study:** Diriwaechter and Shvartsman’s research on how job satisfaction changes before and after a pay increase; I’m not sure it’s the study behind the video.
+--- guess2
+**Guess:** Priya still reports better mental health five years later than Marcus, and the video ends by suggesting that you weigh a raise alongside job quality rather than assuming its benefits will wear off after a year.
+
+**Confidence:** Low.
+
+**Study or finding:** I can’t identify the exact study from the opening; my guess is that it compares longer-term mental-health outcomes for people who switch jobs with and without a pay increase.
+--- guess4
+**Guess:** Marcus was partly right: the raise boosts Priya’s job satisfaction, but the effect fades over several years, not just one, and the video ends by suggesting she weigh the day-to-day work as well as the salary.
+
+**Confidence:** Low.
+
+**Likely study:** Diriwaechter and Shvartsman’s “The Anticipation and Adaptation Effects of Intra- and Interpersonal Wage Changes on Job Satisfaction” (2018), which found that the satisfaction boost from a pay increase faded over time.
+--- guess5
+**Guess:** Marcus was partly right—the raise gave Priya a boost in job satisfaction that faded over roughly a year, and the video ends by suggesting you weigh what the job is like day to day alongside the salary.
+
+**Confidence:** Low.
+
+**Likely finding:** Research on adaptation to pay raises and job satisfaction; I can’t identify the specific study from the opening alone.
+--- guess3
+**Guess:** Marcus was right about the direction but probably not the timing: by year five, most of Priya’s initial satisfaction boost from the raise had faded, and the video ends by suggesting you weigh what the job is like day to day alongside the salary.
+
+**Confidence:** Low.
+
+**Possible study:** Di Tella, Haisken-De New, and MacCulloch’s *Happiness Adaptation to Income and to Status in an Individual Panel* (2010), which found that the happiness boost associated with higher income faded over several years.
+--- guess6
+**Guess:** Marcus was partly right: the extra job satisfaction from Priya’s raise fades as she gets used to it, but not necessarily within a year, so the video ends by suggesting you weigh what the job will be like day to day alongside the salary.
+
+**Confidence:** Low.
+
+**Possible study:** Diriwaechter and Shvartsman’s research on how job satisfaction changes before and after wage increases.

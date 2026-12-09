@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's deciding whether to take a higher-paying job",
+    "message": "Made me think of your offer. I wouldn't decide based on this, but the tip about checking what other companies pay for your title seems useful."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's deciding whether to take a higher-paying job",
+    "message": "Made me think of your offer. The part about the effect growing for a few years surprised me."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's deciding whether to take a higher-paying job",
+   "message": "Made me think of your offer. I wouldn't decide based on this, but the tip about checking what other companies pay for your title seems useful."
+  },
+  {
+   "to": "My friend who's deciding whether to take a higher-paying job",
+   "message": "Made me think of your offer. The part about the effect growing for a few years surprised me."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.5
+}

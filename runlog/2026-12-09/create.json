@@ -1,0 +1,56 @@
+{
+  "run": "create",
+  "date": "2026-12-09",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-09T06:27:30-05:00",
+      "finished_at": "2026-12-09T08:05:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Postmortem: C07 flights, C08 daycare and C19 one paycheck refuted at 72 h (2.3-3.7 sends/1k, skip 25-43%), so the income-gap rule leaves learnings. Nothing queued: S147 dropped on the Gate 3 guess test; S149 and explore X25 (two friends, bachelorette) passed Gates 2-3 and every guess test but failed the fresh check twice, mainly losing the payoff comparison to S10, so both go to Srini as your call.",
+      "outputs": [
+        {
+          "label": "Hypotheses",
+          "path": "hypotheses/2026-12-09.md"
+        },
+        {
+          "label": "S147 card",
+          "path": "hypotheses/2026-12-09-s147.md"
+        },
+        {
+          "label": "S149 card",
+          "path": "hypotheses/2026-12-09-s149.md"
+        },
+        {
+          "label": "X25 card",
+          "path": "hypotheses/2026-12-09-x25.md"
+        },
+        {
+          "label": "Postmortem",
+          "path": "hypotheses/2026-12-06.md"
+        },
+        {
+          "label": "Learnings",
+          "path": "learnings.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-09/preflight-create-p1.json"
+        }
+      ],
+      "reels": [
+        {
+          "id": "2026-12-09-s149-better-job",
+          "hook": "'A raise wears off in a year,' Marcus says. Priya takes the raise anyway. Was he right?",
+          "status": "your_call"
+        },
+        {
+          "id": "2026-12-09-x25-bachelorette",
+          "hook": "'Only four-fifty each. Easy,' Maya texts the group. Jess has six hundred until payday. Does she go?",
+          "status": "your_call"
+        }
+      ]
+    }
+  ]
+}

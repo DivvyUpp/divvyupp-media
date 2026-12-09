@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who’s deciding whether to take a higher-paying job",
+    "message": "Made me think of your offer. The study found a small drop in antidepressant use after a move for more pay, and it didn’t fade after a year like I would’ve guessed."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend weighing a job offer",
+    "message": "Made me think of your offer. Apparently the upside of a raise might last longer than a year."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who’s deciding whether to take a higher-paying job",
+   "message": "Made me think of your offer. The study found a small drop in antidepressant use after a move for more pay, and it didn’t fade after a year like I would’ve guessed."
+  },
+  {
+   "to": "My friend weighing a job offer",
+   "message": "Made me think of your offer. Apparently the upside of a raise might last longer than a year."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

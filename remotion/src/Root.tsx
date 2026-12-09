@@ -41,11 +41,14 @@ import {C19OnePaycheck, C19Cover, END_C19} from './C19OnePaycheck';
 import {C08Daycare, C08Cover, END_C08} from './C08Daycare';
 import {C26YourHalf, C26Cover, END_C26} from './C26YourHalf';
 import {S136BillsOrChores, S136Cover, END_S136} from './S136BillsOrChores';
+import {S147InterestText, S147Cover, END_S147} from './S147InterestText';
 import {S106Autopay, S106Cover, END_S106} from './S106Autopay';
+import {S149BetterJob, S149Cover, END_S149} from './S149BetterJob';
 import {C03WhoseSide, C03Cover, END_C03} from './C03WhoseSide';
 import {D01, D02, D03, D04, D05, P01, F01} from './DRanked';
 import {C06, C06Cover, C06Raccoon, END_C06} from './C06SheEarnsMore';
 import {A32PutBack, A32Cover, END_A32} from './A32PutBack';
+import {X25Bachelorette, X25Cover, END_X25} from './X25Bachelorette';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -102,8 +105,12 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C26Cover" component={C26Cover} durationInFrames={1} {...V}/>
   <Composition id="S136BillsOrChores" component={S136BillsOrChores} durationInFrames={END_S136} {...V}/>
   <Composition id="S136Cover" component={S136Cover} durationInFrames={1} {...V}/>
+  <Composition id="S147InterestText" component={S147InterestText} durationInFrames={END_S147} {...V}/>
+  <Composition id="S147Cover" component={S147Cover} durationInFrames={1} {...V}/>
   <Composition id="S106Autopay" component={S106Autopay} durationInFrames={END_S106} {...V}/>
   <Composition id="S106Cover" component={S106Cover} durationInFrames={1} {...V}/>
+  <Composition id="S149BetterJob" component={S149BetterJob} durationInFrames={END_S149} {...V}/>
+  <Composition id="S149Cover" component={S149Cover} durationInFrames={1} {...V}/>
   <Composition id="C03WhoseSide" component={C03WhoseSide} durationInFrames={END_C03} {...V}/>
   <Composition id="C03Cover" component={C03Cover} durationInFrames={1} {...V}/>
   <Composition id="D01Reel" component={D01.Reel} durationInFrames={D01.END} {...V}/>
@@ -153,4 +160,6 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C02ACover" component={C02ACover} durationInFrames={1} {...V}/>
   <Composition id="S44Sisters" component={S44Sisters} durationInFrames={END_S44} {...V}/>
   <Composition id="S44Cover" component={S44Cover} durationInFrames={1} {...V}/>
+  <Composition id="X25Bachelorette" component={X25Bachelorette} durationInFrames={END_X25} {...V}/>
+  <Composition id="X25Cover" component={X25Cover} durationInFrames={1} {...V}/>
 </>);

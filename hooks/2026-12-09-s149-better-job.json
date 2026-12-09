@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-09-s149-better-job",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Study Reel S149. Etheridge & Yumoto, 'Mental Health and Firm Pay Premiums', ISER Working Paper 2026-3 (July 2026): Dutch employer-employee records linked to prescriptions, 186,983 workers who changed employer once (2011-2017). Moving to a higher-paying firm reduced anti-anxiety and anti-depressant medication use vs moves that raised pay less; the benefit builds over three to four years rather than fades; five years after a move a 10% higher firm pay premium cut anti-depressant use by about 4% of mean usage. Observational mover design, working paper, Netherlands; in high-stress industries extra pay mostly offset stress. 'Nearly 187,000' = 186,983 (said as 'nearly'). Priya and Marcus are an illustrative example; the tip is ours, not the study's.",
+ "scenes": [
+  {
+   "text": "[skeptical] \"A raise wears off in a year,\" Marcus says. Priya takes the raise anyway. [curious] Was he right?"
+  },
+  {
+   "text": "She moves to a job paying ten percent more. Her coworker Marcus moves for about the same pay. Researchers skipped the survey. They checked prescriptions for nearly a hundred and eighty-seven thousand Dutch job switchers."
+  },
+  {
+   "text": "People in Priya's shoes used fewer anxiety and depression meds. [curious] But did it wear off after a year?"
+  },
+  {
+   "text": "[surprised] It didn't. It kept growing for three to four years."
+  },
+  {
+   "text": "Small, about four percent less antidepressant use. But growing, not fading."
+  },
+  {
+   "text": "[warm] Our tip: pull up three posted pay ranges for your exact title tonight, then do your friend's."
+  },
+  {
+   "text": "Send this to the friend sitting on a job offer."
+  }
+ ]
+}

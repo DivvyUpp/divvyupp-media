@@ -1,0 +1,11 @@
+**A. FAIL** — **0–3s:** Frame 0 is populated, but the whole headline is already sharp and the first three samples barely change; **6–11s** largely holds the same scene, **29–30s** holds a `?%` placeholder, and the citation at **43–45s** is too small for phone reading. No emoji or clear Instagram safe-zone breach; the cards are mostly consistent, and the orange bar marks years, not effect size.
+
+**B. FAIL** — **16–18s:** 186,983 workers who changed employer once in 2011–2017 is correct, as is “nearly 187,000”; **21–32s:** the medication-use direction, 3–4-year buildup, and modest five-year estimate of about 4% of mean antidepressant use are supported, but the estimate is for a **10% higher firm pay premium**, not a 10% raise in the worker’s own salary. The result lacks an observational-design label; **36s** correctly labels the tip as ours.
+
+**C. FAIL** — **0s** shows both coworkers and the pay stakes without revealing the outcome, but the spoken opener names only Marcus; the first spoken rehook starts at **5.2s**, past the cutoff. The **23.4s** rehook is paid off at **25–29s**, and the **42–44s** spoken send names a friend, though “Still sitting on that offer?” reads like a nudge rather than a helpful suggestion. **46.3s** exceeds 25–30s despite the loop; only the Gate 1 guess test is documented.
+
+**D. FAIL** — **36–44s:** I’d send the joint-account Reel. “Try one shared account just for shared bills” gives both partners one concrete thing to do together; looking up pay ranges gives the friend useful information but leaves the offer decision open.
+
+**E. FAIL** — **18s:** “switchers.” drops out of the headline band and overlaps the illustrative-example label. **21s** shows “Fewer” before the spoken word at **21.4s**, tipping the medication-use direction but not the duration twist. The **cover** asks a question the Reel answers, but omits the result the cover rule requires.
+
+VERDICT: FAIL

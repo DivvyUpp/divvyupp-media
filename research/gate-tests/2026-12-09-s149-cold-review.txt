@@ -1,0 +1,135 @@
+=== JUDGE 1
+**At 2 seconds:** I hear “A raise wears off…” and take it to mean the excitement fades, not that the extra money stops mattering. That gets a brief pause: we earn well and still ask each other where it all went.
+
+**By 5 seconds:** It goes from a hot take to a person making a choice: Priya took a job for 10% more. I don’t have Marcus’s same-pay comparison yet. The drawings give the names faces, but the narration is what tells me what changed.
+
+**Scroll:** Watched to end. The five-year question kept me through the study setup, and when Marcus opened the job site I thought I might finally get the answer for him and Priya.
+
+**Share / exact DM:** Nobody. I can picture a friend weighing an offer, but I’d text them the salary-comparison tip, not send the Reel. No DM.
+
+**Spine beats** *(approximate, based on a 35-second read; no timed cut was provided)*:
+- **Commit, ~5s:** Priya takes the 10% bump.
+- **Tension, ~8s:** Marcus switches for roughly the same pay. “Five years later, was he right?”
+- **Reveal, ~17–21s:** The gap in medication use grows for three to four years instead of fading.
+- **Mirror, ~28–32s:** Marcus opens a job site, then I’m told to check what three other employers pay for my title.
+
+**Unresolved premise:** “Five years later” makes me expect to learn what happened to *these two*. I never find out how Priya fared or whether Marcus’s same-pay move cost him anything. His opening a job site tells me he’s reconsidering, not how either move turned out. And the study result is about prescriptions at better-paying employers, not whether Priya’s 10% raise made her feel better.
+
+**Last 3 seconds:** Mild deflation. I’m still waiting for the couple’s ending when the share prompt arrives. Sending it would say, “I’m looking out for you—check what you’re worth before you sign,” but the salary-check tip would say that more directly.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | “A raise wears off” hits a nerve in a household that earns well but still argues about money, though the Reel pivots to job switching rather than that household problem. |
+| Scroll-stopping power | 3/5 | At ~2s, “A raise wears off” is contrarian enough to earn a pause, but I don’t yet know what’s supposed to wear off. |
+| Retention incentive | 4/5 | “Five years later, was he right?” at ~8s gives me a specific question to carry through the prescription-data setup. |
+| Payoff | 3/5 | “It kept growing for three to four years” answers the broad question, but “Marcus goes quiet” doesn’t resolve the couple’s five-year story. |
+| Saveability | 2/5 | “Look up what three other employers pay for your exact title” is usable, but I can remember it without saving the Reel. |
+| Shareability | 2/5 | “Send this to the friend sitting on a job offer” names a real recipient, but I’d send that friend the salary-check tip directly. |
+| Originality | 4/5 | The fresh bit is “growing, not fading”: the prescription-use gap gets larger over time instead of washing out. |
+| Visual experience | 2/5 | The chart gives “growing, not fading” a visual anchor, but nothing in the described sequence lets me discover the result before the narration tells me. |
+
+**Total: 58/100.** The five-year question earns my attention, but the Reel doesn’t pass the Stranger Test: I have a reason to keep watching, not a reason to save or send it.
+=== JUDGE 2
+**I watched to the end. I wouldn’t save it or send it.** I stayed to find out whether Marcus was wrong, but I thought “a raise wears off” meant the extra money starts to feel normal. The video answers a different question.
+
+*Timing is approximate from the script; I can’t tell exactly when the art changes from the description.*
+
+- **At 2 seconds:** I got “a raise wears off in a year.” I took that to mean I’d get used to the bigger paycheck and still wonder where my money went. That’s why I stopped.
+- **By 5 seconds:** It’s gone from a blanket claim to a bet I can follow: Priya takes a job for 10% more, and now I want to see whether she’s any better off a year later.
+- **Scroll point:** Watched to end. “They checked the prescriptions” made me think, *Wait, how does that answer the question?* I stayed for the connection.
+- **Share:** Nobody. I can picture a friend sitting on an offer, but if I wanted them to check their market rate, I’d just text them that. The Reel doesn’t give me a better way to say it.
+- **Spine:** **Commit ~0–2s:** “A raise wears off in a year.” **Tension ~5–9s:** Marcus switches too; “Five years later, was he right?” **Reveal ~16–23s:** Fewer prescriptions, and the difference grows rather than fades. **Mirror ~26–32s:** Marcus opens a job site, then I’m told to check three employers; I can copy his action, but I don’t see my own money problem in it.
+- **Unfinished premise:** “Five years later” sets up a check-in with Priya and Marcus, but I never learn what happened to either of them by then. Marcus opening a job site tells me he’s persuaded, not how either switch turned out. And fewer prescriptions doesn’t tell me whether Priya still felt the benefit of the raise.
+- **Last 3 seconds:** Mildly nudged, then pitched to. Sending it would say, “I think you’re undervaluing that offer,” but the prescription angle would make that nudge feel more loaded than I’d intend.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 2/5 | “Look up what three other employers pay for your exact title” helps me check whether I’m underpaid, not why I’m saving so little on a salary I already think is good. |
+| Scroll-stopping power | 3/5 | “A raise wears off in a year” makes me pause because I recognize the feeling, but “wears off” is vague enough that I supply my own meaning. |
+| Retention incentive | 3/5 | “Five years later, was he right?” gives me a reason to stay, and “they checked the prescriptions” buys a few more seconds because I want to know how that answers it. |
+| Payoff | 2/5 | “About four percent less antidepressant use” answers a narrower question than the opener led me to expect, and Marcus opening a job site doesn’t resolve the five-year setup. |
+| Saveability | 1/5 | “Look up what three other employers pay” is easy to remember and gives me no source or method I’d reopen the Reel to use. |
+| Shareability | 2/5 | “Send this to the friend sitting on a job offer” names a real recipient, but I’d rather text that friend a salary comparison than this Reel. |
+| Originality | 4/5 | The move from “they didn’t ask how people felt” to prescription records and a difference that grows for three to four years is the one turn I didn’t see coming. |
+| Visual experience | 2/5 | The chart is the one described visual that could let me see “growing, not fading,” but I can’t tell whether it does, and the final share sheet adds no discovery. |
+
+**Total: 46/100. Stranger Test: fail.** I had a reason to stop and a reason to stay, but neither a reason to save nor a DM I’d actually send.
+=== JUDGE 3
+**At 2 seconds:** I heard “A raise wears off in a year” and thought, *The money doesn’t wear off. Does he mean I’ll get used to it, or that it won’t make us feel any less squeezed?* That buys another second.
+
+**By 5 seconds:** Priya has taken a job for 10% more. The captions have moved from Marcus’s hot take to an actual decision. I’m now wondering whether she’ll feel any better off a few years from now. I can’t tell from the description what the drawings do at that exact moment.
+
+**Scroll:** Watched to end. I stayed for the five-year answer; the prescription result was interesting enough that I wanted to see what Marcus did with it.
+
+**Share / exact DM:** Nobody. If a friend were sitting on an offer, I’d text them to compare salaries. I wouldn’t send a video that makes them sort out what Dutch prescription records have to do with their decision.
+
+**Spine beats** *(approximate, since there’s no timed cut)*:
+- **Commit (~2s):** Marcus claims a raise wears off.
+- **Tension (~8s):** Priya gets 10% more, Marcus switches for about the same pay, and I’m asked who’ll be right five years later.
+- **Reveal (~19s):** The difference in prescription use grew for three to four years instead of fading.
+- **Mirror (~29s):** Marcus opening a job site turns into something I could do: check what three other employers pay for my title.
+
+**What never gets explained:** The five-year question sets me up to find out what happened to Priya and Marcus. I get a group-level prescription result over three to four years, not how either character actually fared at year five. I also never learn whether “wears off” meant getting used to the money, feeling less stressed, or something else. Marcus opening a job site shows he’s persuaded; it doesn’t settle the bet.
+
+**Last 3 seconds:** The salary tip gives me a brief “I could do that.” The share prompt makes the ending feel more like an instruction than a punch line. Sending it would say, “I think you should take the money,” which is more certain than I’d want to sound.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | “Priya just took a job paying ten percent more” makes me think about what that extra pay could do for a household living on one salary. |
+| Scroll-stopping power | 3/5 | “A raise wears off in a year” is contrarian enough to hold me, but I spend the first two seconds guessing what “wears off” means. |
+| Retention incentive | 4/5 | “Five years later, was he right?” gives me a concrete question to stick around for once I know the two took different deals. |
+| Payoff | 3/5 | “It kept growing for three to four years” surprised me, but it answers a prescription question rather than showing what happened to Priya and Marcus at year five. |
+| Saveability | 1/5 | “Look up what three other employers pay for your exact title” is useful but simple enough to remember without saving the Reel. |
+| Shareability | 1/5 | “Send this to the friend sitting on a job offer” names a recipient, but the salary-check tip is easier to text on its own. |
+| Originality | 4/5 | “They checked the prescriptions” takes a familiar salary debate somewhere I didn’t expect. |
+| Visual experience | 2/5 | The described chart could help me see “growing, not fading,” but nothing in the description tells me whether I actually see that trend before the narration gives it away. |
+
+**Total: 56/100. Stranger Test: fail.** I had a reason to stop and a reason to stay, but not a specific reason to save or send it.
+=== JUDGE 4
+**Watched to end. Wouldn’t save or send.** I stayed to find out whether Marcus was wrong. I got an interesting study result, but I never found out how Priya’s move actually turned out.
+
+*Seconds are estimates from the 35-second script; the exact visual cuts aren’t specified.*
+
+- **At 2s:** I get “A raise wears off in a year.” My first thought, with bills on my mind: *The extra money doesn’t wear off. Does he mean you stop feeling better?* That’s enough to stop my thumb.
+- **By 5s:** Priya has taken a job for 10% more. Now there’s an actual choice to judge, not just a guy making a claim. Marcus’s same-pay move comes just after.
+- **Spine:** **Commit ~5s** — Priya takes the higher-paying job. **Tension ~8–9s** — “Five years later, was he right?” **Reveal ~17–23s** — fewer prescriptions among people who moved to better-paying employers, with the difference growing for three to four years. **Mirror ~28–32s** — Marcus opens a job site, then I’m told to check what three employers pay for my exact title.
+- **Set up but not explained:** “Five years later” makes me expect to see what happened to Priya and Marcus. Instead, I get a group-level prescription result and Marcus opening a tab. The study doesn’t tell me whether Priya felt better, or whether the raise was what made the difference.
+- **Share / exact DM:** Nobody. The friend sitting on an offer is a plausible recipient, but I’d text them to check the going rate rather than send the whole reel.
+- **Last 3 seconds:** Mild “huh, good to know,” then the share prompt. Sending it would say, “I think you might be leaving money on the table”—helpful if they asked, a little pushy if they didn’t.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 5/5 | “Priya just took a job paying ten percent more” is a decision I can picture making with childcare and bills to cover. |
+| Scroll-stopping power | 4/5 | “A raise wears off in a year” makes me pause because the dollars still count even if the excitement fades. |
+| Retention incentive | 3/5 | “Five years later, was he right?” buys my attention, but the sample-size sentence puts the two people I was following on pause. |
+| Payoff | 3/5 | “It kept growing for three to four years” answers the wear-off question at the group level, but it doesn’t close the five-year story the script opened. |
+| Saveability | 1/5 | “Look up what three other employers pay for your exact title” is easy to remember, and the reel gives me no source or tool I’d need to reopen it for. |
+| Shareability | 1/5 | “Send this to the friend sitting on a job offer” names a plausible recipient, but the most useful thing I’d send them is the salary-check tip on its own. |
+| Originality | 4/5 | “They checked the prescriptions” is an unexpected turn from what initially sounds like another reel about getting used to a raise. |
+| Visual experience | 2/5 | The described chart could show “growing, not fading,” but no timing or visual detail establishes that I’d discover the trend from it rather than just hear it. |
+
+**Total: 59/100.** The Stranger Test fails on save/send: I had a specific reason to stop and stay, but not to keep the reel or pass it on.
+=== JUDGE 5
+**Watched to end. Wouldn’t save it. Wouldn’t send it.** I stayed to see whether Marcus was wrong. I got an interesting result, but not quite the answer the opening promised.
+
+*Timing is estimated from the script and the 35-second runtime; I can’t verify the exact visual cuts.*
+
+- **At 2 seconds:** I understood “a raise wears off in a year” as “the extra money stops making you happier,” not “the money goes away.” I’d pause because I’ve already had a raise that felt normal pretty fast, and I want to know if that’s what he means.
+- **By 5 seconds:** The top caption has gone from Marcus’s general claim to Priya taking a job for 10% more. Now there’s an actual decision to judge. I’m not comparing her with Marcus yet.
+- **Share / exact DM:** Nobody. No DM. I can picture a coworker weighing an offer, but I wouldn’t send them a prescription statistic as a reason to take it.
+- **Spine:** **Commit ~4s:** Priya takes the 10% raise. **Tension ~7s:** “Five years later, was he right?” **Reveal ~19s:** “It didn’t wear off. It kept growing for three to four years.” **Mirror ~30s:** “Look up what three other employers pay for your exact title.” Marcus opening the job site sets up that handoff.
+- **Premise left hanging:** “Five years later” makes me expect to find out how Priya and Marcus are doing at year five. Instead I get a group-level prescription result that grew for three to four years. That’s interesting, but it doesn’t tell me what happened to either character, or whether the raise still *felt* good.
+- **Last 3 seconds:** Mild letdown. I’m still thinking about the result when the share sheet asks me to forward it. Sending it would say, “I think you might be undervaluing that offer,” which is more of a nudge than I’d want to give on this evidence.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | “Priya just took a job paying ten percent more” gives me a concrete trade-off I could face in my next move. |
+| Scroll-stopping power | 3/5 | “A raise wears off in a year” is specific enough to make me pause, but it initially sounds like a familiar take on getting used to more money. |
+| Retention incentive | 4/5 | “Five years later, was he right?” gives me a clear question I want answered, even through the sample-size line. |
+| Payoff | 3/5 | “It kept growing for three to four years” surprises me, but the prescription result never resolves the five-year story about Priya and Marcus. |
+| Saveability | 1/5 | “Look up what three other employers pay for your exact title” is easy to remember and gives me no source or tool I’d reopen the Reel for. |
+| Shareability | 1/5 | “Send this to the friend sitting on a job offer” names a recipient, but “about four percent less antidepressant use” isn’t something I’d use to advise that friend. |
+| Originality | 4/5 | “They checked the prescriptions” takes the familiar raise-wears-off argument somewhere I didn’t expect. |
+| Visual experience | 2/5 | The chart has a job when I hear “growing, not fading,” but in the described cut it illustrates a conclusion the narration has already given me. |
+
+**Total: 56/100.** It gets me to stop and stay, but gives me no specific reason to save or send. **Stranger Test: fail.**

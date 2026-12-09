@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend weighing a higher-paying job offer",
+    "message": "Thought of you because of that offer. The part about the gap getting bigger over time surprised me."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's still deciding whether to take a higher-paying job",
+    "message": "Made me think of your offer. I would've guessed the bump wears off too, but the gap actually grew for a few years."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend weighing a higher-paying job offer",
+   "message": "Thought of you because of that offer. The part about the gap getting bigger over time surprised me."
+  },
+  {
+   "to": "My friend who's still deciding whether to take a higher-paying job",
+   "message": "Made me think of your offer. I would've guessed the bump wears off too, but the gap actually grew for a few years."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

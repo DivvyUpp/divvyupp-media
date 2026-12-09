@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend weighing a job offer",
+    "message": "Made me think of your offer. The gap in antidepressant use was small, but it grew for a few years. Have you checked what other companies pay for the same role?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend deciding whether to take a higher-paying job",
+    "message": "Made me think of your offer. The difference was small, but I didn’t expect it to keep growing for years."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend weighing a job offer",
+   "message": "Made me think of your offer. The gap in antidepressant use was small, but it grew for a few years. Have you checked what other companies pay for the same role?"
+  },
+  {
+   "to": "A friend deciding whether to take a higher-paying job",
+   "message": "Made me think of your offer. The difference was small, but I didn’t expect it to keep growing for years."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 1.5
+}

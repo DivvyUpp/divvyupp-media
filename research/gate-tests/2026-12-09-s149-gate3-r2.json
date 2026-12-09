@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's weighing a job offer",
+    "message": "Thought of your offer when I saw this. The bit about the raise not wearing off after a year surprised me."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's deciding whether to take a higher-paying job",
+    "message": "Thought of your offer. The part that surprised me was that the gap in antidepressant use got bigger over a few years, not smaller."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 50.9,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's weighing a job offer",
+   "message": "Thought of your offer when I saw this. The bit about the raise not wearing off after a year surprised me."
+  },
+  {
+   "to": "My friend who's deciding whether to take a higher-paying job",
+   "message": "Thought of your offer. The part that surprised me was that the gap in antidepressant use got bigger over a few years, not smaller."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.5
+}
