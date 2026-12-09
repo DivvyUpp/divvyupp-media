@@ -1,0 +1,40 @@
+{
+  "run": "research",
+  "date": "2026-12-09",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-09T05:57:45-05:00",
+      "finished_at": "2026-12-09T06:11:19-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Studies from the last 18 months beat the guess test (4 of 5 readers wrong vs 13 of 15 right yesterday): S147 (a dollar-cost interest text cut card debt 12%) and S149 (a better-paying job's mental-health benefit grew for years) are gate1-pass. The income-gap Reels on obligation costs (C07, C08, C19) sit at 2.3-3.7 sends/1k near 72 h; new explore bet #25 moves C02's fun-cost frame to two friends.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-09.md"
+        },
+        {
+          "label": "Study pitches",
+          "path": "research/gate-tests/2026-12-09-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-09-guess-tests.txt"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-09.csv"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-09/preflight-research-p1.json"
+        }
+      ]
+    }
+  ]
+}

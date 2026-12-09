@@ -1,0 +1,26 @@
+Blind guess tests, research 2026-12-09 pass 1 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh subagent, no tools, given only the opening line and 'it is about a real study and ends with a suggestion'.
+
+S145
+Opening: A brother and a sister, both single and in their early thirties, each win $100,000 on the same scratch-off game. One year later, which of them is more likely to be married?
+Guess: the brother; a big win made single women less likely to marry (medium); named Hankins & Hoekstra (2011).
+Actual: about equal (women +3.0, men +2.4 points per $100,000 at one year). Verdict: WRONG -> passes rule 9.
+
+S146
+Opening: Two cousins both bring home a bigger paycheck than their husbands. One lives in a country where most people say the man should be the breadwinner; the other lives in one of the most gender-equal countries in the world. Whose marriage carries the bigger extra risk of breaking up?
+Guess: the traditional-country cousin; the extra risk shrinks in equal countries (medium); named Vitali & Arpino (2016), Kowalewska & Vitali.
+Actual: no evidence that country norms change the extra risk (544,911 couples, 29 countries). Verdict: WRONG -> passes rule 9 (row blocked-source: effect sizes not read).
+
+S147
+Opening: Two coworkers each carry about $2,600 on a credit card. One day, one of them gets a text from her bank spelling out what her card's interest is costing her in dollars. The other gets nothing. Three months later, is there any real difference in what they owe?
+Guess: little or no real difference; disclosures barely move behaviour (medium); named Seira, Elizondo & Laguna-Muggenburg (2017).
+Actual: the texted group owed $315.75 (12%) less at three months. Verdict: WRONG -> passes rule 9.
+
+S148
+Opening: Two coworkers, same $2,900-a-month paycheck, both short a week before payday. Jess starts pulling her pay early with a pay-early app. Mia just waits for payday. Over the next couple of months, which one ends up worse off?
+Guess: Jess ends up worse off (fees, repeat use) (medium); named CFPB 2024 EWA data.
+Actual: overdraft fees not significantly higher; insufficient-funds fees +$9 a month; income +11.5%. Verdict: RIGHT on part of the direction (NSF fees rose) -> FAIL (gate1-fail guessable).
+
+S149
+Opening: Two coworkers quit the same month. Dana's new job pays about 10% more; Lee's new job pays about the same as before. Five years later, is the mental-health edge from Dana's bigger paycheck gone, the same, or bigger than in her first year?
+Guess: mostly or entirely gone, people adapt (medium); named Di Tella, Haisken-DeNew & MacCulloch (2010).
+Actual: bigger; the drop in medication use built for 3-4 years. Verdict: WRONG -> passes rule 9.
