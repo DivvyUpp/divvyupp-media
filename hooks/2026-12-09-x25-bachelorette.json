@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-09-x25-bachelorette",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Explore #25 (backlog, research/2026-12-09.md finding 1): C02's frame (income gap, a fun optional cost the better-off person proposes with a minimizing line, worst-to-best splits, our ranking) on two FRIENDS instead of a couple. Illustrative numbers, re-checked: left until payday Maya $3,000, Jess $600; weekend $450 each = house + dinner $250 + boat and spa $200 (optional). 3) even split: Jess pays $450, has $150 left; Maya $2,550. 2) Maya covers Jess: Maya pays $900, keeps $2,100; Jess keeps $600 but feels like a guest. 1) price first, extras optional: Jess pays $250, keeps $350. Ranking is ours (labelled). Opt-in question from research/pain-language.md 2026-12-09 ('Are you comfortable paying for this?'). v2 (Gate 3 fresh-check fix round): opening tightened so 'Does she go?' lands by ~5 s; 'Maya has three thousand' moved to the screen only; extras priced in the voice ($200 more, so $250 + $200 = $450); 'Nobody has to explain anything' -> 'explains nothing'.",
+ "scenes": [
+  {
+   "text": "[upbeat, quick pace] \"Only four-fifty each. Easy,\" Maya texts the group."
+  },
+  {
+   "text": "[upbeat, quick pace] Jess has six hundred until payday. Does she go?"
+  },
+  {
+   "text": "[upbeat, quick pace] Three ways to split it, worst to best."
+  },
+  {
+   "text": "[upbeat, quick pace] Three: even split, and nobody says a word. Jess has one-fifty left for two weeks."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: Maya quietly pays for Jess. Kind. But now Jess feels like a guest."
+  },
+  {
+   "text": "[upbeat, quick pace] Number one takes one text, before anyone pays."
+  },
+  {
+   "text": "[upbeat, quick pace] Maya rewrites it: \"House and dinner, two-fifty. Boat and spa, two hundred more, if you want them.\""
+  },
+  {
+   "text": "[upbeat, quick pace] Jess pays two-fifty, keeps three-fifty, and explains nothing. She replies, \"I'm in.\""
+  },
+  {
+   "text": "[upbeat, quick pace] Send this to whoever's planning the next trip."
+  }
+ ]
+}

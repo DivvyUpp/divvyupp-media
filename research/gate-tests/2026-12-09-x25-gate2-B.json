@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend planning our next group trip",
+    "message": "Could we do this for our trip? One price for the house and dinner, then let people opt into the extras."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend planning our next group trip",
+    "message": "Could we do this for our trip? Set the house and dinner price up front, then let people opt in to the extras."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend planning our next group trip",
+   "message": "Could we do this for our trip? One price for the house and dinner, then let people opt into the extras."
+  },
+  {
+   "to": "the friend planning our next group trip",
+   "message": "Could we do this for our trip? Set the house and dinner price up front, then let people opt in to the extras."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

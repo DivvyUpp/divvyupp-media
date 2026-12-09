@@ -1,0 +1,46 @@
+**Queue decision: hold.** I reviewed the one-second contact sheets, the cover, and the supplied script. The stills can establish layout and visible defects, but not exact audio sync, subsecond motion, or the final 0.7 seconds.
+
+### A. House rules
+
+| Check | Result | Evidence |
+|---|---|---|
+| A1. New beat every 0.5–1 s | **FAIL** | The headline advances in the first 3 s, but the chat and character staging barely change, and the 47 s and 48 s samples show the same “Sent” state. Subsecond cadence is unverified. |
+| A2. First screen never empty | **PASS** | Frame 0 already has both friends, the group chat, the $450 ask, and Jess’s $600 until payday. |
+| A3. Word-timed headline | **PASS** | Successive stills show words sharpening and orange highlights appearing; exact sync and use of `Headline` need the export or source to verify. |
+| A4. Phone readability | **FAIL** | The main headlines and dollar figures are readable, but small gray ledger labels, the bar caption, and share-sheet subtext are borderline or below the ~30 px target. |
+| A5. True-scale bars | **PASS** | Settled bars match the visible ratios: $600 is one-fifth of $3,000, and the $2,550, $2,100, and $350 remainders occupy about 85%, 70%, and 58% of their respective starting bars. |
+| A6. Pills, emoji, card style | **FAIL** | No white-on-white pill or obvious emoji is visible, but the thick black-framed rewrite panel at 32–36 s departs from the standard white-card treatment. |
+| A7. Safe zones | **PASS** | No important content visibly breaches the top, bottom, or lower-right exclusion zones in the sampled frames. |
+| A8. Every money change visible | **FAIL** | The payment cards show starting, paid, and kept amounts, but not the required dated deduction rows with adjacent signed amounts and running balances. |
+| A9. No empty beats | **FAIL** | At 32 s, the new message panel is visibly empty; its first priced row arrives at 33 s. |
+| A10. Consistent terms | **FAIL** | “3 ways to split $450” reads like a $450 group total, while the hook means $450 **each** and the winning option changes what Jess buys. Use “3 ways to pay for the trip.” |
+| A11. Designed cover | **PASS** | The standalone cover puts the $450 ask, Jess’s $600 payday stakes, and the $150 even-split consequence inside y 300–1600. It meets the requested hook-plus-stakes check, but teases rather than states the winning result. |
+
+### B. Numbers — **FAIL**
+
+The amounts shown and spoken reconcile: $3,000 and $600 to start; even split leaves $2,550 and $150; Maya covering both leaves $2,100 and $600; Jess paying $250 leaves $350. “Illustrative example · our ranking” appears from 8 s. The missing build-note number is **$200 for boat + spa**: the rewrite calls them optional but never prices them. That omission also weakens the advice—Jess needs the price to make an informed choice.
+
+### C. Contrast-pair rules
+
+| Check | Result | Evidence |
+|---|---|---|
+| C1. Two-person opening, answer hidden | **FAIL** | Frame 0 passes visually: both friends and the stakes are clear, with no answer shown. The binding spoken opener does not: its first sentence names only Maya, and Jess’s question is deferred. |
+| C2. Recognizable, sendable pair | **PASS** | Friends planning a bachelorette weekend are a recognizable pair, and “whoever’s planning the next trip” gives the viewer a specific person to send it to. |
+| C3. Two rehooks, paid off | **FAIL** | “Does she go?” starts around 6 s and lands around 7 s; the ranked promise comes later. The 26–28 s “single text” rehook works and is paid off by the rewrite and “I’m in.” |
+| C4. Send is a suggestion | **PASS** | The CTA helps the planner without accusing or embarrassing either friend. |
+| C5. No unsourced real-person claims | **PASS** | Maya and Jess are presented as an illustrative example, and the ranking is labeled as editorial judgment. |
+| C6. Length and pace | **FAIL** | At 48.7 s it misses 25–30 s, and even allowing for the longer C02 precedent, it drags: the first ranked option starts around 13 s and the usable text arrives at 33–36 s. |
+
+### D. Payoff comparison — **FAIL**
+
+I’d send the **joint-account Reel**. “Try one shared account, just for shared bills” is a bounded experiment I can propose directly to my partner, and the study result gives me a reason to suggest it. This Reel’s copyable text is useful, but “make the extras optional” is less surprising, and the missing $200 makes the text incomplete as a template. That’s an editorial comparison, not a blind guess test: I’ve seen the ending, so a fresh reviewer still needs to run that gate.
+
+### E. Broken frames — **FAIL**
+
+At **32 s**, the heavy black message frame appears around a blank panel. Bring it in with “House + dinner — $250” already visible. No obvious clipped text or unintended overlaps in the sampled stills; motion glitches and exact voice alignment require playback.
+
+**Save/send score: 68/100.** The payday stakes and copyable group-chat text make it worth saving. The slow setup, unpriced add-ons, and less surprising payoff make it less likely to get forwarded.
+
+**Fix before re-review:** Put both friends and the decision in the first spoken beat, with a rehook by 5 s. Cut the repeated setup and holds toward 25–30 s. Price the rewrite explicitly—“House + dinner $250; boat + spa $200, opt in”—and restore the build-note comfort question. Replace the blank panel and undersized labels with readable deduction rows, standardize the cards and trip wording, and give the cover a concrete result. Then run a fresh blind guess test and check the full export for cadence, sync, and the send tap.
+
+VERDICT: FAIL

@@ -1,0 +1,29 @@
+# 2026-12-09-x25 guess tests (blind, fresh grader-model calls)
+
+## Before voice: opening line + planned frame 0 text
+Here is the opening line of a short video (spoken and on screen in the first 5 seconds): 
+"Only four-fifty each. Easy," Maya texts the bachelorette group chat. Jess has six hundred dollars until payday. Does she go?
+On screen at the start: "Only $450 each. Easy." Maya → bachelorette group chat. Jess: $600 until payday. Maya: $3,000.
+The video ends with a suggestion. Guess how it ends: what happens or what the video recommends. Give your single best guess in one or two sentences and your confidence (low/medium/high).
+
+GUESS:
+My guess: Jess tells Maya that $450 is out of her budget and suggests a cheaper way to celebrate instead of spending most of what she has left until payday. Confidence: medium.
+
+## Before voice, round 2 (final opening after the fix round)
+Here is the opening line of a short video (spoken and on screen in the first 5 seconds): "Only four-fifty each. Easy," Maya texts the group. Jess has six hundred until payday. Does she go?
+On screen at the start: a bachelorette-weekend group chat with Maya's message "Only $450 each. Easy.", two friends (Maya, Jess), tags "Maya · planning it" and "Jess · $600 till payday".
+The video ends with a suggestion. Guess how it ends: what happens or what the video recommends. Give your single best guess in one or two sentences and your confidence (low/medium/high).
+GUESS:
+My guess: Jess skips the $450 weekend rather than trying to make $150 last until payday, and offers to celebrate with Maya separately. Confidence: medium.
+VERDICT: wrong (she goes, at $250; nobody has to speak up). Pass.
+
+## Gate 3 round 1: opening line + frame 0 (image)
+Here is the opening of a short video: the attached image is its first frame, and this is the opening line (spoken in the first 5 seconds): "Only four-fifty each. Easy," Maya texts the bachelorette group chat. Jess has six hundred dollars until payday. Does she go?
+It ends with a suggestion. Guess how it ends: what happens and what the video recommends. Give your single best guess in one or two sentences and your confidence (low/medium/high).
+GUESS:
+Jess skips the weekend but offers to celebrate with Maya another way. The video recommends being upfront about what you can afford instead of saying yes out of pressure. **Confidence: medium.**
+VERDICT: wrong. Pass.
+
+## Gate 3 round 2: same prompt, new frame 0
+My guess: Jess skips the $450 weekend and offers to celebrate with Maya another way. The video recommends being upfront about what you can afford and suggesting a cheaper option rather than saying yes out of pressure (confidence: medium).
+VERDICT: wrong. Pass.

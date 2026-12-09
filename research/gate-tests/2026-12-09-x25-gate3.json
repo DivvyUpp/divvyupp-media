@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend planning our next group trip",
+    "message": "Wait, I like this. Can we price the house and dinner first and make the other stuff opt-in?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend planning our next group trip",
+    "message": "Could we do this for our trip? One price for the house and dinner, then everyone can opt into the extras."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 59.2,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend planning our next group trip",
+   "message": "Wait, I like this. Can we price the house and dinner first and make the other stuff opt-in?"
+  },
+  {
+   "to": "My friend planning our next group trip",
+   "message": "Could we do this for our trip? One price for the house and dinner, then everyone can opt into the extras."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

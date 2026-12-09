@@ -1,0 +1,46 @@
+**Queue decision: Hold.** The arithmetic checks out and the rewritten group text is worth saving, but the render has two visible transition defects, and the 42-second cut makes viewers wait too long for the useful part.
+
+Reviewed the half-second contact sheets, cover, and supplied script. The stills show the headline progression, but they can’t verify exact audio sync, the source component, or frames between samples.
+
+### A. House rules
+
+| Check | Status | Evidence |
+|---|---|---|
+| A1. Something new every 0.5–1 s | **FAIL** | The headline carries most of the motion in the first 3 s, and the closing “Sent” view is effectively unchanged from 39.5–41.5 s. |
+| A2. First screen never empty | **PASS** | Frame 0 already has Maya, Jess, the $450 chat quote, and Jess’s $600 payday stake. |
+| A3. Word-timed headline | **PASS** | The top headline visibly sharpens in sequence and highlights key words, e.g. “Easy” at 1.5–3.0 s. |
+| A4. Phone readability | **FAIL** | The main figures are large, but the in-bar “trip $900” / “trip $250” labels and share-sheet subtext look below the ~30 px floor. |
+| A5. Bars true to scale | **FAIL** | At 7.0 s, $600 is one-fifth the width of $3,000; at 30.5 s, the same $600 fills the track with no scale reset indicated. The splits are proportional within each card, but not comparable across cards. |
+| A6. Pill contrast, emoji, card style | **FAIL** | The frame-0 “$450 each” pill and the 21.5 s typing pill show white text on a pale background during their fades; settled cards otherwise look consistent, with no clear emoji glyph. |
+| A7. Safe zones | **PASS** | No important Reel content visibly crosses the top, bottom, or lower-right exclusion zones in the sampled frames. |
+| A8. Every money change visible | **FAIL** | The required payments and resulting balances appear, but the cards swap values rather than showing each deduction as a visible `−$X` line alongside the updated balance. |
+| A9. No empty beats | **FAIL** | At 37.5 s the payoff card is gone and the incoming share sheet and headline are both nearly illegible. |
+| A10. Consistent terms | **PASS** | “House and dinner” and “boat and spa” keep the same meanings in voice and chat; the extras are clearly optional in the rewrite. |
+| A11. Designed cover | **FAIL** | The designed cover fits y 300–1600 and delivers the hook and stakes, but the full house rule also asks for the result; the #1 row reads “Best · ?”. |
+
+### B. Numbers — **PASS**
+
+The screen and script agree with the build: $250 + $200 = $450; the even split leaves Jess $150 and Maya $2,550; covering both costs Maya $900 and leaves her $2,100 while Jess keeps $600; the base-only option leaves Jess $350. **“Illustrative example · Our ranking”** is visible from about 7 s.
+
+### C. Contrast pair
+
+| Check | Status | Evidence |
+|---|---|---|
+| C1. Two people and stakes, no answer | **PASS** | Frame 0 shows both friends, the $450 ask, and Jess’s $600 until payday without revealing what she does. |
+| C2. Recognizable pair and recipient | **PASS** | Friends planning a trip are a recognizable pair, and “whoever’s planning the next trip” gives the viewer a specific person to send it to. |
+| C3. Two rehooks, both paid off | **PASS, borderline** | “Does she go?” starts around 5.5 s and resolves visually by 6.0 s, slightly late; the midpoint’s “one text, before anyone pays” is paid off by the rewrite and “I’m in.” |
+| C4. Suggestion, not insult | **PASS** | The send line offers the planner a useful template without accusing them of doing anything wrong. |
+| C5. No unsourced real-person claims | **PASS** | Maya and Jess are presented as an illustrative example, and the ranking is labeled as editorial judgment. |
+| C6. Length and drag | **FAIL** | Even allowing for the accepted ~60 s C02 precedent, this 42 s cut drags: the actual rewrite starts around 24 s, “I’m in” lands around 37 s, and the end holds on “Sent” rather than looping. |
+
+### D. Payoff comparison — **FAIL**
+
+I’d send the **joint-account Reel**. “Try one shared account, just for shared bills” gives me a specific proposal to make to my partner, with a study-backed reason in the supplied script. The trip Reel has the better copy-and-paste text for someone planning a trip right now, but a narrower send window and a less surprising reveal. The mandatory blind guess test is **not verified**: I’ve seen the answer, so my reaction cannot count as that test.
+
+### E. Broken frames — **FAIL**
+
+At **6.5 s**, outgoing and incoming versions of both characters visibly overlap. At **37.5 s**, the share transition leaves the main content nearly blank. No clear text clipping or money-versus-script contradiction appears in the sampled stills.
+
+**Save/send score: 72/100.** The $150-versus-$350 stakes and ready-to-copy message make it saveable; the delayed reveal and occasion-specific recipient make it less likely to be sent.
+
+**VERDICT: FAIL** — Fix the 6.5 s overlap and 37.5 s content gap; cut toward 25–30 s, land the first rehook by ~5 s, and replace the static tail with a loop; enlarge small labels, fix pill contrast, keep a common bar scale or explicitly label the reset, and show deductions beside updated balances. Put a concrete result on the cover without giving away the method, make the ending an explicit proposal the sender and planner can act on together, and record a fresh blind Gate 3 guess before re-review.

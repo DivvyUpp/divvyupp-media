@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend planning our next group trip",
+    "message": "Can we do this for our trip? Pick a budget for the house and dinner before we book, then make the extra stuff optional."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "the friend planning our next group trip",
+    "message": "Wait, could we do this for our trip? Agree on the house and dinner first, then make the extras opt-in?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend planning our next group trip",
+   "message": "Can we do this for our trip? Pick a budget for the house and dinner before we book, then make the extra stuff optional."
+  },
+  {
+   "to": "the friend planning our next group trip",
+   "message": "Wait, could we do this for our trip? Agree on the house and dinner first, then make the extras opt-in?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 3.0
+}
