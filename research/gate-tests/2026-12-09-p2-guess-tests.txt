@@ -1,0 +1,26 @@
+Blind guess tests, research 2026-12-09 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh subagent, told to use no tools, given only the opening line and 'it is about a real study and ends with a suggestion'.
+
+S150
+Opening: Two roommates owe about the same on the same credit card. Maya's card app has a 'pay minimum' button. Jess's app hides it, so she has to type in her own amount every month. Six months later, which one has paid down more?
+Guess: both owe about the same; hiding the minimum doesn't raise payments (low-medium); named Guttman-Kenney, Adams, Hunt, Laibson & Stewart (UK field experiment).
+Actual: no significant difference (-1.39 points, CI -3.79 to 1.01). Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S151
+Opening: Two couples, same rent, same incomes. Sam and Ana sit down every Sunday night for a money check-in. Leo and Kim only talk money when a big bill or a big purchase comes up. A month later, which couple is happier with each other?
+Guess: Sam and Ana, the Sunday check-in couple (medium); named a Ramsey survey / Olson's couples research, unsure.
+Actual: how often couples talked money did not predict later satisfaction; how well they talked did. Verdict: WRONG -> passes rule 9.
+
+S152
+Opening: Two brothers got married the same year. Mark tracks every dollar in a monthly budget. Dev doesn't budget, but he pays his credit card off in full every single month. Two years later, which brother feels better about his money?
+Guess: Dev; budgeting doesn't predict how people feel, carrying no card debt does (medium).
+Actual: for husbands, paying the card in full was the habit that predicted satisfaction. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S153
+Opening: Two sisters both turn 25 with a 700 credit score. Mom added Jenna to her credit card when she was 17. Alexis built hers from scratch with her own card. Same score, so which sister is more likely to default on a loan later?
+Guess: Jenna; the piggybacked score overstates her (medium); named Avery, Brevoort & Canner.
+Actual: authorized-user borrowers defaulted more than others with similar scores. Verdict: RIGHT -> FAIL (gate1-fail guessable).
+
+S154
+Opening: Nina and Rosa take the same one-day data-entry job. At lunch, Nina and her deskmate each get a surprise bonus, a third of the day's pay, no strings. Rosa's desk gets nothing. Who gets more done that afternoon?
+Guess: about the same; a gift's effect fades within hours (medium-low); named Gneezy & List (2006).
+Actual: the bonus cut output (15.1%; 8.4% in the replication), so Rosa. Verdict: WRONG on direction -> passes rule 9 (row fails Gate 1 on relevance).
