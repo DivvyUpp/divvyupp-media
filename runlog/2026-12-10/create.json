@@ -1,0 +1,37 @@
+{
+ "run": "create",
+ "date": "2026-12-10",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-10T06:27:00-05:00",
+   "finished_at": "2026-12-10T07:19:48-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Postmortems: x01 and x03 refuted (0 sends, skip 53%/44%); app-complaint lane dropped. Built 3 Reels: S160 and E25 gift exchange passed Gates 2-3 but failed the fresh check twice (your call; E25 close, beat S10's payoff, 3 small fixes); S162 dropped. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Day card",
+     "path": "hypotheses/2026-12-10.md"
+    },
+    {
+     "label": "S160 card",
+     "path": "hypotheses/2026-12-10-s160.md"
+    },
+    {
+     "label": "S162 card",
+     "path": "hypotheses/2026-12-10-s162.md"
+    },
+    {
+     "label": "E25 card",
+     "path": "hypotheses/2026-12-10-e25.md"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-10/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}

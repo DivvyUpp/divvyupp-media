@@ -1,0 +1,81 @@
+VERDICT: FAIL
+
+The story and payoff work. The release blockers are the cap calculation as presented and the visual checks that the supplied frames don’t clear. The score is **92/100**, but the verification gate is mandatory.
+
+## A. House rules
+
+| Item | Status | Evidence |
+|---|---|---|
+| New beat every 0.5–1 s | **FAIL — not cleared** | The read receipt is new at 0.6 s, Mom’s reply is visible at 2.0 s, and Uncle Ray’s is visible at 3.0 s. Those samples don’t establish the maximum gap, especially after 0.6 s. The cap scene also looks unchanged at 31.8, 32.0, and 33.0 s; check that hold in the export. |
+| First screen never empty | **PASS** | At 0.0 s, the headline, Claire’s chat, and both sisters are already present. |
+| Word-timed headline and key-word boxes | **PASS** | The readable frame-0 line is the stated exception. Later samples show progressive sharpening and boxes on “$550” (6.9 s), “three” (10.2 s), “cheap” (21.3 s), and “sister” (37.0 s). |
+| UI and consistent card style | **PASS** | The group chat (0.0 s), comparison and ranking cards (10.2, 21.3, 33.8 s), and share sheet (37.0 s) use recognizable controls and a consistent white-card treatment. |
+| True scale, one scale per comparison | **PASS** | At 10.2 s, the unit is one whole workday per equal block, not dollars per block. At 33.8 s, the $40 fill is about 7.3% of the $550 fill, matching $40 ÷ $550. |
+| Phone readability | **FAIL** | At 8.0 s, the entering pay-day block shows a narrow sliver of its label before the block is wide enough to read it. The completed label is readable at 10.2 s; reveal it only once it fits. |
+| No white-on-white pills, emoji, or green | **PASS** | The pale gift chips sit on white at 6.9 s, and the white amount chips sit on a tinted inset at 31.8 s. Nina’s sweat mark reads as part of the character illustration, not an emoji; no green is visible. |
+| Every money change visible | **PASS** | The sampled tally shows $0 → $200 → $400 → $550 (4.0–6.9 s); the $0 skip, $40 cap, and $550-versus-$40 outcome are all shown (21.3, 31.8, 33.8 s). |
+| Text fits its card | **FAIL** | The settled ranking, chat, and share cards fit at 21.3, 31.8, and 37.0 s. The entering day-block label at 8.0 s does not. |
+| No empty beats or duplicate characters | **PASS in sampled frames** | The spend card at 35.0 s gives way to the final ranking and share sheet by 36.0 s while the original pair fades. At 37.0 s the pair is gone; no empty or doubled frame is shown. |
+| Safe zones | **PASS** | The sampled headlines, amounts, character labels, and Send control stay inside the specified zones, including at 0.0, 31.8, and 37.6 s. |
+| Designed cover | **PASS** | The cover contains both the $50 × 11 setup and the $40-versus-$550 result inside y=300–1600. |
+| Send ending | **PASS** | “Sis” is the named recipient. Send is visible at 37.0 s and Sent with the house ripple at 37.6 s, consistent with the tap on “drawn” at 37.4 s. The Reel ends at 38.3 s without a long static tail. |
+
+## B. Numbers
+
+| Item | Status | Evidence |
+|---|---|---|
+| Gift count and total | **PASS** | At 6.9 s the card shows 11 recipients and $50 per person: 11 × $50 = $550, matching the spoken “five-fifty” at 6.7 s. |
+| Pay and workdays | **PASS** | At 10.2 s the card shows $550 and $185 take-home per workday. $550 ÷ $185 ≈ 2.97; Claire needs one workday, and Nina reaches $550 on her third ($370 after two, $555 after three). |
+| Ranking and spending | **PASS** | The cards at 21.3, 33.8, and 37.0 s match the intended outcomes: #3 costs $550, #2 costs $0, and #1 is one gift with $40 spent in this example. |
+| Private maxes and cap | **FAIL** | The four supplied maxes do yield a $40 minimum. But at 31.8 s the UI adds **“+7,”** implying seven more replies whose values are neither shown nor specified. The displayed example therefore doesn’t establish that $40 is the lowest of **all** replies. |
+| Illustrative label | **PASS** | “ILLUSTRATIVE EXAMPLE” is visible from frame 0 through the closing card and on the cover. |
+
+## C. C02 format
+
+| Item | Status | Evidence |
+|---|---|---|
+| Two-person opening, stakes without answer | **PASS** | Frame 0 shows Claire and Nina, $50 per person, and 11 people to buy for, but withholds the solution. |
+| Pair the viewer can send it to | **PASS** | The sisters are identified at 4.1–4.5 s, and the ending names the viewer’s sister as the recipient at 36.1–37.4 s. |
+| Spoken promise | **PASS** | “Three ways, worst to best” at 10.8–11.9 s explicitly promises a ranked payoff. |
+| Early and middle rehooks | **PASS** | The running gift count around 5.0 s turns the invitation into a bill; the promise that Nina never has to say she can’t afford it (12.7–15.6 s) carries through the unrevealed #1 at 21.3 s and pays off at 23.4–34.9 s. |
+| Send line is a suggestion, not an insult | **PASS** | “Send this to your sister before names are drawn” (36.1–37.4 s) gives a reason to share without insulting the recipient. |
+| Standalone payoff artifact | **PASS** | The final card at 37.0–38.3 s gives all three options and enough detail to use #1 without audio: one gift each, private maxes to the organizer, lowest max sets the cap. |
+| Opinion label; no pitch or dependence | **PASS** | “OUR RANKING, NOT A STUDY” is visible at 21.3 s and on the closing artifact. The solution at 23.4–28.6 s requires only a text and a name draw. |
+| Adapted length | **PASS** | At 38.3 s, it’s slightly under the guide but completes the ranking, reveal, and send action. |
+
+## D. Content-playbook score v2
+
+| Line | Score | Evidence |
+|---|---:|---|
+| Hook | **14/15** | At 0.0 s, “Only $50” against “11 to buy for” gives the viewer a reason to question the invitation. |
+| Explicit promise | **10/10** | “Three ways, worst to best” at 10.8–11.9 s tells the viewer exactly what they’ll get. |
+| Open loop | **9/10** | At 12.7–15.6 s, the Reel promises Nina won’t have to explain herself but withholds how. |
+| Progressive value | **9/10** | The gift tally, pay comparison, and first two ranked choices each add a distinct piece of the problem from 4.0 to 21.3 s. |
+| Final reveal | **15/15** | At 23.4–28.6 s, the private-lowest-max rule adds a practical solution beyond simply drawing names. |
+| Payoff artifact | **18/20** | The final card at 37.0–38.3 s is usable on its own, though the most useful instruction is in the densest text on the card. |
+| Shareability | **10/10** | At 36.1–37.4 s, the viewer gets a specific recipient and a natural reason to send it now. |
+| Credibility | **7/10** | The illustrative framing and core arithmetic are sound, but “+7” at 31.8 s prevents verification of the stated cap across the displayed reply set. |
+| **Total** | **92/100 — PASS on score** | **FAIL on mandatory gates.** |
+
+| Mandatory gate | Status | Evidence |
+|---|---|---|
+| Promise explicitly spoken | **PASS** | “Three ways, worst to best” (10.8–11.9 s). |
+| Final step adds genuinely new information | **PASS** | The organizer collects maxes privately and uses the lowest (24.6–28.6 s). |
+| Payoff fully delivers the opening promise | **PASS** | All three options resolve by the closing card, and Nina participates without having to explain why (33.3–38.3 s). |
+| Artifact works as a standalone screenshot | **PASS** | The final ranking card carries the procedure, comparison, and opinion label without relying on the voiceover (37.0–38.3 s). |
+| Every factual claim and calculation verified | **FAIL** | At 31.8 s, $40 is the lowest of the four shown replies, not a verified minimum of the eleven the UI implies. |
+
+## E. Payoff comparison
+
+**PASS — THIS ONE.** I’d rather send my sister the gift-exchange Reel. The couples Reel offers a reasonable discussion starter; this one gives us a proposal we can act on immediately, without either of us having to disclose financial strain. The private-max rule at 24.6–28.6 s is the part worth forwarding.
+
+## MUST-FIX
+
+1. **Make the $40 minimum verifiable at 31.8 s.** Remove “+7” if the example uses only the four specified replies. If eleven replies are intended, account for the other seven and establish that none is below $40.
+2. **Fix the pay-block entrance around 8.0 s.** Animate the fill independently and reveal “day 1” at readable size only when it fits.
+3. **Check cadence in the continuous export.** Measure the gaps between visible changes in the first 3 s and through 31.8–33.3 s; add a meaningful beat wherever the gap exceeds 1 s. Check transition frames in the same pass—the contact sheets can’t rule out a one-frame blank or duplicate.
+
+## NICE-TO-HAVE
+
+- Make the final #1 instruction easier to scan: **“One gift each. Everyone texts the organizer their max privately. Lowest max sets the cap.”**
+- At 10.2 s, add **“whole workdays needed”** so the three blocks can’t be mistaken for an exact wage equivalence.

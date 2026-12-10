@@ -1,0 +1,11 @@
+2026-12-10-e25 guess tests (information only: Artifact format, PLAYBOOK Artifact item 3)
+
+1) Final opening line before the voice (fresh grader-model call, opening + frame description):
+My guess: **turn it into a Secret Santa.** Everyone draws one name and buys one gift. The twist is that “$50 a person” becomes $50 per *giver* for the whole exchange, not $50 per *recipient*. Nina spends $50 instead of $550 and still gets to join in.
+
+**Confidence: medium.**
+
+2) Gate 3, opening line + frame 0 image (fresh grader-model call):
+My guess: **#1 is for Nina to suggest a Secret Santa draw:** each person buys one gift, with $50 as a cap rather than a target. The twist is that Claire’s “only $50” actually means **$550 for Nina**, who has 11 people to buy for. Drawing names keeps the exchange without the pileup.
+
+**Confidence: medium.**

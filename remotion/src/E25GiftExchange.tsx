@@ -2,8 +2,8 @@
 // someone else proposes with a minimizing line, options ranked worst to best, our ranking) told with two SISTERS and the
 // family gift exchange. Artifact format, ~38 s.
 // Illustrative numbers (re-checked): $50 a person x 11 people to buy for = $550. Illustrative take-home per workday:
-// Claire $540, Nina $180 (Claire earns 3x), so $550 is about 1 day of Claire's pay ($550/$540 = 1.02) and about 3 of
-// Nina's ($550/$180 = 3.06).
+// Claire $550, Nina $185 (Claire earns about 3x: 550/185 = 2.97), so Claire earns $550 in exactly one day and Nina needs
+// three (2 days = $370 < $550 <= 3 days = $555).
 // 3) Buy for everyone, say nothing: Nina spends $550. 2) Skip it: $0, gets called cheap.
 // 1) One text: draw names (one gift each); everyone privately texts Claire their max; the lowest max is the cap.
 //    Private maxes (illustrative) $100, $75, $60, $40 -> cap $40. Nina spends $40 instead of $550 and never says why.
@@ -94,6 +94,7 @@ const Hook: React.FC = () => {
     <At y={640}><Box w={CW} style={{padding: '22px 26px 26px'}}>
       <ChatHead/>
       <Msg who="Claire" text="“Gift exchange! Only $50 a person!”" p={1}/>
+      <div style={{fontSize: 30, fontWeight: 700, color: GREY, margin: '8px 10px 0', opacity: Math.min(sp(f, 12, bounce) * 1.6, 1)}}>Seen by 11</div>
       <div style={{display: 'flex', justifyContent: 'flex-end', gap: 14, marginTop: 4}}>
         <Msg who="Mom" text="“Yay!!”" p={sp(f, ln(4), bounce)} mine small size={38}/>
         <Msg who="Uncle Ray" text="“I'm in”" p={sp(f, ln(7), bounce)} mine small size={38}/>
@@ -146,7 +147,7 @@ const Days: React.FC<{who: string; n: number; start: number; label: string; oran
         {Array.from({length: n}).map((_, i) => {
           const p = sp(f, start + i * 6, bounce);
           return <div key={i} style={{width: 240, height: 56, borderRadius: 14, background: orange ? C.orange : C.ink, opacity: Math.min(p * 1.6, 1),
-            transform: `scaleX(${Math.min(p, 1.04)})`, transformOrigin: 'left center', color: WHITE, fontSize: 28, fontWeight: 700,
+            transform: `scaleX(${Math.min(p, 1.04)})`, transformOrigin: 'left center', color: WHITE, fontSize: 30, fontWeight: 700,
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>day {i + 1}</div>;
         })}
       </div>
@@ -156,19 +157,19 @@ const Days: React.FC<{who: string; n: number; start: number; label: string; oran
 const Gap: React.FC = () => (
   <At y={640}><Box w={CW} style={{padding: '24px 26px 26px'}}>
     <div style={{fontSize: 42, fontWeight: 800, letterSpacing: -0.8, color: C.ink}}>$550 in days of pay</div>
-    <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 6}}>Claire earns 3x what Nina does</div>
+    <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 6}}>Claire earns about 3x what Nina does</div>
     <div style={{height: 2, background: DIV, margin: '14px 0 14px'}}/>
     <Days who="Claire" n={1} start={ln(21)} label="1 day"/>
     <div style={{height: 22}}/>
     <Days who="Nina" n={3} start={ln(26)} label="3 days" orange/>
-    <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 20}}>Take-home a workday: Claire $540 · Nina $180</div>
+    <div style={{fontSize: 30, fontWeight: 500, color: GREY, marginTop: 20}}>Take-home a workday: Claire $550 · Nina $185</div>
   </Box></At>
 );
 
 // ---------------- scenes 4-5: the ranking card (worst to best), filled as it is spoken ----------------
 type Rank = {n: number; label: string; sub: string; ph: string};
 const RANKS: Rank[] = [
-  {n: 1, label: 'Draw names. Lowest max is the cap.', sub: 'Everyone texts the organizer their max, privately · Nina spends $40', ph: "Best · Nina never says “I can't afford it”"},
+  {n: 1, label: 'Draw names: one gift each', sub: 'Text the organizer your max, privately. Lowest max is the cap · Nina spends $40', ph: "Best · Nina never says “I can't afford it”"},
   {n: 2, label: 'Skip it', sub: '$0, and gets called cheap', ph: '?'},
   {n: 3, label: 'Buy for everyone, say nothing', sub: 'Nina spends $550', ph: 'Worst · ?'},
 ];
@@ -198,7 +199,7 @@ const Ranking: React.FC<{on: number[]; hot?: number; hints?: number}> = ({on, ho
           </div>
         );
       })}
-      {f >= 0 && <div style={{fontSize: 28, fontWeight: 700, color: GREY, textAlign: 'right', marginTop: 2, letterSpacing: 0.6}}>OUR RANKING · WORST TO BEST: 3, 2, 1</div>}
+      {f >= 0 && <div style={{fontSize: 30, fontWeight: 700, color: GREY, textAlign: 'right', marginTop: 2, letterSpacing: 0.6}}>OUR RANKING, NOT A STUDY</div>}
     </Box>
   );
 };
@@ -226,23 +227,24 @@ const Text: React.FC = () => {
   const love = f >= ln(77) ? sp(f, ln(77), bounce) : 0;
   const tm = ln(79), cap = f >= ln(80);
   return (
-    <At y={640}><Box w={CW} style={{padding: '22px 26px 24px'}}>
+    <At y={630}><Box w={CW} style={{padding: '18px 26px 20px'}}>
       <ChatHead/>
-      <Msg who="Nina" mine p={sp(f, ln(62), bounce)} size={40} text={<>
+      <Msg who="Nina" mine p={sp(f, ln(62), bounce)} size={38} text={<>
         <span>{l1 ? "Let's draw names." : ''}</span>
         {l2 && <span style={{opacity: Math.min(sp(f, ln(65), bounce) * 1.6, 1)}}> Everyone texts Claire their max, privately.</span>}
         {l3 && <span style={{opacity: Math.min(sp(f, ln(71), bounce) * 1.6, 1)}}> <span style={{color: C.orange}}>Lowest max is the cap.</span></span>}
       </>}/>
       {love > 0 && <Msg who="Claire" text="“Love it!”" p={love} size={40} small/>}
-      {f >= tm - 2 && <div style={{marginTop: 18, padding: '14px 18px', borderRadius: 20, background: ROW, opacity: Math.min(sp(f, tm - 2, bounce) * 1.6, 1)}}>
-        <div style={{fontSize: 30, fontWeight: 700, color: GREY}}>Private maxes to Claire</div>
+      {f >= tm - 2 && <div style={{marginTop: 12, padding: '12px 18px', borderRadius: 20, background: ROW, opacity: Math.min(sp(f, tm - 2, bounce) * 1.6, 1)}}>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}><div style={{fontSize: 30, fontWeight: 700, color: GREY}}>Private replies · only Claire sees them</div>
+          <div style={{fontSize: 38, fontWeight: 800, color: C.orange, opacity: cap ? Math.min(sp(f, ln(80), bounce) * 1.6, 1) : 0}}>Cap: $40</div></div>
         <div style={{display: 'flex', gap: 12, marginTop: 10, alignItems: 'center'}}>
           {MAXES.map((m, i) => {
             const p = sp(f, tm + i * 5, bounce), low = m === 40 && cap;
             return <div key={m} style={{fontSize: 36, fontWeight: 800, padding: '8px 22px', borderRadius: 999, background: low ? C.orange : WHITE, color: low ? WHITE : C.ink,
               opacity: Math.min(p * 1.6, 1), transform: `scale(${0.7 + 0.3 * Math.min(p, 1.08)})`}}>{usd(m)}</div>;
           })}
-          <div style={{marginLeft: 'auto', fontSize: 40, fontWeight: 800, color: C.orange, opacity: cap ? Math.min(sp(f, ln(80), bounce) * 1.6, 1) : 0}}>Cap: $40</div>
+          <div style={{fontSize: 30, fontWeight: 700, color: GREY, opacity: Math.min(sp(f, tm + 20, bounce) * 1.6, 1)}}>+7</div>
         </div>
       </div>}
     </Box></At>
@@ -289,7 +291,7 @@ const SendRow: React.FC = () => {
         <div style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 14, padding: '16px 18px', borderRadius: 22, background: ROW}}>
           <div style={{width: 68, height: 68, flexShrink: 0, borderRadius: 34, background: C.orange, color: WHITE, fontSize: 28, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>S</div>
-          <div style={{flex: 1, minWidth: 0}}><div style={{fontSize: 34, fontWeight: 800, lineHeight: 1.15}}>Your sister</div>
+          <div style={{flex: 1, minWidth: 0}}><div style={{fontSize: 34, fontWeight: 800, lineHeight: 1.15}}>Sis</div>
             <div style={{fontSize: 30, fontWeight: 700, color: GREY}}>before names are drawn</div></div>
           <div style={{flexShrink: 0, background: sent ? C.ink : C.orange, color: WHITE, fontSize: 32, fontWeight: 800, borderRadius: 999, padding: '16px 34px',
             transform: `scale(${1 - 0.08 * press})`}}>{sent ? 'Sent' : 'Send'}</div>

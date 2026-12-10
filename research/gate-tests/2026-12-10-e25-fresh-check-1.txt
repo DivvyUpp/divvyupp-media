@@ -1,0 +1,92 @@
+VERDICT: FAIL
+
+The payoff is worth sending, and the content scores **87/100**, but the cut misses mandatory checks. The opening headline is fully revealed before the words are spoken, the pay comparison presents rounded figures as exact, the final card leaves “one gift each” implicit, and the share sheet has no named recipient.
+
+**Review scope:** I used the supplied stills and word timestamps. The stills establish visible defects, but they cannot certify every intervening frame or the exact Send tap time. Visual passes below apply to the sampled frames.
+
+## A. House rules
+
+| Item | Result | Evidence |
+|---|---|---|
+| New visual every 0.5–1 s | **FAIL** | The 0.0 and 1.0 s samples show the same fully revealed headline, chat, and characters; the first visible reply is in the 2.0 s sample. The opening does not demonstrate the required cadence. |
+| First screen never empty | **PASS** | At 0.0 s, the chat, $50 quote, and both sisters are already visible. |
+| Word-timed top headline and key-word boxes | **FAIL** | The entire opening quote is sharp at 0.0 and 1.0 s, with no key-word box in either sample, though “person” starts at 1.6 s. Later beats show the intended treatment, e.g. **$550** at 6.9 s and **cheap** at 21.3 s. |
+| Recognizable chat, cards, and share UI | **PASS** | The group chat at 0.0 and 30.6 s, ranking card at 21.3 s, and Send/Sent states at 37.0–38.25 s read as distinct, recognizable interfaces. |
+| True scale; one scale per comparison | **FAIL** | At 33.8 s, the $40 bar is about 7.3% of the $550 bar, which is correct. At 10.2 s the workday blocks use a consistent unit, but the graphic presents one and three full days as exact equivalents of $550 without marking the rounding. |
+| Phone-readable type, ~30 px minimum | **FAIL** | The main copy is readable, but small supporting text, notably the day-block labels at 10.2 s and ranking footer at 21.3 and 37.0 s, is at or below the approximate size floor in the supplied renders. Check the source sizes and enlarge these rather than relying on a paused full-size view. |
+| No white-on-white pills | **PASS** | The light gift-name pills at 6.9 s and the white max pills at 30.6–32.0 s sit on distinguishable tinted surfaces. |
+| No emoji | **PASS** | The faces, sweat drop at 6.9 s, and stress marks at 21.3 s read as parts of the custom character illustrations, not standalone emoji. |
+| No green | **PASS** | No green is visible in the supplied samples or cover. |
+| One card style | **PASS** | The chat, comparison, rank, and share cards use the same rounded light surface and shadow treatment at 0.0, 10.2, 21.3, 33.8, and 37.0 s. |
+| Every money change visible | **PASS** | The list builds from $0 to $200 to $400 to $550 at 4.0–7.0 s; the ranking shows $550 and $0 at 17.0–21.3 s; the private maxes resolve into the $40 cap at 30.6–32.0 s; the spend comparison shows $550 versus $40 at 33.8 s. |
+| Text fits its card | **PASS** | The long chat at 30.6 s and the top-ranked row at 37.0 s wrap inside their cards without visible clipping. |
+| No empty beats | **PASS** | In the sampled handoff at 35.0–37.0 s, the final ranking is already on screen as the characters fade and before the share sheet appears. The lower slot is briefly clear, but the frame is not empty. |
+| No overlapping character copies | **PASS** | At 36.0 s there is one fading pair; at 37.0 s the pair is gone. No duplicate pair is visible in the supplied transition samples. |
+| Safe zones | **PASS** | The important content in the supplied full frames stays out of the top 255 px, above y=1660, and left of the lower-right exclusion area. The share button at 37.0 s is inside the safe area. |
+| Designed cover: hook and result inside y=300–1600 | **PASS** | The separate cover places the $50/11-person hook and the $40 versus $550 result inside the required band. |
+| Share ending: named recipient, last-word tap, short tail | **FAIL** | At 37.0–38.25 s the recipient is **“Your sister,”** not a name. The button is **Send** at 37.0 s and **Sent** by 38.0 s, which is compatible with “drawn” at 37.4 s, but neither a visible tap nor its exact timing is verified. The cut ends at 38.3 s, so there is no long tail. |
+
+## B. Numbers
+
+| Item | Result | Evidence |
+|---|---|---|
+| Opening price, count, and total | **PASS** | $50 × 11 = $550. The list snapshots at 5.0, 6.0, and 6.9 s correctly show 4 × $50 = $200, 8 × $50 = $400, and 11 × $50 = $550; the voice says “five-fifty” at 6.7 s. |
+| Take-home pay and earnings ratio | **PASS** | The 10.2 s card shows Claire at $540 and Nina at $180 per workday; $540 ÷ $180 = 3 exactly. |
+| Days of pay in voice and on screen | **FAIL** | At 8.0–10.2 s the voice says “a day” and “three,” and the card says “1 day” and “3 days,” unqualified. The actual amounts are $550 ÷ $540 ≈ **1.02** days and $550 ÷ $180 ≈ **3.06** days. Use “about” in both voice and graphic. |
+| Ranking order and option costs | **PASS** | At 17.0–21.3 s and on the final card at 37.0 s: #3 costs $550, #2 costs $0, and #1 costs Nina $40 in the example. |
+| Private maxes, cap, and final spend | **PASS** | At 31.0–32.0 s the shown maxes are $100, $75, $60, and $40; their minimum is $40. The voice gives the $40 cap at 31.7–31.9 s and Nina’s $40 spend at 33.3–33.6 s, matching the 33.8 s comparison. |
+| “ILLUSTRATIVE EXAMPLE” visible | **PASS** | It is visible at 0.0, 10.2, and 37.0 s, on the last frame, and on the cover. |
+
+## C. Artifact format / C02
+
+| Item | Result | Evidence |
+|---|---|---|
+| Two-person opening with stakes, not answer | **PASS** | At 0.0 s Claire and Nina are both present, with $50 per person and 11 to buy for; the draw and cap are withheld. |
+| A pair the viewer can send it to | **PASS** | The sisters are established at 4.1–4.5 s; the 36.1–37.4 s line gives the viewer a natural counterpart: their own sister. |
+| Explicit spoken promise | **PASS** | “Three ways, worst to best” at 10.8–11.9 s explicitly promises a ranked set of options. |
+| Rehook by ~5 s | **PASS** | At 4.1–5.4 s, the perspective shifts from Claire’s “only $50” to Nina counting 11 recipients while the list starts filling. |
+| Midpoint rehook paid off by the ending | **PASS** | The privacy tease at 13.8–15.6 s holds the #1 answer open; “a single text” at 22.0–22.7 s renews it near the midpoint, and the private-cap rule and “never says why” deliver at 24.6–34.9 s. |
+| Send line is a suggestion, not an insult | **PASS** | “Send this to your sister before names are drawn” at 36.1–37.4 s offers a practical timing cue without insulting the recipient. |
+| Standalone payoff screenshot | **FAIL** | The 37.0 s–last-frame card carries the ranking, costs, and private cap rule, but never explicitly says **one gift per person**. That is the quantity change that makes the $40 outcome reproducible; it should not depend on the viewer interpreting “draw names.” |
+| Ranking labelled as opinion, not a study | **PASS** | “OUR RANKING” is visible at 21.3 s and on the final card. “Gets called cheap” is presented as a beat in the illustrative story, not a research finding. |
+| No product pitch or DivvyUpp dependence | **PASS** | The 23.4–28.6 s solution requires only a name draw and private texts to the organizer. |
+| Adapted length | **PASS** | At 38.3 s, it is shorter than the guide but still includes the three options, mechanism, worked result, and send cue. |
+
+## D. Content-playbook quality v2
+
+| Scored line | Score | Evidence |
+|---|---:|---|
+| Hook | **14/15** | At 0.0 s, “only $50” against 11 recipients makes the tension legible immediately, though the headline gives away the whole line before the voice does. |
+| Explicit promise | **9/10** | At 10.8–11.9 s, “Three ways, worst to best” clearly sets expectations, but arrives after the first ten seconds. |
+| Open loop | **9/10** | At 13.8–15.6 s, the promise that Nina never has to say she can’t afford it creates a specific question about how #1 works. |
+| Progressive value | **9/10** | From 4.0–22.7 s, the gift count, pay burden, two bad alternatives, and typing cue each move the story forward. |
+| Final reveal | **15/15** | At 23.4–34.9 s, private maximums and the lowest-max rule reveal a concrete way to participate without explaining one’s finances. |
+| Payoff artifact | **15/20** | At 37.0 s the final card is useful and compact, but it omits “one gift each” and makes the opinion label small. |
+| Shareability | **9/10** | At 36.1–37.4 s, the sister cue gives the viewer a specific person and a reason to send now, even though the UI recipient is generic. |
+| Credibility | **7/10** | The worked example is labelled and the dollar math checks out, but the exact-looking workday figures at 10.2 s overstate the precision. |
+| **Total** | **87/100 — PASS on score** | **The score clears 85; the mandatory gates do not all pass.** |
+
+| Mandatory gate | Result | Evidence |
+|---|---|---|
+| Promise explicitly spoken | **PASS** | “Three ways, worst to best,” 10.8–11.9 s. |
+| Final step adds genuinely new information | **PASS** | The private max collection and lowest-max rule at 24.6–28.6 s are new information, not a recap of “spend less.” |
+| Payoff fully delivers the opening promise | **PASS** | All three ranked options are revealed by 28.6 s, and the $40 outcome and privacy tease resolve by 34.9 s. |
+| Final artifact works standalone | **FAIL** | The final card at 37.0 s–end does not explicitly specify one gift each, a key instruction for applying the method without the Reel. |
+| Every factual claim and calculation verified | **FAIL** | The dollar totals, ratio, and cap verify; the unqualified 1-day and 3-day equivalents at 8.0–10.2 s do not. |
+
+## E. Payoff comparison
+
+**THIS ONE — PASS.** I’d rather send the gift-exchange Reel. The text at 23.4–28.6 s gives my sister a proposal she can use that day, and the $550 versus $40 comparison at 33.8 s explains why it’s worth suggesting without making her disclose her own budget. The shared-bills suggestion is useful, but it asks for a bigger conversation; this one is easier to forward without sounding like a critique.
+
+## MUST-FIX
+
+1. **Re-time the first three seconds.** Keep the chat and both sisters visible at frame 0, but reveal the top headline as spoken, box **$50** on cue, and add distinct visual beats in the opening second.
+2. **Qualify the pay equivalence in voice and graphic.** Say “about a day” and “about three,” and label the rounded blocks **≈1 workday** and **≈3 workdays**.
+3. **Make #1 executable from the screenshot alone.** Use wording like: “Draw one name each. Buy one gift. Text your max privately to the organizer. Lowest max sets the cap.” Keep Nina’s $40 result on that card and make the supporting copy and opinion label phone-readable.
+4. **Remove ambiguity from the private-max graphic.** At 30.6–32.0 s, show the four amounts as **example private replies, visible only to Claire**, not as amounts posted to the family chat. That also avoids suggesting only four people replied when the instruction says everyone should.
+5. **Use a named share recipient and verify the tap on the export.** For example, use **“Claire · sister,”** show a visible press on “drawn” (37.4 s onset), then hold **Sent** briefly and cut. Review the full export frame by frame for short blanks, duplicate character layers, and timing defects the stills can’t rule out.
+
+## NICE-TO-HAVE
+
+- Make the cover faster to scan with **“$550 → $40”** as the dominant result and the full ranking reserved for the final screenshot.
+- Give the “Nina is typing…” cue at 22.0–23.0 s a small change as it hands off to the sent message; it’s a useful suspense beat without needing more narration.
