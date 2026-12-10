@@ -54,6 +54,7 @@ import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 import {C08FortyNine, C08FCover, END_C08F} from './C08FortyNine';
 import {S162GoodMood, S162Cover, END_S162} from './S162GoodMood';
 import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
+import {S166Counter, S166CounterCover, END_S166} from './S166Counter';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -177,4 +178,6 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S162Cover" component={S162Cover} durationInFrames={1} {...V}/>
   <Composition id="S160Desk" component={S160Desk} durationInFrames={END_S160} {...V}/>
   <Composition id="S160DeskCover" component={S160DeskCover} durationInFrames={1} {...V}/>
+  <Composition id="S166Counter" component={S166Counter} durationInFrames={END_S166} {...V}/>
+  <Composition id="S166CounterCover" component={S166CounterCover} durationInFrames={1} {...V}/>
 </>);

@@ -32,6 +32,32 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-10T12:10:00-05:00",
+   "finished_at": "2026-12-10T13:00:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built S166 (sister negotiates more than brother, Kray et al. 2024): Gates 2-3 passed (54.3 / 55.2) but the Gate 3 guess test on opening + frame 0 was right (the reader named the paper), so it was dropped under rule 9. No other gate1-pass row or unbuilt proven bet; nothing queued. S160 and E25 still await Srini's call from pass 1.",
+   "outputs": [
+    {
+     "label": "Hypotheses",
+     "path": "hypotheses/2026-12-10.md"
+    },
+    {
+     "label": "S166 card",
+     "path": "hypotheses/2026-12-10-s166.md"
+    },
+    {
+     "label": "S166 guess tests",
+     "path": "research/gate-tests/2026-12-10-s166-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-10/preflight-create-p2.json"
+    }
+   ]
   }
  ]
 }

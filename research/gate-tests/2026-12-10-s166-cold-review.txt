@@ -1,0 +1,233 @@
+S166 cold review (advice, not pass/fail): five audience judges as separate fresh grader-model calls, each given only script B (trimmed) + shot plan and the reviewer sections of VIEWER-FIRST.md (Stranger Test, Scorecard, Non-negotiable rules).
+
+VIDEO (about 30 s, vertical). Spoken words, with what is on screen:
+0.0 s  On screen from frame 0: headline "Brother and sister, same MBA, two offers: who's more likely to say 'Can you do better?'" (words sharpen as spoken). An illustrated brother and sister side by side, each holding an offer letter card ("OFFER · Base $150,000", the same for both), a speech bubble "Can you do better?" with a "?" between them. Small label "Illustrative pair · real study".
+VOICE: Brother and sister, same MBA, two offers: who's more likely to say, "Can you do better?"
+~4.5 s He grins, bubble "Me. Obviously." A card: "296 US adults guessed who negotiates: men 63.99% · women 46.8%" with two bars.
+VOICE: He bets on himself. Most people would.
+~6.5 s Both phones appear with an empty text: "My counter: $___".
+VOICE: But this ends with them sharing one number.
+~9 s  A result card: bars draw to true scale: "Reported negotiating their offer: women 54% · men 44%", evidence chip "990 MBA grads · one top US school · self-reported". She smiles; his face drops.
+VOICE: Fifty-four percent of the women reported negotiating. Men, forty-four.
+~14 s His bubble: "Fine. Was it worth it?"
+VOICE: He stares. "Fine. Was it worth it?"
+~16 s A card: "Asking → about 7% higher pay", chip "1,939 alumni · correlational".
+VOICE: For alumni, asking went with about seven percent higher pay.
+~20 s Label "Our tip, not the study's". A sibling text thread fills in: "Before either of us answers: my counter is $___" / "Mine's $___. Deal." 
+VOICE: So before either answers an offer, they text each other the number they'll counter with.
+~27 s A phone share sheet with "Sis · has an offer", a tap on Send. Small at the bottom: "Kray, Kennedy & Lee 2024 · Academy of Management Discoveries · Full study in the caption".
+VOICE: Send this to your sibling with an offer.
+
+=== JUDGE 1
+## 41/100 — Fails the Stranger Test
+
+**I’d scroll at 0:14.** The 54% vs. 44% reveal has answered the question I stopped for. When he says, “Fine. Was it worth it?” I’m not invested enough in either sibling to wait for another stat.
+
+**At 0:02:** I understand that a brother and sister with the same MBA have matching $150,000 offers, and I’m being asked who’s more likely to push back. I can make a quick guess, but I don’t yet see a connection to the money fights my partner and I have.
+
+**By 0:05:** The brother has gone from holding an offer to grinning and saying “Me. Obviously.” The prediction bars show that other people expect men to negotiate more, too. Now there’s a specific reason to wait: I want to see whether that confidence is misplaced.
+
+**Payoff: 2/5.** The reversal at 0:09 is satisfying: the women in the study reported negotiating more often than the men. But “this ends with them sharing one number” makes me wait for a number that never comes. Both counteroffers are still blanks at 0:20.
+
+### The Stranger Test
+
+| Question | My answer |
+|---|---|
+| **Why stop?** | Two identical $150,000 offers make for an easy split-second bet, though I’m not job hunting and the headline takes a moment to parse. |
+| **Why keep watching?** | I want to see whether “Me. Obviously” survives the actual results, and the empty text bubbles make me expect to see what they’ll ask for. |
+| **Why save it?** | I wouldn’t; I can remember “compare counters before replying,” and the video doesn’t give me an example or a way to pick a counter. |
+| **Why send it, and to whom?** | **nobody.** The share sheet invents a “Sis · has an offer” for me, but I don’t have that person in mind, and this doesn’t put anything I want to say to my partner into words. |
+
+**Exact DM and recipient:** nobody
+
+**Last three seconds, if I stay:** Mild disappointment, not sadness. The video shows someone tapping Send instead of showing me the number I was promised. If I sent it to my partner, it would mostly expose that I’m worried we don’t talk plainly enough about money; it wouldn’t help me start the conversation we actually need.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experience |
+|---|---:|---|
+| **Commit** | 0:04.5 | “Me. Obviously” puts the brother’s confidence on the line. |
+| **Tension** | 0:06.5 | The empty counter texts and “sharing one number” make me expect a concrete decision. |
+| **Reveal** | 0:09 | The reported rates reverse the prediction: women 54%, men 44%. |
+| **Mirror** | 0:20 | The text thread gives me a move I could copy before answering an offer, but it doesn’t mirror the money problem I came in with. |
+
+**Unexplained premise:** Why “one number” when there are two counteroffer blanks? I never learn whether the siblings agree on a shared counter or merely tell each other what they plan to ask for.
+
+**Unfinished story:** Neither sibling is shown making a counteroffer to an employer, getting an answer, or ending up with a salary. The roughly 7% association at 0:16 doesn’t tell me whether asking was worth it *for them*.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 2/5 | The matching $150,000 offers at 0:00 touch household income, but the story follows siblings negotiating pay rather than a couple trying to understand where their money went. |
+| Scroll-stopping power | 2/5 | At 0:00–0:02, the identical offer cards give me a quick comparison, but “Brother and sister, same MBA, two offers” takes time to set up a question I’m not already asking. |
+| Retention incentive | 3/5 | “Me. Obviously” at 0:04.5 makes me want to see him proved right or wrong, but the 0:09 card settles that bet. |
+| Payoff | 2/5 | The 54% vs. 44% reversal at 0:09 lands, but the 0:20 thread leaves the promised number blank. |
+| Saveability | 1/5 | The 0:20 “my counter is $___” text is copyable, but it gives me nothing to consult when deciding what to put in the blank. |
+| Shareability | 1/5 | At 0:27, “Sis · has an offer” is a specific recipient on screen, not a person I actually think to send it to. |
+| Originality | 4/5 | Putting the 0:04.5 prediction next to the reversed self-reported rates at 0:09 gives me a more surprising takeaway than “you should negotiate.” |
+| Visual experience | 3/5 | The bars at 0:04.5 and 0:09 make the reversal easy to see, but the texts at 0:20 never visually deliver the number they set up. |
+=== JUDGE 2
+**43/100 — Fails the Stranger Test.** I’d stop for the bet, stay for the reversal, and scroll at **0:20**, when the promised number turns out to be a blank. **Payoff: 2/5.**
+
+### What I experienced
+
+- **At 0:02:** Two siblings with the same MBA have matching $150,000 offers, and I’m being asked to bet on who’ll negotiate. The salary gets my attention; I don’t yet see a connection to why I’ve saved less than I should.
+- **By 0:05:** The brother grins, “Me. Obviously,” and the offer comparison gives way to a chart showing higher estimates for men. Now I want to see whether he’s right.
+- **At 0:09:** The reversal lands: 54% of women versus 44% of men in the MBA sample reported negotiating. That answers the group-level question, not what either sibling did.
+- **At 0:20:** I’d scroll. “This ends with them sharing one number” made me expect an actual dollar figure. The texts still say `$___`, and there’s no rule for choosing a counteroffer.
+- **Last three seconds, if I watch through:** Mild disappointment. The share sheet tells me whom to send it to instead of showing how the story ends.
+
+### The Stranger Test
+
+1. **Why stop?** The matching $150,000 offers make the opening a concrete bet about a decision I can picture making.
+2. **Why keep watching?** I want to see the brother’s “Obviously” tested, and at 0:06.5 I’m given a second reason to stay: I expect to see the number they share.
+3. **Why save it?** I wouldn’t. I can remember “compare counteroffers before replying,” and there’s nothing here to consult when I need to pick a number.
+4. **Why send it, and to whom?** **Nobody.** There’s no specific person I’d DM this to. Sending it would mostly signal that I’m thinking about whether I’ve left money on the table myself, not that I have something useful to offer them. It doesn’t make me sad; it makes me feel a little exposed.
+
+**Exact DM and recipient:** nobody.
+
+### Story spine and loose ends
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:00 | I’m invited to pick which sibling will ask for more. |
+| Tension | 0:04.5 | The brother bets on himself; at 0:06.5 the Reel adds the promise of a number. |
+| Reveal | 0:09 | The self-reported group result reverses the opening expectation. |
+| Mirror | 0:20 | The text exchange lets me picture comparing counters with someone, but not how I’d choose mine. |
+
+**Unexplained premise:** “They end with sharing one number” never resolves. I can’t tell whether they settle on the same counter or simply tell each other their own, and I never see either amount.
+
+**Unfinished story:** I never find out who actually counters, how either employer responds, or what either sibling ends up earning. “Was it worth it?” gets an alumni correlation at 0:16, not an answer about either offer.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | **3/5** | The matching $150,000 offers at **0:00** put real money at stake for someone like me, but the Reel never connects the negotiation to the savings gap that makes this personal. |
+| Scroll-stopping power | **3/5** | “Who’s more likely to say ‘Can you do better?’” at **0:00** gets me to make a quick bet, though the bet is about the siblings rather than my own money. |
+| Retention incentive | **3/5** | “Me. Obviously” at **0:04.5** makes me want to see him proved right or wrong, and “sharing one number” at **0:06.5** gives me something concrete to wait for. |
+| Payoff | **2/5** | The **0:09** reversal rewards the opening bet, but the `$___` texts at **0:20** don’t deliver the promised number or the outcome. |
+| Saveability | **1/5** | The template at **0:20** reminds me to compare counters but gives me no way to choose one. |
+| Shareability | **0/5** | “Send this to your sibling with an offer” at **0:27** supplies a recipient on screen, but it doesn’t make me think of anyone I’d actually send it to. |
+| Originality | **3/5** | The move from higher estimates for men at **0:04.5** to higher self-reported negotiation among women at **0:09** surprised me more than a generic “always negotiate” tip would. |
+| Visual experience | **3/5** | The matching offer cards at **0:00** and the bars at **0:09** make the comparison easy to read, but the text thread at **0:20** shows blanks where I’m looking for the answer. |
+=== JUDGE 3
+**44/100 — fails the Stranger Test.**
+
+**I’d scroll at 0:07.** The two phones show “My counter: $___,” and the voice says they’ll share “one number.” That’s the first thing I might actually use the next time our only paycheck is up for negotiation, but all I see is a blank. On a full watch, the payoff is **weak (2/5)**: the women-negotiated-more reveal is a real surprise, but the promised number never arrives.
+
+### What I experienced
+
+- **At 0:02:** I understood that a brother and sister with the same MBA had identical $150,000 offers, and I was supposed to guess who’d ask for more. The salary question caught my eye; the MBA setup didn’t feel like my life.
+- **By 0:05:** The brother had gone from holding his offer to grinning and saying “Me. Obviously.” A poll card appeared showing people expected men to negotiate more often. I saw his confidence change the scene, but neither sibling had done anything with an offer.
+- **Would I save it?** No. “Text someone your counter before you reply” is easy to remember, and there’s nothing to come back to when I need to decide what to ask for.
+- **Would I share it?** No. The obvious recipient is a sibling who has an offer *right now*, and nobody comes to mind. Sending it to my spouse would mostly say, “I’m worried our one salary isn’t stretching far enough,” without giving us a useful next step.
+- **Recipient and exact DM:** nobody.
+- **Last three seconds:** Mild disappointment, not sadness. I’m watching the phone tap **Send** while I’m still waiting to see what the siblings actually asked for.
+
+### Spine and unfinished story
+
+| Beat | Second | What landed |
+|---|---:|---|
+| Commit | 0:00 | Two people, two identical offers: who asks for more? |
+| Tension | 0:04.5 | “Me. Obviously” gives me a prediction to see overturned; at 0:06.5 the promised number gives me a second reason to stay. |
+| Reveal | 0:09 | The survey flips the prediction: 54% of women reported negotiating versus 44% of men. |
+| Mirror | 0:20 | Texting someone before answering an offer is the first moment I can picture doing myself, but the blanks leave me at the hardest part. |
+
+The video sets up **“one number”** but ends with two blank counters and a “Deal.” I don’t know whether they agreed on a number, what either actually asked for, or whether either employer budged. The 7% pay association at 0:16 doesn’t answer the brother’s “Was it worth it?” for this pair. I learned how the surveyed grads answered; I never learned what happened to the siblings.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | At 0:00, asking for more pay matters when we live on one income, but the matched $150,000 MBA offers make it feel like someone else’s situation. |
+| Scroll-stopping power | 3/5 | At 0:00–0:02, the identical offer cards and “Can you do better?” earn a glance, but the brother-versus-sister quiz doesn’t feel urgent. |
+| Retention incentive | 2/5 | At 0:04.5, “Me. Obviously” makes me want to see if he’s wrong, but the empty counter texts at 0:06.5 add another tease before answering the first. |
+| Payoff | 2/5 | At 0:09, the 54% versus 44% reversal surprises me, but at 0:20 both counters are still blank after the promise of “one number.” |
+| Saveability | 1/5 | At 0:20, “my counter is $___” gives me a reminder to text someone, not a way to pick my counter. |
+| Shareability | 1/5 | At 0:27, “Sis · has an offer” names a plausible recipient, but I can’t think of anyone I’d send it to now. |
+| Originality | 3/5 | The expectation at 0:04.5 flipping against the reported behavior at 0:09 is fresher than the familiar advice to negotiate. |
+| Visual experience | 4/5 | The matching offer cards at 0:00 set up the comparison instantly, and the bars and reaction swap at 0:09 make the reversal easy to see. |
+=== JUDGE 4
+**47/100 — Fails the Stranger Test. I’d scroll at 0:07. I wouldn’t save it or send it.**
+
+**At 0:02:** I get that a brother and sister with the same MBA each have a $150,000 offer, and I’m supposed to guess who’ll ask for more. The matching offers buy a glance, but this feels like a quiz about somebody else’s life, not help with a decision I’m making.
+
+**By 0:05:** The brother grins, “Me. Obviously” pops up, and a two-bar card shows that people guessed men negotiate more often. I’ve seen his prediction, not either sibling making a move.
+
+**Why I leave at 0:07:** The blank “My counter: $___” texts promise a number, but I still haven’t seen either sibling do anything about their offer. If I’m scrolling while getting the kids out the door, I’m not waiting around for that blank to fill in.
+
+**Payoff if I stay: 2/5.** The 0:09 reversal is the best part: 54% of women versus 44% of men in that MBA sample *reported* negotiating. That answers the quiz, not the story. The 0:16 pay figure is an association, not what either sibling gained, and the ending still doesn’t show a counteroffer number.
+
+| Spine beat | Second | What I get |
+|---|---:|---|
+| Commit | 0:00 | Two matching offers and a question: who asks for more? |
+| Tension | 0:04.5 | He says “Me. Obviously,” putting his confidence on the line. |
+| Reveal | 0:09 | The reported rates reverse the audience’s guess; neither sibling’s own decision is revealed. |
+| Mirror | 0:20 | I can imagine texting someone my counter before replying, though the Reel gives me no help picking the number. |
+
+**Unexplained premise and unfinished story:** “This ends with them sharing one number” sounds like I’ll see a concrete counter or find out how they settled on it. Instead I see two blanks. His face drops at a survey result, but I never learn whether either sibling actually countered, how either employer responded, or what either person ended up earning. The quiz ends; the sibling story doesn’t.
+
+**Save?** No. I can remember “text someone before you reply,” and there’s no example or rule for choosing a counter that I’d come back for.
+
+**Send to / exact DM:** nobody
+
+**Last three seconds:** Mild irritation. The share sheet tells me who to send it to instead of showing me how the offers turned out. I don’t feel sad, and sending it wouldn’t expose my own situation; it would mostly say, “I think you should negotiate,” without giving the recipient much help doing it.
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | The $150,000 offers at 0:00 put real household money on the table, but the situation only helps me if I’m dealing with an offer right now. |
+| Scroll-stopping power | 3/5 | The identical offer cards at 0:00 make the comparison clear, but “who’s more likely” feels like a quiz I can skip. |
+| Retention incentive | 3/5 | “Me. Obviously” at 0:04.5 gives me a reason to want him proven wrong, but the blank texts at 0:06.5 don’t move the story forward. |
+| Payoff | 2/5 | The 54%–44% reversal at 0:09 answers the opening question, but the 0:20 thread leaves the promised number blank. |
+| Saveability | 1/5 | The 0:20 text gives me a reminder to compare counters, not an example or decision rule I’d need to revisit. |
+| Shareability | 1/5 | The 0:27 “Sis · has an offer” prompt names a recipient, but the Reel hasn’t given me a useful counter or script to pass along. |
+| Originality | 4/5 | Putting the 0:04.5 guesses next to the 0:09 self-reports gives me a specific reversal I didn’t expect. |
+| Visual experience | 3/5 | The bars at 0:09 make the reversal easy to see, but the blank thread at 0:20 leaves the promised discovery offscreen. |
+=== JUDGE 5
+**43/100 — Fails the Stranger Test. I’d scroll at 0:06. Payoff: 2/5. Send to: nobody.**
+
+I earn just over $100K in my third year of work. The salary question is relevant to me, but the Reel makes me wait for a gender prediction when what I want to know is what I could actually ask for.
+
+### What I experienced
+
+- **At 0:02:** I understood the setup: same MBA, two identical $150K base offers, and I’m supposed to guess which sibling is more likely to negotiate. I didn’t expect an actual negotiation yet; I expected a quiz answer.
+- **By 0:05:** The brother had gone from holding his offer to grinning and saying “Me. Obviously.” The guess bars had appeared. I’d seen what people *expected*, not what the grads reported doing.
+- **At 0:06, I’d scroll.** The first new thing after the hook was another version of the guess. I didn’t feel enough suspense to wait for the answer.
+- **On a full watch:** The 54% versus 44% reversal is a real answer to the opening question, and the strongest moment. The ending is weaker: “sharing one number” made me expect a dollar figure, but the texts show blanks. The 7% association isn’t a counteroffer or a result for either sibling.
+- **Last three seconds:** Mild annoyance, not sadness. The share sheet tells me to send it before I’ve seen what happened to either offer. Sending it would mostly say, “I’m thinking about how much I should ask for, too,” rather than make me look helpful or funny.
+- **Would I share it?** No. I wouldn’t send someone with an offer a blank template when what they’re likely wrestling with is what number to put in it. **Recipient and exact DM: nobody.**
+
+### Spine and unfinished story
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:00 | The matched offers ask me to pick a sibling. |
+| Tension | 0:04.5 | “Me. Obviously” gives the brother a prediction he can be wrong about. |
+| Reveal | 0:09 | The reported negotiation rates reverse the expectation. |
+| Mirror | 0:27 | “Send this to your sibling with an offer” asks me to map the story onto someone I know, but it feels like a CTA rather than recognition. |
+
+**Unexplained premise:** At 0:06.5, “they’re sharing one number” sets up a concrete figure and leaves it unclear whether they agree on one counter or each share their own. At 0:20, both amounts are still blank. Also, the guess averages at 0:04.5 don’t establish that **most** respondents would bet on the brother; they establish a difference in the displayed estimates.
+
+**Unfinished story:** I never see either sibling name a counter, make the ask, or get an answer. “Was it worth it?” gets a group-level correlation, not an ending for either person.
+
+### Stranger Test
+
+1. **Why stop?** Two identical $150K offers make me wonder whether the siblings will walk away with different pay. That’s more interesting to me than picking who asks.
+2. **Why keep watching?** I want to know whether the brother is wrong, but by 0:06 I’ve gotten a hunch and a chart of other people’s hunches. That isn’t enough to hold me.
+3. **Why save?** I wouldn’t. I can remember “compare counters before replying,” and the Reel gives me no way to choose a number.
+4. **Why send, and to whom?** Nobody. The person I can almost picture is a sibling with an active offer, but I’d text them “What are you thinking of asking for?” directly.
+
+### Scorecard
+
+| Dimension | Score | Weighted | Evidence |
+|---|---:|---:|---|
+| Audience relevance | 4/5 | 12/15 | At 0:00, two $150K offers and “Can you do better?” put me in a conversation I could plausibly have at my next job move. |
+| Scroll-stopping power | 2/5 | 6/15 | At 0:02, the identical offer cards catch my eye, but “who’s more likely” reads like a quiz rather than a salary decision I need to see play out. |
+| Retention incentive | 2/5 | 6/15 | At 0:04.5, “Me. Obviously” adds a little tension, but the guess bars delay the result without making the siblings’ situation feel more consequential. |
+| Payoff | 2/5 | 8/20 | The 54% versus 44% reversal at 0:09 answers the quiz, but the blank counters at 0:20 leave the promised number and the siblings’ outcomes unresolved. |
+| Saveability | 1/5 | 2/10 | At 0:20, “my counter is $___” gives me a reminder to compare notes, but nothing I’d reopen when deciding what to ask for. |
+| Shareability | 1/5 | 3/15 | At 0:27, “Sis · has an offer” names a plausible recipient, but the clip gives me less to send her than a direct question about her counter. |
+| Originality | 3/5 | 3/5 | The switch from the prediction bars at 0:04.5 to the reported rates at 0:09 gives me a more surprising angle than “you should negotiate.” |
+| Visual experience | 3/5 | 3/5 | The matched offer cards at 0:00 make the setup legible, and the reversed bars at 0:09 let me see the answer before I’ve processed both percentages. |

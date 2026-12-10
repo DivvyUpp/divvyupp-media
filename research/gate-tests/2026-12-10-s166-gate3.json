@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 37.1,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sister, who's weighing a job offer",
+    "message": "Text me what you’re thinking of asking for before you reply? Happy to be your second pair of eyes."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sister, if she's weighing a job offer",
+    "message": "Want to send me your counter before you hit reply? Happy to be a second set of eyes."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 45.1,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My sister, who's weighing a job offer",
+   "message": "Text me what you’re thinking of asking for before you reply? Happy to be your second pair of eyes."
+  },
+  {
+   "to": "My sister, if she's weighing a job offer",
+   "message": "Want to send me your counter before you hit reply? Happy to be a second set of eyes."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

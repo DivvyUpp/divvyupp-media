@@ -1,0 +1,26 @@
+S166 Gate 3 fresh check (INFORMATION ONLY: the Reel had already failed rule 9 on the Gate 3 guess test). A fresh grader-model call, gpt-6.2-sol, given four contact sheets of the round-2 render, the cover, the spoken words with times, the caption, the study row, the house rules, the Contrast-pair rules and S10's payoff for comparison.
+
+**Overall: FAIL — hold the queue.** The opening and cover work, and the sibling pact is a usable payoff. The blockers are an unsupported majority claim, a rehook that the pay study can’t answer as worded, and a send ending that doesn’t meet spec.
+
+### 1. House rules — FAIL
+- **Passes:** Frame 0 is populated with both siblings and both offers. The story is labeled illustrative. The cover is designed, with both the hook and result inside y=300–1600. The visible bars are proportional on a common scale, and I see no clipped copy, emoji, green, or white-on-white text. The Reel’s main content appears to clear the safe zones in the sampled frames.
+- **Timing and legibility:** The 2.00 s and 3.00 s frames look effectively identical, and “MBA” is still highlighted at 3.00 s when the voice is on “say.” The CTA still highlights “sibling” at 26.80 s, after “offer.” Check the full render for a visible change every 0.5–1 s and no dead holds; the stills can’t certify what happens between samples. Check the smallest chart notes, UI labels, citation, and chip against the ~30 px floor at export size.
+- **Send ending:** The chat and share card read as mockups, not real app UI. “Sis” identifies a relationship, not a named recipient. The tap is visible at 26.80 s, but the stills don’t establish that it lands on “offer” at 26.60 s. The 28.30 s frame has already reset to the opener, so the share sheet isn’t the ending. The citation and chip are present, but “Full study in the caption” conflicts with “Link in the comments.”
+
+### 2. Numbers and claims — FAIL
+- **Study 1:** 46.8% and 63.99% match the source; 46.8% is exactly 46.80%. But the guesses appear at 5.00 s before the 296-person sample appears. More importantly, “Most people agree” and “Most people guess the brother” turn higher estimated rates for men into a claim about how many respondents favored men. The supplied result doesn’t establish that majority. Use **“Survey respondents estimated a higher negotiation rate for men.”**
+- **Study 2A:** 54% and 44% are correct, and **990** is the right methods sample. The main chart correctly says self-reported and identifies one school. The share preview repeats the rates without the sample; add it there or drop the rates from the preview. On the cover, keep the self-report qualifier and add **“one school”** so the result doesn’t read as MBA-wide.
+- **Study 2B:** “About 7% higher pay” matches the supplied result, and the card shows **1,939** and **“correlational.”** The problem is the transition: “Was it worth it?” sounds like a question about negotiating a starting offer, but this study measured requests for raises or promotions **with a current employer**, successful or not. Name that distinct behavior in the voiceover. The caption’s 22% gap matches the source; **“Adding asking to the model didn’t materially change the estimated gap”** is more precise than “asking didn’t explain that gap.”
+- **Illustration and tip:** The $150,000 offers and $162,000/$165,000 counters are correctly presented as illustrative, and the pact is labeled as your tip, not the study’s.
+
+### 3. Contrast-pair rules — FAIL
+The one-sentence sibling opening shows both people and equal stakes without revealing who wins. The question lands at 3.7 s, the 28.4 s runtime is in range, and the send line is a suggestion, not an insult. The pact gives both siblings an upbeat ending. But the 5 s chart tease promises a reveal, not the final text; the text rehook doesn’t start until 7.0 s and lands at 8.2 s. The midpoint rehook, “Was it worth it?”, asks a question the alumni correlation can’t answer. Move the text tease to about 5 s and make the midpoint question explicitly about what the alumni survey found for raise or promotion requests.
+
+### 4. Payoff comparison — THE OTHER
+I’d rather send the shared-bills suggestion because it gives my partner and me one specific, low-commitment action that follows directly from the study described.
+
+### Must fix before queueing
+1. Remove the majority claim from both VO and caption. Put the **296-person** sample on screen from the first frame with the estimates, and keep the **990-person, one-school** scope wherever the MBA rates are repeated.
+2. Move the text rehook to ~5 s and pay it off with the pact. Replace “Was it worth it?” with a question about **raises or promotions at a current employer**, not whether negotiating an offer paid off.
+3. Fix the headline sync and check the full render for half-to-one-second visual changes, readable small text, and safe-zone clearance.
+4. Use recognizable app UI and a named contact, sync the Send tap to **“offer” at 26.60 s**, and end on the sent state rather than the opener. Make the caption or chip accurately tell viewers where the study is.

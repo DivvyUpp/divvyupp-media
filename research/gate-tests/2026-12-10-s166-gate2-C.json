@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "If you get that offer, text me your counter before you reply? I'll do the same."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sibling who's weighing a job offer",
+    "message": "Before you say yes, text me what you'd ask for. Happy to be your second pair of eyes."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "If you get that offer, text me your counter before you reply? I'll do the same."
+  },
+  {
+   "to": "my sibling who's weighing a job offer",
+   "message": "Before you say yes, text me what you'd ask for. Happy to be your second pair of eyes."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 1.5
+}

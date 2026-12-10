@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister who's weighing a job offer",
+    "message": "Text me your counter before you reply? Happy to be your second pair of eyes."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sibling who just got a job offer",
+    "message": "Hey, wanna text me your counter before you reply? Happy to be a second set of eyes."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister who's weighing a job offer",
+   "message": "Text me your counter before you reply? Happy to be your second pair of eyes."
+  },
+  {
+   "to": "My sibling who just got a job offer",
+   "message": "Hey, wanna text me your counter before you reply? Happy to be a second set of eyes."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 1.0
+}

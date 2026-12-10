@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sister, if she just got an offer",
+    "message": "If you’re thinking of countering, text me your number first. Happy to sanity-check it with you."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister, who just got a job offer",
+    "message": "Before you say yes, text me what you'd counter with?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My sister, if she just got an offer",
+   "message": "If you’re thinking of countering, text me your number first. Happy to sanity-check it with you."
+  },
+  {
+   "to": "my sister, who just got a job offer",
+   "message": "Before you say yes, text me what you'd counter with?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.5
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister who just got a job offer",
+    "message": "Wait, before you accept—text me what you’d ask for. I’ll sanity-check it with you."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sibling who just got a job offer",
+    "message": "What number are you thinking of asking for? Text me before you reply and we can talk it through."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister who just got a job offer",
+   "message": "Wait, before you accept—text me what you’d ask for. I’ll sanity-check it with you."
+  },
+  {
+   "to": "my sibling who just got a job offer",
+   "message": "What number are you thinking of asking for? Text me before you reply and we can talk it through."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

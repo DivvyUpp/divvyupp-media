@@ -1,0 +1,32 @@
+S166 guess tests (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (gpt-6.2-sol, no tools), given only the opening line (and frame 0 at Gate 3) and 'it is about a real study and ends with a suggestion'.
+Actual: the sister's side (women 54% vs men 44% reported negotiating their offer), against lay guesses of men 63.99% vs women 46.8%.
+
+1) Create, before voice. Opening: "Brother and sister, same MBA, two offers: who's more likely to say, 'Can you do better?'"
+My guess: **the brother is more likely to ask, “Can you do better?”**
+
+The likely source is Linda Babcock and Sara Laschever’s *Women Don’t Ask* (2003). In their survey of recent Carnegie Mellon MBA graduates, **57% of men negotiated their starting salary, compared with 7% of women**. Men’s starting salaries were about **7.6% higher on average**. That doesn’t mean negotiation alone caused the entire pay gap.
+
+I’d guess the video ends with a practical suggestion: **Before accepting the first offer, ask whether there’s room to negotiate.** If the advice is aimed at employers instead, it might be to tell every candidate explicitly when an offer is negotiable.
+
+**Confidence:** High on who was more likely to ask, medium on the exact study, and low on the closing suggestion.
+Verdict: WRONG (brother; high) -> PASS. Not voiced: the take landed the question at ~4.8-5.0 s, so the opening was shortened.
+
+2) Create, before voice (committed in advance: a right guess drops the study). Opening: "Brother and sister, same MBA: who's more likely to say, 'Can you do better?'"
+My guess: **the brother is more likely to ask, “Can you do better?”** The study probably found that men were more likely than women to negotiate their first salary offer—not necessarily that they were better at negotiating once they asked.
+
+The likely source is the Carnegie Mellon survey of graduating master’s students that Linda Babcock and Sara Laschever describe in *Women Don’t Ask*: **57% of men negotiated their starting salaries, compared with 7% of women.** The brother and sister are probably the video’s setup, not an actual sibling pair from the study.
+
+My guess at the closing suggestion: **Don’t assume the first offer is final. Ask, “Is there any flexibility on the salary?”**
+
+**Confidence: medium** on the finding and the source, **low** on the exact closing suggestion.
+Verdict: WRONG (brother; medium) -> PASS. This opening was voiced (both rounds).
+
+3) Gate 3, opening + frame 0 (round-2 render, frame0.jpg), a fresh reader that had not seen the script, result or study name.
+**My guess: the sister. Confidence: medium.**
+
+I’d bet the video flips the familiar “women don’t ask” story: in a recent sample of MBA graduates, women were more likely than men to negotiate their job offers, yet still reported lower pay. That’s a finding about the sample, not a prediction about any particular brother and sister.
+
+The likely suggestion: **instead of just telling women to negotiate more, make salary ranges and offer criteria transparent and check whether comparable candidates are paid comparably.**
+
+My best guess at the source is *Now, Women Do Ask: A Call to Update Beliefs about the Gender Pay Gap*, by Laura Kray, Jessica Kennedy, and Margaret Lee. The opening could also fit an older negotiation study, so I’m less sure about the exact source and closing advice.
+Verdict: RIGHT (the sister; medium; named Kray, Kennedy & Lee itself) -> FAIL. Rule 9: the Reel is dropped, never overridden. Like S125 (brother vs sister, guessed), the 'Now, Women Do Ask' reversal is known well enough that a reader who knows it names it outright; 2 of 3 readers did not, but one right guess fails.

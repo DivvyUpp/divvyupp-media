@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-10-s166-counter",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "negotiating pay",
+ "note": "Study Reel S166. Kray, L. J., Kennedy, J. A., & Lee, M. (2024). Now, Women Do Ask: A Call to Update Beliefs about the Gender Pay Gap. Academy of Management Discoveries 10(1): 7-33, doi 10.5465/amd.2022.0021 (author copy: https://escholarship.org/uc/item/0g64725g). Study 2A: exit survey of graduating MBA students at one top US business school, classes 2015-2019 (79% of the classes); analysed n = 990 (596 men, 394 women; the abstract says n = 1,435, the method section 990): 54% of women vs 44% of men reported they had negotiated their offer (chi2(1) = 11.21, p = .001). Study 1: 296 US adults (Prolific, nationally representative) estimated women 46.80% vs men 63.99%. Study 2B: 1,939 alumni (1,388 men, 551 women): asking (any raise or promotion request) went with higher pay, b = 0.07 on log pay (about 7%); women were paid 22% less (b = -0.22) and the gender coefficient stayed unchanged (b = -0.23) after accounting for asking. Self-reported; one elite school; correlational. The brother and sister are illustrative; the counter-number pact is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "[upbeat, quick pace] Brother and sister, same MBA: who's more likely to say, \"Can you do better?\""
+  },
+  {
+   "text": "[playful, quick pace] \"Me, obviously.\" Most people agree. But it ends with one text."
+  },
+  {
+   "text": "[upbeat, quick pace] In the study, fifty-four percent of women reported negotiating. Men, forty-four."
+  },
+  {
+   "text": "[playful, quick pace] He groans. \"Was it worth it?\""
+  },
+  {
+   "text": "[upbeat, quick pace] For alumni, asking went with about seven percent higher pay."
+  },
+  {
+   "text": "[warm, quick pace] \"New rule: before either of us answers an offer, we text each other our counter.\" \"Deal.\""
+  },
+  {
+   "text": "[warm, quick pace] Send this to your sibling with an offer."
+  }
+ ]
+}

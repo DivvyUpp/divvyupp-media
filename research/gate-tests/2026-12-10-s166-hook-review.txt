@@ -1,0 +1,45 @@
+S166 hook review, 2026-12-10 pass 2 (two blind persona reviewers, separate fresh grader-model calls, gpt-6.2-sol; each saw only the 8 lines).
+
+1. Brother and sister, same MBA, both with job offers: who asks for more money?
+2. Same business school, same graduation year, two job offers: does the brother or the sister push back for more?
+3. A brother and sister each get an offer out of the same business school: which one negotiates?
+4. Same degree, same week, two offers on the table: which sibling counters, him or her?
+5. Nina and her brother Sam finish the same MBA with offers in hand: who asks for more?
+6. Two siblings, one MBA class, two offer letters: who's more likely to say "Can you do better?"
+7. He got an offer, she got an offer, same school, same year: which one asked for more money?
+8. Brother and sister, same MBA, same offer week: who pushes back on the salary?
+
+Reviewer 1 (31F, early-career, ~$118K consulting, younger brother finishing grad school):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | Wait, would my brother ask for more, or would I? | A brother and sister with the same MBA handle salary offers differently. | My younger brother, before he gets his first post-grad offer. |
+| 2 | SCROLL | How long is it going to take to get to the point? | A gender comparison about salary negotiation, but the setup takes a beat too long. | Nobody. |
+| 3 | SCROLL | Is this just going to be “men negotiate, women don’t”? | A video about who negotiates at all, not what they ask for or get. | Nobody. |
+| 4 | SCROLL | Counters what? Are these job offers? | Probably salary negotiation, but I have to piece it together. | Nobody. |
+| 5 | STOP | Okay, what did Nina actually ask for? | A specific story about two siblings negotiating their first post-MBA offers. | My coworker Priya, who helped me figure out what to ask for when I joined the firm. |
+| 6 | STOP | Does “Can you do better?” actually work? | A salary negotiation video that might give me words I can use. | My younger brother, with “Save this for when you get an offer.” |
+| 7 | SCROLL | Is there a payoff beyond finding out which one asked? | A salary negotiation reveal; I don’t immediately catch what makes these two people a pair. | Nobody. |
+| 8 | SCROLL | Are either of them actually going to say what they asked for? | A brother-versus-sister salary comparison, but “same offer week” feels like filler. | Nobody. |
+
+**Top two**
+
+- **#6:** Hearing “Can you do better?” makes me stop because I want to know whether I could actually say that to a recruiter.
+- **#1:** “Brother and sister” makes me picture me and my brother right away, and “who asks for more money?” is clear even if I’m half-listening.
+=========
+Reviewer 2 (36M, two-income couple ~$170K, sister job hunting):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | Does she ask for more, and what does she say? | A brother and sister with the same degree handle salary offers differently. | My sister, before she gets her next offer. |
+| 2 | SCROLL | Is this just going to be “men negotiate, women don’t”? | A gender comparison about negotiating your first job out of business school. | Nobody. |
+| 3 | SCROLL | Okay, but does negotiating actually get either of them more? | A quiz about which sibling negotiates at all. | Nobody. |
+| 4 | SCROLL | Counters what—a job offer? | Probably salary negotiation, but I have to fill in what kind of offers they are. | Nobody. |
+| 5 | SCROLL | Am I supposed to know Nina and Sam? | A story about two MBA grads asking for more money. | Nobody. |
+| 6 | STOP | Wait, can you really just say, “Can you do better?” | What it sounds like to ask for more when you get a job offer. | My sister. I’d text, “Would you actually say this?” |
+| 7 | STOP | Which one asked—and did it work? | A reveal about who actually asked for a higher salary. | My sister, if it shows how they asked. |
+| 8 | SCROLL | Is there a takeaway here, or am I just guessing brother or sister? | A salary-negotiation guessing game. | Nobody. |
+
+**Top two**
+
+- **#6:** “Can you do better?” is something I can immediately picture my sister saying, and I’d stop to hear what happens next.
+- **#7:** “Asked” makes it sound like there’s an actual outcome to stick around for, not just a guess about who’s more likely to negotiate.
+Both STOP: #1 and #6. Built: #1's shape with #6's spoken quote; shortened before voicing to "Brother and sister, same MBA: who's more likely to say, 'Can you do better?'" (13 words, so the question lands by ~4 s).

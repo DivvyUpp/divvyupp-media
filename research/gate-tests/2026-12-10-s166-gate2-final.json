@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sibling",
+    "message": "Next time one of us gets an offer, wanna run the counter by each other before we reply?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Lol we should steal this rule. Text me your counter before you say yes."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sibling",
+   "message": "Next time one of us gets an offer, wanna run the counter by each other before we reply?"
+  },
+  {
+   "to": "my brother",
+   "message": "Lol we should steal this rule. Text me your counter before you say yes."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}
