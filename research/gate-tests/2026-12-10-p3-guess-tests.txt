@@ -1,0 +1,28 @@
+Blind guess tests, research 2026-12-10 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools, research/experience-grader MODEL), given only the opening line and "it is about a real study and ends with a suggestion". Pitches P1-P5 = S170-S174 (research/gate-tests/2026-12-10-p3-pitches.md).
+
+P1
+Opening: Two sisters, same goal: put money away every week. Jess signs her husband up to get a text every time she skips a deposit. Kate gets the exact same text, but only she sees it.
+Guess: My guess: neither sister came out clearly ahead—private reminders worked about as well as texts that looped in a partner. The suggestion is to start with a weekly reminder to yourself; you may not need an accountability partner to build the habit. Confidence: medium
+
+P2
+Opening: Same office, same surprise: a $10,000 bonus each. Maya tells her family, her friends and her whole feed, then buys everyone gifts. Dani tells nobody, and buys everyone gifts too.
+Guess: My guess: neither comes out ahead on generosity—the people who kept their $10,000 windfall private were about as generous overall as those who shared the news publicly. The suggestion: if you get a windfall, consider using some of it to help or treat someone else, whether or not you tell anyone about it. Confidence: medium
+
+P3
+Opening: Same loan, same payments. Ana's lender promises her cash back, a quarter of her interest, if she's never late. Ben's lender gives him nothing, just a text three days before each payment.
+Guess: The twist is that Ben’s text reminder was about as effective at getting him to pay on time as Ana’s cash-back offer, but it cost the lender much less. The suggestion: try a simple reminder a few days before a payment is due instead of paying for an incentive. Confidence: high
+
+P4
+Opening: Same team, same title. Ana finds out her boss makes way more than she guessed. Ben finds out the guy at the next desk does.
+Guess: Ana is more likely to work harder after finding out her boss earns more than she thought, while Ben is more likely to pull back after learning a peer earns more. The suggestion: show employees what they could earn through promotion, and make sure any pay gaps between peers are fair and explainable. Confidence: medium
+
+P5
+Opening: Two sisters, both saving for a house, both get a text from the bank every month. Priya's says, 'Get closer to your house!' Meera's says, '$6 a week on little treats is $315 a year.'
+Guess: My guess is that Priya comes out ahead: the reminder tied to her house helped her save more than the text tallying up the cost of little treats. The suggestion is to set a recurring reminder that names what you’re saving for, not just what you could cut back on. Confidence: medium
+
+Verdicts:
+S170 (P1 Kast, Meier & Pomeranz 2018): actual = the buddy added nothing (only the no-buddy arm's gain was significant; arms not significantly different). Reader said neither ahead, private reminders as good (medium) -> RIGHT -> FAIL
+S171 (P2 Stenlund et al. 2024): actual = the private group got more happiness from gifts and donations; amount given unchanged. Reader said neither is more generous (medium), and did not name who was happier -> WRONG on the reveal -> guess test passed
+S172 (P3 Cadena & Schoar 2011): actual = text about as good as a 25% interest cash reward. Reader named exactly that (high) -> RIGHT -> FAIL
+S173 (P4 Cullen & Perez-Truglia 2022): actual = boss pay raised effort, peer pay lowered it. Reader named both directions (medium) -> RIGHT -> FAIL
+S174 (P5 Banerjee, Martinez & Puentes 2024): actual = the rules package raised savings, the goal reminder did not. Reader said the goal reminder wins (medium) -> WRONG. But gate1-fail on accuracy: the rules arm also got a video, a calendar and small gifts, so the pair "one text vs another text" is not what was tested.

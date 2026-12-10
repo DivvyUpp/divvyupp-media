@@ -78,6 +78,36 @@
      "path": "runlog/2026-12-10/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-10T16:27:49-05:00",
+   "finished_at": "2026-12-10T17:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 5 intervention studies (the move = what the study tested): 1 passed Gate 1 (S171, keeping a windfall private made giving feel better), 3 guessed, 1 failed on accuracy. Shorts: 'one real household + a dollar figure' titles are 3x+ at 5 orgs (30% vs 10% base, post hoc). No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p3",
+     "path": "research/2026-12-10-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-10-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-10-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-10/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
