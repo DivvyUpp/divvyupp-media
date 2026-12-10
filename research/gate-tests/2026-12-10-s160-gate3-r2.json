@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend weighing a higher-paying job offer",
+    "message": "Made me think of that offer you got. Did they ever tell you what time people actually log off?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend weighing a higher-paying job offer",
+    "message": "Made me think of that offer you mentioned. Did they say what a normal week actually looks like?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 53.7,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend weighing a higher-paying job offer",
+   "message": "Made me think of that offer you got. Did they ever tell you what time people actually log off?"
+  },
+  {
+   "to": "My friend weighing a higher-paying job offer",
+   "message": "Made me think of that offer you mentioned. Did they say what a normal week actually looks like?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "turn"
+ ],
+ "instruction": 1.0
+}

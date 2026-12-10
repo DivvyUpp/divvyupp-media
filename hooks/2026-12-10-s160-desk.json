@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-10-s160-desk",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "parent_id": "2026-12-01-s44-sisters",
+ "topic_family": "income and happiness",
+ "note": "Study Reel S160 (sequel to S44, different paper and question). Killingsworth, M. A. (2025). Higher earners are happier, but not at work. Happiness Science, 2025-11-13, https://happiness-science.org/income-happiness-situation/ (author's own write-up, not peer reviewed). 29,138 employed US adults, over 1.8 million real-time experience-sampling reports ('How do you feel right now?'). Higher personal income went with more happiness when not working (b = 0.92, P < 0.00001) but not when working (b = -0.09, P = 0.40). Higher earners worked more (r = 0.37). Top 3% (> $200K) modestly happier at work; excluding them, higher income went with lower happiness at work (P = 0.01). Correlational; self-selected app users. 'Twenty-nine thousand' = 29,138 rounded down. Maya and Jordan are an illustrative example (both under $200K); the hours move is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "Maya makes fifty-five K. Jordan, one-forty. At two p.m., at their desks, who's happier?"
+  },
+  {
+   "text": "\"Me. It's the money.\" Maya bets him lunch."
+  },
+  {
+   "text": "Twenty-nine thousand workers got pinged: how do you feel?"
+  },
+  {
+   "text": "At work, higher earners were no happier."
+  },
+  {
+   "text": "[laughs] \"So what's my money for?\""
+  },
+  {
+   "text": "[warm] Off the clock, they were happier. And they worked more hours."
+  },
+  {
+   "text": "Next offer? Hours first."
+  },
+  {
+   "text": "Send this to the friend weighing an offer."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0
+ }
+}

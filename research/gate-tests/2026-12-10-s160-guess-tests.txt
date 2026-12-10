@@ -12,3 +12,11 @@ Verdict: RIGHT on the at-work direction (reader said Jordan isn't necessarily ha
 2) Create, before voice. Opening (the Gate 1 tested question, shortened; committed in advance: a right guess here drops the study): "Maya makes $55K. Jordan makes $140K. At 2 p.m., at their desks, who's happier?"
 My guess: "Jordan, on average—but you can't tell who's happier at 2 p.m. just from their salaries." The study likely found that people with higher incomes reported feeling better in randomly timed check-ins throughout the day, even above the often-cited $75,000 threshold. ... Suggestion: Track how you feel at a few random points in your own day before deciding that a bigger paycheck is what would make you happier. Confidence: medium. Likely study: Killingsworth 2021, Experienced well-being rises with income, even above $75,000.
 Verdict: WRONG (reader said Jordan, the higher earner, is happier; medium) -> PASS. This is the opening voiced.
+
+3) Gate 3, opening + frame 0 (round-2 render), a fresh reader that had not seen the script, result or study name. Opening as given: "Maya makes $55K. Jordan makes $140K. At 2 p.m., at their desks, who's happier?" (voiced as "Maya makes fifty-five K. Jordan, one-forty. ..." - "makes" dropped for length, same content) + frame 0 image.
+**My guess:** The video ends with “Jordan, on average—but you can’t tell who’s happier at 2 p.m. from their salaries.” The likely finding is that people with higher household incomes reported feeling better in the moment on average, even above the often-cited $75,000 cutoff. That’s a correlation, not proof that a raise would make either person happier.
+
+**Likely suggestion:** When weighing a higher-paying job, consider what it would do to your ordinary Tuesday—your stress, your time, and how much control you have over your day—not just your paycheck.
+
+**Confidence: medium** on the study, **low** on the exact suggestion. My best match is Matthew Killingsworth’s 2021 PNAS study, *Experienced well-being rises with income, even above $75,000*. The “at 2 p.m.” framing is the strongest clue: the study used real-time reports of how people felt.
+Verdict: WRONG (reader said Jordan, the higher earner; medium on the study) -> PASS.
