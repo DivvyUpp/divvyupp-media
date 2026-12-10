@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend weighing a higher-paying job offer",
+    "message": "This made me think of your offer. Did they say what time people actually log off?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's weighing a job offer",
+    "message": "This made me think of your offer. Did they say what time people actually log off?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend weighing a higher-paying job offer",
+   "message": "This made me think of your offer. Did they say what time people actually log off?"
+  },
+  {
+   "to": "My friend who's weighing a job offer",
+   "message": "This made me think of your offer. Did they say what time people actually log off?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

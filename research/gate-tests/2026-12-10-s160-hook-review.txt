@@ -1,0 +1,41 @@
+S160 hook review, 2026-12-10 (two blind persona reviewers, separate fresh grader-model calls, gpt-6.2-sol; each saw only the 8 lines).
+
+1. Same team, same office. Maya makes $55K. Jordan makes $140K. At 2 p.m. on a Wednesday, at their desks, who's happier?
+2. Jordan makes $140K. Maya, one desk over, makes $55K. At 2 p.m. both phones buzz: "How do you feel right now?" Whose answer is better?
+3. Two coworkers, same Wednesday. She earns $55K. He earns $140K. Halfway through the afternoon, who's having the better day?
+4. Maya and Jordan sit next to each other. He earns $85K more than she does. In the 2 p.m. meeting, is he any happier than she is?
+5. Two friends compare offers: Maya takes the $55K job, Jordan takes the $140K one. A year later, at their desks on a Tuesday, who's happier?
+6. Same job, same floor. Maya's paycheck: $55K a year. Jordan's: $140K. 29,000 workers' phones were asked the same question they're about to get. Who answers happier?
+7. Maya makes $55K and Jordan makes $140K, and they share a desk cluster. Same deadline at 2 p.m. Who's in the better mood?
+8. Jordan got the $140K offer. Maya is still at $55K. Same team, same Monday morning stand-up. Who's happier to be there?
+
+Reviewer 1 (34F, two-income couple, ~$95K, wondering about a higher-paying job):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | If I went from $95K to $140K, would a random Wednesday actually feel better? | Whether more money changes how an ordinary workday feels | My partner—we’ve been talking about whether I should start applying. |
+| 2 | STOP | Wait, did they actually ask people how they felt in the moment? | A study that measures happiness as people go about their workday | Priya, my teammate who always asks where the stat came from. |
+| 3 | SCROLL | How would you know who’s having a better day just from their salary? | A generic “money doesn’t buy happiness” take | Nobody. |
+| 4 | SCROLL | Is this about happiness or why she’s getting paid $85K less? | A pay-gap video dressed up as a happiness question | Nobody. |
+| 5 | STOP | A year after the excitement of the offer wears off, would I still be glad I took it? | Whether taking the higher-paying job makes you happier in the long run | My friend Jess, who just took a higher-paying job and is still deciding if it was worth it. |
+| 6 | STOP | What did 29,000 people actually say? | A big study comparing pay with how people feel during the workday | My partner, especially if there’s a breakdown near what I make. |
+| 7 | SCROLL | Aren’t they both just stressed about the deadline? | Whether a bigger paycheck takes the sting out of a stressful afternoon | Nobody. |
+| 8 | SCROLL | Did he take the offer, or did he just get it? | Offer excitement or salary envy at a Monday stand-up | Nobody. |
+
+**#6:** The 29,000 workers make me want to hear the result instead of guessing the moral.  
+**#5:** The one-year jump gets at what I actually want to know: would I be glad I switched once the new salary felt normal?
+
+=========
+Reviewer 2 (29M, $115K tech, single, weighing an offer):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | Is the extra $85K actually making a random Wednesday better? | Pay vs. how you feel on a normal workday. | Alex, my old roommate who’s always telling me to chase the money. |
+| 2 | STOP | Wait, did they actually text people at work and ask this? | A study that measures how people feel in the moment. | Priya, my coworker who always asks how a study measured something. |
+| 3 | SCROLL | How am I supposed to know from just their salaries? | A generic “money doesn’t buy happiness” take. | Nobody. |
+| 4 | SCROLL | Would either of them be happy in a 2 p.m. meeting? | A salary comparison with a meeting as the backdrop. | Nobody. |
+| 5 | STOP | A year from now, am I going to wish I’d taken the offer? | What taking the higher-paying job actually feels like after the novelty wears off. | Sam, the friend I’ve been texting screenshots of my offer to. |
+| 6 | STOP | Same job, $85K apart? And what did 29,000 people say? | A big survey on whether higher earners feel better at work. | Chris, my teammate who’s trying to figure out if he’s underpaid. |
+| 7 | SCROLL | Doesn’t the deadline matter more than the paycheck right now? | A guess about who handles work stress better. | Nobody. |
+| 8 | STOP | Would more money make me hate Monday stand-up any less? | Whether a big pay bump changes how you feel about showing up. | Ben, my former teammate who left for a raise and still complains about stand-up. |
+
+**#5:** I’m weighing an offer right now. The “a year later” part makes me picture a normal Tuesday, not just the day I sign.  
+**#2:** The phones buzzing makes me think there’s an actual result coming, not a lecture.

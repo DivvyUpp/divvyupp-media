@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister who organizes the family gift exchange",
+    "message": "Could we do this for our gift exchange? I like the private budget idea."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "Can we do this for our gift exchange? I like the private budget idea."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister who organizes the family gift exchange",
+   "message": "Could we do this for our gift exchange? I like the private budget idea."
+  },
+  {
+   "to": "my sister",
+   "message": "Can we do this for our gift exchange? I like the private budget idea."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 3.5
+}

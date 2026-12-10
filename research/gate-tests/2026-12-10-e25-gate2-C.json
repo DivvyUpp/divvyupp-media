@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 61.5,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 5,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Can we do this for our family gift exchange? I like the idea of picking the cap privately."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 5,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Wait, can we do this for our family exchange? One name each and an anonymous budget vote sounds way better."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Can we do this for our family gift exchange? I like the idea of picking the cap privately."
+  },
+  {
+   "to": "my sister",
+   "message": "Wait, can we do this for our family exchange? One name each and an anonymous budget vote sounds way better."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 2.5
+}

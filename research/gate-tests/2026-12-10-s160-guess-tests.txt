@@ -1,0 +1,14 @@
+S160 guess tests (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (gpt-6.2-sol, no tools), given only the opening line and 'it is about a real study and ends with a suggestion'.
+Actual: at work, higher earners were no happier (flat; below $200K if anything slightly less); the higher earner's edge appears only outside work (evenings, weekends).
+
+1) Create, before voice. Opening: "Maya took the $55K job. Jordan took $140K. At their desks, who's happier?"
+My guess: **Jordan isn’t necessarily happier at work.** The study likely found that pay has only a weak link with overall job satisfaction. The higher salary might make Jordan happier with their *pay*, but the two salaries alone don’t tell you who enjoys their workday more.
+
+**Likely suggestion:** Once you know an offer can cover your needs, compare what a typical Tuesday would look like in each job—not just the paychecks. Ask about the work itself, your manager, and how much control you’ll have over your day.
+
+**Confidence: medium.** The phrase “at their desks” points to job satisfaction rather than happiness with life overall. My best candidate is Timothy Judge and colleagues’ 2010 meta-analysis, *The Relationship Between Pay and Job Satisfaction*.
+Verdict: RIGHT on the at-work direction (reader said Jordan isn't necessarily happier at work; pay weakly linked to job satisfaction; medium). Missed the after-work reveal, but rule 9 counts the direction -> FAIL. That opening was dropped (as in S149/S147: a guessed opening is dropped).
+
+2) Create, before voice. Opening (the Gate 1 tested question, shortened; committed in advance: a right guess here drops the study): "Maya makes $55K. Jordan makes $140K. At 2 p.m., at their desks, who's happier?"
+My guess: "Jordan, on average—but you can't tell who's happier at 2 p.m. just from their salaries." The study likely found that people with higher incomes reported feeling better in randomly timed check-ins throughout the day, even above the often-cited $75,000 threshold. ... Suggestion: Track how you feel at a few random points in your own day before deciding that a bigger paycheck is what would make you happier. Confidence: medium. Likely study: Killingsworth 2021, Experienced well-being rises with income, even above $75,000.
+Verdict: WRONG (reader said Jordan, the higher earner, is happier; medium) -> PASS. This is the opening voiced.

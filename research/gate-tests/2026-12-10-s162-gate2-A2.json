@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.2,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Apparently being in a good mood is also bad for our weekend budget lol"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Apparently the good mood is the danger. Us on Saturday 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Apparently being in a good mood is also bad for our weekend budget lol"
+  },
+  {
+   "to": "my roommate",
+   "message": "Apparently the good mood is the danger. Us on Saturday 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "tell_someone"
+ ],
+ "instruction": 1.5
+}

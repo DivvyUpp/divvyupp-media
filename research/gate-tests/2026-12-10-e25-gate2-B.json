@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "Want to draw names this year? I like the idea of everyone texting Claire their budget privately."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "What if we drew names this year? I like the idea of setting the cap without anyone having to explain their budget."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Want to draw names this year? I like the idea of everyone texting Claire their budget privately."
+  },
+  {
+   "to": "my sister",
+   "message": "What if we drew names this year? I like the idea of setting the cap without anyone having to explain their budget."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 2.5
+}

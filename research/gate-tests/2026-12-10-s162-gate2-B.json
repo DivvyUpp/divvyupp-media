@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 27.1,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Wait, apparently being in a good mood is worse for our snack budget 😂"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Wait, so it's the good weeks we gotta watch out for 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Wait, apparently being in a good mood is worse for our snack budget 😂"
+  },
+  {
+   "to": "my roommate",
+   "message": "Wait, so it's the good weeks we gotta watch out for 😂"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.5
+}

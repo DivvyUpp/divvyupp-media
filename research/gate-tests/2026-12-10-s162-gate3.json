@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Apparently I don’t even need to have a bad day to justify fries 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Wait, so our little treats are a good-mood expense too? 😂"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.5,
+ "combined": 61.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Apparently I don’t even need to have a bad day to justify fries 😂"
+  },
+  {
+   "to": "my roommate",
+   "message": "Wait, so our little treats are a good-mood expense too? 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

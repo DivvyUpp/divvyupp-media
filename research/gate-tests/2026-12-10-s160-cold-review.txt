@@ -1,0 +1,217 @@
+S160 cold review (advice, not pass/fail): five audience judges as separate fresh grader-model calls, each given only the script A2 + shot plan (no stills yet) and the reviewer sections of VIEWER-FIRST.md.
+
+VIDEO (about 30 s, vertical). Spoken words, with what is on screen:
+0.0 s  On screen from frame 0: headline "Maya took the $55K job. Jordan took $140K. At their desks, who's happier?" (words sharpen as spoken). Two illustrated people at two desks side by side, each with a salary tag ($55K / $140K) and a "?" between them; a wall clock reads 2:00 PM. Small label "Illustrative example".
+VOICE: Maya took the fifty-five K job. Jordan took one-forty. At their desks, who's happier?
+~4 s  Jordan grins, a speech bubble "Me, obviously." Maya raises an eyebrow, bubble "Lunch says you're wrong."
+VOICE: "Me, obviously," Jordan says. Maya bets him lunch.
+~7 s  Both phones light up with the same notification: "How do you feel right now?" and a slider from Very bad to Very good. A counter: 29,138 US workers · 1.8 million moments.
+VOICE: Twenty-nine thousand workers' phones settled it: how do you feel, right now?
+~12 s A result card: "AT WORK: higher earners no happier" then "under $200K: if anything, a little less". Evidence label "correlational · one large study". Jordan's face drops; Maya grins.
+VOICE: At work, the higher earners were no happier. If anything, a little less.
+~17 s Bubbles: Maya "You're buying." Jordan "So what's my money for?"
+VOICE: "You're buying," Maya says. Jordan: "So what's my money for?"
+~20 s Clock spins from 2:00 PM to 7:00 PM; the desks swap for an evening scene; the result card adds "AFTER WORK: higher earners happier". Jordan smiles again.
+VOICE: After five. Evenings, weekends: there, higher earners were happier.
+~25 s An offer card: "Salary $___ / Weekly hours ___" with "Our tip, not the study's".
+VOICE: Now Jordan asks every offer for the weekly hours.
+~28 s A phone share sheet with "Sam · weighing an offer", a tap on Send. Small at the bottom: "Killingsworth 2025, Happiness Science · Full study in the caption".
+VOICE: Send this to the friend weighing an offer.
+
+=== JUDGE 1
+**59/100. I’d stop, watch for the answer, and scroll at 0:28**, when the Reel opens a share sheet and tells me to send it. The payoff is **3/5**: “The pay gap shows up in happiness after work, not at work” is a distinction I didn’t expect. But the Reel acts like that settles who wins lunch, and it doesn’t.
+
+### The stranger test
+
+- **At 0:02:** I understood that Maya makes $55K, Jordan makes $140K, and I’m being asked which one feels better *while sitting at work*. I stopped because the $85K gap makes “Jordan, obviously” feel like an answer the video is about to challenge.
+- **By 0:05:** The opening comparison had turned into a bet. Jordan grins and says “Me, obviously”; Maya raises an eyebrow and puts lunch on it. I’m now waiting to see who has to pay.
+- **What I kept watching for:** Does the higher salary actually make Jordan happier at his desk? At 0:12, I get an answer about workers *on average*, not about Jordan or Maya. At 0:20, the after-work finding gives me a reason to be glad I stayed, but it still doesn’t tell me what the extra money does for Jordan.
+- **Would I save it?** No. I can remember “ask about weekly hours” without reopening the Reel, and it doesn’t show me how to weigh the hours against the salary.
+- **Would I share it?** No. **Recipient / exact DM: nobody.** The obvious person is my partner, but it would land as “I’m still thinking about how we make $170K and fight about where it went,” not as something that helps us have that conversation. I don’t have a specific friend weighing an offer right now.
+- **Last three seconds:** Mild irritation, not sadness. The share sheet feels like the Reel assigning me a friend. Sending it to my partner would mostly expose my own unease about our money.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 0:00 | The salaries and “At their desks, who’s happier?” make me pick a side. |
+| Tension | 0:04 | Jordan is sure he wins; Maya bets him lunch. |
+| Reveal | 0:12 | Higher earners weren’t happier at work; 0:20 adds the after-work reversal. |
+| Mirror | 0:25 | The offer card lets me picture asking about hours on my next offer, but it doesn’t mirror the money argument I’m having at home. |
+
+**Unexplained premise:** The Reel treats the study as the referee for Maya and Jordan’s bet. Both phones light up at 0:07, but I never see either person answer. At 0:17 Maya declares “You’re buying” on the strength of a group-level result.
+
+**Unfinished story:** I don’t see whether Jordan buys lunch, or what he does with the weekly-hours answer on a later offer. “So what’s my money for?” gets an after-work association, not an explanation of what his extra pay lets him do.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | At 0:17, “So what’s my money for?” sounds like a question I’d ask at our income, but the 0:25 offer card shifts to choosing a job rather than understanding where our pay went. |
+| Scroll-stopping power | 4/5 | At 0:00, “$55K” versus “$140K” and “At their desks, who’s happier?” give me a specific comparison I can answer in my head before I swipe. |
+| Retention incentive | 4/5 | At 0:04, “Me, obviously” and the lunch bet give me a winner to wait for. |
+| Payoff | 3/5 | The 0:20 “AFTER WORK: higher earners happier” card adds a worthwhile reversal, but the 0:17 “You’re buying” claims a winner the two characters’ unseen answers never establish. |
+| Saveability | 2/5 | At 0:25, “Salary $___ / Weekly hours ___” gives me one useful question, but nothing I’d need to reopen the Reel to use. |
+| Shareability | 1/5 | At 0:28, “Sam · weighing an offer” suggests a recipient I don’t have, and sending it to my partner would read as a loaded hint. |
+| Originality | 3/5 | The 0:12 “AT WORK” result and the 0:20 “AFTER WORK” result turn a familiar money-and-happiness question into a more surprising one about *when* the difference shows up. |
+| Visual experience | 4/5 | At 0:20, the clock jumping from 2:00 to 7:00 and the desks giving way to an evening scene make the result’s time split immediately clear. |
+
+**Stranger Test: fail.** There’s a specific reason to stop and stay, but not a convincing reason to save or send it.
+=== JUDGE 2
+**I’d stop, but I’d scroll at 0:17. Payoff: 2/5. I’d send it to nobody.** At 38 and earning $160K, I want to know what the extra money is actually buying me. At 0:12, I get a study average instead of an answer about the two people I was asked to bet on. At 0:17, Maya collects on the bet anyway. That’s where I leave. The evening result is the part I’d have cared about most, and I’d miss it.
+
+### What I experienced
+
+- **At 0:02:** I understood the bet: two people at their desks at 2 p.m., one earning $55K and one $140K. Is the person earning nearly three times as much actually having a better Tuesday? That’s specific enough to stop me.
+- **By 0:05:** The static comparison became a lunch bet. Jordan declared himself the obvious winner; Maya challenged him. I wanted to see which of them was wrong.
+- **The question I was waiting on:** Who feels better *at their desk*? The video answered a related question—whether higher earners in the study reported feeling better at work—but never showed either character’s answer. The 0:20 turn gives me a better distinction, work versus life outside work, but it still doesn’t settle their bet.
+- **Why keep watching?** The lunch bet gives me a result to wait for. At 0:12, the card looks like the result; at 0:17, “So what’s my money for?” feels like a new question rather than the payoff I was waiting for.
+- **Why save it?** I wouldn’t. “Ask about weekly hours” is useful, but I don’t need to reopen the Reel to remember it, and it doesn’t show me how to weigh the hours against the raise.
+- **Would I share it?** No. “Sam · weighing an offer” is the video’s suggested recipient, not someone I thought of while watching. Sending it would mostly say, “I make good money and I’m not sure what I have to show for it.” That would feel exposing, not helpful.
+- **Exact DM and recipient:** nobody.
+- **Emotion in the last three seconds, if I watch through:** A little sad and self-conscious. The off-hours result makes me think about whether I feel better *after* work or have more saved because I earn more. Then the scripted send makes the ending feel like a prompt to disclose that doubt.
+
+### Spine and unfinished story
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:04 | Maya bets lunch; now there’s a winner to find out. |
+| Tension | 0:07 | Both phones ask how they feel, so I expect to see their answers. |
+| Reveal | 0:12 | The work-hours result arrives, but it’s a group average, not their answers. |
+| Mirror | 0:25 | The salary-and-hours card asks me to apply the idea to my own next offer. |
+
+**Unexplained premise:** Maya says “You’re buying” at 0:17, but nothing establishes that Maya felt better than Jordan. The study comparison can’t settle that individual bet, even in an illustrative story.
+
+**Unfinished ending:** Jordan asks what his money is for. The evening card shows *when* higher earners reported feeling better, not what the money bought Jordan. Then he starts asking about weekly hours, but we never see him make a choice or what it costs him. The card correctly labels that advice as a tip, not a study finding; the story still skips the step between the finding and his decision.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | Jordan’s “So what’s my money for?” at 0:17 hits a real nerve at $160K, but the 0:25 turn is about a future offer, not the gap I feel between what I earn and what I’ve saved. |
+| Scroll-stopping power | 4/5 | At 0:00, the $55K and $140K tags under the same 2 p.m. clock make “At their desks, who’s happier?” concrete enough to stop me. |
+| Retention incentive | 3/5 | “Lunch says you’re wrong” at 0:04 gives me a reason to wait, but the 0:07 phone prompts never return Maya’s or Jordan’s answer. |
+| Payoff | 2/5 | “Higher earners no happier” at 0:12 challenges Jordan’s assumption, but “You’re buying” at 0:17 treats a group result as if it proved Maya won. |
+| Saveability | 2/5 | At 0:25, “Salary $___ / Weekly hours ___” gives me one useful question but no way to judge the trade-off once I have both numbers. |
+| Shareability | 2/5 | The 0:28 “Sam · weighing an offer” share sheet names a use case, but the Reel gives me no sharper DM than “ask about hours,” which I could text without it. |
+| Originality | 3/5 | The 0:20 contrast between “AT WORK” and “AFTER WORK” is more interesting than the usual “money doesn’t buy happiness” line. |
+| Visual experience | 3/5 | The 2 p.m. to 7 p.m. clock jump at 0:20 makes the comparison easy to grasp, but the sliders at 0:07 tease a head-to-head result I never see. |
+
+**Weighted score: 54/100. Stranger Test: fail.** I have a specific reason to stop and a reason to wait for the first result, but no convincing reason to save or send. The shot plan labels the result correlational and cites a study; it doesn’t give me enough to independently verify the figures or the under-$200K qualifier.
+=== JUDGE 3
+**I’d scroll at 0:07**, when Maya and Jordan’s lunch bet turns into a survey prompt and a big sample-size counter. I stopped because $140K is close enough to my $120K to make the question personal: *Is the bigger paycheck making the workday any better?* I’d stay long enough to see the bet, but at 0:07 I still don’t know what either person’s job is like, and now I’m watching a study summary.
+
+**On a full watch: 55/100. Payoff: 3/5. I wouldn’t save or send it.**
+
+### What I understood as I watched
+
+- **At 0:02:** The headline and salary tags told me two people make $55K and $140K, and I’m being asked who feels better **at work**, not who has the better life.
+- **By 0:05:** The static comparison became a lunch bet. Jordan grins and says “Me, obviously”; Maya raises an eyebrow and challenges him. Now there’s a winner to wait for.
+- **What I was waiting for:** Who actually feels better at their desk, and what am I getting for the higher salary if it isn’t a better workday?
+- **Did the ending answer it?** Partly. At 0:12 and 0:20, I get a useful distinction: higher earners in the study weren’t happier at work but were happier outside it. I never see how Maya or Jordan actually answers the phone prompt, so that result doesn’t settle *their* bet. And “ask about weekly hours” doesn’t tell me whether a bigger offer is worth what it would cost my family in time.
+
+### Spine and unfinished story
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:00 | “At their desks, who’s happier?” gives me a concrete comparison to make. |
+| Tension | 0:04 | Maya bets lunch against Jordan’s certainty. |
+| Reveal | 0:12 | Higher earners aren’t happier at work; at 0:20, the after-work result complicates the apparent win. |
+| Mirror | 0:25 | Jordan asks about weekly hours, a question I could use on my own next offer. |
+
+The biggest unexplained premise is that the survey can settle a bet between two individuals. The “Illustrative example” label tells me they’re fictional; it doesn’t explain why Maya gets to say “You’re buying.” The other missing link is why **weekly hours** are Jordan’s takeaway: the reel never shows that his job takes more of his evening, or even that the two jobs differ in hours. The story ends with a new question Jordan will ask, not with him learning what his $140K job costs him or making a different choice.
+
+### Send test
+
+**Recipient and exact DM: nobody.** The last three seconds leave me a little sad. The share prompt tells me to think of a friend with an offer, but I’m thinking about how we already earn a salary that sounds great and still don’t save much. Sending it would mostly say, *I’m wondering what this paycheck is buying us*, rather than give someone a useful way to decide between two offers. I wouldn’t save it either: I can remember “ask about weekly hours” without reopening the Reel.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | At 0:17, “So what’s my money for?” hits home on one income, but the reel doesn’t show what the extra pay changes for either household. |
+| Scroll-stopping power | 4/5 | At 0:00, the $55K and $140K tags next to “At their desks, who’s happier?” make me second-guess an answer I thought was obvious. |
+| Retention incentive | 3/5 | The 0:04 lunch bet makes me want a winner, but at 0:07 the “29,138 US workers” counter replaces the characters’ answers just when I want to see them. |
+| Payoff | 3/5 | The 0:20 “AFTER WORK: higher earners happier” card gives me a real second turn, but it doesn’t justify Maya’s 0:17 “You’re buying.” |
+| Saveability | 1/5 | At 0:25, the salary-and-hours card gives me one useful question but nothing I’d need to reopen the video to use. |
+| Shareability | 1/5 | At 0:28, the share sheet supplies “Sam · weighing an offer,” but the reel hasn’t given me enough to help a real person choose between offers. |
+| Originality | 4/5 | The contrast between the 0:12 at-work result and the 0:20 after-work result is more interesting than a blanket “money doesn’t buy happiness.” |
+| Visual experience | 4/5 | At 0:20, the clock jumping from 2 PM to 7 PM and the desks giving way to an evening scene make the distinction clear even on mute. |
+
+**Stranger Test: fail.** I’d stop for the salary comparison and briefly stay for the bet, but I wouldn’t watch through in-feed, save it, or send it.
+=== JUDGE 4
+**I’d scroll at 0:08. Payoff if I stay: 3/5. I’d send it to nobody.**
+
+At **0:02**, I understand the game: one person makes $55K, the other makes $140K, and I’m being asked who feels better *at their desk*. I stop because the extra $85K would change what my partner and I can afford, and “at their desks” makes me wonder if the obvious answer is wrong.
+
+By **0:05**, the salary comparison has become a lunch bet: Jordan assumes he wins, and Maya calls his bluff. That buys a few more seconds. At **0:08**, the phones and worker counter make it clear I’m not about to see what happened to these two people; I’m about to hear a study summary. I scroll there.
+
+**The question I was waiting on:** Who actually feels better at work, and does the bigger paycheck make a difference once they go home? The ending answers the second part at the group level: higher earners reported being happier outside work. It never answers the literal question about Maya and Jordan. At 0:17, “You’re buying” treats a group average like it settled their personal bet. The evening reversal is the best beat, but the weekly-hours card doesn’t show what either job demanded or what Jordan did differently when he next faced an offer.
+
+### Story spine
+
+| Beat | Second | What I experience |
+|---|---:|---|
+| Commit | 0:00 | The headline makes me pick a side: $55K or $140K, who’s happier at work? |
+| Tension | 0:04 | Jordan thinks it’s obvious; Maya puts lunch on it. |
+| Reveal | 0:12 | Higher earners were no happier at work; at 0:20, the evening result flips the comparison. |
+| Mirror | 0:25 | “Salary / Weekly hours” gives me a question I could ask about my next offer, but the story hasn’t shown why hours mattered to either person. |
+
+**Unexplained premise:** The two salaries are posed as enough to guess which person has the better workday, but neither person’s actual response is shown. The weekly-hours tip also introduces an explanation the story hasn’t earned: we don’t know either person’s hours or whether hours had anything to do with the result.
+
+**Unfinished story:** Maya claims the lunch win, but I never see how either person felt at work or what Jordan’s higher pay changed in his evening. He starts asking about hours, but there’s no next decision or consequence.
+
+**Last three seconds:** Mild irritation at being told to send it, with a little sadness underneath: I’m thinking about how much that extra pay would matter to us, not about a friend who needs the clip. Sending it to my partner would mostly say, “I’m worried about what we can afford and how much time we have,” not give them anything useful. **Recipient and exact DM: nobody.** I wouldn’t save it either; I can remember “ask about weekly hours” without reopening the Reel.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At 0:00, the $55K versus $140K choice makes the question of what more pay buys feel concrete to me. |
+| Scroll-stopping power | 4/5 | “At their desks, who’s happier?” is on screen at 0:00 and narrows the question enough to make me hesitate over the obvious answer. |
+| Retention incentive | 2/5 | The lunch bet at 0:04 gives me a reason to stay briefly, but the worker counter at 0:07 replaces the scene I wanted to see with a study setup. |
+| Payoff | 3/5 | The 0:20 after-work reversal is worth hearing, but neither it nor the 0:12 result earns Maya’s “You’re buying” at 0:17. |
+| Saveability | 1/5 | The 0:25 offer card gives me one memorable question—“Weekly hours?”—but nothing I’d need to reopen the video to use. |
+| Shareability | 1/5 | At 0:28, “Sam · weighing an offer” supplies a recipient on screen, but the clip gives me no specific help I’d want to pass along to someone choosing between two offers. |
+| Originality | 3/5 | The 0:20 reversal makes a more interesting distinction than “money doesn’t buy happiness”: the comparison changes when the workday ends. |
+| Visual experience | 3/5 | The 2:00-to-7:00 clock jump at 0:20 makes the work-versus-evening comparison clear without needing to read the result card. |
+
+**Weighted score: 53/100. Stranger Test: fail.** It gets me to stop, but not to stay for the answer, save the tip, or send the Reel. The shot plan labels the study correlational and places the source in the caption; the study claims can’t be verified from the supplied material alone.
+=== JUDGE 5
+**I’d scroll at 25 seconds. Payoff: 3/5. I’d send it to nobody.** The 20-second turn earns my attention: higher earners weren’t happier at work, but they were happier off the clock. Then the Reel tells me to ask about weekly hours without showing that either job actually takes more of them.
+
+### What I experienced as a stranger
+
+- **At 2 seconds:** I understood that Maya took $55K, Jordan took $140K, and I was supposed to guess who felt better *at their desk*. That last part stopped me: at $110K, I’m curious whether the next salary bump would make my actual Tuesday better.
+- **By 5 seconds:** The salary tags and question mark had become a lunch bet. Jordan says, “Me, obviously,” and Maya raises an eyebrow. Now I want to see him proven right or wrong.
+- **What I was waiting for:** First, who wins the bet? At 12 seconds, I got a group-level answer, not an answer about Maya and Jordan. Then Jordan asks, “So what’s my money for?” At 20 seconds, I got *when* higher earners reported feeling better, not *what* the extra money did for them.
+- **Last 3 seconds, on a full watch:** Mild irritation, not sadness. The prefilled “Sam · weighing an offer” and the tap on Send feel like the Reel is trying to make the sharing decision for me. Sending it would mostly signal that I’m second-guessing how much to chase my own next raise, rather than that I have something useful to tell a friend.
+- **Would I save or share?** No. “Ask about weekly hours” is easy to remember, and the Reel doesn’t give me a way to weigh those hours against the salary bump.
+- **Exact DM / recipient:** nobody
+
+### Story spine
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 4 s | Maya makes it a lunch bet; the opening question now has stakes. |
+| Tension | 7 s | Both phones light up with “How do you feel right now?” but neither person’s answer appears. |
+| Reveal | 12 s | The study card says higher earners were no happier at work; at 20 s, the off-hours result gives that finding a useful twist. |
+| Mirror | 25 s | The offer card asks me to compare salary and weekly hours, but the story hasn’t shown an hours trade-off. |
+
+**Unexplained premise / unfinished story:** The matching phone prompts make it look like Maya and Jordan’s own answers will settle the bet. Instead, we get study averages. “You’re buying” declares Maya the winner without showing either answer, and we never see the lunch bet paid off. The ending also tells me Jordan now asks about hours, but doesn’t show what either job demanded or whether the new question changed a decision. The study supplies a contrast; it doesn’t finish their story.
+
+### Scorecard
+
+| Dimension | Score | Weighted | Evidence |
+|---|---:|---:|---|
+| Audience relevance | 4/5 | 12/15 | At 0 s, “At their desks, who’s happier?” makes the $55K versus $140K comparison about how the workday feels, not just what the offer pays. |
+| Scroll-stopping power | 4/5 | 12/15 | From frame 0, the $85K gap and the “?” between two desks give me a specific prediction to make before the voiceover finishes. |
+| Retention incentive | 3/5 | 9/15 | At 4 s, “Lunch says you’re wrong” makes me wait for a winner, but at 7 s the counter shifts my attention from the two people to a study. |
+| Payoff | 3/5 | 12/20 | At 20 s, “AFTER WORK: higher earners happier” adds a real second answer, but it still doesn’t establish who felt better at either desk or why. |
+| Saveability | 2/5 | 4/10 | At 25 s, the “Salary / Weekly hours” card gives me one question to ask but nothing I’d need to reopen the Reel to use. |
+| Shareability | 2/5 | 6/15 | At 28 s, “Sam · weighing an offer” supplies a recipient type, but the Reel hasn’t given me a concrete trade-off I could help that person evaluate. |
+| Originality | 3/5 | 3/5 | At 20 s, the switch from the workday to evenings and weekends makes a familiar money-and-happiness question more specific. |
+| Visual experience | 4/5 | 4/5 | At 20 s, the clock moving from 2 p.m. to 7 p.m. and the desks disappearing make the work-versus-home distinction clear without the voiceover. |
+| **Total** | | **62/100** | |
+
+**Stranger Test: fails.** I have a specific reason to stop and a reason to stay for the answer, but not a convincing reason to save it or send it.
