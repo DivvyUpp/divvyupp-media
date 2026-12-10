@@ -1,0 +1,28 @@
+Blind guess tests, research 2026-12-10 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools, research/experience-grader MODEL), given only the opening line and "it is about a real study and ends with a suggestion". Pitches P1-P5 = S165-S169 (research/gate-tests/2026-12-10-p2-pitches.md).
+
+S165
+Opening: Two friends, same $90 seats, same game. Maya makes $210K. Dani makes $48K. Who has the better night?
+Guess: My guess: Dani has the better night—the twist is that having more money may make it harder to savor everyday pleasures. A likely source is Quoidbach and colleagues’ 2010 study, *Money Giveth, Money Taketh Away*, which linked greater wealth to less savoring but didn’t test who enjoys a game more. The suggestion is to focus on savoring the experience rather than paying for an upgrade. Confidence: low.
+
+S166
+Opening: Same business school, same graduation year. A brother and sister each get a job offer. Which one is more likely to push back and ask for more?
+Guess: My guess is that the brother was more likely to ask for more: in one study of graduating MBAs, 57% of men negotiated their starting salary, compared with 7% of women. The likely suggestion is to ask whether the offer is negotiable rather than assume the first number is final. Confidence: medium—the finding was reported in Linda Babcock and Sara Laschever’s *Women Don’t Ask* (2003), but the video’s exact advice is harder to infer.
+
+S167
+Opening: He brings home 70% of the money. She pays every bill and tracks every dollar. Who's carrying more of their money stress?
+Guess: My guess is that the study found that the person who manages the bills and keeps track of spending can feel more financial stress, even if their partner earns more. The suggestion is to split the work of tracking, planning, and paying—not just the expenses. Confidence: low; I can’t reliably identify the study from the opening line alone.
+
+S168
+Opening: Two sisters, same $70K job. Jess is sure it'll all work out. Kate always plans for the worst. Five years later, who has more in savings?
+Guess: My guess is Jess: the study found that people who were more optimistic tended to save more, and the link was strongest among people with lower incomes. The likely suggestion is to picture a future you’re excited about and set a concrete savings goal for it. Confidence: medium—the study may be *Dispositional Optimism and Saving Behavior*, but the opening alone doesn’t pin down the source or the exact advice.
+
+S169
+Opening: Same job, same $78K. Ava gets paid every Friday. Ben gets paid once a month. Who ends up spending more?
+Guess: Ava probably spends more: the study found that people paid more frequently tended to feel financially better off and spend more, even when their total income was the same. My guess is that the video ends by suggesting you budget using your monthly income, even if your paychecks arrive weekly. The likely study is Wendy De La Rosa and Stephanie M. Tully’s “The Impact of Payment Frequency on Consumer Spending and Subjective Wealth.” Confidence: high on the finding and study, medium on the video’s exact advice.
+
+Verdicts:
+S165 (P1 Olson et al. 2025): actual = no income link with enjoyment at the events (lower earners happier in one team's data). Reader said Dani, the lower earner, has the better night (low) -> RIGHT on the twist -> FAIL (guessable; low still fails)
+S166 (P2 Kray, Kennedy & Lee 2024): actual = the sister (54% vs 44% negotiated). Reader said the brother (medium), citing Babcock & Laschever 2003 -> WRONG -> guess test passed
+S167 (P3 Hargrove et al. 2025): actual = the bill-payer carries more stress. Reader said the bill-payer (low) -> RIGHT -> FAIL
+S168 (P4 Gladstone & Pomerance 2025): actual = the optimist saves more. Reader said Jess the optimist and named the low-income moderation (medium) -> RIGHT -> FAIL
+S169 (P5 De La Rosa & Tully 2022): actual = the more often paid spends more. Reader said Ava and named the paper (high) -> RIGHT -> FAIL

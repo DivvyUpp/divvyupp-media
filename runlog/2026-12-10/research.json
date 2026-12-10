@@ -40,6 +40,44 @@
      "path": "runlog/2026-12-10/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-10T11:27:00-05:00",
+   "finished_at": "2026-12-10T12:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Gift obligation is still 2 finance orgs at 3x+ (holiday-gift titles outside the watchlist sit at 2.3-2.6x); only off-niche accounts clear 3x, not counted, so E25 stays explore. Study S166 (Kray et al. 2024: the sister negotiates more than the brother, 54% vs 44%) passes Gate 1; 4 of 5 pitches guessed. 4 December minimizing lines added to pain language.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-10-p2.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-10-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-10-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-10/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }
