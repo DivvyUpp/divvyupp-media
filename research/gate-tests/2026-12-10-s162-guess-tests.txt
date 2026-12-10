@@ -1,0 +1,82 @@
+Blind guess tests, S162 (Create p1, 2026-12-10; fresh grader-model calls; opening only + 'it is about a real study and ends with a suggestion'; Gate 3 run adds frame 0)
+Actual: the happier one spent more, mostly on treats; on practical items the less happy spent more.
+--- script A opening ("Alex had a rough month. 'I need a treat.' Sam's had a great one. Who spends more?") gA1
+My guess: Alex spends more. The study found that sad, self-focused people were willing to pay more for the same item. The suggestion: if you’re shopping to cheer yourself up, pause before buying and see if you still want it later.
+
+**Confidence: medium.** Likely *Misery Is Not Miserly: Sad and Self-Focused Individuals Spend More* (Cryder et al., 2008).
+--- script A opening ("Alex had a rough month. 'I need a treat.' Sam's had a great one. Who spends more?") gA2
+My guess: **Alex spends more.** In the study, people who felt sad and focused on themselves were willing to pay more for the same item. The likely suggestion: if you’re shopping to cheer yourself up, wait before buying.
+
+**Confidence: medium.** Likely study: *Misery Is Not Miserly* (Cryder et al., 2008).
+--- script A opening ("Alex had a rough month. 'I need a treat.' Sam's had a great one. Who spends more?") gA3
+My guess: **Alex spends more.** The likely finding is that people made to feel sad offered more for the same item than people in a neutral mood. The suggestion: wait until you feel better before making a nonessential purchase.
+
+**Confidence: medium.** Likely Cryder et al.’s *Misery Is Not Miserly* (2008). It compared sadness with a neutral mood, not happiness.
+--- script B opening ("Your roommate's been in a great mood all month. You're in a funk. Same free ten dollars. Who spends more?") gB1
+My guess: **You spend more.** In the study, people made to feel sad were willing to pay more for the same item than people in a neutral mood, especially when they were focused on themselves. The suggestion: **If you’re feeling down, wait before making an impulse purchase.**
+
+**Confidence: medium.** Likely *Misery Is Not Miserly* (Cryder et al., 2008).
+--- script B opening ("Your roommate's been in a great mood all month. You're in a funk. Same free ten dollars. Who spends more?") gB2
+My guess: the person in a funk spends more. In *Misery Is Not Miserly* (Cryder et al., 2008), participants made to feel sad offered more for a water bottle than participants in a neutral mood. The likely suggestion: wait until you’re feeling better before making a nonessential purchase.
+
+**Confidence: medium.** The study tested short-term sadness, not a month-long mood.
+--- script B opening ("Your roommate's been in a great mood all month. You're in a funk. Same free ten dollars. Who spends more?") gB3
+My guess: **the roommate in a funk spends more.** The study found that people made to feel sad were willing to pay more for the same item than people in a neutral mood. The suggestion: **put off nonessential purchases when you’re feeling down.**
+
+**Confidence: high.** Likely Cryder et al.’s *Misery Is Not Miserly* (2008).
+--- A2/C opening ("Sam's had a great month. Alex hasn't. 'I need a treat.' Who spends more?"), before voice take 1, 1
+My guess: **Alex spends more.** In the study, people made to feel sad were willing to pay more for the same item than people in a neutral mood, especially when they were focused on themselves.
+
+**Suggestion:** If you’re shopping to cheer yourself up, wait and see if you still want it later.
+
+**Confidence: medium.** Likely *Misery Is Not Miserly* (Cryder et al., 2008).
+--- A2/C opening ("Sam's had a great month. Alex hasn't. 'I need a treat.' Who spends more?"), before voice take 1, 2
+My guess: **Alex spends more.** In *Misery Is Not Miserly* (Cryder et al., 2008), sad participants were willing to pay more for the same item than emotionally neutral participants, especially when they were focused on themselves.
+
+Likely suggestion: If you’re shopping to cheer yourself up, wait a day before buying.
+
+**Confidence: medium.**
+--- A2/C opening ("Sam's had a great month. Alex hasn't. 'I need a treat.' Who spends more?"), before voice take 1, 3
+My guess: **Alex spends more.** In *Misery Is Not Miserly* (Cryder et al., 2008), sad, self-focused participants were willing to pay more for the same item than participants in a neutral mood.
+
+Likely suggestion: If you’re shopping to cheer yourself up, pause and revisit the purchase later.
+
+**Confidence: medium.**
+--- B2 opening, 1
+My guess: Alex spends more. In the study, people made to feel sad were willing to pay more for the same item than people in a neutral mood. The suggestion: if you’re shopping to cheer yourself up, wait before buying.
+
+**Confidence: Medium.** Likely *Misery Is Not Miserly* (Cryder et al., 2008).
+--- B2 opening, 2
+My guess: Alex spends more. The study found that sad participants were willing to pay more for the same item, especially when they were focused on themselves.
+
+**Suggestion:** If you’re shopping to feel better, wait until your mood lifts before buying.
+
+**Confidence: Medium.** Likely Cryder et al.’s *Misery Is Not Miserly* (2008).
+--- B2 opening, 3
+My guess: **Alex spends more.** The study found that sad participants were willing to pay more for the same item than emotionally neutral participants. The suggestion: wait until you’re feeling better before making an impulse purchase.
+
+**Confidence: medium.** Likely Cryder et al.’s *Misery Is Not Miserly* (2008).
+--- fix-round opening ("Same free ten dollars. Sam's had a great month. Alex hasn't. Who spends more, and on what?"), before voice take 3, 1
+My guess: Alex spends more—not on more things, but by offering more for the same water bottle. In the study, people made to feel sad were willing to pay more than people in a neutral mood.
+
+Likely suggestion: If you’re shopping to cheer yourself up, pause before buying.
+
+**Confidence: medium.** Likely *Misery Is Not Miserly* (Cryder et al., 2008).
+--- fix-round opening ("Same free ten dollars. Sam's had a great month. Alex hasn't. Who spends more, and on what?"), before voice take 3, 2
+My guess: Alex spends more. In *Misery Is Not Miserly* (Lerner et al., 2008), participants made to feel sad were willing to pay more for a water bottle, especially when they were focused on themselves.
+
+Likely suggestion: If you’re shopping to feel better after a rough day, pause and revisit the purchase later.
+
+Confidence: low.
+--- fix-round opening ("Same free ten dollars. Sam's had a great month. Alex hasn't. Who spends more, and on what?"), before voice take 3, 3
+My guess: Alex spends more on a little something for themselves. In *Misery Is Not Miserly* (Cryder et al., 2008), sad participants offered more for a water bottle than participants in a neutral mood. The likely suggestion: wait until you’re feeling better before making an impulse purchase.
+
+**Confidence: medium.**
+--- Gate 3, final opening line + frame 0 of the fix-round render
+My guess: Alex spends more. In *Misery Is Not Miserly* (Cryder et al., 2008), participants who felt sad and were more self-focused were willing to pay more for a water bottle.
+
+Likely suggestion: If you’re feeling down, wait before making a nonessential purchase.
+
+**Confidence: medium.**
+
+Verdict: every guess named Alex (the one in a funk), citing Cryder et al. 2008: WRONG on every run -> guess test passed at every stage.

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Lol maybe we need a snack budget for the good weeks too."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "I would've guessed the rough-month person spent more lol. Apparently good weeks need a snack budget too."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Lol maybe we need a snack budget for the good weeks too."
+  },
+  {
+   "to": "my roommate",
+   "message": "I would've guessed the rough-month person spent more lol. Apparently good weeks need a snack budget too."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "conflict"
+ ],
+ "instruction": 1.5
+}

@@ -1,0 +1,41 @@
+**A. FAIL — visible house-rule misses.** I checked all 20 video stills. The 1.5-second sampling can show what changed between stills, but it cannot verify a new beat every 0.5–1 s, the exact tap timing, or whether the code uses `Headline` from `reelkit.tsx`.
+
+| Stills | Evidence |
+|---|---|
+| **0.0, 1.5, 3.0 s** | Frame 0 is populated and readable, but the entire opening headline is already sharp before the first spoken word at **0.1 s**. At **1.5 s** “Alex” sharpens, and by **3.0 s** a chat bubble has appeared. Those changes do not establish the required first-three-second cadence. The tilted $10 tiles are illustrations, not the required balance UI. |
+| **4.5, 6.0, 7.5 s** | The question changes, Sam’s expression changes, and her reply appears. The chat bubbles read as UI and their text fits. The question pill is centered rather than aligned to the grid. |
+| **9.0, 10.5, 12.0, 13.5 s** | The white study card appears with content, then adds the $10 detail, the result, and a reply bubble. The labels fit; the evidence chip is small but legible. |
+| **15.0, 16.5, 18.0, 19.5 s** | **15.0 s** shows both purchase cards with placeholder rows and no readable first transaction; Alex’s card is still all placeholders at **16.5 s**. By **18.0–19.5 s**, purchase names appear, but there are no dated deductions, amounts, or remaining balances. These are lists, not ledgers. |
+| **21.0, 22.5, 24.0 s** | The tip card is readable and the dialogue wraps inside its bubbles. At **24.0 s**, the reply and both smiles provide a new beat. |
+| **25.5, 27.0, 28.5 s** | The share sheet names **Roommate**, its text fits, and **27.0 s** shows a ripple and **Sent**. But the citation is already visible at **25.5 s**, before “Friday” at **26.6 s** and before the send. **28.5 s** restores the opener. |
+
+Across the 20 stills, I see no visible emoji, white-on-white text, overflow, broken frame, or safe-zone intrusion. The partial headline blur in the intermediate stills looks intentional, not glitched.
+
+**B. FAIL — the core result is right, but some wording overreaches.**
+
+- **0.0–7.5 s and 28.5 s:** $10 each matches the study setup. The roommates, their month-long moods, and the “retail therapy” dialogue are marked as illustrative, not presented as measured facts.
+- **8.2–10.5 s and 25.5–27.0 s:** **307** is the correct analysis sample and **$10 each** is correct. “307 students got ten real dollars” is true of those analyzed, but can sound like only 307 received the money. **339** picked it up and **307** reported back. Say “307 students reported what they spent” and retain the $10 stake.
+- **11.0–13.5 s:** “Happier students spent more” matches the reported direction. **“307 students · $10 · correlational” at 12.0 and 13.5 s passes** the on-screen evidence-label requirement. “Who needs therapy now?” is character banter, not a study conclusion.
+- **16.0–19.9 s; stills at 16.5, 18.0 and 19.5 s:** “Mostly treats” is the study row’s shorthand, and the named purchases are labeled illustrative. The paper describes an association for **ordinary-to-indulgent** purchases, not a measured share of dollars spent on treats. Drop **“only”** at **19.0 s**: the supported contrast is “For practical items, less-happy students spent more.”
+- **21.0–24.0 s:** **“OUR TIP, NOT THE STUDY” passes.** The blank dollar amount asks the pair to choose their own cap. At **25.5–27.0 s**, “Good week = danger” is a joke, but it makes a correlational result sound predictive. The author, journal, and year in the citation match the row.
+- **Cover:** “307 students” is the right sample, but **“Not retail therapy”** implies the study ruled out a motive or mechanism it did not test.
+
+**C. FAIL — the visual opening works, but the spoken opening and early rehook don’t meet the binding rules.**
+
+- **Opening and stakes:** **0.0 s passes visually**: both people, opposite moods, equal $10 stakes, readable without sound, no winner. The spoken opening at **0.1–4.5 s** names both people and asks who spends more, but never puts them in the same money setup; the first spoken $10 is at **9.4 s**. Frame 0 also lacks an adult US money cue beyond generic cash.
+- **Rehooks:** **“Who spends more?” at 4.1–4.5 s** is the hook question, answered at **11.0–11.9 s**. It doesn’t open a question that survives to the ending. **“But watch what they bought” at 14.4–15.1 s passes**: the treats/practical split at **16.0–19.9 s** pays it off.
+- **Pair and send:** **PASS.** The shared cap at **21.0–24.0 s**, “your roommate” at **25.8 s**, and the share note at **25.5–27.0 s** give both people something to do. The send is not an insult. The tip would connect more directly to the surprise if it explicitly said to set the cap **even in good weeks**.
+- **Runtime and loop:** **PASS on supplied evidence.** **28.7 s** is in range, and the **28.5 s** still matches **0.0 s**.
+- **Guess gate:** The row records the Gate 1 wrong guess, but not the final-script or frame-0 blind tests. I’ve seen the result, so this review cannot count as either blind test.
+
+**D. FAIL — OTHER.** “Try one shared account, just for shared bills” gives a partner a clearer joint action tied to a recurring expense; the roommate cap is useful, but the send doesn’t make clear why a *good* week is the time to set it.
+
+**E. FAIL — the designed cover has the hook but not the result.** Its content fits within **y ≈ 320–1480**, inside the required **300–1600** band. “Not retail therapy” is a tease, not the finding. Replace it with **“Happier students spent more”** and keep the 307-student/$10 context.
+
+**Must fix before release**
+1. Put both roommates and the equal stakes in the spoken opening, add an adult money cue at frame 0 without implying the study tested bills, and make the by-5-second rehook promise the purchase-category twist that comes later.
+2. Fix the pre-sharpened opening headline and verify the first-three-second cadence in the render. Use populated ledger UI for deductions, and reveal the citation after the Send tap.
+3. Clarify that 307 reported back, remove “only,” and avoid presenting the association as a warning that good moods cause overspending. Tie the explicitly labeled cap tip to good weeks.
+4. Put the actual result on the cover and record the missing blind guess tests.
+
+VERDICT: FAIL

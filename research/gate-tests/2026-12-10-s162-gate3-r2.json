@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 31.4,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Apparently a good week is more dangerous for my snack budget than a bad one lol"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my roommate",
+    "message": "Apparently my good mood is the real threat to my snack budget."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 39.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my roommate",
+   "message": "Apparently a good week is more dangerous for my snack budget than a bad one lol"
+  },
+  {
+   "to": "my roommate",
+   "message": "Apparently my good mood is the real threat to my snack budget."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "conflict"
+ ],
+ "instruction": 1.5
+}

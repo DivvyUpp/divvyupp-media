@@ -1,0 +1,38 @@
+Hook review, S162 (Create p1, 2026-12-10; two blind persona reviewers as separate fresh grader-model calls, each seeing only the 8 lines)
+Persona A: 29, product analyst, $108K, has a roommate.
+Persona B: 36, married two-income couple (~$190K), argue about where the money went.
+
+1. Two roommates, ten free dollars each. Sam's been happy all month. Alex is in a funk. Who spends more?
+2. Alex had a rough month and says "I need a treat." Sam's had a great one. Same free $10 each. Who spends more?
+3. Same apartment, same free $10. One roommate's on a high, one's in a slump. Who comes home with less change?
+4. Sam's thriving, Alex is in a funk, and both just got handed $10 to spend on anything. Who spends more of it?
+5. Two roommates get $10 each to spend on anything this week. The happy one or the one in a funk: who spends more?
+6. "Retail therapy," says Alex, deep in a funk. Sam's having her best month. Both get a free $10. Who spends more?
+7. Two roommates, a free $10 each, one week to spend it. Sam's been on a high all month, Alex has been down. Who spends more?
+8. Your roommate's in a great mood all month, you're in a funk. You both get a free $10. Who spends more?
+--- A
+| # | STOP or SCROLL | The question in my head | What I think it's about at 2 seconds | I'd send it to... |
+|---|---|---|---|---|
+| 1 | SCROLL | Wait, who are Sam and Alex, and why do I care about their ten bucks? | A pop quiz about whether sad people spend more. | nobody |
+| 2 | STOP | Is “I need a treat” where half my paycheck goes? | How a rough week turns into a bunch of little purchases. | My coworker who says “we earned this” every time we order lunch. |
+| 3 | STOP | Am I the one coming home with no change? | Two roommates with the same budget spending differently because of their moods. | My roommate, with “this is us after work.” |
+| 4 | SCROLL | Don’t they both just spend the whole $10? | A staged spending experiment. | nobody |
+| 5 | SCROLL | Why am I doing a word problem on Instagram? | A behavioral economics quiz with an obvious-sounding answer. | nobody |
+| 6 | SCROLL | Didn’t “retail therapy” already tell me the answer? | A video telling me people shop when they’re sad. | nobody |
+| 7 | SCROLL | Do I need to remember the names *and* the rules? | A weeklong $10 challenge with a mood comparison buried in it. | nobody |
+| 8 | STOP | Wait, do I actually spend more when I’m in a funk? | A spending habit I could recognize in myself, not just a quiz about strangers. | My roommate, with “okay, guess which one I am.” |
+
+**Top 2: #2 and #8.** “I need a treat” sounds like something I said yesterday, and #8 gets me guessing about my own spending before I can swipe.
+--- B
+| # | STOP or SCROLL | The question in my head | What I think it's about at 2 seconds | I'd send it to... |
+|---|---|---|---|---|
+| 1 | SCROLL | “Is this a riddle?” | A roommate guessing game. I don’t know why I’m supposed to care about Sam or Alex yet. | nobody |
+| 2 | STOP | “Wait, how many times did I say ‘I need a treat’ last week?” | Whether a rough month makes you spend more on little things. | My spouse—the two of us say this on the way to pick up takeout. |
+| 3 | SCROLL | “Who comes home with change anymore?” | A cash-envelope challenge, maybe? I’m still figuring out the setup. | nobody |
+| 4 | SCROLL | “Wouldn’t both of them just spend the ten bucks?” | A mood experiment with a made-up spending limit. | nobody |
+| 5 | SCROLL | “Is the answer just ‘the sad one’?” | A quiz about emotional spending. Feels like I’ve already heard the punch line. | nobody |
+| 6 | STOP | “Is this about to explain my late-night Target orders?” | Retail therapy—whether feeling lousy actually makes you buy more. | My friend Maya, who texts me her cart when she’s had a bad day. |
+| 7 | SCROLL | “Do I need to remember who’s who?” | A study setup. By the time it gets to the question, I’m gone. | nobody |
+| 8 | STOP | “Honestly, would I spend it faster than my old roommate?” | A quick test of how my own mood changes what I spend. | My old roommate Jess—we used to justify delivery after every bad shift. |
+
+**Top 2: #2, then #8.** “I need a treat” sounds like something I actually say, and #8 gets me answering the question before I remember it’s only about ten bucks.

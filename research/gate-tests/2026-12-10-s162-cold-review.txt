@@ -1,0 +1,122 @@
+Cold review, S162 (Gate 2 advice; five audience judges as separate fresh grader-model calls; each saw only script A2 + a visual plan + VIEWER-FIRST reviewer sections)
+SCRIPT:
+Sam's had a great month. Alex hasn't. "I need a treat." Who spends more? Sam rolls her eyes: "Retail therapy." 307 students got ten real dollars. The happier ones spent more. Alex: "Who needs therapy now?" But watch what they bought. Mostly treats. The less happy spent more only on practical stuff. Sam, eyeing the weekend: "Okay. Fun money cap first." Send this to your roommate before the weekend.
+VISUAL PLAN (no stills yet; this is what is on screen, about 28 s, vertical phone video, flat drawn characters):
+0-4 s: Top: the spoken words appear one at a time ("Sam's had a great month. Alex hasn't."). Below: two roommates side by side in their kitchen, each holding a $10 bill. Left "Sam · great month" (smiling). Right "Alex · rough month" (glum). A chip "Who spends more?" between them. At "I need a treat" a speech bubble pops from Alex.
+4-6 s: Sam's bubble "Retail therapy." with an eye-roll face.
+6-9 s: A study card drops in: "307 students · real $10 each · one week", with a small label "students · $10 · correlational".
+9-12 s: "The happier ones spent more": a big "SPENT MORE" tag lands on Sam's side; Alex's bubble "Who needs therapy now?"; Sam looks caught.
+12-14 s: Two empty receipts slide in, one under each roommate.
+14-19 s: Sam's receipt fills with treat items (drawn: a drink, a candle, a snack), tagged "TREATS"; Alex's fills with practical items (drawn: laundry pods, a notebook), tagged "PRACTICAL: Alex spent more here". Label "illustrative example".
+19-24 s: Sam holds up a sticky note "Weekend fun money: cap $___" with a chip "our tip, not the study".
+24-28 s: A phone share sheet: send to "Roommate", message "Great mood this week... we're doomed. Cap first?", a tap on Send. Small at the bottom: "Polman, Marketing Letters, 2025 · Full study in the caption". The last frame cuts back to the first.
+======== JUDGE 1
+1. **At 2s:** I see two roommates with $10 each: Sam’s had a good month, Alex hasn’t. I get the contrast, but I don’t yet know why it matters to our “where did the money go?” argument.
+2. **By 5s:** Alex’s “I need a treat” bubble has popped up, and Sam rolls her eyes and calls it “Retail therapy.” Now my bet is on Alex.
+3. **Watched to the end.**
+4. **What I was waiting for:** Who spends more, and what do they buy? The happier students spending more was a real surprise; the receipts explain where the difference showed up. The weekend cap is useful, but I don’t get to see Sam and Alex actually agree on one.
+5. **Spine:** Commit **~3s**, “Who spends more?”; tension **~5s**, “Retail therapy”; reveal **~10s**, “The happier ones spent more,” with the receipt breakdown at **14–19s**; mirror **~21s**, “Weekend fun money: cap $___.”
+6. **Unfinished:** I get why Sam changes her tune, but the couple of lines about the weekend don’t tell me whether Alex buys in or whether they set a cap. I don’t need the study to tell me *why* happiness causes spending; the Reel labels it correlational.
+7. **Last 3s:** I’m mildly amused by “we’re doomed,” but “Roommate” makes it feel less like it’s for us. Sending it would say I’m proposing a limit without appointing either of us the problem.
+8. **I’d send it to my spouse:** “Plot twist: good weeks need a budget too. $100 each for fun this weekend?”
+
+| Dimension | Score | What I saw |
+|---|---:|---|
+| Audience relevance | 4/5 | At 19–24s, “Weekend fun money: cap $___” gives us something to agree on before we’re arguing about the charges. |
+| Scroll-stopping power | 2/5 | In the first 2s, “Sam’s had a great month” and two people holding $10 don’t yet put a spending problem in front of me. |
+| Retention incentive | 4/5 | “Who spends more?” gets me to pick Alex, then “But watch what they bought” at 12–14s gives me a second reason to stay. |
+| Payoff | 3/5 | The 14–19s receipts reward my guess, but “Fun money cap first” ends the story before either roommate picks a number. |
+| Saveability | 2/5 | The 19–24s sticky note is a useful prompt, but I can remember “set a cap” without reopening the Reel. |
+| Shareability | 4/5 | “The happier ones spent more” at 9–12s gives me a funny, blame-free opener for proposing a weekend limit to my spouse. |
+| Originality | 4/5 | The 14–19s split between treats and practical purchases is fresher than another warning about retail therapy after a bad day. |
+| Visual experience | 4/5 | At 12–19s, the empty side-by-side receipts make me wait for the items and then let me spot the difference at a glance. |
+
+**Total: 66/100.**
+======== JUDGE 2
+1. **At 2s:** I saw two roommates with the same $10 and opposite moods. I paused to guess which one would spend more; I wasn’t yet thinking about my own paycheck.
+2. **By 5s:** Alex’s “I need a treat” had turned into Sam’s eye-roll and “Retail therapy.” Now I had a guess: Alex.
+3. **Watched to the end.**
+4. **What I waited for:** Does the person having a rough month actually spend more? I got my answer at 9–12s: the happier students spent more. The receipts made that reversal more satisfying by showing where the spending differed. The cap was sensible, but not much of a payoff.
+5. **Spine:** Commit **0–4s**, “Who spends more?”; tension **4–6s**, Sam’s “Retail therapy” jab; reveal **9–12s**, happier students spent more, with the receipt breakdown at **14–19s**; mirror **19–24s**, “Weekend fun money: cap $___.”
+6. **Unfinished:** The opening made me think I’d see which roommate actually spent more. I got the student result and illustrative receipts, but never saw what Sam or Alex actually spent or whether Sam stuck to the cap.
+7. **Last 3s:** Mild amusement at “we’re doomed,” then a little awkwardness. Sending it would feel like admitting I need someone to keep my weekend spending in check.
+8. **DM:** Nobody. The scripted message sounds like I’m asking a roommate to police a budget we don’t share.
+
+| Dimension | Score | My evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | The “Weekend fun money: cap $___” note at 19–24s gets at how a good week turns into extra spending for me, but the $10 student setup feels removed from why I’m behind on savings. |
+| Scroll-stopping power | 3/5 | At 0–2s, the matching $10 bills and opposite moods caught my eye, but “Sam’s had a great month” didn’t immediately feel like it was about me. |
+| Retention incentive | 4/5 | “Who spends more?” at 0–4s gave me a prediction to test, and Sam’s eye-roll at 4–6s made me want to see if she was wrong. |
+| Payoff | 3/5 | The “SPENT MORE” tag at 9–12s and split receipts at 14–19s answered the spending question for the students, not for the roommates who opened the story. |
+| Saveability | 2/5 | The blank cap at 19–24s is a useful reminder, but there’s nothing to revisit when I’m deciding what number goes in the blank. |
+| Shareability | 2/5 | “Great mood this week... we’re doomed. Cap first?” at 24–28s feels more like a confession than something helpful I’d send a friend. |
+| Originality | 4/5 | “The less happy spent more only on practical stuff” at 14–19s was a more surprising turn than just “happy people spend too.” |
+| Visual experience | 4/5 | At 12–19s, the blank receipts filling side by side let me spot the treats-versus-practical split without keeping track of a list in my head. |
+
+**Total: 60/100.** I stopped and stayed, but I wouldn’t save or send it.
+======== JUDGE 3
+1. **At 2 seconds:** I saw two people with $10 each, one having a great month and one having a rough one. I got that I was supposed to guess who’d spend more, but it didn’t immediately feel like a question about my family’s money.
+2. **By 5 seconds:** Alex’s “I need a treat” bubble gave me an easy pick, then Sam’s “Retail therapy” eye-roll made me suspect Sam would be the one to spend more.
+3. **Scroll:** Watched to the end. The empty receipts at 12 seconds kept me around to see what they’d fill up with.
+4. **Question and payoff:** I wanted to know who spent more and what they bought. The happier students spent more overall, while the less happy ones spent more on practical stuff. That answered my question; the blank weekend cap didn’t give me much I could use.
+5. **Spine:** Commit ≈2s (“Who spends more?”); tension ≈5s (“Retail therapy”); reveal ≈10s (happier students spent more), with a second reveal at ≈16s (treats vs. practical purchases); mirror ≈21s (Sam sets a weekend fun-money cap).
+6. **Unfinished:** I never learn what made Alex’s month rough or Sam’s great. The receipts are labeled as examples, and I don’t see what either roommate actually spends or whether Sam sticks to the cap.
+7. **Last 3 seconds:** A little amused by “we’re doomed,” then I felt like it was meant for somebody else. Sending it to my spouse would feel like a sideways “we need to rein in spending,” not a helpful tip.
+8. **DM:** Nobody. I’d talk to my spouse about what we can actually spend this weekend rather than send the roommate joke.
+
+| Dimension | Score | What I saw |
+|---|---:|---|
+| Audience relevance | 3/5 | At 19–24s, “Weekend fun money: cap $___” speaks to a choice we make, but the Reel never gets as far as how much we can spare. |
+| Scroll-stopping power | 2/5 | At 0–2s, two moods and two $10 bills look like a quiz, not something I need to stop for. |
+| Retention incentive | 4/5 | At 12–14s, the empty receipts give me a concrete reason to stay after I already know who spent more. |
+| Payoff | 3/5 | At 14–19s, the treats-versus-practical split adds a real twist, but I never see how the roommates’ weekend turns out. |
+| Saveability | 1/5 | At 19–24s, “cap $___” gives me a reminder but no way to fill in the blank. |
+| Shareability | 2/5 | At 24–28s, “Great mood this week... we’re doomed” works as roommate banter, but I wouldn’t use it to start a money conversation with my spouse. |
+| Originality | 4/5 | At 9–12s, “The happier ones spent more” flips the retail-therapy guess I’d just made. |
+| Visual experience | 4/5 | At 12–19s, watching both receipts fill side by side is what makes the second reveal click for me. |
+
+**55/100. Doesn’t pass my Stranger Test:** I had a reason to finish, but not a strong reason to stop, save, or send.
+======== JUDGE 4
+1. **At 2 seconds:** Two people have the same $10, but one’s had a good month and the other hasn’t. I’d pause because I know the “rough day, I deserve a treat” feeling after daycare pickup, and I want to see if my guess is wrong.
+2. **By 5 seconds:** Alex’s “I need a treat” bubble has popped up, and Sam rolls her eyes and says, “Retail therapy.”
+3. **Watched to the end.**
+4. **What I was waiting for:** Does the person having a rough month actually spend more? The study answer surprised me: the happier students spent more overall, but the less happy students spent more on practical stuff. The receipts answered my follow-up—“On what?”—better than the punchline did.
+5. **Spine:** Commit ~2s (pick who spends more); tension ~5s (Sam’s eye-roll makes Alex seem like the obvious pick); reveal ~9s (happier students spent more), with the receipt twist ~14s; mirror ~19s (set a weekend fun-money cap).
+6. **Unfinished:** The roommates make me expect to see what *they* do with their $10. I get illustrative receipts and Sam’s plan to set a cap, but I never see what either roommate actually spends.
+7. **Last 3 seconds:** A small laugh at “we’re doomed,” not sadness. Sending it would say I’m trying to make a weekend budget decision with my partner before we’re already out spending.
+8. **I’d send it to my partner:** “Before Saturday: can we pick a takeout-and-coffee cap after daycare comes out? I’m more likely to say ‘sure, why not’ when we’re having a good weekend.”
+
+| Dimension | Score | What I saw |
+|---|---:|---|
+| Audience relevance | 4/5 | At 19–24s, “Weekend fun money: cap $___” is a decision I can make after bills clear. |
+| Scroll-stopping power | 3/5 | In the opening 0–4s, the matching $10 bills and opposite moods give me a quick bet, though “Sam’s had a great month” alone wouldn’t stop me. |
+| Retention incentive | 4/5 | At 4–6s, “Retail therapy” makes Alex look like the obvious answer, so I want to see if Sam has it backward. |
+| Payoff | 3/5 | At 14–19s, the receipts make the spending split click, but they’re labeled illustrative, so I still don’t know what Sam and Alex actually did. |
+| Saveability | 2/5 | At 19–24s, “cap $___” is useful, but I don’t need to reopen the Reel to remember it. |
+| Shareability | 4/5 | At 19–24s, the blank cap gives me a concrete decision to text my partner about before Saturday. |
+| Originality | 4/5 | At 14–19s, the less-happy group spending more on practical items is the part I wouldn’t have guessed. |
+| Visual experience | 4/5 | At 14–19s, the side-by-side receipts let me see treats versus necessities without having to reread the study card. |
+
+**Total: 69/100.**
+======== JUDGE 5
+1. **At 2s:** Two roommates, the same $10, opposite moods. I’d pause to guess who spends more. My money’s on Alex, who looks like they’ve had a rough month.
+2. **By 5s:** Alex’s “I need a treat” bubble gets a “Retail therapy” eye roll from Sam. Now I want to see if Sam eats her words.
+3. **Watched to the end.**
+4. **What I was waiting for:** Who spends more, and on what? The happier students spending more caught me off guard, and the receipts made the treat-versus-practical split click. The weekend cap felt more like a tip than an ending.
+5. **Spine:** Commit ~2s (“Who spends more?”); tension 4–6s (Sam’s eye roll); reveal 9–12s (happier students spend more), then 14–19s (receipt split); mirror 19–24s (weekend cap).
+6. **Unfinished:** The students answer the spending question, but Sam and Alex never actually buy anything or settle on a cap. I don’t see what changes for them that weekend.
+7. **Last 3s:** A little amused. Sending it says I’m still up for Friday plans; I just want us to pick a number before one drink turns into three stops.
+8. **DM to my roommate:** “Before Friday drinks turn into dinner and a second bar: $60 each?”
+
+| Dimension | Score | What I saw |
+|---|---:|---|
+| Audience relevance | 4/5 | The 19–24s “Weekend fun money: cap $___” sticky note fits the kind of spending decision my roommate and I make every Friday. |
+| Scroll-stopping power | 3/5 | At 0–4s, the matching $10 bills and “Who spends more?” chip give me a quick bet, but “Sam’s had a great month” alone wouldn’t stop me. |
+| Retention incentive | 4/5 | Sam’s “Retail therapy” eye roll at 4–6s makes me want to see her proven wrong, and the empty receipts at 12–14s give me a reason to stay after the first reveal. |
+| Payoff | 3/5 | The receipts at 14–19s answer what each group spent more on, but the blank cap at 19–24s leaves the roommates’ story hanging. |
+| Saveability | 2/5 | I can use “Weekend fun money: cap $___” at 19–24s, but I don’t need to reopen the Reel to remember it. |
+| Shareability | 4/5 | The “Cap first?” share screen at 24–28s gives me a natural way to suggest a budget to my roommate before Friday plans. |
+| Originality | 4/5 | “The happier ones spent more” at 9–12s flips the retail-therapy assumption I’d just made. |
+| Visual experience | 4/5 | At 14–19s, I can see the difference between the two receipts as they fill in, before I even finish reading the labels. |
+
+**Total: 69/100.**

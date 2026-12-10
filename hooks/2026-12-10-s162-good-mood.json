@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-10-s162-good-mood",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Study Reel S162 (Contrast-pair). Polman (2025), 'Do happy people shop more? A replication-extension field study on spending', Marketing Letters 36:1029-1040, doi 10.1007/s11002-025-09794-2 (open access, full text read). 350 US undergraduates recruited, 339 picked up $10, 307 reported back a week later (the sample behind every result). General happiness rated 1-5 before learning about the money. Happier people spent more (beta = 0.200, 95% CI 0.090-0.310); the link was positive for ordinary-to-indulgent purchases (rated 4.03+ of 7) and negative for practical ones (2.34 or less): the less happy spent more on practical items. Correlational; students; $10; self-reported. Sam and Alex are an illustrative example; the tip is ours, not the study's. Voice: speaker labels (\"Alex:\", \"Sam:\") were skipped by the voice in take 1, so the lines are attributed by the speech bubbles on screen instead; speed 1.2 to land under 30 s. Fix round (Gate 3 fresh check 1): the $10 stakes and 'and on what?' moved into the spoken opening; '307 students got ten real dollars' became 'A study tracked 307 students' (307 is who reported back; 339 picked up the money); 'only' dropped; the tip names good weeks.",
+ "scenes": [
+  {
+   "text": "Same free ten bucks. Sam's had a great month, Alex hasn't. [curious] Who spends more, and on what?"
+  },
+  {
+   "text": "[teasing] \"Retail therapy,\" Sam says."
+  },
+  {
+   "text": "A study tracked 307 students. [surprised] The happier ones spent more."
+  },
+  {
+   "text": "[amused] \"Who needs therapy now?\""
+  },
+  {
+   "text": "[curious] But watch what they bought. Mostly treats. The less happy spent more on practical stuff."
+  },
+  {
+   "text": "[warm] \"Okay. A fun-money number, good weeks too.\" \"Deal.\""
+  },
+  {
+   "text": "Send this to your roommate before Friday."
+  }
+ ]
+}

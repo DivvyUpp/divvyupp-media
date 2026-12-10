@@ -1,0 +1,78 @@
+S160 Gate 3 fresh check, round 1 (a fresh grader-model call, gpt-6.2-sol; given the contact sheets of the final video, the cover, the spoken words with times, the study row + source details, the draft caption, PLAYBOOK Contrast-pair + V2 rules, the README house rules and the S10-person payoff).
+
+**Overall verdict: FAIL — hold at Gate 3.** The opening works visually, but the payoff turns “when not working” into “after 5 p.m.,” the cover omits the result, and the required blind test of the final opening plus frame 0 is not documented.
+
+## 1. House rules — FAIL
+
+The stills show layout and visible states. They cannot establish the 0.5–1 s animation cadence, exact word sync, mood bounces, a one-frame cursor tap, or whether the build uses `Headline` from `reelkit.tsx`.
+
+| Still | Finding |
+|---|---|
+| **0.0 s** | Both people, both salaries, and the desk question are readable immediately; neither face gives away the answer. The entire spoken headline, “Maya makes $55K,” is already sharp. Keep the question instant, but animate the spoken headline on its word timings. |
+| **2.0 s** | “Jordan” is sharp and the next word is blurred; his salary is still readable on the card. No collision. The main composition is unchanged from frame 0; check first-three-second animation in playback. |
+| **4.2 s** | The clock is a meaningful addition. The question chip keeps the premise readable while the headline builds. No visible overlap. |
+| **6.8 s** | Jordan’s expression and chat bubble change the scene. The bubble is illustrative dialogue, not a study quote; the persistent label makes that distinction. |
+| **9.0 s** | The two bubbles fit. The headline runs the end of Jordan’s quote into “Maya” on the same line, muddying the speaker change. Split the headline at the quote boundary. |
+| **10.5 s** | The headline is entirely blurred at the handoff. The sample card is already populated, so the screen isn’t empty, but the top reading beat is. The card also looks washed out during its entrance; check the readable hold. |
+| **11.5 s** | The sample card is legible. The headline says `29,000` while the card says `29,138`; mark the first as approximate or use the same number. |
+| **13.6 s** | The notification cards sit flush against the sample card, without a gutter. The two phone cards are otherwise recognizable UI and their labels fit. |
+| **15.0 s** | The `?` card is populated and the prompt is legible. The participant label has disappeared just before the result; the generic study banner is all that remains. |
+| **16.9 s** | The slider dots are level, but Maya beams while Jordan looks unhappy. The faces imply Maya wins, and the equal dots imply two observed scores. Neither is what the aggregate result establishes. |
+| **19.0 s** | The hours pill fits and adds information. The faces and sliders still send conflicting signals. |
+| **20.5 s** | The dialogue bubble replaces the result cards; it isn’t an empty beat. This is a new question, but too late to serve as the midpoint rehook. |
+| **22.0 s** | `At work / 9 to 5` and `After work / evenings, weekends` turn work status into a schedule. The headline also puts the quoted question and the study answer in the same block. |
+| **23.0 s** | `Happier` replacing `?` is a clear state change. But `After five`, `After work`, and “outside work” are not interchangeable; both characters are also still depicted at their desks. |
+| **24.5 s** | The offer card is populated, and `OUR TIP, NOT THE STUDY’S` is visible. The faint hours and salary placeholders are the weakest-contrast text on the card. |
+| **26.5 s** | The hours highlight makes the priority clear. Both rows fit; no clipping. |
+| **27.5 s** | The share UI fits and names Sam, who is weighing an offer. The citation and caption chip are already visible while the button still says `Send`; house order is tap, **then** citation. |
+| **29.6 s** | `Sent` confirms a state change, not a cursor tap on the last word. Verify the tap in playback. The reported last-eight-frame return to frame 0 meets the loop requirement. |
+| **Cover** | It’s a separate design and the content fits the cover crop band. It has the hook **but no result**. “29,138 workers’ phones answered” is not a result or an accurate description of the respondents. Add an aggregate result and label the pair illustrative if you keep them. |
+
+No visible emoji, green, white-on-white text, or share-card overflow. No obvious top or bottom safe-zone breach. Check the right phone-card edge at **13.6–19.0 s** against the exact `x < 905` boundary below y=1150; it sits close enough that the contact sheets cannot certify clearance. Check font sizes and the tap/citation hold on the full-size export.
+
+## 2. Numbers and claims — FAIL
+
+| Claim | Check |
+|---|---|
+| **Maya $55K; Jordan $140K; 2 p.m. / 2:00 PM** — screen, voice, caption, cover | **Supported as illustration.** The pay and time match the row. The study cannot tell who wins between these two fictional coworkers at 2 p.m. Jordan’s money claim and Maya’s lunch bet work as dialogue, not findings. |
+| **29,000 / 29,138 employed US adults; 1.8 million+ reports** — voice, screen, caption | **Counts supported.** `29,000` is a reasonable rounding; say “about” when the exact count is also on screen. The larger number counts **reports**, not people, and neither total should be presented as the analytic sample for every result. |
+| **Phone prompts; “How do you feel right now?”; Very bad–Very good** — screen, voice, caption | The question and scale are supported; the voice paraphrases the question acceptably. `At random moments` is not established by the supplied row or source details; verify it against the primary write-up or remove it. The cover and share preview should refer to employed US adults, not a measured count of phones. |
+| **“At work, higher earners were no happier”** — screen, voice, caption | Supported **as an overall result**: no reliable difference, not proof of equal scores and not a finding that Maya was happier. Put “overall” with the claim and remove the visual suggestion of individual study scores. |
+| **“They worked more hours”** — screen, voice, caption | Supported as an association. The supplied materials don’t establish that the hours analysis used all 29,138 participants or all 1.8 million+ reports. Don’t imply that it did. |
+| **“After five”; “9 to 5”; “After work / evenings, weekends”** — screen, voice, caption | **Unsupported as definitions of the comparison.** The study compares **working vs. not working**, not before vs. after 5 p.m. The caption’s “almost every activity except work” also goes beyond the supplied evidence. Its closing “only outside work” needs “overall” or should be cut, given the top-income exception. |
+| **About $200K; top 3% above $200K** — caption | Supported as approximate subgroup descriptions. Say that higher income was associated with slightly lower at-work happiness below about $200K, while the top 3% were modestly happier at work. Don’t turn “only” into a claim about every possible subgroup. |
+| **Mean age 32; 64% women** — caption | **Fail.** Neither number is in the allowed row or the supplied source details. Delete both. The correlational, self-selected app-user, non-peer-reviewed author-write-up, and illustrative-example caveats are supported. |
+| **Tip, citation, and promo** | Weekly hours next to salary is the row’s tip, properly attributed to the publisher on screen and in the caption. The `1` and `2` are list order, not study figures. Killingsworth, title, Happiness Science, and 2025 match. The beta offer is separate promotional copy; verify it separately. The first-comment link can’t be confirmed from the draft. |
+
+## 3. Contrast-pair rules
+
+| Check | Verdict |
+|---|---|
+| **(a) Two-person opening** | **FAIL** — the contrast is right, but the binding format calls for one opening sentence naming both people and asking the shared question; the voice uses separate salary fragments and a later question. |
+| **(b) Frame 0 shows both people and stakes, not who wins** | **PASS** — both coworkers, both salary cards, and the desk question are readable with sound off; neither is favored. |
+| **(c) Familiar pair / recipient** | **PASS** — coworkers are recognizable, and the friend weighing an offer is a specific, relevant recipient. |
+| **(d) Early and midpoint rehooks, both paid off** | **FAIL** — the opening question lands at 5.4–5.9 s, after the binding by-5 mark. Jordan’s boast and Maya’s bet add tension, but the midpoint prompt describes the method rather than renewing the question; the next spoken question is at 19.7 s. |
+| **(e) Helpful send line, no insult** | **PASS** — it gives a friend something useful to consider before taking an offer. |
+| **(f) 25–30 seconds** | **PASS** — 29.97 s, with the return to frame 0 reported. |
+| **(g) Concrete, correctly attributed tip** | **PASS** — the card shows weekly hours and salary, the caption says to write them side by side, and both label the move as ours. |
+| **(h) Every claim carries its own sample** | **FAIL** — the total is established for the study, not separately for the hours analysis or the subgroup claims; the named sliders also make a group result look like two individual observations. |
+| **(i) Evidence label on screen** | **FAIL as placed** — the six-word banner does say `CORRELATIONAL`, but `employed US adults` appears on the earlier method card, not beside the result. Use a short payoff label such as `Correlational · employed US adults`. |
+
+**Guess-test gate: not cleared.** The recorded Gate 1 guess was wrong, so Gate 1 passed. There’s no Create-stage or Gate 3 verdict supplied. I’ve seen the result and cannot count as a blind reader. Test the final opening line and frame 0 with a fresh reader who hasn’t seen the script, cover, result, or study name. Record the guess and verdict; a correct guess fails even at low confidence.
+
+## 4. Payoff comparison
+
+**OTHER** — “Try one shared account, just for shared bills” gives the recipient and sender a specific thing to do together; “Hours first” is useful but less immediately collaborative.
+
+## 5. Must-fix and nice-to-haves
+
+**Must-fix**
+- Replace the clock-based finding everywhere with **working vs. not working**. State the overall at-work result as **no reliable difference**, and make the visuals show a group comparison rather than an individual winner or measured Maya/Jordan scores.
+- Tighten the opening into the required paired question by 5 s. Add a genuine midpoint rehook whose answer is the supported result. Clear and record the required blind gates; don’t substitute Gate 1 for Gate 3.
+- Put the study population and correlational qualifier beside the payoff. Keep total counts attached to the study description unless the source verifies them for the specific analysis. Remove unapproved demographics and unsupported method/activity wording; fix the phone-count copy.
+- Fix the headline handoff and quote boundaries, add spacing between the touching cards, and put both **hook and result** on the cover.
+- Put the citation after the send tap. Before sign-off, verify the word-timed `Headline` implementation, visual cadence, tap timing, readability, and exact safe zones on the actual export.
+
+**Nice-to-haves**
+- Say the move as plainly as the caption does: **“Write weekly hours next to salary.”**
+- Make the share preview carry that useful action rather than repeating the opening question and sample count.
