@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 1,
+   "sender_look": 2,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who's expecting a bonus",
+    "message": "This made me think of your bonus lol. Apparently keeping it quiet can make treating your family feel better?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "nobody",
+   "message": ""
+  },
+  {
+   "to": "A friend who's expecting a bonus",
+   "message": "This made me think of your bonus lol. Apparently keeping it quiet can make treating your family feel better?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "tell_someone",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

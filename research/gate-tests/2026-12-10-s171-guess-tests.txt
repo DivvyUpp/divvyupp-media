@@ -1,0 +1,10 @@
+S171 guess tests (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (gpt-6.2-sol, no tools), given only the opening line and 'It is about a real study and ends with a suggestion.'
+Actual: the group told to keep the $10,000 private got more happiness from their gifts (b = -0.23 for public) and donations (b = -0.32) than the group told to share it; amount spent on others unchanged (198 people, 3,083 purchases; exploratory).
+
+Gate 1 (Research p3, research/gate-tests/2026-12-10-p3-guess-tests.txt): opening without a question; WRONG (neither more generous; medium; did not name who was happier) -> pass.
+
+1) Create, before voice (binding; the final opening line after Gate 2 D and the cold review). Opening: "Two coworkers, same $10,000 bonus. One tells everyone, one tells nobody. Who enjoys giving more?"
+**My guess (low confidence):** The coworker who kept the bonus quiet enjoyed giving some of it away more. The idea is that when nobody knows about the windfall, giving feels more like a choice and less like an obligation.
+
+**Suggested takeaway:** Next time you get a windfall, try sharing some of it without announcing the bonus and see how it feels.
+Verdict: RIGHT (the quiet coworker enjoys giving more; low confidence) -> FAIL. A right guess at any confidence fails (rule 9). Reel dropped before the voice; not reworded to hide it.

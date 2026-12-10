@@ -1,0 +1,218 @@
+S171 cold review (advice, not pass/fail): five audience judges as separate fresh grader-model calls, each given only script B + shot plan and the reviewer sections of VIEWER-FIRST.md (Stranger Test, Scorecard, Non-negotiable rules).
+
+VIDEO (about 30 s, vertical). Spoken words, with what is on screen:
+0.0 s  On screen from frame 0: headline "Two coworkers, a surprise $10,000 each. One announces it, one stays quiet. Both treat their families. Who's happier with what they gave?" (words sharpen as spoken). Small label "ILLUSTRATIVE PAIR · REAL STUDY". Two illustrated women (Maya left, Dani right), neutral faces, each under an identical white card "BONUS · $10,000", a stack of wrapped gift boxes at each one's feet, an orange "?" between them. By 5 s: chip "Tells everyone" + three phone notification bubbles over Maya; chip "Tells nobody" + a lock over Dani; gift stacks grow; the "?" bounces.
+VOICE: Two coworkers, a surprise ten thousand dollars each. One announces it, one stays quiet. Both treat their families. Who's happier with what they gave?
+~5.5 s A card: "Given to others" with two equal bars, "the same".
+VOICE: Here's the twist: they gave the same.
+~7 s  Maya's group chat card fills: "Drinks on Maya!" with heart reactions and "+12 replies". Maya grins.
+VOICE: Maya's group chat explodes. "Drinks on Maya!"
+~9.5 s A bank notification over Dani: "Paid · Mom's car repair". A lock icon, "Tells no one". Dani smiles.
+VOICE: Dani pays for her mom's car repair. Tells no one.
+~12 s A phone prompt card: "How happy does this purchase make you?" with a 1-5 scale; both gift stacks get a "?" tag.
+VOICE: Then every gift gets one question: how happy did this make you?
+~15 s Result card: "Joy from gifts and donations": row "Kept it private: more", row "Told everyone: less", row "Amount given to others: no change". Evidence label "exploratory · 198 people · randomized" and the line "Each was given $10,000 in an experiment". Dani's face brightens; Maya's turns confused.
+VOICE: Across a hundred ninety-eight people, the quiet group got more joy from their gifts and donations.
+~20 s Maya, frustrated, bubble: "So telling everyone cost me?"
+VOICE: Maya stares at her phone. "So telling everyone cost me?"
+~22 s Card "What the study tested": 1. Keep the news to yourself. 2. Give from it quietly.
+VOICE: That's what the study tested: when a bonus lands, keep the news to yourself and give from it quietly.
+~27 s A phone share sheet: "Bonus plan: treat people, just don't post it" to "Jess · bonus coming", a tap on Send. Small at the bottom: "Stenlund, Guo, Rights, Dwyer & Dunn 2024 · Communications Psychology · Full study in the caption".
+VOICE: Send this to the friend with a bonus coming.
+
+=== JUDGE 1
+## Judge 1 — Stranger test: Fail
+
+We both earn well, and we still ask each other where the money went. The $10,000 gets my attention. The Reel keeps me long enough to answer its question, but it doesn’t give me a reason to save it or send it.
+
+- **At 2 seconds:** I understood that two coworkers got the same surprise $10,000. The headline told me I was supposed to guess whether the one who announced it or the one who stayed quiet felt better about what she gave.
+- **By 5 seconds:** The matching bonus cards were still there, but Maya had a “Tells everyone” chip and phone notifications, Dani had a “Tells nobody” chip and a lock, and both gift stacks had grown. I could see the difference in who knew, not yet a difference in what they gave.
+- **Why I’d keep watching:** At 5.5s, “they gave the same” ruled out my easy guess that one person simply gave more. I wanted to see what difference telling people made.
+- **Exact scroll-away: 22s.** I got the answer at 15s. At 20s, “So telling everyone cost me?” made me think I’d see what that actually cost Maya. At 22s, I got a rule instead. That’s where I swipe.
+- **Why I’d save it:** I wouldn’t. “Keep it quiet” is easy to remember, and there’s nothing here I’d pull up the next time we decide what to do with extra money.
+- **Who I’d send it to / exact DM:** nobody
+
+## Payoff and story spine
+
+**Payoff: 3/5.** “Same amount given, more joy in the private group” is a real answer and a mildly surprising one. But the story shows Maya getting “Drinks on Maya!” texts and Dani paying for her mom’s car repair. Those are different experiences, so the illustration made me wonder whether *what* they paid for mattered too.
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 0s | Two identical bonuses, opposite choices about telling people, and a question I can guess at. |
+| Tension | 5.5s | They gave the same amount, so who felt better about giving is still open. |
+| Reveal | 15s | The private group got more joy from gifts and donations without giving more. |
+| Mirror | 22s | “When a bonus lands” asks me to apply the result to my own life, but skips the decision my partner and I would actually have to make together. |
+
+**Premise set up but never explained:** The hook says both women treat their families, but only Dani’s family gift is shown. Maya’s chat shows people expecting drinks; it never shows what she gave her family.
+
+**What’s left unfinished:** Maya asks whether telling everyone “cost” her, but we never see whether she bought the drinks, felt pressured to spend, or regretted a particular gift. The group result answers who reported more joy; it doesn’t finish Maya’s story or explain why she felt worse.
+
+**Last three seconds, watching through for the panel:** Mild irritation, not sadness. The share card says “just don’t post it,” which is narrower than “tells nobody,” and it picks a recipient for me. If I sent this to my partner, it would sound like a sideways comment about how we handle money. It would mostly expose our own argument, not help us have it.
+
+## Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | The surprise $10,000 at 0s gets me thinking about our money, but the question is who enjoyed giving more, not how we ended up wondering where the money went. |
+| Scroll-stopping power | 4/5 | At 0–2s, the matching $10,000 cards and “Who’s happier with what they gave?” give me a specific question to guess at. |
+| Retention incentive | 3/5 | At 5.5s, “they gave the same” rules out the obvious explanation, but by 12s I’m waiting for the survey result rather than wondering what happens to either woman. |
+| Payoff | 3/5 | At 15s, “Kept it private: more” answers the hook, but the 20s “So telling everyone cost me?” never gets a concrete answer for Maya. |
+| Saveability | 1/5 | At 22s, “Keep the news to yourself” and “Give from it quietly” are easy to remember without reopening the Reel. |
+| Shareability | 1/5 | At 27s, “Bonus plan: treat people, just don’t post it” would sound like unsolicited advice to a friend or a dig at my partner. |
+| Originality | 4/5 | At 15s, the result separates how much people gave from how much they enjoyed giving, a distinction I didn’t expect. |
+| Visual experience | 4/5 | The notification bubbles and lock make the public/private split readable by 5s, and the equal bars at 5.5s make clear what didn’t change. |
+
+**Weighted score: 55/100.** It passes the stop and keep-watching questions for me, but neither the save nor the send test.
+=== JUDGE 2
+## Judge 2 — 49/100 · Fails the Stranger Test
+
+**I’d scroll at 0:10.** The $10,000 bonus gets me to stop. Then Maya gets “Drinks on Maya!” and Dani pays for her mom’s car repair. Now I’m wondering whether they feel differently because they gave differently, not because one told people. That’s where I lose trust in the comparison.
+
+- **At 0:02:** I understood that two coworkers got the same surprise $10,000, one went public and one stayed quiet, and I was being asked which felt better about giving. I didn’t think this was going to help me keep more of my next bonus.
+- **By 0:05:** The identical bonus cards were still there, but Maya had a “Tells everyone” chip and phone notifications, Dani had a “Tells nobody” chip and a lock, and both gift piles had grown.
+
+### Stranger Test
+
+1. **Why stop?** A surprise $10,000 is an amount I can immediately picture landing in my account, and the opening asks me to pick a winner.
+2. **Why keep watching?** At 0:05.5, “they gave the same” briefly makes me want to know whether telling people changes how giving feels even when the amount is equal. The drinks-versus-car-repair comparison loses me.
+3. **Why save?** I wouldn’t. “Keep it quiet” is easy to remember, and there’s nothing I’d pull back up when deciding how much of a bonus to save versus give.
+4. **Why send, and to whom?** Nobody. The suggested recipient is a friend with a bonus coming, but sending it would sound like an unsolicited “don’t brag” or a confession about how I handle my own money.
+
+**Exact DM and recipient:** nobody.
+
+**Last three seconds, on the full watch:** Mild embarrassment. The mock send makes me picture a friend reading it as “I make good money and still don’t feel good about what I do with it.” It would mostly expose my own situation, not help theirs.
+
+### Spine and payoff
+
+| Beat | Second | What lands |
+|---|---:|---|
+| Commit | 0:00 | “Who’s happier with what they gave?” gives me a winner to pick. |
+| Tension | 0:05.5 | “They gave the same” takes the amount off the table as the obvious answer. |
+| Reveal | 0:15 | The quiet group reports more joy from giving; the amount given shows no change. |
+| Mirror | Missing | At 0:27 I’m told who to send it to, but I don’t get a moment where I recognize my own behavior. |
+
+**Payoff: weak, 2/5.** I get the winner, but not an explanation of what made the difference feel real for these two people. The opening says both treat their families, but Maya’s only example is a group-chat drinks offer; I never see whom she actually treats. Then Maya asks, “So telling everyone cost me?” The group result answers which group reported more joy, not what Maya personally lost or why. Her story ends with her staring at her phone, and the Reel moves straight to advice.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | The surprise $10,000 at 0:00 puts me in a real windfall decision, but the 0:22 advice is about who to tell, not how much to keep. |
+| Scroll-stopping power | 4/5 | At 0:00, matching $10,000 cards and “Who’s happier with what they gave?” give me an immediate stake and a prediction to make. |
+| Retention incentive | 3/5 | “They gave the same” at 0:05.5 buys another few seconds, but by 0:09.5 drinks and a parent’s car repair give me a competing explanation. |
+| Payoff | 2/5 | The 0:15 “more” versus “less” card names the winner, but the 0:20 “So telling everyone cost me?” goes beyond what that group result tells me about Maya. |
+| Saveability | 1/5 | The 0:22 card gives me “Keep the news to yourself” and “Give from it quietly,” which I can remember without reopening the Reel. |
+| Shareability | 1/5 | At 0:27, “Bonus plan: treat people, just don’t post it” sounds like I’m policing Jess’s behavior before she’s done anything. |
+| Originality | 3/5 | The 0:15 distinction between enjoying the giving more and giving no more money is the one result I didn’t already expect. |
+| Visual experience | 3/5 | The 0:05.5 equal bars help me rule out dollar amount, but the 0:15 result card shows only “more” and “less,” so I can’t see how big the difference was. |
+=== JUDGE 3
+## Judge 3 — 48/100 · Fails the Stranger Test
+
+**I’d scroll at 0:16.** The $10,000 catches me because on one salary, that’s enough to build a cushion *and* help family. I stay to see whether telling people changes how much the women give or how they feel about it. The answer lands at 0:15. Once I’ve read “Kept it private: more,” I don’t need the rest.
+
+- **At 0:02:** I understand from the headline and matching cards that two coworkers got $10,000 each, one told people and one didn’t, and I’m supposed to guess who felt better about what she gave.
+- **By 0:05:** Maya has phone notifications and a “Tells everyone” chip; Dani has a lock and a “Tells nobody” chip. Both gift stacks grow and the question mark bounces. I see their choices split, but not a consequence yet.
+
+**Payoff: weak, 2/5.** “They gave the same” at 0:05.5 is the part that surprises me. At 0:15, the study result answers the headline question, but “more” and “less” don’t tell me whether the difference was big enough to care about. Then Maya asks the question I’d actually stick around for—“So telling everyone cost me?”—and the video gives me advice instead of explaining what, if anything, the attention changed for her.
+
+**What’s unexplained or unfinished:** We never learn why the coworkers got surprise bonuses; the reveal tells us where the *study participants’* money came from, not where Maya and Dani’s came from. Dani pays for her mom’s repair, but Maya’s chat says “Drinks on Maya!” and we never see what she gave her family or whether she paid for the drinks. The study card closes the comparison, but Maya’s story ends with her confused, not with us seeing what the experience cost her beyond the general “less joy” result.
+
+| Spine beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 0:00 | Two equal windfalls and opposite choices give me a comparison I want resolved. |
+| Tension | 0:05.5 | Equal giving rules out the obvious answer that one felt better because she gave more. |
+| Reveal | 0:15 | The private group reported more joy from gifts and donations. |
+| Mirror | 0:27, attempted | The share sheet supplies “Jess · bonus coming,” but I don’t think of a real person I’d send it to. |
+
+**Save:** No. “Give quietly” is easy to remember, and there’s nothing I’d reopen when deciding how much I can afford to give.
+
+**Recipient and exact DM:** nobody
+
+**Last three seconds, if I stay:** A little sad. The “bonus coming” contact makes me think about how much breathing room $10,000 would buy us. Sending it would mostly expose that I’m thinking about money we don’t have, or sound like I’m telling someone else to keep their good news quiet.
+
+### Scorecard
+
+| Dimension | Points | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | At 0:00, $10,000 and “Both treat their families” hit a real nerve for me, but the choice on offer is who to tell, not how much I can give without draining our cushion. |
+| Scroll-stopping power | 4/5 | At 0:00, the matching $10,000 cards and “Who’s happier with what they gave?” make me pause to pick a winner. |
+| Retention incentive | 3/5 | At 0:05.5, “they gave the same” keeps me watching for the emotional difference, though the lock and the noisy group chat already hint at the winner. |
+| Payoff | 2/5 | At 0:15, “Kept it private: more” answers who felt better without saying by how much, and Maya’s “So telling everyone cost me?” at 0:20 goes unanswered in her story. |
+| Saveability | 1/5 | At 0:22, “Keep the news to yourself” and “Give from it quietly” are memorable enough that I don’t need to save the Reel. |
+| Shareability | 0/5 | At 0:27, “treat people, just don’t post it” sounds like unsolicited advice to anyone I actually know. |
+| Originality | 4/5 | The equal bars at 0:05.5 followed by different joy ratings at 0:15 separate how much you give from how giving feels, which I hadn’t considered. |
+| Visual experience | 4/5 | The equal bars at 0:05.5 and the split result at 0:15 let me see what stayed the same and what differed without having to untangle the narration. |
+=== JUDGE 4
+## Judge 4 — Parent juggling childcare and household bills
+
+**I’d scroll at 00:07**, when “Drinks on Maya!” takes over the screen. I stopped for the $10,000 and the question about helping family. The group chat makes me think I’m about to watch an obvious lesson about people asking for money. I wouldn’t make it to the result in a normal scroll.
+
+- **At 00:02:** I understood that two coworkers got the same surprise bonus, both used some of it on family, and only one told people about the money. The question was who felt better about giving.
+- **By 00:05:** Maya had a “Tells everyone” chip and phone notifications; Dani had a “Tells nobody” chip and a lock. Both gift piles grew, and the question mark bounced. I saw their choices split, but not the consequences yet.
+- **Payoff: 3/5 — modest.** At 00:15, the finding that the quiet group enjoyed giving more *without giving more* is a real answer. But I still don’t know why, and “just don’t post it” at 00:27 sounds like a different rule from keeping the windfall private.
+- **Save:** No. There’s one takeaway I can remember without reopening the Reel.
+- **Send to / exact DM:** nobody
+- **Last three seconds:** A little sad, honestly. “Jess · bonus coming” assumes I’ve got someone in mind, and I don’t. If I sent it anyway, it would mostly reveal that I’m thinking about how far a bonus would go in my own house—or sound like I’m telling someone else to keep quiet about theirs.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 00:00 | Same money, different disclosure: who feels better about giving? |
+| Tension | 00:07 | “Drinks on Maya!” is the first consequence of telling, but Maya is grinning, so it doesn’t yet feel like a cost. |
+| Reveal | 00:15 | The private group reported more joy from giving, with no change in the amount given to others. |
+| Mirror | 00:22 | “When a bonus lands” asks me to picture making the same choice myself. |
+
+The illustrative coworkers’ surprise bonus never gets a reason; the experiment explains where the **participants’** money came from, not why Maya and Dani got bonuses. The opening also says **both** treat their families, but I only see Dani do it: “Drinks on Maya!” is a group-chat reaction, not Maya’s family gift. And when Maya asks, “So telling everyone cost me?” at 00:20, we cut away from her. The study result answers **which group felt better**, but Maya’s story never shows what she actually gave, what felt worse about it, or how it ended for her.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 3/5 | At 00:09.5, “Paid · Mom’s car repair” feels like a real family expense, even if a surprise $10,000 is far from my usual bill juggling. |
+| Scroll-stopping power | 3/5 | At 00:00, “a surprise $10,000 each” catches my eye, but the long headline takes a moment to get to the question I’m meant to care about. |
+| Retention incentive | 2/5 | The equal bars at 00:05.5 briefly make me wonder what changed, but “Drinks on Maya!” at 00:07 makes the direction feel predictable. |
+| Payoff | 3/5 | At 00:15, “Kept it private: more” and “Amount given to others: no change” answer the opening question, but Maya’s “So telling everyone cost me?” at 00:20 never gets a story-level answer. |
+| Saveability | 1/5 | The two steps at 00:22 amount to “keep it private and give quietly,” which I can remember without saving it. |
+| Shareability | 1/5 | The 00:27 DM, “Bonus plan: treat people, just don’t post it,” reads like unsolicited advice, and I don’t have a Jess waiting on a bonus. |
+| Originality | 3/5 | At 00:15, the distinction between enjoying generosity more and giving more is the one thing I hadn’t already guessed. |
+| Visual experience | 3/5 | The equal bars at 00:05.5 make the amount comparison instant, but the grin over Maya’s chat at 00:07 doesn’t help me see why giving might feel worse for her. |
+
+**Weighted score: 47/100. Stranger Test: fail.** The money gets me to pause, but the story loses me before the answer, and I wouldn’t save or send it.
+=== JUDGE 5
+## Judge 5 — 59/100 · Doesn’t pass the Stranger Test
+
+I’m a few years into my career and earning six figures. A bonus is relevant to me, and I’d stop for the question of whether telling people changes how it feels to spend it. **I’d scroll at 0:16.** The result card has answered “who’s happier?”, and I don’t see a reason to stay for the advice.
+
+- **At 0:02:** I understand that two coworkers each got a surprise $10,000, one tells people and the other doesn’t, and I’m supposed to guess who feels better about what she gave. I don’t yet know what either woman bought.
+- **By 0:05:** The identical setups have split visually: Maya gets a “Tells everyone” chip and three phone notifications; Dani gets “Tells nobody” and a lock. The gift stacks grow and the question mark bounces. I see the difference in disclosure, not a difference in what they gave.
+- **Payoff: 3/5.** The quiet group enjoying its gifts more *without giving more* is a result I didn’t expect. But the study card answers the comparison while the two-woman story leaves me guessing about what Maya actually gave.
+- **Save:** No. “Keep the bonus quiet” is easy to remember, and there’s nothing I’d need to look up again before bonus day.
+- **Recipient and exact DM:** nobody
+- **Last three seconds, on a full watch:** Mild irritation. The staged send to “Jess · bonus coming” feels like the Reel assigning me a recipient. I’m not sad; sending it would mostly expose that I’m thinking about my own bonus and might sound like I’m telling a friend to keep theirs quiet.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 0:00 | “Who’s happier with what they gave?” gives me a specific question to stay for. |
+| Tension | ~0:05.5 | “They gave the same” takes away the easy explanation that one felt better because she gave more. |
+| Reveal | ~0:15 | The result card says the private group got more joy, with no change in the amount given. |
+| Mirror | ~0:27 | “Jess · bonus coming” asks me to map the result onto a real friend, but the Reel has to tell me whom to think of. |
+
+**Unexplained premise:** The opening says both women treat their families and then says they gave the same. Dani pays for her mom’s car repair, but “Drinks on Maya!” is a group-chat message, not a shown purchase for Maya’s family or even a bill she pays. I can’t tell what makes the two gifts equal.
+
+**Unfinished story:** Maya asks, “So telling everyone cost me?” and the Reel cuts to advice. I never see what Maya gave, how she felt about that specific gift, or how her story ends beyond a frustrated reaction. The bonus itself doesn’t need a backstory—the opening labels the pair illustrative.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | The surprise “BONUS · $10,000” at 0:00 frames a decision I could face: who to tell when a bonus lands. |
+| Scroll-stopping power | 4/5 | At 0:00, “Who’s happier with what they gave?” makes the two identical $10,000 cards a comparison I want answered. |
+| Retention incentive | 3/5 | At ~0:05.5, “they gave the same” keeps me watching for the result, but “Drinks on Maya!” at ~0:07 makes me wonder whether I’m seeing a gift or just chat reactions. |
+| Payoff | 3/5 | At ~0:15, “Kept it private: more” answers the study question, but the Reel never shows a gift from Maya that matches the one Dani makes at ~0:09.5. |
+| Saveability | 2/5 | The ~0:22 card boils down to “Keep the news to yourself” and “Give from it quietly,” which I can remember without bookmarking. |
+| Shareability | 1/5 | At ~0:27, “Bonus plan: treat people, just don’t post it” sounds like unsolicited advice to a coworker, not a DM I’d send. |
+| Originality | 4/5 | At ~0:15, the distinction between more joy and no change in the amount given is the one thing I wouldn’t have guessed. |
+| Visual experience | 3/5 | The equal bars at ~0:05.5 clarify the comparison, but the chat at ~0:07 and the paid repair at ~0:09.5 show different kinds of events rather than two comparable gifts. |

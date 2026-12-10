@@ -58,6 +58,37 @@
      "path": "runlog/2026-12-10/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-10T17:25:00-05:00",
+   "finished_at": "2026-12-10T17:45:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "C09 first paycheck (content-playbook concept 09) is borderline at Gate 2 (34.3 twice; bar 40): your call, not built. S171 (quiet bonus, Stenlund 2024) dropped: the pre-voice guess test was right (rule 9). Nothing queued.",
+   "outputs": [
+    {
+     "label": "Hypotheses",
+     "path": "hypotheses/2026-12-10.md"
+    },
+    {
+     "label": "C09 card",
+     "path": "hypotheses/2026-12-10-c09.md"
+    },
+    {
+     "label": "S171 card",
+     "path": "hypotheses/2026-12-10-s171.md"
+    },
+    {
+     "label": "S171 guess tests",
+     "path": "research/gate-tests/2026-12-10-s171-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-10/preflight-create-p3.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

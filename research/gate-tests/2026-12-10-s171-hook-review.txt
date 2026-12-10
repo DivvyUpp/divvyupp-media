@@ -1,0 +1,63 @@
+S171 hook review, 2026-12-10 pass 3 (two blind persona reviewers, separate fresh grader-model calls, gpt-6.2-sol; each saw only the 8 lines).
+
+1. Two coworkers, same $10,000 bonus: one tells everyone, one tells nobody, and both buy everyone gifts. Who enjoys it more?
+2. Same $10,000 bonus, same gifts for everyone: Maya posts every one, Dani tells no one. Whose gifts make her happier?
+3. She tells the whole group chat about her $10,000 bonus, he tells nobody, and they both spend it on gifts. Who gets more joy out of giving?
+4. Same bonus, same presents: one coworker posts every gift, the other keeps it secret. Who feels better about it?
+5. Two coworkers, a surprise $10,000 each, both treat their families: one announces it, one stays quiet. Who's happier with what they gave?
+6. Same $10,000, same generous plan: she announces it to everyone, he keeps it to himself. Whose giving feels better?
+7. Two friends land the same $10,000 bonus and both treat everybody, but only one tells anyone. Which one enjoys it more?
+8. Two coworkers, same $10,000 bonus, same gifts for everyone: one tells everyone, one tells nobody. Who gets more out of it?
+
+Reviewer 1 (32F, two-income couple ~$165K, year-end bonus in January; best friend just got a big tax refund):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | Would telling my coworkers about my January bonus make it more fun or just awkward? | Whether sharing bonus news changes how it feels to spend it on other people. | Nobody |
+| 2 | SCROLL | Wait, she's posting a picture of *every* gift? | Whether posting your generosity on Instagram makes giving less satisfying. | Nobody |
+| 3 | STOP | Would the group chat make me more excited to give, or would I start feeling like I had to? | How telling your friends about a windfall changes the experience of giving. | My best friend who just got the big tax refund |
+| 4 | SCROLL | Keeps the gifts secret, or keeps the bonus secret? | Something about posting presents versus giving privately. | Nobody |
+| 5 | STOP | Would I enjoy treating my family more if they didn't know how much extra money I'd gotten? | Whether announcing a windfall changes how it feels to treat your family. | My partner |
+| 6 | SCROLL | What's the “generous plan”? Am I supposed to know already? | A generic comparison of public and private generosity. | Nobody |
+| 7 | STOP | Would I tell my best friend about my bonus the way she told me about her refund? | Whether sharing good money news makes treating people more fun. | My best friend who just got the big tax refund |
+| 8 | SCROLL | Gets more *what* out of it? | Whether telling people about your bonus changes the payoff of giving gifts. | Nobody |
+
+**Top two**
+
+**3.** “The whole group chat” puts me in a scene I can picture, and it makes me wonder what I'd actually do in January.  
+**7.** It immediately makes me think of my best friend's refund, and “which one enjoys it more?” gives me a clear reason to keep watching.
+=========
+Reviewer 2 (29M, early-career software engineer $128K, bonus every March; older sister posts what she buys):
+| # | STOP or SCROLL | the question in my head | what I think it's about at 2 seconds | who I'd send it to (a specific person) or nobody |
+|---|---|---|---|---|
+| 1 | STOP | Would I enjoy my March bonus more if I kept the number to myself? | Whether telling coworkers about a bonus changes how it feels to spend it on other people | Nobody—I’m not starting the bonus conversation at work. |
+| 2 | STOP | Is posting the gift part of the fun for my sister? | Whether sharing what you bought makes giving more satisfying | My older sister, with “okay but what’s your answer?” |
+| 3 | SCROLL | Wait, is the point telling the group chat or spending the whole $10K? | A comparison between a public and a private bonus spender | Nobody |
+| 4 | STOP | Would my sister enjoy giving the same gift as much if she never posted it? | Posting your gifts versus keeping the giving private | My older sister |
+| 5 | STOP | Would I tell my family what the bonus was or just treat them? | Whether announcing a windfall changes how it feels to share it with family | My older sister, before my March bonus hits |
+| 6 | SCROLL | What’s the “generous plan,” exactly? | Some kind of public-versus-private giving experiment | Nobody |
+| 7 | SCROLL | Tells anyone about the bonus, or about treating everybody? | Friends handling the same bonus differently, but I’m not sure how | Nobody |
+| 8 | SCROLL | “Gets more out of it” how—more joy, more credit, what? | A bonus-disclosure comparison with a vague payoff | Nobody |
+
+**Top two**
+
+**4** — I get the contrast instantly, and “posts every gift” makes me think of my sister before the question is even over.  
+**5** — Treating family makes it a real March decision for me: do I mention the bonus or just pick up the tab?
+
+Both STOP: #1 and #5. Built: #1's pair and question ("Two coworkers, same $10,000 bonus ... Who enjoys giving more?"), #5's "treat their families" in script B.
+
+V2 opening check (the same two personas, fresh calls; opening of script B + frame-0 and 0-5 s plan):
+FRAME 0 (on screen from the first frame, readable muted): headline at the top "Two coworkers, a surprise $10,000 each. One announces it, one stays quiet. Both treat their families. Who's happier with what they gave?" (words sharpen as they are spoken). Small label "ILLUSTRATIVE PAIR · REAL STUDY". Two illustrated women side by side, both neutral faces, each under an identical white card "BONUS · $10,000". A small stack of wrapped gift boxes at each one's feet. An orange "?" between them.
+BY 5 SECONDS: at "announces it" a chip "Tells everyone" pops over the left woman with three phone notification bubbles; at "stays quiet" a chip "Tells nobody" with a closed lock pops over the right woman; at "treat their families" the gift stacks grow; at the question the "?" bounces. At about 5.5 s a card drops in: "Given to family & friends: the same" with two equal bars.
+VOICE (first 6 s): "Two coworkers, a surprise ten thousand dollars each. One announces it, one stays quiet. Both treat their families. Who's happier with what they gave? Here's the twist: they gave the same."
+
+1. Two coworkers each got a surprise $10K. One tells people, one keeps it quiet. I’m guessing it’s about whether telling people changes how you feel about sharing the money.
+2. One got a “Tells everyone” label and phone alerts; the other got “Tells nobody” and a lock. Both gift piles grew, then the graphic showed they gave the same amount.
+3. I’d send it to my best friend who just got the big tax refund. With my January bonus coming, I’d ask her, “Did you tell anyone what you got?”
+4. **STOP.** If they gave the same amount, did telling people make the gift feel more like an obligation?
+=========
+1. Two coworkers each get a surprise $10K. I’m guessing it’s about whether telling people about the money changes how good it feels to share it.
+2. One gets a “Tells everyone” label and phone notifications; the other gets “Tells nobody” and a lock. Both gift piles grow, and the question mark bounces.
+3. Nobody yet. It makes me think of my older sister because she posts what she buys, but I’d want to hear what the study actually found before sending it.
+4. **STOP** — If they gave the same amount, did keeping the bonus quiet actually make giving feel better?
+=========
+Note: reviewer 2's keep-watching question already leaned to the private side ("did keeping the bonus quiet actually make giving feel better?").

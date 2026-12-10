@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A coworker who just got a bonus",
+    "message": "Huh, apparently keeping your bonus quiet might make spending it on someone else feel better."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A coworker who just got a bonus",
+   "message": "Huh, apparently keeping your bonus quiet might make spending it on someone else feel better."
+  },
+  {
+   "to": "nobody",
+   "message": ""
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "tell_someone"
+ ],
+ "instruction": 2.0
+}
