@@ -117,6 +117,15 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Grader calibration:** C07 and C19 scored 55.7 experience at Gate 3, C08 42.9; none was sent. No change to the
   read (weak skip predictor, no sends predictor).
 
+## Update 2026-12-10 (72 h reads)
+- **Refuted twice: the budgeting-app complaint lane.** 2026-12-07-x01-paying-to-feel-bad (solo complaint: skip 53.1%,
+  0 sends on 174 reached, watch 0.23) and 2026-12-07-x03-constant-fixing-couple (same complaint as couple tension: skip
+  43.6%, 0 sends on 165 reached, watch 0.19). The couple framing took ~10 points off skip, but neither left the first
+  test batch. Pooled reach is ~340, so this is a strong signal, not a rule (maturity: promising). Drop the lane and
+  x01's couple re-cut. Neither was gated, so no grader calibration.
+- **Early read (d1, 12.7 h): 2026-12-09-c08-49-a-day** 0 sends and 4.2 saves/1k on 474 reached, skip 36.2%, watch 0.34
+  of 47.6 s. Too early for a verdict; read at 72 h on 2026-12-12.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a
