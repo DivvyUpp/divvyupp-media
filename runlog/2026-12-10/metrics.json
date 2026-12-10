@@ -1,0 +1,35 @@
+{
+ "run": "metrics",
+ "date": "2026-12-10",
+ "attempts": [
+  {
+   "started_at": "2026-12-10T05:54:40-05:00",
+   "finished_at": "2026-12-10T05:56:44-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Read 20 Reels from the last 8 days via Windsor (Windsor reported a cached copy; numbers moved since yesterday's read). Followers: 10 (unchanged). Non-follower views yesterday: 554. read_d1 for 2026-12-09-c08-49-a-day at 12.7 h (0 sends on 474 reached, 601 views, skip 36.2%); read_72h (by post date, about 61-69 h old) for 2026-12-07-x01-paying-to-feel-bad (0 sends, 189 views, skip 53.1%) and -x03-constant-fixing-couple (0 sends, 179 views, skip 43.6%). Filled media_id 17925311247458300 for 2026-12-09-c08-49-a-day (shortcode Dgvns22BzWu). Still no Windsor row for 2026-12-04-c06-she-earns-more (Dgh3hDXOcj2) or the archived c01-fair-split and a35-pay-order. TikTok/YouTube are added by the 06:05 run.",
+   "outputs": [
+    {
+     "label": "Instagram numbers",
+     "path": "metrics/2026-12-10.json"
+    },
+    {
+     "label": "Experiment log",
+     "path": "experiment-log.csv"
+    },
+    {
+     "label": "Followers",
+     "path": "followers.csv"
+    },
+    {
+     "label": "Queue (media_id)",
+     "path": "queue.json"
+    },
+    {
+     "label": "Run log",
+     "path": "runlog/2026-12-10/metrics.json"
+    }
+   ]
+  }
+ ]
+}
