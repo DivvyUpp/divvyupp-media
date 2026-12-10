@@ -1,0 +1,45 @@
+{
+ "run": "research",
+ "date": "2026-12-10",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-10T05:58:00-05:00",
+   "finished_at": "2026-12-10T06:23:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Gift obligation (\"it's only $50 a person\" at the family gift exchange) is now at 2 orgs at 3x+ (Ramsey 8.4x/5.5x/4.9x, Vivian Tu 3.6x), one short of proof; added as seasonal explore #25 on the C02 frame. 'Can I afford it?' verdict titles don't break out (2 of 24 at 3x+). Studies S160 and S162 pass Gate 1 (3 of 5 pitches failed). Removed the refuted income-gap bet (old #1).",
+   "blocker": "Partial only on sources: Gump's 60 monthly Super Searches are used up until 2026-12-28 (nothing bought; free top_hooks and analyses used instead), and S146 is still blocked by Wiley's 403.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-10.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-10-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-10-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-10.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-10/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

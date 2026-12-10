@@ -1,0 +1,31 @@
+Blind guess tests, research 2026-12-10 pass 1 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools, research/experience-grader MODEL), given only the opening line and "it is about a real study and ends with a suggestion".
+
+S160
+Opening: Same team, same office. Maya makes $55K. Jordan makes $140K. At 2 p.m. on a Wednesday, at their desks, who's happier?
+Guess: My guess: Jordan, on average—the study found that higher earners reported better in-the-moment well-being, though salary alone can’t tell you who’s happier at 2 p.m. I’d guess the suggestion was to pursue higher pay if it buys you more security and choices, but not to count on a raise alone to make your workday happier. Confidence: low on the ending; the study sounds like Matthew Killingsworth’s 2021 *Experienced well-being rises with income, even above $75,000 per year*.
+Actual: At work, no reliable difference (below $200K higher pay went with slightly lower happiness at work); the higher earner's edge appears only outside work.
+Verdict: WRONG (reader said Jordan, the higher earner, is happier at his desk; low) -> guess test passed
+
+S161
+Opening: Two sisters, both married with kids. Priya earns $150K, more than her husband. Jess works part-time for $40K. Who carries more of the family's 'remember everything' job?
+Guess: My guess: both sisters carry more of the “remember everything” work than their husbands, but their salaries alone don’t tell us which sister carries more. The suggestion is to split ownership of whole tasks—including noticing, planning, and following up—not just who does them. Confidence: medium on the takeaway, low on the exact source; it might be Allison Daminger’s *The Cognitive Dimension of Household Labor* (2019).
+Actual: Earning more cut women's physical housework but not their cognitive load: both carry it.
+Verdict: RIGHT (reader said both sisters carry it; salary doesn't decide it; medium) -> FAIL (gate1-fail guessable)
+
+S162
+Opening: Two roommates each get a free $10 to spend on anything this week. Sam's been in a great mood all month. Alex has been in a funk. Who ends up spending more?
+Guess: My guess: Alex spends more—the study found that people made to feel sad were willing to pay more for the same item, especially when they were focused on themselves. The suggestion is to put off nonessential purchases when you’re feeling down. Medium confidence: the likely study is *Misery Is Not Miserly: Sad and Self-Focused Individuals Spend More* (Cryder et al., 2008).
+Actual: The happier one (Sam) spent more, mostly on treats; on practical items the less happy spent more.
+Verdict: WRONG (reader said Alex, the one in a funk, spends more, naming Cryder et al. 2008; medium) -> guess test passed
+
+S163
+Opening: Two friends shop for the same car loan. Ana sends every application in one week. Ben spreads his over a month, and his credit score dips a few points. Two years later, is Ben more likely to fall behind on payments?
+Guess: My guess: no—Ben wasn’t more likely to fall behind over the next two years, even though his score dipped. The suggestion was to do your auto-loan shopping within 14 days so multiple hard inquiries are more likely to count as one. Confidence: low; I don’t recognize the study.
+Actual: Only if Ben was already high-risk (+8% default); no change for low-risk borrowers.
+Verdict: RIGHT on the main direction (reader said no, Ben wasn't more likely to fall behind, and named the 14-day move; low). The high-risk exception is a detail, not the twist -> FAIL (gate1-fail guessable; low still fails)
+
+S164
+Opening: A judge gives a divorcing couple joint custody instead of handing the kids to Mom full-time. Five years on, whose paycheck changed?
+Guess: My guess: Five years later, Mom was earning more under joint custody than she would have with sole custody, while Dad’s earnings hadn’t changed much. The likely suggestion was to consider sharing custody more evenly so both parents have time to build their careers. Confidence: low; I can’t reliably name the study from the opening alone.
+Actual: His went up; hers didn't measurably change.
+Verdict: WRONG (reader said Mom earns more; low) -> guess test passed
