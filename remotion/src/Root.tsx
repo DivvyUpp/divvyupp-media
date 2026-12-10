@@ -49,8 +49,11 @@ import {D01, D02, D03, D04, D05, P01, F01} from './DRanked';
 import {C06, C06Cover, C06Raccoon, END_C06} from './C06SheEarnsMore';
 import {A32PutBack, A32Cover, END_A32} from './A32PutBack';
 import {X25Bachelorette, X25Cover, END_X25} from './X25Bachelorette';
+import {E25GiftExchange, E25Cover, END_E25} from './E25GiftExchange';
 import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 import {C08FortyNine, C08FCover, END_C08F} from './C08FortyNine';
+import {S162GoodMood, S162Cover, END_S162} from './S162GoodMood';
+import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -164,8 +167,14 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S44Cover" component={S44Cover} durationInFrames={1} {...V}/>
   <Composition id="X25Bachelorette" component={X25Bachelorette} durationInFrames={END_X25} {...V}/>
   <Composition id="X25Cover" component={X25Cover} durationInFrames={1} {...V}/>
+  <Composition id="E25GiftExchange" component={E25GiftExchange} durationInFrames={END_E25} {...V}/>
+  <Composition id="E25Cover" component={E25Cover} durationInFrames={1} {...V}/>
   <Composition id="A07Upgrade" component={A07Upgrade} durationInFrames={END_A07} {...V}/>
   <Composition id="A07Cover" component={A07Cover} durationInFrames={1} {...V}/>
   <Composition id="C08FortyNine" component={C08FortyNine} durationInFrames={END_C08F} {...V}/>
   <Composition id="C08FCover" component={C08FCover} durationInFrames={1} {...V}/>
+  <Composition id="S162GoodMood" component={S162GoodMood} durationInFrames={END_S162} {...V}/>
+  <Composition id="S162Cover" component={S162Cover} durationInFrames={1} {...V}/>
+  <Composition id="S160Desk" component={S160Desk} durationInFrames={END_S160} {...V}/>
+  <Composition id="S160DeskCover" component={S160DeskCover} durationInFrames={1} {...V}/>
 </>);

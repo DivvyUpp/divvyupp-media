@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-10-e25-gift-exchange",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "lane": "explore",
+ "note": "Explore #25 (backlog row 25; research/2026-12-10.md findings 1 and 4; pain-language 2026-12-10 'it's only $5'). C02's frame (income gap, a fun optional cost someone else proposes with a minimizing line, options ranked worst to best, our ranking) on two SISTERS and the family gift exchange. Artifact format, ~37 s. Illustrative numbers, re-checked: $50 a person x 11 people to buy for = $550. Illustrative take-home per workday: Claire $540, Nina $180 (Claire earns 3x): $550 = about 1 day of Claire's pay, about 3 of Nina's ($550/$540 = 1.02; $550/$180 = 3.06). 3) buy for everyone, stay quiet: Nina spends $550. 2) skip it: $0, called cheap. 1) one text: draw names (one gift each); everyone privately texts Claire their max; the lowest max is the cap: $40 (illustrative private maxes $100, $75, $60, $40). Nina spends $40, not $550, saving $510, and never says why. Ranking is ours (labelled on screen).",
+ "scenes": [
+  {
+   "text": "[excited, quick pace] \"Gift exchange! Only fifty a person!\" Claire texts the family."
+  },
+  {
+   "text": "[upbeat, quick pace] Her sister Nina counts eleven people to buy for: five-fifty."
+  },
+  {
+   "text": "[upbeat, quick pace] Claire earns that in a day. Nina takes three."
+  },
+  {
+   "text": "[upbeat, quick pace] Three ways, worst to best. In the best, Nina never says \"I can't afford it.\""
+  },
+  {
+   "text": "[upbeat, quick pace] Three: buy for everyone, say nothing."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: skip it, and get called cheap."
+  },
+  {
+   "text": "[upbeat, quick pace] One is a single text: \"Let's draw names. Everyone texts Claire their max, privately. Lowest max is the cap.\""
+  },
+  {
+   "text": "[upbeat, quick pace] Claire: \"Love it!\" Cap: forty dollars."
+  },
+  {
+   "text": "[upbeat, quick pace] Nina spends forty, and never says why."
+  },
+  {
+   "text": "[warm, quick pace] Send this to your sister before names are drawn."
+  }
+ ]
+}
