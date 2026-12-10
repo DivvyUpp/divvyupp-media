@@ -1,0 +1,8 @@
+C09 guess test (information only for the Artifact format, PLAYBOOK Artifact item 3)
+
+Opening of A2 (the script that would have been voiced; no voice was made, Reel not built), fresh grader-model call, given only the opening line + 'it ends with a checklist':
+1. Estimate my take-home pay and build a budget around it.
+2. Set my 401(k) contribution high enough to get the full employer match.
+3. Automate a payday transfer to an emergency fund.
+4. Keep living on my old budget. Twist: the raise builds wealth, not a pricier lifestyle. Confidence: low.
+Verdict: names steps 1-3 roughly (match, automate, emergency fund) but guesses step 4 as 'keep living on my old budget'; the real fourth step is the opposite (a guilt-free allowance). Low confidence. Wrong on the reveal; information only.

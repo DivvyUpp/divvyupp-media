@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 27.1,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 1,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who just started a new job",
+    "message": "Thought of you with the new job. I like the ‘fun money without tracking every dollar’ bit."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who just started a new job",
+    "message": "The fun-money part is actually useful. No spreadsheet required."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "a friend who just started a new job",
+   "message": "Thought of you with the new job. I like the ‘fun money without tracking every dollar’ bit."
+  },
+  {
+   "to": "A friend who just started a new job",
+   "message": "The fun-money part is actually useful. No spreadsheet required."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 4.0
+}

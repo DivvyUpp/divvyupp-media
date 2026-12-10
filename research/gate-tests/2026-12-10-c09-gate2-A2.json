@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 34.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just got a new job",
+    "message": "Saw this and thought of your new job. The employer match bit is worth checking before your first paycheck."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who just got a new job",
+    "message": "Congrats again! This made me think of you—especially the bit about checking the 401(k) match before your first paycheck."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend who just got a new job",
+   "message": "Saw this and thought of your new job. The employer match bit is worth checking before your first paycheck."
+  },
+  {
+   "to": "A friend who just got a new job",
+   "message": "Congrats again! This made me think of you—especially the bit about checking the 401(k) match before your first paycheck."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "story",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

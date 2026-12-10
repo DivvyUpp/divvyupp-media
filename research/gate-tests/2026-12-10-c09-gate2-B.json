@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 11.4,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My younger cousin who just got their first job",
+    "message": "This made me think of your new job. The guilt-free spending part is actually pretty smart."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 5,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "My younger sibling who just got their first full-time job",
+    "message": "This is a pretty solid first-paycheck checklist. I like that it actually tells you to keep some fun money."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My younger cousin who just got their first job",
+   "message": "This made me think of your new job. The guilt-free spending part is actually pretty smart."
+  },
+  {
+   "to": "My younger sibling who just got their first full-time job",
+   "message": "This is a pretty solid first-paycheck checklist. I like that it actually tells you to keep some fun money."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 5.0
+}
