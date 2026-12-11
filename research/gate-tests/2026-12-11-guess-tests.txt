@@ -1,0 +1,28 @@
+Blind guess tests, research 2026-12-11 pass 1 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools, research/experience-grader MODEL), given only the opening line and "it is about a real study and ends with a suggestion". Pitches P1-P5 = S175-S179 (research/gate-tests/2026-12-11-pitches.md).
+
+P1
+Opening: Friday night, same couch. She pays to rent the new release; he puts on the movie he loved last month. Which of them has the better night?
+Guess: The guy rewatching his favorite may have just as good a night; people underestimate how much they'll enjoy repeating an experience. Suggestion: revisit an old favorite before paying for something new. Confidence: medium
+
+P2
+Opening: Two couples, and in both he earns far more than she does. One couple knows each other's exact pay; the other only roughly. In which home does his bigger paycheck also mean he spends more on himself?
+Guess: The higher-earning man spends more on himself when the couple knows each other's pay only roughly; the link is weaker when both know exact amounts. Suggestion: tell each other what you earn and agree a personal-spending budget. Confidence: medium
+
+P3
+Opening: Both of them have a few thousand in savings and a credit card balance at 20%. Her bank app spells out what carrying both is costing her; his says nothing. A month later, who has paid more off the card?
+Guess: She did; people shown the cost paid down more of their card balance. Suggestion: bank apps should show the dollar cost of carrying both. Confidence: medium
+
+P4
+Opening: Same windfall, same interest rate, and both can also keep the money in a normal account. Her goal account charges 10% if she dips in early; his won't let him touch it at all until the date he picks. Who puts more of the windfall away?
+Guess: He does; more went into the account that blocked early withdrawals entirely than the 10%-penalty one. Suggestion: lock away money you can afford not to touch. Confidence: high
+
+P5
+Opening: Two neighbours, both stretched thin. Out of nowhere, one gets $2,000 with no strings attached; the other gets nothing. Fifteen weeks later, which one feels better about her money?
+Guess: The neighbour who got $2,000 didn't feel noticeably better about her finances than the one who got nothing. Suggestion: predictable, ongoing support beats a lump sum. Confidence: low
+
+Verdicts:
+S175 (P1 O'Brien 2019): actual = rewatching enjoyed as much as new, yet most pick new. Reader named it (medium) -> RIGHT -> FAIL
+S176 (P2 Bellue, Doepke & Tertilt 2026): actual = income share buys spending share only where income isn't fully known. Reader named it (medium) -> RIGHT -> FAIL
+S177 (P3 Batista et al. 2026): actual = the cost message did not change repayment (AUD$1,383 vs $1,364, p = 0.162). Reader said she paid more (medium) -> WRONG -> guess test passed; gate1-pass
+S178 (P4 Beshears et al. 2020): actual = 56.0% into the no-withdrawal account vs 38.9% into the penalty one. Reader named it (high) -> RIGHT -> FAIL
+S179 (P5 Jaroszewicz et al. 2024): actual = cash recipients felt WORSE (psych -0.13 SD, health -0.14 SD). Reader said "no better" (low): short of the twist -> guess test passed; gate1-fail on the Stranger Test (sample fit, no study move, misreadable as "cash aid harms")

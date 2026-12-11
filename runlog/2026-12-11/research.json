@@ -1,0 +1,44 @@
+{
+ "run": "research",
+ "date": "2026-12-11",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-11T05:57:00-05:00",
+   "finished_at": "2026-12-11T06:25:30-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Friend-group money (explore #24) has no 3x+ Shorts on the watchlist (only 4 titles in 90 days: missing data, not a failed format). The partner money red-flag verdict breaks out at 2 orgs (NerdWallet up to 61.2x, Ramsey 14.7x), so it is an idea needing proof. Study bank: S177 (a bank's cost message didn't change card repayment, 124,251 customers) passes Gate 1; S175, S176 and S178 were guessed; S179 fails on fit; S146 is still blocked on Wiley. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-11.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-11.csv"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-11-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-11-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-11/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
