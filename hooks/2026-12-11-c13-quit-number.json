@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-c13-quit-number",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 13, 'How expensive is it to quit your job?' (calc; illustrative), Artifact format. Your Career Freedom Number: 1 essentials $5,000; 2 debt payments $2,000; 3 savings she won't skip $1,000 (the playbook's 'minimum savings'); required take-home $8,000 a month; 4 cut commitments by $2,000 (here: a car loan of $800 that ends in June + a smaller place saving $1,200 when the lease is up; 800 + 1,200 = 2,000): new target $6,000 a month; 2,000 x 12 = $24,000 a year. Told as a scene: Nina closes a listing she loves because it pays less; her friend Sam asks what the next job actually has to pay. Hook review: both personas stopped on the playbook line ('You might not hate your job as much as you hate that you can't afford to leave it') and 'one number'; Gate 2: A 15.7 fail, B fail, rewrites as scenes A2 47.2 / B2 45.7 pass; cold review (5 judges): make the $2,000 cut concrete. Voice and words: remotion/public/c13quit.wav, remotion/src/words_c13quit.json. Fix round after fresh check 1 (84/100): the spoken promise now names the result ('the lowest take-home your next job can pay').",
+ "scenes": [
+  {
+   "text": "[wry, quick] Nina doesn't hate her job. She hates that she can't afford to leave it."
+  },
+  {
+   "text": "[tired, quick] She closes a job listing she loves. It pays less."
+  },
+  {
+   "text": "[curious] Her friend Sam texts: \"What does the next job actually have to pay you?\""
+  },
+  {
+   "text": "[upbeat, fast] Four steps find the lowest take-home your next job can pay. Step four buys freedom without a raise."
+  },
+  {
+   "text": "[upbeat, fast] Essentials, five thousand. Debt payments, two thousand. Savings, one thousand."
+  },
+  {
+   "text": "[fast] Eight thousand a month, take-home. [deflated] Nina: \"That's what I make now.\""
+  },
+  {
+   "text": "[playful] Step four. Sam: \"Your car loan ends in June. Eight hundred. A smaller place, twelve hundred.\""
+  },
+  {
+   "text": "[excited] Now the next job only has to pay six thousand. Nina reopens the listing."
+  },
+  {
+   "text": "[warm, confident] Twenty-four thousand a year she no longer needs."
+  },
+  {
+   "text": "[warm, fast] Do this before your next job search. Send it to the friend closing listings that pay less."
+  }
+ ]
+}

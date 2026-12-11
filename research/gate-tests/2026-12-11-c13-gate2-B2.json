@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who wants out of their job but worries about taking a pay cut",
+    "message": "Made me think of that job you were looking at. The take-home math is useful, even if ‘just cut $2k a month’ is doing a lot of work here."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who wants to leave their job but keeps ruling out lower-paying roles",
+    "message": "This made me think of that job you liked. The ‘what do I actually need to take home?’ question seems useful, even if cutting $2k a month is a stretch."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who wants out of their job but worries about taking a pay cut",
+   "message": "Made me think of that job you were looking at. The take-home math is useful, even if ‘just cut $2k a month’ is doing a lot of work here."
+  },
+  {
+   "to": "My friend who wants to leave their job but keeps ruling out lower-paying roles",
+   "message": "This made me think of that job you liked. The ‘what do I actually need to take home?’ question seems useful, even if cutting $2k a month is a stretch."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "tell_someone"
+ ],
+ "instruction": 3.0
+}

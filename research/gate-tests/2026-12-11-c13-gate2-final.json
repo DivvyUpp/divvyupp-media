@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who keeps passing on jobs they like because they pay less",
+    "message": "This made me think of that job you liked. Have you figured out what you'd actually need it to pay?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who passed on a job they liked because it paid less",
+    "message": "This made me think of that job you liked. I hadn't thought about counting payments that are about to end."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who keeps passing on jobs they like because they pay less",
+   "message": "This made me think of that job you liked. Have you figured out what you'd actually need it to pay?"
+  },
+  {
+   "to": "A friend who passed on a job they liked because it paid less",
+   "message": "This made me think of that job you liked. I hadn't thought about counting payments that are about to end."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 2.0
+}

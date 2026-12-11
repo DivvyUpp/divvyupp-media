@@ -1,0 +1,102 @@
+{
+ "couple": {
+  "at_2s": "Nina wants out of her job, but taking a pay cut feels like something she can't afford. The Monday deadline and lower-paying listing make that clear before the opening line finishes.",
+  "by_5s": "The narration has placed us at 9 p.m. on Friday, which makes the Monday notification feel like a weekend takeover. The visual plan doesn't specify a new beat by 0:05; both the notification and the listing are already visible at 0:00.",
+  "scroll_at": "watched to the end",
+  "send_to": "A friend who just ruled out a job they wanted because the salary was lower.",
+  "dm": "Before you cross that role off, try the take-home check on this card. The pay cut might be smaller than the gap you actually need to cover.",
+  "ending_emotion": "Cautious hope. I like seeing Nina reopen the listing, but I don't know whether she can really free up $2,000 a month or whether the job clears her new minimum. Sending it would say I remembered the role my friend wanted and found a practical way to help them evaluate it.",
+  "score": 75,
+  "evidence": {
+   "Audience relevance": "4/5 \u2014 \u201cThat's exactly what I make now\u201d captures why a good income can still feel like a trap, though the example never shows how a two-income household would calculate one partner's minimum.",
+   "Scroll-stopping power": "4/5 \u2014 At 0:00, \u201cBoss: need this by Monday\u201d sits beside \u201cProduct lead - pays less,\u201d so I can see the trade-off before the opening line finishes.",
+   "Retention incentive": "4/5 \u2014 \u201cThe last one shows how much freedom she can buy without a raise\u201d gives me a specific reason to stay past the first total: I want to see what lowers it.",
+   "Payoff": "3/5 \u2014 \u201cNow the next job only has to pay six thousand\u201d answers the math question, but the script never shows what Nina can cut or whether the listing pays enough.",
+   "Saveability": "4/5 \u2014 The finished card held for a screenshot gives me a way to rerun the essentials, debt and savings calculation before my own job search.",
+   "Shareability": "4/5 \u2014 \u201cNina reopens the listing\u201d gives me a reason to send this to the friend who just dismissed a specific role, with a check they can run rather than generic encouragement.",
+   "Originality": "3/5 \u2014 \u201cWhat does the next job actually have to pay you?\u201d turns familiar budgeting math into a more useful job-search question.",
+   "Visual experience": "4/5 \u2014 The running take-home total changes from $8,000 to $6,000 on the same card, so I can see the effect of step four without doing the math in my head."
+  },
+  "fix": "Replace \u201cWhat if you cut two thousand a month of commitments?\u201d with one concrete change Nina can verify: \u201cYour $2,000 monthly debt payment ends in June. What if you start the new job after that?\u201d Show that line drop off the card so the $6,000 number feels earned."
+ },
+ "high": {
+  "at_2s": "The boss needs something by Monday, and the job that might get Nina out pays less. I recognize the bind: I earn well, but taking a pay cut doesn't feel like an option.",
+  "by_5s": "The narration has moved from Nina's bind to the Friday-night deadline. I can't tell what changes on screen by then: the notification and job listing are both visible in frame 0, and the next visual change isn't timed.",
+  "scroll_at": "watched to the end",
+  "send_to": "The former coworker who sent me a job listing she loved last week, then ruled it out because it paid less.",
+  "dm": "For that product lead role you sent me: before you rule it out, try the take-home math on this card. The pay cut might be smaller than it looks once you know what you actually need each month.",
+  "ending_emotion": "Cautious hope. I want to run my own numbers, but I don't buy that Nina can free up $2,000 a month just because Sam asks what would happen if she did.",
+  "score": 78,
+  "evidence": {
+   "Audience relevance": "5/5 \u2014 At about 28s, Nina's \u201cThat's exactly what I make now\u201d captures the problem: a good income can still leave you unable to take a lower-paying job.",
+   "Scroll-stopping power": "4/5 \u2014 At 0s, \u201cBoss: need this by Monday\u201d beside \u201cProduct lead - pays less\u201d makes the bind clear before the opening line finishes.",
+   "Retention incentive": "4/5 \u2014 The opening sets up the bind at 0\u20134s, the lower-paying listing adds tension around 8s, and \u201cThe last one shows how much freedom she can buy without a raise\u201d gives me a reason to wait for step four around 17s.",
+   "Payoff": "3/5 \u2014 Around 35s, the $8,000-to-$6,000 reveal makes the benefit concrete and Nina reopens the listing, but we never learn what she can actually cut or whether the listing meets her new floor.",
+   "Saveability": "4/5 \u2014 Around 43\u201345s, the finished \u201cYour Career Freedom Number\u201d card gives me a screenshot I could use to run my own numbers before a job search.",
+   "Shareability": "4/5 \u2014 Around 43\u201345s, \u201cthe friend who keeps closing listings that pay less\u201d mirrors the opening and points me to the coworker who just did that, so sending it feels helpful rather than confessional.",
+   "Originality": "3/5 \u2014 Around 39s, \u201ctwenty-four thousand a year she no longer needs from any employer\u201d gives familiar budgeting math a useful career angle.",
+   "Visual experience": "4/5 \u2014 Around 28\u201335s, the running \u201cnext job must pay\u201d total changing from $8,000 to $6,000 makes the reveal visible without asking me to do the subtraction."
+  },
+  "fix": "Replace Sam's hypothetical $2,000 cut with two specific changes Nina can make, and show when they take effect: \u201cWhen your lease ends in June, the smaller apartment saves $1,200 a month. Your $800 car payment ends that same month.\u201d Now the $6,000 number feels earned."
+ },
+ "single": {
+  "at_2s": "The Monday deadline and the lower-paying listing tell me Nina wants out, but taking a pay cut could put her household at risk.",
+  "by_5s": "The planned opening already shows the boss\u2019s notification and the listing together. By about 0:05, the narration adds that it\u2019s Friday at 9 p.m.; no new on-screen change is specified by then.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Frustration. I wanted to know whether a job I\u2019d normally rule out could work on one income; instead, the biggest expense cut just appears. Sending it would feel like telling a friend to cut spending without knowing what they can actually cut.",
+  "score": 60,
+  "evidence": {
+   "audience_relevance": "5/5 \u2014 At about 0:14, Sam asks, \u201cWhat does the next job actually have to pay you?\u201d, which is the question I need answered before I can risk trading down from our only salary.",
+   "scroll_stopping_power": "4/5 \u2014 At 0:00, \u201cBoss: need this by Monday\u201d beside \u201cProduct lead - pays less\u201d makes the trade-off visible before the opening narration finishes.",
+   "retention_incentive": "4/5 \u2014 Around 0:18, \u201cThe last one shows how much freedom she can buy without a raise\u201d gives me a specific reason to wait for step four, after the lower-paying listing sets up the tension.",
+   "payoff": "2/5 \u2014 Around 0:36\u20130:40, \u201cWhat if you cut two thousand a month of commitments?\u201d reveals the $6,000 floor without showing what Nina could cut, and reopening the listing doesn\u2019t tell me whether it clears that floor.",
+   "saveability": "3/5 \u2014 The final screenshot hold gives me three useful budget categories and a take-home target, but no way to turn the fourth step into a realistic number.",
+   "shareability": "0/5 \u2014 The closing \u201cSend it to the friend who keeps closing listings that pay less\u201d names a recipient, but I wouldn\u2019t send a friend advice that amounts to \u201cWhat if you spent $2,000 less?\u201d",
+   "originality": "3/5 \u2014 Near 0:41, \u201cThat\u2019s twenty-four thousand a year she no longer needs from any employer\u201d reframes a budget cut as a lower salary floor rather than just more savings.",
+   "visual_experience": "4/5 \u2014 The planned card changes the label \u201cnext job must pay\u201d from $8,000 to $6,000 take-home at the reveal, so I can see the consequence without doing the math."
+  },
+  "fix": "Replace the hypothetical $2,000 cut with a specific expense change Nina can realistically make, then compare her revised take-home floor with the listing\u2019s estimated take-home pay. Even if the listing still falls short, I get an answer I can use."
+ },
+ "parent": {
+  "at_2s": "I understand the bind before the narration finishes: her boss wants work by Monday, and the job she\u2019d rather take pays less. I want to know whether she can afford the pay cut.",
+  "by_5s": "The opening frame already shows the boss\u2019s message and the lower-paying listing. By 5 seconds, the narration has made the stakes clear\u2014she feels stuck because of money\u2014but the visual plan doesn\u2019t specify a new on-screen beat by then.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Frustrated. The $6,000 target sounds freeing until I realize the reel expects me to find $2,000 in monthly cuts without showing where they come from. Sending it to my partner would feel more like hinting that I want out of my job than sharing something we could use.",
+  "score": 62,
+  "evidence": {
+   "audience_relevance": "5/5 \u2014 \u201cShe hates that she can\u2019t afford to leave it\u201d names the problem I face when childcare and household bills put a floor under the salary I can accept.",
+   "scroll_stopping_power": "4/5 \u2014 At 0s, \u201cBoss: need this by Monday\u201d beside \u201cProduct lead - pays less\u201d makes the trade-off readable before the opening narration finishes (commit, 0\u20132s).",
+   "retention_incentive": "4/5 \u2014 Sam\u2019s \u201cWhat does the next job actually have to pay you?\u201d (tension, roughly 11\u201315s) turns Nina closing the listing into a question I want answered before she opens it again.",
+   "payoff": "2/5 \u2014 \u201cNow the next job only has to pay six thousand\u201d (reveal, roughly 33\u201336s) gives me a clear number, but the reel never explains which commitments Nina can cut or whether the listing actually meets that new floor.",
+   "saveability": "3/5 \u2014 The finished screenshot card preserves the essentials + debt + savings calculation, but step four gives me a hypothetical cut rather than a method for finding one.",
+   "shareability": "1/5 \u2014 \u201cSend it to the friend who keeps closing listings that pay less\u201d names a recipient, but without a credible way to find the cuts, it doesn\u2019t give me a useful reason to DM that friend (mirror missing: the ending tells me whom to tag rather than showing what the decision looks like in my life).",
+   "originality": "2/5 \u2014 \u201cThat\u2019s twenty-four thousand a year she no longer needs from any employer\u201d gives familiar budgeting math a job-search angle, but the insight still hinges on simply assuming lower expenses.",
+   "visual_experience": "4/5 \u2014 The running take-home total moves from $8,000 to $6,000 on the same card, so I can see exactly how the proposed cut changes Nina\u2019s salary floor."
+  },
+  "fix": "Replace the unexplained $2,000 cut with one concrete before-and-after budget line Nina can verify without touching childcare, debt payments, or savings\u2014for example, show a car payment already scheduled to end, then recalculate the salary floor and put it beside the listing\u2019s take-home pay so I can see whether she can actually apply."
+ },
+ "early": {
+  "at_2s": "The Monday deadline and the lower-paying job listing tell me she's stuck between a boss who wants her weekend and a job she doesn't think she can afford. I've closed that tab myself.",
+  "by_5s": "No distinct visual change is specified by second 5. The voiceover starts to explain the weekend deadline, but the opening frame already showed me both the boss's message and the lower-paying listing.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Brief relief, then skepticism. I like seeing Nina reopen the listing, but sending this to a friend would feel like telling them to 'just spend $2,000 less.'",
+  "score": 67,
+  "evidence": {
+   "audience_relevance": "5/5 \u2014 At 0s, the lower-paying product lead listing puts a real decision in front of me: can I afford a pay cut to get out of a job I don't want?",
+   "scroll_stopping_power": "4/5 \u2014 The 0s pairing of 'Boss: need this by Monday' and 'Product lead - pays less' makes the trade-off readable before the voiceover finishes the hook.",
+   "retention_incentive": "4/5 \u2014 'What does the next job actually have to pay you?' gives me a number to wait for, and 'The last one shows how much freedom she can buy without a raise' makes me want to see which expense she can change.",
+   "payoff": "2/5 \u2014 'What if you cut two thousand a month of commitments?' supplies the savings without showing where they come from, and Nina reopens the listing without finding out whether it clears her new floor.",
+   "saveability": "4/5 \u2014 The held end card gives me a screenshot-ready way to add essentials, debt payments and savings to find my own monthly take-home floor.",
+   "shareability": "2/5 \u2014 'Send it to the friend who keeps closing listings that pay less' names a specific friend, but the unexplained $2,000 cut makes the advice feel presumptuous.",
+   "originality": "2/5 \u2014 'That's twenty-four thousand a year she no longer needs from any employer' gives a useful career angle to familiar budget math.",
+   "visual_experience": "4/5 \u2014 The planned running total moving from $8,000 to $6,000 lets me see what changed without having to do the subtraction in my head."
+  },
+  "fix": "Replace the hypothetical $2,000 cut with one concrete change Nina can actually make: show the payment, when it ends, and the revised take-home floor, then show whether the listing clears it. A smaller, believable drop would land better than an unexplained $2,000."
+ }
+}

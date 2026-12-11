@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who wants to leave their job but keeps finding roles that pay less",
+    "message": "This made me think of that job you liked. Might be worth checking how much take-home pay you'd actually need to make the switch."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who keeps passing on jobs they like because they pay less",
+    "message": "Made me think of that job you liked. The $2k cut is doing a lot of work here lol, but figuring out your minimum take-home before you rule it out seems useful."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who wants to leave their job but keeps finding roles that pay less",
+   "message": "This made me think of that job you liked. Might be worth checking how much take-home pay you'd actually need to make the switch."
+  },
+  {
+   "to": "A friend who keeps passing on jobs they like because they pay less",
+   "message": "Made me think of that job you liked. The $2k cut is doing a lot of work here lol, but figuring out your minimum take-home before you rule it out seems useful."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 2.5
+}

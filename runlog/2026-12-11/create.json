@@ -60,6 +60,40 @@
      "path": "runlog/2026-12-11/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-11T16:40:00-05:00",
+   "finished_at": "2026-12-11T17:45:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 13 (career freedom number: what your next job must pay). Gates 2-3 passed (52.8 / 52.3) but the fresh check scored 84 then 82/100 (bar 85; standalone screenshot and claims gates), so it is Srini's call, not queued. Both checks preferred its payoff to S10's. No Study Reel: no gate1-pass row left. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Card",
+     "path": "hypotheses/2026-12-11-c13.md"
+    },
+    {
+     "label": "Pass 3 summary",
+     "path": "hypotheses/2026-12-11.md"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/C13QuitNumber.tsx"
+    },
+    {
+     "label": "Hook spec",
+     "path": "hooks/2026-12-11-c13-quit-number.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-11/2026-12-11-c13-quit-number-zones.png"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-11/preflight-create-p3.json"
+    }
+   ]
   }
  ]
 }

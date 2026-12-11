@@ -1,0 +1,148 @@
+{
+ "high_earner": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I still hate my job this much if I knew I could walk away?",
+    "about_at_2s": "Feeling trapped at work because I need the paycheck.",
+    "by_5s": "Cut from the talking head to a simple example with two numbers: months I could go without a paycheck and the lowest salary I could take.",
+    "send_to": "The friend I text after a bad day at work."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why can't Nina afford to leave?",
+    "about_at_2s": "A story about someone stuck at a job for the money.",
+    "by_5s": "Show Nina's salary next to what she actually has left at the end of the month. I'd need to recognize myself in the numbers.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Wait, are we talking about quitting or taking a lower-paying job?",
+    "about_at_2s": "A scripted conversation about switching jobs.",
+    "by_5s": "Drop the dialogue and put a current salary and a lower offer side by side. Show what changes in monthly take-home pay.",
+    "send_to": "No one from the opener alone."
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What does she know that the other person doesn't?",
+    "about_at_2s": "Two coworkers want out, but only one has done the math.",
+    "by_5s": "Label the number as either cash needed to quit or minimum salary to switch jobs. Don't make me wait for the reveal just to learn what we're calculating.",
+    "send_to": "A coworker who's also looking, but only in a private text."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "How much of a pay cut could I take without falling further behind on savings?",
+    "about_at_2s": "Figuring out the lowest salary I'd accept for a better job.",
+    "by_5s": "Show a salary-floor calculation that starts with monthly bills and a savings target. I want to see more than what I'd need to scrape by.",
+    "send_to": "My friend who keeps ruling out jobs because they don't match her current pay."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Number for what?",
+    "about_at_2s": "A coworker skit teasing a money rule.",
+    "by_5s": "Replace the dialogue captions with a label like 'minimum salary to leave' and show the first number that goes into it.",
+    "send_to": "No one."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Is she making what I make and wondering where it all went, too?",
+    "about_at_2s": "A checklist for building enough of a cushion to leave a job.",
+    "by_5s": "Show her actual salary, what's in savings, and how many months that buys her. Skip the title card for the four steps.",
+    "send_to": "A close friend who's admitted they feel behind on savings despite earning well."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Without another job lined up? Probably not.",
+    "about_at_2s": "An emergency-fund quiz dressed up as a workplace conversation.",
+    "by_5s": "Show a quick runway calculation with cash on hand and essential monthly expenses. Give me a way to answer instead of just making me feel behind.",
+    "send_to": "No one."
+   }
+  ],
+  "top2": [
+   5,
+   1
+  ],
+  "why": "5 wins because I've been assuming my next job has to pay at least $165,000, and it makes me want to test that assumption. 1 is the line that feels most like my own thoughts after work. I'd stop for it, but I'd need to see real numbers fast or I'd assume it was just a relatable quote."
+ },
+ "early_career": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I still hate this job if leaving actually felt like an option?",
+    "about_at_2s": "Feeling trapped by my paycheck, not just burned out.",
+    "by_5s": "Cut from the talking head to a paycheck and a nearly empty savings balance. Show me what I'd need to make leaving an option.",
+    "send_to": "My coworker who keeps saying we're never getting out."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Who's Nina, and why am I hearing about her job?",
+    "about_at_2s": "A skit about someone stuck at work because she needs the money.",
+    "by_5s": "Put her salary and savings side by side so I can see why her situation might be mine.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Wait, are they talking about quitting without a job or taking a pay cut?",
+    "about_at_2s": "Two people talking about quitting. I'm probably still reading when the shot changes.",
+    "by_5s": "Drop the dialogue and show two salaries: what she makes now versus what she'd actually need at her next job.",
+    "send_to": "No one."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What number? Savings, salary, or something else?",
+    "about_at_2s": "A setup where one character knows a money secret the other doesn't.",
+    "by_5s": "Label the number and show what knowing it lets one of them do.",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "How far below $115K could I go without freaking out every month?",
+    "about_at_2s": "Figuring out the lowest salary I could take to get out of this job.",
+    "by_5s": "Show a worked example that starts with monthly expenses and lands on a minimum salary, with take-home pay clearly labeled.",
+    "send_to": "A friend who keeps ruling out jobs they'd like because the salary is lower."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Is 'your number' supposed to mean something I already know?",
+    "about_at_2s": "A workplace skit with a vague money question.",
+    "by_5s": "Replace the dialogue captions with 'minimum salary at your next job' and put an example dollar amount underneath.",
+    "send_to": "No one."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Is she also making six figures and somehow not saving much?",
+    "about_at_2s": "A practical plan for leaving a decent-paying job when you don't have much saved.",
+    "by_5s": "Show her actual salary and savings, then start step one instead of teasing all four.",
+    "send_to": "Probably no one. I'd save it for myself."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "If my paycheck stopped tomorrow, how many months would I last?",
+    "about_at_2s": "Checking whether I have enough cash to quit without another job lined up.",
+    "by_5s": "Cut to a calculator that divides usable savings by essential monthly expenses and shows the result in months.",
+    "send_to": "A friend who's seriously thinking about quitting before lining up something else."
+   }
+  ],
+  "top2": [
+   5,
+   1
+  ],
+  "why": "5 makes me do the math in my head: maybe I don't need another $115K job to leave this one. 1 gets me in a different way. I've thought 'I hate my job' plenty of times, but I haven't asked how much of that feeling comes from knowing I can't just walk away."
+ }
+}

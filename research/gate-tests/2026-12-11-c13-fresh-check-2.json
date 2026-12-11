@@ -1,0 +1,229 @@
+{
+ "house_rules": [
+  {
+   "rule": "9:16 format",
+   "verdict": "PASS",
+   "evidence": "The supplied Reel frames and designed cover are 9:16."
+  },
+  {
+   "rule": "Build the concept as written; do not pre-optimize",
+   "verdict": "FAIL",
+   "evidence": "The four-step calculation and share line are preserved, but the direct-to-viewer hook becomes a third-person Nina/Sam setup, and the script adds an annualized close not on the concept card."
+  },
+  {
+   "rule": "Follow the artifact-format timing guide",
+   "verdict": "FAIL",
+   "evidence": "47.8 s is 4.8 s over the top of the roughly 40\u201343 s guide. The promise does not start until 11.5 s. The 25\u201330 s Contrast-pair rule does not apply."
+  },
+  {
+   "rule": "Standalone payoff; no app download required",
+   "verdict": "FAIL",
+   "evidence": "No download is required, but the final card drops the $8,000 baseline, leaves the add/subtract method implicit, and says $6,000 applies 'from June' without establishing when the move happens. Blind guess, informational only: the assignment is to find the lowest monthly take-home pay you can accept."
+  },
+  {
+   "rule": "Use a one-person opening for this pillar",
+   "verdict": "PASS",
+   "evidence": "Nina is the sole opening character. Sam appears later as a text contact, not as a second opening lead."
+  },
+  {
+   "rule": "Keep claims with their sample; label illustrations; verify calculations",
+   "verdict": "FAIL",
+   "evidence": "The example is labeled in the Reel and on the cover, and the core arithmetic checks out. The timing claim on the $6,000 target and the unqualified $24,000 annual figure go beyond what the sample establishes. Pre-build verification history cannot be checked from frames."
+  },
+  {
+   "rule": "New on-screen information every 0.5\u20131 s; never start empty",
+   "verdict": "FAIL",
+   "evidence": "The first frame is populated, but the headline is the main visible change from 0.0 to 1.5 s, and there is a full second between 'job' at 1.0 s and 'She' at 2.0 s. The listing and character are unchanged at the first two samples. The supplied frames do not establish the required visual cadence between samples."
+  },
+  {
+   "rule": "House word-timed headline, top placement, key-word highlights, and number sync",
+   "verdict": "FAIL",
+   "evidence": "At 3.0, 13.0, and 35.5 s, upcoming words are faint and spoken words sharpen with orange highlights; this is not a static headline. Exact use of reelkit.tsx cannot be verified from stills. The card shows the $7,000 subtotal at 19.0 s before 'two' at 19.1 s, and the $6,000 target at 33.5 s before 'six' at 35.8 s."
+  },
+  {
+   "rule": "Real UI and true-scale charts",
+   "verdict": "PASS",
+   "evidence": "The job listing, text bubbles, and share sheet look like recognizable UI. Once settled, the three bars are in approximately a 5:2:1 ratio, matching the amounts on a common scale."
+  },
+  {
+   "rule": "State the contrast plainly in speech and on screen; keep the key term consistent",
+   "verdict": "PASS",
+   "evidence": "The headline and narration distinguish not hating the job from not being able to afford to leave. The card identifies the pay target as take-home, though the spoken final reveal should repeat the full unit."
+  },
+  {
+   "rule": "Style C character with story-led moods and a bounce on mood change",
+   "verdict": "FAIL",
+   "evidence": "Nina reads as Style C and visibly changes from worried to relieved by 38.0 s. The supplied stills do not verify the required bounce."
+  },
+  {
+   "rule": "Clean callouts, brand colors, readable pills, and no equations",
+   "verdict": "PASS",
+   "evidence": "The frames use clean pills, readable contrast, and no green or rubber stamps. The signed amounts are change callouts rather than full equations, but stale deltas beside settled totals are a separate clarity problem."
+  },
+  {
+   "rule": "Safe zones",
+   "verdict": "PASS",
+   "evidence": "The Reel content stays within the vertical safe area in the supplied samples. Below y 1150, the main card and share sheet end at approximately the x 905 boundary rather than extending materially into the Instagram controls."
+  },
+  {
+   "rule": "No emoji; use drawn brand shapes and a tap ripple",
+   "verdict": "FAIL",
+   "evidence": "No emoji or pointing hands are visible. The samples show 'Send' at 44.5 s and 'Sent' at 47.5 s, but do not verify a tap ripple."
+  },
+  {
+   "rule": "One card style",
+   "verdict": "FAIL",
+   "evidence": "The outer cards are white, but the key pay targets sit in a near-black inset stat panel with light sentence-case labels. The house stat style calls for white, grey caps labels, and ink or orange numbers."
+  },
+  {
+   "rule": "One grid with aligned columns and tidy pills",
+   "verdict": "FAIL",
+   "evidence": "The calculation rows mostly align, but at 7.5 s 'TEXT FROM SAM' collides with the existing orange pill. The outgoing pill and incoming text label occupy the same space."
+  },
+  {
+   "rule": "Make every money change visible with its own ledger line, timing, delta, and resulting balance",
+   "verdict": "FAIL",
+   "evidence": "Both cuts and intermediate totals are visible, but the cuts are chips rather than separate ledger rows. The housing cut lacks an effective date, and the final $6,000 appears beside a lingering \u2212$1,200 through 40.0 s, making the settled target look as though it still needs another subtraction. The stills do not verify a balance tick."
+  },
+  {
+   "rule": "Text fits its card, including the share card",
+   "verdict": "PASS",
+   "evidence": "The share message wraps inside its card and no text visibly crosses a card border. The 7.5 s collision is between separate elements."
+  },
+  {
+   "rule": "No empty beats; incoming cards start with content",
+   "verdict": "PASS",
+   "evidence": "The opening listing is already populated, the calculation card enters with its title and row scaffolding, and the share sheet appears with recipient and message content."
+  },
+  {
+   "rule": "Designed cover with hook and result inside y 300\u20131600",
+   "verdict": "PASS",
+   "evidence": "The cover is separately composed and includes the hook plus the illustrative $8,000 and $6,000 monthly targets within the profile-grid crop."
+  },
+  {
+   "rule": "Send ending with named recipient, last-word cursor tap, and citation when applicable",
+   "verdict": "FAIL",
+   "evidence": "The share sheet identifies a clear recipient type, 'The friend who's job hunting,' but not a named contact. The button changes to 'Sent,' but no sample verifies a cursor tap on 'less' at 46.3 s. No study citation is needed for this illustrative calculation."
+  }
+ ],
+ "numbers": [
+  {
+   "n": "Four steps; on-screen steps 1, 2, 3, 4; spoken 'step four'; cover 'After step 4'",
+   "ok": true,
+   "note": "The count and numbering match the concept."
+  },
+  {
+   "n": "$5,000 and +$5,000",
+   "ok": true,
+   "note": "Essentials are $5,000 per month; the first running subtotal is $5,000."
+  },
+  {
+   "n": "$2,000 and +$2,000",
+   "ok": true,
+   "note": "Debt payments are $2,000 per month, matching the concept."
+  },
+  {
+   "n": "$7,000",
+   "ok": true,
+   "note": "Running subtotal after essentials and debt: $5,000 + $2,000."
+  },
+  {
+   "n": "$1,000 and +$1,000",
+   "ok": true,
+   "note": "The monthly savings floor is $1,000, matching the concept."
+  },
+  {
+   "n": "$8,000 per month",
+   "ok": true,
+   "note": "$5,000 + $2,000 + $1,000. Correct in speech, on the card, and on the cover. Nina's current pay matching it is an illustrative story detail."
+  },
+  {
+   "n": "$800 and \u2212$800",
+   "ok": true,
+   "note": "The illustrative monthly car payment reduction is $800 once the loan payment stops."
+  },
+  {
+   "n": "$7,200 per month",
+   "ok": true,
+   "note": "$8,000 \u2212 $800 after the car payment stops."
+  },
+  {
+   "n": "$1,200 and \u2212$1,200",
+   "ok": true,
+   "note": "The illustrative housing reduction completes the split correctly. The amount is right; the move date is unspecified."
+  },
+  {
+   "n": "\u2212$2,000 per month",
+   "ok": true,
+   "note": "\u2212$800 plus \u2212$1,200 matches the concept's total reduction."
+  },
+  {
+   "n": "$6,000 per month",
+   "ok": true,
+   "note": "$8,000 \u2212 $2,000. The amount in speech, on the card, and on the cover is correct once both cuts are effective."
+  },
+  {
+   "n": "$6,000 per month 'from June'",
+   "ok": false,
+   "note": "June is tied only to the loan ending. The story does not establish that the cheaper housing is also in effect by June."
+  },
+  {
+   "n": "$24,000 a year",
+   "ok": false,
+   "note": "$2,000 per month is $24,000 annualized, but the spoken and on-screen wording does not specify 12 full months with both cuts in effect. It is not an established saving for the year the cuts begin."
+  }
+ ],
+ "score_v2": {
+  "hook": 13,
+  "explicit_promise": 9,
+  "open_loop": 9,
+  "progressive_value": 9,
+  "final_reveal": 12,
+  "payoff_artifact": 14,
+  "shareability": 9,
+  "credibility": 7,
+  "total": 82
+ },
+ "mandatory_gates": [
+  {
+   "gate": "The promise is explicitly spoken",
+   "verdict": "PASS",
+   "evidence": "At 11.5\u201313.7 s: 'Four steps find the lowest take-home your next job can pay.'"
+  },
+  {
+   "gate": "The final step adds genuinely new information",
+   "verdict": "PASS",
+   "evidence": "Step four shows how ending or cutting commitments lowers the pay floor, with two concrete reductions and a new $6,000 target. It does not merely restate the $8,000 baseline."
+  },
+  {
+   "gate": "The payoff fully delivers the opening promise",
+   "verdict": "PASS",
+   "evidence": "Across the Reel, the viewer gets the three inputs, the $8,000 baseline, and the fourth-step calculation of the revised $6,000 monthly take-home target. The claim about when it applies is a separate verification failure."
+  },
+  {
+   "gate": "The final artifact works as a standalone screenshot",
+   "verdict": "FAIL",
+   "evidence": "The 47.5 s card gives the inputs and result, but omits the $8,000 before figure and does not tell a cold reader to total the first three rows and subtract only cuts already in effect. Its 'from June' condition is unsupported by the card itself."
+  },
+  {
+   "gate": "Every factual claim and calculation is verified",
+   "verdict": "FAIL",
+   "evidence": "The monthly arithmetic checks out. The move's effective date is missing, so the June start for the $6,000 target is not established. The $24,000 figure needs to be labeled annualized or limited to 12 months after both cuts take effect."
+  }
+ ],
+ "payoff_pick": "this",
+ "payoff_why": "For a job-hunting friend, a monthly take-home floor they can calculate with their own numbers is more useful to send than a general suggestion about shared bills. This version needs the screenshot fixes before it is ready to send.",
+ "must_fix": [
+  "Restore the direct-to-viewer hook and bring the spoken promise forward. Trim toward 40\u201343 s without cutting the four steps or the concept's share line.",
+  "Make the final screenshot show the $8,000 baseline and $6,000 revised monthly take-home side by side. Use plain-language instructions to total essentials, debt payments, and minimum savings, then subtract only monthly cuts that are in effect.",
+  "Replace 'from June' on the $6,000 target with 'once both cuts are in effect,' or establish the housing start date as well as the loan end. Drop the added $24,000 line to stay on concept, or explicitly label it annualized.",
+  "Give each reduction a readable ledger row with its effective timing, signed amount, and remaining target. Clear the delta after the balance settles and tie the number reveals to the spoken cues.",
+  "Fix the 7.5 s text collision, restyle the stat panel to the white-card standard, and add visible changes in the first three seconds beyond the headline.",
+  "Verify the actual Headline component and timing, mood bounces, and a visible last-word Send tap in the full render. Use a named recipient in the share sheet."
+ ],
+ "nice_to_have": [
+  "Show the actual listing return to its open state rather than relying on a 'Listing reopened' pill.",
+  "Use 'minimum savings' consistently on the card and in narration."
+ ],
+ "verdict": "FAIL"
+}

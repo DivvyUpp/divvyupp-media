@@ -1,0 +1,25 @@
+Blind guess tests, research 2026-12-11 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (research/experience-grader grader.call, MODEL gpt-6.2-sol, no tools, no other context), given only the opening line and "It is about a real study and ends with a suggestion", asked for JSON {guess, suggestion, confidence}. One call per pitch. Pitches P1-P4 = S185-S188 (research/gate-tests/2026-12-11-p3-pitches.md).
+
+P1
+Opening: Two sisters, both $400 short before rent is due. Both apply for the same payday loan; one gets approved, one gets turned down. A year later, whose credit score is in worse shape?
+Guess: Neither, on average. A year later, the study found no meaningful difference in credit scores between applicants who barely qualified for a payday loan and those who barely missed the cutoff. Suggestion: A payday loan can cover an immediate shortfall, but it won’t necessarily improve your credit. Before taking on the fees, ask your landlord about a short extension or payment plan. Confidence: medium
+
+P2
+Opening: Same $18,000 of credit card debt, same nonprofit payoff plan. Her card company cuts her monthly payment by $27; his payment stays the same. Four years later, who's likelier to have paid it all off?
+Guess: He was likelier to pay it all off. The $27 payment cut made her monthly bill easier to manage, but it stretched out the repayment plan and made her less likely to finish it. Suggestion: If you can afford the original payment, keep paying it. Ask for a lower interest rate rather than just a lower monthly bill. Confidence: medium
+
+P3
+Opening: Two coworkers both go for the team-lead job. She gets it, plus a $9,000 raise; he stays where he is. Three years later, which of them is more satisfied with their life?
+Guess: Three years later, neither coworker was clearly more satisfied with life. The promotion and raise gave her a boost at first, but it faded as she got used to the new role and pay. Suggestion: Go for the raise, but don't count on it to make you happier long-term. Use some of the extra money to buy back time or spend more of it with people you care about. Confidence: medium
+
+P4
+Opening: Two coworkers get the same text from their retirement account every two weeks. Hers says: put in $17 by Friday and you're entered in a cash prize draw. His just says: remember to save. A year later, who's saved more?
+Guess: The twist: after a year, the coworker who got the plain reminder had saved about as much as the one offered a chance to win cash. The prize draw didn’t make a clear difference. Suggestion: Set a recurring reminder to save on payday, or automate the transfer if you can. Confidence: low
+
+Verdicts:
+S185 (P1 Bhutta, Skiba & Tobacman 2015, JMCB): actual = near the lender's approval cutoff, payday borrowing had close-to-zero effects on credit scores and other bureau measures. Reader said neither, no meaningful difference, and described the cutoff design (medium) -> RIGHT -> FAIL. (Abstract only; Wiley bot check.)
+S186 (P2 Dobbie & Song 2020, AER; NBER 2017 numbers): actual = the ~$27 payment cut had no positive effect on finishing (CI rules out gains > 0.15 pts), collections +1.40 pts; the delayed interest write-down helped. Reader said he's likelier to finish because the payment cut stretched her plan (medium) -> RIGHT on the twist and mechanism -> FAIL.
+S187 (P3 Johnston & Lee 2013, ILR Review; IZA DP 6675): actual = life satisfaction unaffected at every horizon (effects < 5% of an SD); anxiety-type mental health slightly worse 2-3 years on. Reader said neither is clearly more satisfied, the boost faded (medium) -> RIGHT -> FAIL.
+S188 (P4 Rodemeier, Gars, Holz, Tripodi & Villa 2026, CRC TRR 190 DP 582): actual = deposits retimed to hit the prize threshold, total savings +2.3% (p = .242), no lasting gain over four years. Reader said about the same, the prize draw made no clear difference (low) -> RIGHT -> FAIL (right at low confidence is a fail). This paper is from September 2026, so the reader very likely did not know it: it guessed the shape, not the paper.
+
+Pass 3 note: 4 of 4 guessed. The new angle (both people end up the same) does not get past the reader. On three of four it answered "neither / about the same" outright, including on a 2026 paper it can't have read (P4). With "who ...?" framing, "no difference" is now the reader's default twist, alongside the families listed in 2026-12-11-p2 finding 4. Across today's three passes: 1 of 15 got past the reader (S179, which then failed the Stranger Test).

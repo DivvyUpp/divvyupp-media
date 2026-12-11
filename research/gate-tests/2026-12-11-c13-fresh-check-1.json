@@ -1,0 +1,224 @@
+{
+ "house_rules": [
+  {
+   "rule": "Build Concept 13 as written",
+   "verdict": "FAIL",
+   "evidence": "The three inputs, the $2,000 cut, the $6,000 target, and the job-search share line match the concept. The opening changes the direct-to-viewer hook into a two-character story, and the spoken promise leaves out the explicit minimum monthly take-home target."
+  },
+  {
+   "rule": "Length: about 40\u201343 seconds, adapted to the story",
+   "verdict": "FAIL",
+   "evidence": "The Reel runs 47.5 seconds, 4.5 seconds beyond the top of the guide. The concept's share line finishes around 43.4 seconds; a second spoken CTA follows."
+  },
+  {
+   "rule": "Two-person openings only for couples and family pillars",
+   "verdict": "FAIL",
+   "evidence": "Nina and Sam are both on the opening frame. This is an individual career calculation, not a couples or family concept."
+  },
+  {
+   "rule": "Something new every 0.5\u20131 second, especially in the first 3 seconds; never start empty",
+   "verdict": "FAIL",
+   "evidence": "The first frame is populated, but the listing and both characters look unchanged at 0.0, 1.5, and 3.0 seconds; the visible changes are in the headline. The stills do not verify a separate visual beat every 0.5\u20131 second."
+  },
+  {
+   "rule": "Use the house word-timed Headline, with key-word highlights and number cues",
+   "verdict": "FAIL",
+   "evidence": "Later frames show the intended sharpening and orange highlights, but the entire first sentence is already sharp at 0.0 seconds, before the first word at 0.1 and 'job' at 1.0. The $8,000 card total is also fully visible at 21.0, before it is spoken at 21.5. The frames cannot confirm use of the exact component."
+  },
+  {
+   "rule": "Use real UI and true-scale charts",
+   "verdict": "PASS",
+   "evidence": "The job listing, chat bubbles, and share sheet read as recognizable UI. At 21.0 seconds the three filled bars are approximately 156, 62, and 31 pixels on equal tracks, matching the 5:2:1 ratio. The stills verify scale, not the draw-on animation."
+  },
+  {
+   "rule": "State the contrast plainly and keep terms consistent",
+   "verdict": "FAIL",
+   "evidence": "The hook contrast is clear, and the cover shows $8,000 versus $6,000. But the narration switches from '$8,000 a month, take-home' to 'pay six thousand' and then '$24,000 a year'; the card also says 'same as her paycheck now.' That blurs monthly take-home, pay per check, and quoted salary."
+  },
+  {
+   "rule": "Use Style C characters with story-driven moods and a small bounce on changes",
+   "verdict": "FAIL",
+   "evidence": "The characters and expressions fit the story: Nina is worried at 24.5 seconds and relieved at 35.5. The required bounce is not verified by the supplied stills."
+  },
+  {
+   "rule": "Clean callouts, readable pills, no green, and no equations on screen",
+   "verdict": "PASS",
+   "evidence": "Callouts are cards or pills, light pills use dark text, and no green or rubber stamps are visible. The running total has adjacent signed change labels, not a full equation; the final '-$2,000' would be clearer with its own label."
+  },
+  {
+   "rule": "No emoji; use drawn shapes and a ripple for taps",
+   "verdict": "FAIL",
+   "evidence": "No emoji or pointing hand is visible. The supplied ending frames show 'Send' and then 'Sent,' but do not verify the required tap ripple."
+  },
+  {
+   "rule": "One card style: white, grey caps label, ink or orange key number",
+   "verdict": "FAIL",
+   "evidence": "The outer calculation card is white, but the main money stat sits in a near-black inset with white figures and mixed-case labels from 17.5 seconds onward."
+  },
+  {
+   "rule": "One grid; left-aligned pills in tidy rows",
+   "verdict": "FAIL",
+   "evidence": "The main card and share sheet mostly align, and the two deduction pills form a tidy row. The opening 'Can't afford to leave' pill floats centered at 5.0 and 7.5 seconds, while 'Listing reopened' floats right at 38.0 and 40.0."
+  },
+  {
+   "rule": "Show every money change as a readable ledger entry with what, when, amount, and remaining target",
+   "verdict": "FAIL",
+   "evidence": "Both cuts are visible, but the target stays at $8,000 after the $800 loan cut and after both cuts appear, then jumps to $6,000. There is no $7,200 intermediate target and no effective date or condition on the housing line. The earlier running total also shows $6,999 instead of $7,000 at 19.0 seconds."
+  },
+  {
+   "rule": "Text fits its card",
+   "verdict": "PASS",
+   "evidence": "No text visibly crosses a card border in the supplied frames. The share message wraps inside its row."
+  },
+  {
+   "rule": "No empty beats; cards arrive with a populated first row",
+   "verdict": "FAIL",
+   "evidence": "At 13.0 seconds the calculation card is present, but its top row is only a faint 'Step 1' placeholder rather than the Essentials row."
+  },
+  {
+   "rule": "Keep content in Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "Visible content fits the vertical safe zone at the provided scale. The calculation and share cards sit very close to the x=905 lower-right boundary; verify the exact edge on the full-resolution export."
+  },
+  {
+   "rule": "Designed cover with hook and result inside the profile-grid crop",
+   "verdict": "PASS",
+   "evidence": "The cover is a separate layout with the hook and the $8,000-to-$6,000 result. Key content sits within y=300\u20131600."
+  },
+  {
+   "rule": "Send ending with a named recipient and a last-word cursor tap; cite studies when used",
+   "verdict": "FAIL",
+   "evidence": "The share sheet changes from 'Send' at 44.5 seconds to 'Sent' at 47.2, but 'The friend who's job hunting' is a recipient description, not a name. No frame verifies a cursor tap on 'less' at 46.0. No study citation is needed for this illustrative calculation."
+  },
+  {
+   "rule": "Label examples, support claims with their own sample, and present the framework as editorial",
+   "verdict": "FAIL",
+   "evidence": "The Reel and cover label the example, and the framework is not presented as validated science. The sample supports a lower target once both cuts take effect, but not an unconditional 'now' or '$24,000 a year from any job.' The listing's pay is never shown, so reopening it should read as reconsidering it, not confirming affordability."
+  },
+  {
+   "rule": "Verify calculations before queueing",
+   "verdict": "FAIL",
+   "evidence": "The concept totals are correct, but the rendered 19.0-second frame labels $6,999 as the required take-home after $5,000 and $2,000 have been added. Even if it is an animation frame, it is an incorrect displayed amount."
+  },
+  {
+   "rule": "Standalone payoff; no DivvyUpp download required",
+   "verdict": "PASS",
+   "evidence": "The final screenshot contains the title, inputs, both cuts, the new monthly take-home target, and the illustrative label. DivvyUpp appears as branding only. Non-gating blind guess: add essentials, debt, and minimum savings, then subtract recurring commitments you can actually remove."
+  }
+ ],
+ "numbers": [
+  {
+   "n": "Four steps; step labels 1, 2, 3, and 4",
+   "ok": true,
+   "note": "The spoken step count, card numbering, and cover's 'After step 4' match the concept."
+  },
+  {
+   "n": "$5,000 / +$5,000",
+   "ok": true,
+   "note": "Monthly essentials and the first running subtotal; matches the concept."
+  },
+  {
+   "n": "$2,000 / +$2,000",
+   "ok": true,
+   "note": "Monthly debt payments in step 2; matches the concept."
+  },
+  {
+   "n": "$6,999",
+   "ok": false,
+   "note": "Displayed at 19.0 seconds as the running take-home requirement. $5,000 plus $2,000 is $7,000."
+  },
+  {
+   "n": "$1,000 / +$1,000",
+   "ok": true,
+   "note": "Monthly minimum savings in step 3; 'Savings you won't skip' conveys the intended floor."
+  },
+  {
+   "n": "$8,000",
+   "ok": true,
+   "note": "The three monthly inputs total $8,000. The cover is correct, and Nina's current monthly take-home is an illustrative premise."
+  },
+  {
+   "n": "June",
+   "ok": true,
+   "note": "The fictional loan-end month agrees in speech and on the card. The $800 reduction applies only once the payment actually ends."
+  },
+  {
+   "n": "$800 / \u2212$800",
+   "ok": true,
+   "note": "The illustrative monthly car-loan reduction is consistent in speech and on screen. By itself it would lower the target to $7,200, a state not shown."
+  },
+  {
+   "n": "$1,200 / \u2212$1,200",
+   "ok": true,
+   "note": "The illustrative monthly housing reduction is consistent in speech and on screen. It applies once Nina actually secures the lower housing cost."
+  },
+  {
+   "n": "\u2212$2,000",
+   "ok": true,
+   "note": "The two recurring cuts total $2,000 per month, matching step 4."
+  },
+  {
+   "n": "$6,000",
+   "ok": true,
+   "note": "$8,000 less $2,000 gives $6,000 per month in take-home income once both cuts are in effect. The Reel and cover show the correct figure."
+  },
+  {
+   "n": "$24,000 a year",
+   "ok": true,
+   "note": "Correct as an annualized take-home difference: 12 months at $2,000 per month. It is not necessarily the first year's reduction or a $24,000 difference in gross salary."
+  }
+ ],
+ "score_v2": {
+  "hook": 13,
+  "explicit_promise": 7,
+  "open_loop": 9,
+  "progressive_value": 9,
+  "final_reveal": 13,
+  "payoff_artifact": 17,
+  "shareability": 9,
+  "credibility": 7,
+  "total": 84
+ },
+ "mandatory_gates": [
+  {
+   "gate": "The promise is explicitly spoken",
+   "verdict": "FAIL",
+   "evidence": "Sam asks what the next job has to pay, and the narration says 'Four steps find that number.' This implies the promise, but does not explicitly promise a calculation of minimum monthly take-home income. The card supplies the missing take-home wording."
+  },
+  {
+   "gate": "The final step adds genuinely new information",
+   "verdict": "PASS",
+   "evidence": "Step 4 moves beyond adding obligations: it identifies two reductions and lowers the income target by $2,000 per month without a raise."
+  },
+  {
+   "gate": "The payoff fully delivers the opening promise",
+   "verdict": "PASS",
+   "evidence": "The Reel works through four steps and gives both the baseline $8,000 and the revised $6,000 monthly take-home targets. The ending delivers the calculation implied by the opening, even though the spoken promise needs to be more explicit."
+  },
+  {
+   "gate": "The final artifact works as a standalone screenshot",
+   "verdict": "PASS",
+   "evidence": "The final card identifies what is being calculated, lists the numbered inputs and both reductions, labels the example, and gives the revised monthly take-home target. A viewer can repeat it without the narration or an app. A labeled baseline would make it faster to scan."
+  },
+  {
+   "gate": "Every factual claim and calculation is verified",
+   "verdict": "FAIL",
+   "evidence": "The $6,999 rendered subtotal is wrong. The $6,000 result is conditional on both cuts taking effect, and $24,000 is an annualized take-home difference, not an unconditional reduction in what any employer must pay."
+  }
+ ],
+ "payoff_pick": "this",
+ "payoff_why": "I'd send the corrected career card to a job-hunting friend. They can plug in their own expenses and get a monthly take-home target from the screenshot. S10 offers a clear action for couples, but this card gives its intended recipient a calculation they can use immediately.",
+ "must_fix": [
+  "Restore the direct-to-viewer concept hook and open on one person. Speak the promise plainly: 'In four steps, you'll find the minimum monthly take-home pay you need from your next job.'",
+  "Restore the exact house Headline behavior from frame zero, and sync card figures to the spoken cues. Add and verify visible beats across the first three seconds; populate the first calculation row when the card arrives.",
+  "Correct the visible $6,999 subtotal. Show the two cuts as readable ledger lines with a label, effective timing, signed amount, and remaining target: $8,000 before cuts, $7,200 after the loan ends, $6,000 once the housing reduction also takes effect.",
+  "Use 'monthly take-home' consistently. Make the $6,000 target conditional on both cuts, and label $24,000 as the annualized take-home difference. Do not imply the listing meets the target without showing its pay.",
+  "Bring the total stat and floating pills onto the house card style and grid. Verify the character bounce, chart draw-on, safe-zone edges, and tap ripple in the export.",
+  "Keep the concept's share line, use a named recipient in the share sheet, and time the visible cursor tap to the last spoken word. Tighten the cut toward 40\u201343 seconds; remove the duplicate spoken CTA before trimming the calculation."
+ ],
+ "nice_to_have": [
+  "Show 'Current target: $8,000/mo' and 'After cuts: $6,000/mo' side by side on the final screenshot, as labeled stats rather than an equation.",
+  "Change 'try yours' to 'Use your own monthly amounts' so the screenshot gives a clearer instruction."
+ ],
+ "verdict": "FAIL"
+}

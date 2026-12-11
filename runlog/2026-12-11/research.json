@@ -65,6 +65,36 @@
      "path": "research/study-bank.md"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-11T16:27:00-05:00",
+   "finished_at": "2026-12-11T17:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "In Gump's finance niche (475 videos, 90 days) the spoken-promise hook lifts least (x0.83) while controversy and demonstration lift about x2; money controversy hooks are number-backed verdicts. 'A vs B' Shorts titles: 1 of 17 at 3x+. All 4 new study pitches (S185-S188) were guessed: 'both end up the same' is now the reader's default. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p3",
+     "path": "research/2026-12-11-p3.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-11-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-11-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-11/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

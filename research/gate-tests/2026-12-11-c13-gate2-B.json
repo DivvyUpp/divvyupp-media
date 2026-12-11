@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 15.7,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who wants to leave their job but keeps ruling out lower-paying offers",
+    "message": "Made me think of our job chat. Might be worth figuring out the lowest take-home pay you'd actually be okay with."
+   }
+  },
+  {
+   "story": 0,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who's job hunting and worried about taking a pay cut",
+    "message": "Made me think of our job talk. Might be worth checking what you'd actually need to take home before ruling anything out."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My friend who wants to leave their job but keeps ruling out lower-paying offers",
+   "message": "Made me think of our job chat. Might be worth figuring out the lowest take-home pay you'd actually be okay with."
+  },
+  {
+   "to": "A friend who's job hunting and worried about taking a pay cut",
+   "message": "Made me think of our job talk. Might be worth checking what you'd actually need to take home before ruling anything out."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.5
+}

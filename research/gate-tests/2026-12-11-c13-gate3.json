@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who liked a job listing but passed because it paid less",
+    "message": "This made me think of that job you liked. The take-home number is worth running before you rule it out."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who passed on a job they liked because it paid less",
+    "message": "This made me think of that job you liked. The ‘what would I actually need to take home?’ part seems worth running the numbers on."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 2.5,
+ "combined": 50.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who liked a job listing but passed because it paid less",
+   "message": "This made me think of that job you liked. The take-home number is worth running before you rule it out."
+  },
+  {
+   "to": "A friend who passed on a job they liked because it paid less",
+   "message": "This made me think of that job you liked. The ‘what would I actually need to take home?’ part seems worth running the numbers on."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 3.0
+}
