@@ -1,0 +1,43 @@
+{
+ "run": "create",
+ "date": "2026-12-11",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-11T06:27:30-05:00",
+   "finished_at": "2026-12-11T06:57:54-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No 72 h reads due. Built 3 bets: S177 dropped on the Gate 3 guess test (rule 9); concept 10 car affordability test passed Gates 2-3 but scored 83-84/100 on the fresh check (bar 85): your call; backlog #3 partner verdict failed Gate 1 on the guess test. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Day card",
+     "path": "hypotheses/2026-12-11.md"
+    },
+    {
+     "label": "C10 card (your call)",
+     "path": "hypotheses/2026-12-11-c10.md"
+    },
+    {
+     "label": "S177 card",
+     "path": "hypotheses/2026-12-11-s177.md"
+    },
+    {
+     "label": "B03 card",
+     "path": "hypotheses/2026-12-11-b03.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-11/preflight-create-p1.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-11-c10-car-test",
+     "hook": "'You're approved! Eight hundred fifty a month,' the dealer tells Ava, two weeks into her new job.",
+     "status": "your_call"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "house_rules": [
+  {
+   "rule": "Nonempty opening; a new visual beat every 0.5\u20131 s, especially in the first 3 s",
+   "verdict": "FAIL",
+   "evidence": "The opening is populated. At 0.0 and 2.0, the loan card, chat bubble and characters look unchanged; the headline has changed by 2.0 and a new Ava pill is visible by 4.5. The stills are too sparse to certify the required cadence or rule out animation between samples."
+  },
+  {
+   "rule": "Use the word-timed Headline from reelkit.tsx in the top frosted band",
+   "verdict": "FAIL",
+   "evidence": "The headline sits in the prescribed band, and 2.0, 12.5, 22.6, 41.0 and 44.8 show selective blur or sharpening. But the full opening phrase is already sharp at 0.0, before either word starts at 0.1 and 0.3. The stills cannot establish that the required component is used."
+  },
+  {
+   "rule": "Real UI and true-scale charts",
+   "verdict": "PASS",
+   "evidence": "The loan approval has a status and signature line, the dialogue uses chat bubbles, and the ending has a recipient, preview and Send state. At 17.8 the filled bar is about 84 of 389 preview pixels, consistent with $1,300 out of $6,000. The fill grows across 12.5 and 14.6; the stills do not establish how it animates."
+  },
+  {
+   "rule": "State the contrast plainly in audio and on screen; reuse the same terms",
+   "verdict": "FAIL",
+   "evidence": "The $850 versus $1,300 contrast is clear on the checklist at 14.6 and on the cover. The approval-versus-savings contrast is shown at 27.2\u201330.8 and resolved at 38.6, but the spoken rehook at 26.0 only says the bank said yes. The explicit approval-versus-financial-goals question is missing, and the same cost is called upkeep in the breakdown and maintenance in the brief."
+  },
+  {
+   "rule": "Style C characters with story-driven moods and a bounce on mood changes",
+   "verdict": "FAIL",
+   "evidence": "The character treatment looks consistent, and Ava goes from cheerful at 30.8 to worried at 32.2\u201338.6 and relieved at 41.0. The required bounce is not verifiable from the stills."
+  },
+  {
+   "rule": "Clean callouts, readable pills, no emoji or green, and consistent color semantics",
+   "verdict": "FAIL",
+   "evidence": "No emoji, rubber stamps, green or white-on-white pill text are evident; the Send interaction uses a ripple. But the affirmative obligations answer, 'Yes, she says,' is orange from 22.6 onward, including on the cover. Orange is reserved for spending or problems, not a passing answer."
+  },
+  {
+   "rule": "One card style with white surfaces, grey caps labels and ink or orange key numbers",
+   "verdict": "FAIL",
+   "evidence": "The main cards are white and no orange-outlined card is evident outside the headline treatment. But 'Auto loan' at 0.0 and 'The full cost, each month' at 12.5\u201317.8 are sentence-case labels, unlike the grey caps 'SHARE' label at 44.8\u201346.9."
+  },
+  {
+   "rule": "Shared alignment grid and tidy pill rows",
+   "verdict": "FAIL",
+   "evidence": "The main cards share the x\u224870 left edge, and the cost breakdown uses two columns. The Ava pill at 4.5, 'Easily' at 25.4 and the offer-letter pill at 35.6\u201338.6 instead float right-aligned at different x positions; the pill rows at 27.2 and 43.4 show the intended left alignment."
+  },
+  {
+   "rule": "Make every money change visible and readable",
+   "verdict": "FAIL",
+   "evidence": "The 12.5\u201317.8 breakdown itemizes the four costs but only stacks them against take-home. The bonus-dependent savings shortfall at 35.6\u201338.6 is asserted without a visible budget change, deduction or remaining balance. No readable ledger or equivalent reconciles that outcome."
+  },
+  {
+   "rule": "Text fits every card, including the share card",
+   "verdict": "PASS",
+   "evidence": "No sampled label or amount visibly overflows its border. The full checklist remains legible at 38.6\u201346.9, and the recipient, message and button fit inside the share sheet."
+  },
+  {
+   "rule": "No empty cards or top rows during scene changes",
+   "verdict": "PASS",
+   "evidence": "No supplied still shows an empty card or top row. The first sampled checklist at 7.5 already contains question 1, the first sampled cost card at 12.5 contains line items, and the first sampled share sheet at 44.8 contains its preview and recipient."
+  },
+  {
+   "rule": "Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "The supplied automated panel check passed. No sampled text visibly enters the top, bottom, side or lower-right exclusion zones."
+  },
+  {
+   "rule": "No equations; label illustrative examples; no product pitch or minimum-payment advice",
+   "verdict": "PASS",
+   "evidence": "The timed stills show 'ILLUSTRATIVE EXAMPLE,' and the cover says 'illustrative.' The cost card uses line items and a total, not an on-screen equation. Neither the stills nor the transcript pitch a product or advise paying the minimum."
+  },
+  {
+   "rule": "Numbers appear when spoken",
+   "verdict": "FAIL",
+   "evidence": "$850 is already on the loan card at 0.0; the spoken amount begins at 0.9. Questions 2\u20134 are numbered at 7.5 before their spoken introductions, and the individual $200, $150 and $100 amounts are never spoken. The $1,300, about 22% and $6,000 reveals are broadly consistent with their spoken beats in the available samples."
+  },
+  {
+   "rule": "Designed cover with hook and result inside y 300\u20131600",
+   "verdict": "PASS",
+   "evidence": "The separate cover is not a sampled video frame. It pairs the $850 approval hook with the $1,300 monthly cost and complete test; the key content fits within the profile-crop band."
+  },
+  {
+   "rule": "Send ending with named recipient and tap on the final word; study citation where applicable",
+   "verdict": "PASS",
+   "evidence": "The share sheet names Sam at 44.8. A Send ripple is visible at 45.3, consistent with the last word 'car' starting at 45.0, and the button reads 'Sent' at 46.9. The exact tap onset is not visible in the stills. No study citation is applicable to this illustrative calculation."
+  }
+ ],
+ "numbers": [
+  {
+   "item": "$850 monthly payment",
+   "verdict": "OK",
+   "note": "Matches the source, narration, loan card, checklist and cover. Its first on-screen appearance is early."
+  },
+  {
+   "item": "$200 insurance, $150 gas and $100 upkeep per month",
+   "verdict": "OK",
+   "note": "All three amounts match the source at 14.6 and 17.8. Gas and upkeep correspond to fuel and maintenance. The narration names the categories but not their amounts."
+  },
+  {
+   "item": "$1,300 total monthly car cost",
+   "verdict": "OK",
+   "note": "850 + 200 + 150 + 100 = 1,300. The spoken total, cards and cover agree."
+  },
+  {
+   "item": "$6,000 monthly take-home and about 22%",
+   "verdict": "OK",
+   "note": "1,300 \u00f7 6,000 = 21.666\u2026%, correctly rounded to about 22%. The labeled bar is consistent with that ratio."
+  },
+  {
+   "item": "Four questions, numbered 1\u20134",
+   "verdict": "OK",
+   "note": "The count and order match. The wording narrows existing obligations to 'what I already owe,' and the before-dealership instruction becomes 'before you sign.' Those are scope changes, not numeric errors."
+  },
+  {
+   "item": "Two weeks into the new job",
+   "verdict": "OK",
+   "note": "The 4.5 pill agrees with the narration. This is an added fictional detail, not a source input to the calculation."
+  }
+ ],
+ "score_v2": {
+  "hook": [
+   12,
+   "The $850 approval and new-job setup are concrete, but the opening leads with approval rather than asking what the car really costs. The cover makes the stronger contrast."
+  ],
+  "explicit_promise": [
+   8,
+   "At 6.0\u20137.1 the narrator explicitly promises four questions, but 'before you sign' is later than the source's 'before visiting a dealership.'"
+  ],
+  "open_loop": [
+   10,
+   "At 7.8\u20138.9 the narrator says the last question is not about approval, and the checklist reinforces that tease without giving away the question."
+  ],
+  "progressive_value": [
+   8,
+   "The reveal from payment to full cost to share of take-home is useful and accurate. The obligations and savings stages rely on Ava's answers rather than showing how she checked them."
+  ],
+  "final_reveal": [
+   14,
+   "The no-raise/no-bonus test exposes an assumption in Ava's earlier 'Easily' and changes her decision. The size and timing of the budget gap remain unspecified."
+  ],
+  "payoff_artifact": [
+   17,
+   "The full checklist is readable without audio at 38.6\u201343.4 and stays visible during the send. The first answer gives the cost, not whether Ava can cover it, and all the answers are specific to her rather than prompts for the recipient to fill in."
+  ],
+  "shareability": [
+   9,
+   "The CTA names a clear audience, and sending the checklist to Sam demonstrates why someone would share it. The preview repeats the weaker before-signing timing."
+  ],
+  "credibility": [
+   6,
+   "The example is labeled and the arithmetic is correct. The depicted budget outcome is not demonstrated: there is no baseline for existing obligations, savings contributions or the amount and timing of the bonus."
+  ],
+  "total": 84
+ },
+ "mandatory_gates": {
+  "promise_spoken": "PASS",
+  "final_step_new_info": "PASS",
+  "payoff_delivers_promise": "PASS",
+  "standalone_screenshot": "PASS",
+  "claims_verified": "FAIL"
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I would send the car checklist to someone shopping for a car. It gives them four concrete checks they can run against their own budget and a screenshot they can refer back to. The other Reel has a simpler one-step suggestion, but the checklist is the more useful artifact for its intended recipient.",
+ "must_fix": [
+  "Restore 'before visiting a dealership' in the spoken promise, cover and share preview. State the approval-versus-savings contrast explicitly in the spoken rehook, and make question 2 cover all existing obligations, not just what Ava owes.",
+  "Substantiate Ava's result with a small, labeled illustrative budget using regular take-home, existing obligations, savings contributions and the $1,300 car cost. Show the remaining amount and how relying on the bonus changes her answer; do not imply that 22% alone proves unaffordability.",
+  "Keep frame zero populated without pre-revealing the spoken headline or $850. Time the amounts and question reveals to their spoken cues, and verify the required Headline implementation, first-three-second cadence and mood bounces against the continuous export.",
+  "Align the floating pills to the shared grid, standardize the card labels, use ink for passing answers, and keep the cost terms consistent across voiceover and cards."
+ ],
+ "nice_to_have": [
+  "Hold a clean checklist beat before the share sheet, with a short prompt to use your own numbers.",
+  "Label the chart denominator as monthly take-home from the first fill so the bar is interpretable before the percentage reveal."
+ ],
+ "verdict": "FAIL"
+}

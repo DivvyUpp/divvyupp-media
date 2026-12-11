@@ -1,0 +1,6 @@
+C10 guess tests (information only, Artifact format)
+
+Final opening before voice: {"reveal_guess": "Ava was approved for the loan, but that doesn't mean she can afford the car. The $850 payment doesn't include insurance, gas, or maintenance.", "fourth_question_guess": "Could I still afford the car if my income dropped or I had an unexpected expense?", "confidence": "low"}
+Verdict: names step 1 (full cost), not the reveal (the yes to Q3 counted her bonus). Partial.
+
+Gate 3, opening + frame 0: {"reveal_guess": "Getting approved doesn't mean Ava can afford the car: $850 a month is just the loan payment, before insurance, gas, and maintenance.", "last_item_guess": "Make sure the total monthly cost fits your take-home budget before signing.", "confidence": "low"}

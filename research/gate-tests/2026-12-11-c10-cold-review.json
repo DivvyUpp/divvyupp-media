@@ -1,0 +1,277 @@
+{
+ "couple": {
+  "understood_at_2s": "A dealer just got Ava approved for a $850-a-month car payment. The approval card says 72 months. I stop long enough to think, 'Would we say yes to that?'",
+  "changed_by_5s": "I learn she just started a new job. Now I wonder whether she's buying based on what she earns today or what she expects to earn, but I don't know yet why the new job matters.",
+  "scroll_away_second": 10,
+  "question_waiting_on": "What's the fourth question that could make Ava walk away even though the bank approved her? By 10s, a four-point checklist with the last item teased feels more like a delay than a story I need to finish.",
+  "payoff_answered": "Moderate. At 33s, taking away the raise and bonus turns two apparent passes into question marks; at 37s, Ava hands back the pen. That answers whether she'll sign and why she won't, but the strongest surprise was already at 13s: the $850 quote becomes $1,300 a month.",
+  "unexplained_premises": "We never learn why Ava expects a raise two weeks into a new job, or whether it's a concrete promise or just a hope. We also never see what her bills and savings leave her on today's pay, so the story resolves her decision to wait, not whether she could actually afford the car.",
+  "spine": {
+   "commit": "0\u20132s: The $850 approval puts me in the buyer's seat: would I take that payment for 72 months?",
+   "tension": "13s: The running total climbs from $850 to $1,300, making the approval feel less reassuring.",
+   "reveal": "25s: 'If my raise comes through' puts an asterisk on both checks; at 33s, they visibly turn into question marks.",
+   "mirror": "33s: 'Would it still work with no raise and no bonus?' makes me picture running our own car quote against today's pay, not the income we're counting on next year."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 13s, the jump from $850 to $1,300 gives us a concrete example of how a payment we agreed to could still leave us arguing about where the money went."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, '$850/mo, 72 months' makes me pause, but 'You're approved!' still looks and sounds like the opening of a dealership ad."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 6s, 'The last has nothing to do with approval' opens a question, but four empty slots tell me I have to sit through a list to get the answer."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 33\u201337s, the checks become question marks and Ava hands back the pen, but without knowing why she expects a raise or what fits on her current pay, I see why she waits rather than whether the car fails the test."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 37s, the completed card holds long enough to screenshot, and I could pull it up at a dealership to check the real monthly cost, bills, savings and current-income fit."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "At 13s, the $850-to-$1,300 breakdown gives me something specific to send my brother before his test drive: a way to check the quote without telling him what car to buy."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 25\u201333s, turning two checked boxes into question marks makes familiar 'don't spend the raise yet' advice feel like a failed test I can actually see."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 25\u201333s, the asterisks and then the question marks let me see that one assumption was holding up two separate answers."
+   }
+  },
+  "dm": {
+   "to": "My brother, who's test-driving an SUV this weekend.",
+   "message": "Before Saturday, plug the dealer's quote into the first box. The $850 one here turned into $1,300 before she even signed."
+  },
+  "end_emotion": "Mild relief that she didn't sign, then a little impatience when the last three seconds show me a share I already know how to do.",
+  "sender_look": "I'd look like the sibling who caught a cost the dealer's quote leaves out, not like I'm confessing to our own money fights.",
+  "total": 69.0
+ },
+ "high": {
+  "understood_at_2s": "Ava got approved for an $850-a-month car loan. The 72-month term makes me wince, but I don't yet know what's at stake for her.",
+  "changed_by_5s": "I learn she's only two weeks into a new job. That makes the purchase feel premature, but I still don't have a question I need answered.",
+  "scroll_away_second": "5s. I'd swipe before the Reel tells me at 6s that this is a test I could use on my own purchase.",
+  "question_waiting_on": "Nothing urgent enough by 5s. At 6s the Reel finally gives me a question: what's the fourth check that matters even after the bank says yes?",
+  "payoff_answered": "Yes, but it's modest. At 33s the fourth check is whether the car works on today's pay; the checks flipping to question marks and Ava handing back the pen at 37s show the answer. Once she says 'If my raise comes through' at 25s, I can predict both the question and her decision.",
+  "unexplained_premises": "Why is Ava counting on a raise two weeks into the job: was it promised, or is she just hoping? We see that she doesn't sign, but not what the car would actually crowd out on her current pay.",
+  "spine": {
+   "commit": "Missing. At 0\u20133s I see someone else's loan approval, but I'm not asked to guess, choose, or compare it with my own budget.",
+   "tension": "13s: the cost climbs from $850 to $1,300; at 25s her two reassuring checkmarks become conditional on a raise.",
+   "reveal": "33s: the no-raise question turns both checks into question marks. It's shown clearly, but her line at 25s gives it away.",
+   "mirror": "37s: the held checklist lets me run my own car quote against my current take-home pay, though the Reel never directly asks me to plug in my numbers."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 25s, 'do her savings survive?' hits a real concern for me: I can qualify for a big payment and still fall further behind on saving."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "At 0\u20132s, '$850/mo, 72 months' catches my eye, but 'You're approved!' gives me no reason to care about this deal unless I'm already car shopping."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "The first explicit open loop, 'The last has nothing to do with approval,' arrives at 6s, after I'd already swipe."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The pen hand-back at 37s resolves the sale, but 'If my raise comes through' at 25s telegraphs the answer and leaves me wondering why a two-week hire is counting on a raise."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 37s the finished four-question card holds still long enough to screenshot and reuse when I have an actual quote and insurance estimate."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "The $850-to-$1,300 breakdown at 13s gives me a concrete reason to send it to a friend comparing dealer quotes: it shows which costs the monthly payment leaves out."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 33s, 'would it still work with no raise and no bonus?' is a useful way to phrase familiar don't-spend-money-you-don't-have advice."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 33s the two checkmarks flip to question marks, so I can see exactly which parts of the budget stop looking settled when the raise comes out."
+   }
+  },
+  "dm": {
+   "to": "My brother, if he's texting me dealer quotes and comparing them by monthly payment.",
+   "message": "Before you pick between those quotes, run the $850-to-$1,300 check in this. What does each one cost with your insurance and everything else, on the pay you get now?"
+  },
+  "end_emotion": "At 42\u201345s, mild impatience: the decision is over, and I'm watching someone else tap Send.",
+  "sender_look": "I'd look practical and helpful, not like I'm confessing that I'm behind on savings.",
+  "total": 62.0
+ },
+ "single": {
+  "understood_at_2s": "A dealer just told Ava she's approved for an $850-a-month car loan. On our one paycheck, I'd think, '$850 before insurance? No way.'",
+  "changed_by_5s": "I learn she started her job two weeks ago. That makes me wonder why she's taking on this payment now, but I still don't know what the story is asking me to find out.",
+  "scroll_away_second": "8s. I pause at $850, but 'four questions before you sign' sounds like a checklist I already know. I'd leave before the $1,300 total appears.",
+  "question_waiting_on": "What's the fourth question that the bank doesn't ask, and will it actually change whether Ava signs?",
+  "payoff_answered": "Yes, but only moderately well. At 33s the checks turn into question marks when Ava takes the raise out of the budget, and at 37s she hands back the pen. The $850-to-$1,300 jump at 13s is more surprising than the final answer: don't buy the car on income you don't have yet.",
+  "unexplained_premises": "Ava started the job two weeks ago, but we never learn why she expects a raise already or whether anyone promised her one. We also never see how short she'd be on her current pay. Her decision is clear\u2014she doesn't sign\u2014but the budget check behind it is left unfinished.",
+  "spine": {
+   "commit": "0\u20132s: I see $850 a month and immediately decide that's too much for us, even if a lender says yes.",
+   "tension": "13s: The payment becomes $1,300 all-in; at 25s, the bills and savings checks turn out to depend on a raise she doesn't have.",
+   "reveal": "33s: Taking out the raise and bonus visibly turns two checks into question marks; at 37s Ava hands back the pen. The reversal is shown, but the result is easy to predict once she mentions the raise.",
+   "mirror": "33s: The fourth question gives me a check I can run tonight\u2014would the car fit on the paycheck we actually get? The card at 37s lets me take that check with me."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 25s, checking whether the car leaves enough for existing bills and savings speaks directly to a household that covers its bills on one paycheck but doesn't have much left over."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, '$850/mo, 72 months' is concrete enough to make me pause, but the smiling approval scene doesn't give me a reason to find out what happens next."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 6s, 'The last has nothing to do with approval' opens a question, but it asks me to sit through a four-part list without showing what's at stake for Ava yet."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 33\u201337s, the checks flip to question marks and Ava hands back the pen, but the Reel never shows what her current paycheck actually leaves for the car."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 37s, the finished card holds long enough to screenshot and use to check the full cost, bills, savings and current income against a real dealer quote."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "At 13s, the $850 quote visibly becomes $1,300, giving me a concrete reason to send it to my sister before her dealership appointment: check what the payment leaves out."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 33s, 'would it still work with no raise and no bonus?' is a useful version of familiar advice not to spend money you haven't earned."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 25\u201333s, the asterisks and then the question marks make me see that the bills and savings were never a clean pass."
+   }
+  },
+  "dm": {
+   "to": "My sister, who's going to the dealership Saturday.",
+   "message": "Before you sign Saturday, add insurance, gas and upkeep to their monthly quote. This one goes from $850 to $1,300 before she even drives it home."
+  },
+  "end_emotion": "If I stay to the last three seconds, I feel mildly relieved she didn't sign, but the share animation doesn't add anything to that feeling.",
+  "sender_look": "I'd look like I was helping my sister spot costs the dealer's quote leaves out, not confessing that our own budget is tight.",
+  "total": 68.0
+ },
+ "parent": {
+  "understood_at_2s": "A dealer just approved Ava for a car loan at $850 a month. My first thought is that $850 is already a lot before insurance or gas.",
+  "changed_by_5s": "I learn Ava started a new job two weeks ago, but I still don't know why that matters. Nothing has happened yet to challenge the approval.",
+  "scroll_away_second": "21s, when the video tells me $1,300 is 22% of her take-home pay. I've already gotten the useful price correction, and I don't yet know what that number threatens in her budget.",
+  "question_waiting_on": "At 6s, I'm waiting to hear what the fourth question catches that the bank's approval doesn't. I don't have a reason to wonder whether Ava will sign until she mentions the raise at 25s.",
+  "payoff_answered": "Moderate, 3/5. At 33s the fourth question asks whether the car works without a raise or bonus, and at 37s Ava hands back the pen. That answers what she decides today, but the question marks show uncertainty, not what actually falls short on her current pay.",
+  "unexplained_premises": "The script makes a point of the two-week-old job but never explains whether or why Ava expects a raise so soon. It also never names the bill, debt payment, or savings contribution that would take the hit without it. The decision not to sign is clear; the budget consequence behind it is not.",
+  "spine": {
+   "commit": "0\u20132s, weak: the $850 payment gets me to think 'that's steep,' but I haven't been given a real choice to make.",
+   "tension": "25s: 'If my raise comes through' makes the two budget checks conditional and finally gives Ava something to lose.",
+   "reveal": "13s: the itemized costs visibly turn $850 into $1,300; the later turn at 33\u201337s shows the checks becoming question marks and Ava handing back the pen, but it doesn't show a specific shortfall.",
+   "mirror": "33s, implicit: I can ask whether my own payment works on today's pay, and the 37s card gives me a checklist to use at the dealer."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 25s, 'Can she still pay everything she owes?' and 'Do her savings survive?' get at what I'd need to know before adding a car payment to childcare and household bills."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0\u20132s, '$850/mo, 72 months' is specific enough to make me pause, but 'You're approved!' sounds like a dealership pitch before I know what the video is challenging."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 6s, 'The last has nothing to do with approval' opens a question, but once I get the $1,300 total at 13s, there isn't a consequence to track until 'If my raise comes through' at 25s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 33\u201337s, the checks turn into question marks and Ava returns the pen, so I see her decision without seeing whether the car would crowd out bills, savings, or both."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 37s, the finished four-question card holds still long enough to screenshot and pull up before signing at a dealership."
+   },
+   "shareability": {
+    "pts": 3,
+    "evidence": "The $850-to-$1,300 breakdown at 13s gives me a concrete reason to send this to a friend who just texted me a dealer's monthly quote, but not to someone who's merely thinking about a car."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "The 33s question about affording it with 'no raise and no bonus' is a useful distinction from loan approval, but buying on today's income isn't a surprising idea."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 13s, the costs stack visibly to $1,300 and fill part of the take-home bar, so I can see the gap between the quoted payment and the monthly cost without doing the math."
+   }
+  },
+  "dm": {
+   "to": "A friend who just texted me a dealer's monthly quote.",
+   "message": "Before you sign, run that quote with insurance, gas and upkeep. This one's $850 on paper and $1,300 a month in the budget."
+  },
+  "end_emotion": "Mild relief when Ava hands back the pen, then indifference in the last three seconds when the share sheet tells me to send it.",
+  "sender_look": "I'd look like a practical friend catching a cost the quote leaves out, not like I'm confessing anything about my own finances.",
+  "total": 65.0
+ },
+ "early": {
+  "understood_at_2s": "Ava just got approved for an $850-a-month car loan for 72 months, and my first thought is, 'That's steep.'",
+  "changed_by_5s": "I learn she's only two weeks into a new job, but I still don't know what decision I'm supposed to judge beyond whether $850 sounds expensive.",
+  "scroll_away_second": "41s, when the share sheet replaces the finished checklist; I've seen her decision and there's nothing left to find out.",
+  "question_waiting_on": "At 6s I'm waiting to hear what the fourth question catches that the bank missed; at 25s I also want to know whether Ava will sign anyway.",
+  "payoff_answered": "Moderate (3/5): At 33s the two checks turn into question marks because her budget depends on a raise, and at 37s she hands back the pen; the decision lands, but 'use the income you already have' is less surprising than the tease suggests.",
+  "unexplained_premises": "Ava is two weeks into the job but already counting on a raise, and we're never told why she expects one; the sale decision is finished for today, even though we don't learn what she buys later.",
+  "spine": {
+   "commit": "0\u20132s, weak: I make an implicit price judgment\u2014'$850 a month for six years sounds steep'\u2014but the Reel doesn't ask me to make a call.",
+   "tension": "25s: The bills and savings look covered until 'If my raise comes through' puts an asterisk on both checks.",
+   "reveal": "33s: The checks visibly flip to question marks when she has to run the numbers without a raise or bonus; at 37s that changes whether she signs.",
+   "mirror": "37s: The completed card gives me a check I can run tonight on my own quote\u2014add insurance, gas and upkeep, then see whether my current take-home still covers bills and savings."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 21s, putting a $1,300 monthly car cost against $6,000 in take-home pay makes the gap between getting approved and affording it concrete for someone earning well early in their career."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, '$850/mo, 72 months' gets an immediate 'that's steep' from me, but the approval card alone doesn't give me much reason to find out what happens next."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 6s, 'The last has nothing to do with approval' gives me a specific answer to wait for, but the financial stakes don't really build until 'If my raise comes through' at 25s."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 37s, 'I'll take the test drive. Not the car' gives the budget check a visible consequence, but the raise she first mentions at 25s is never explained."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 37s, the finished card holds long enough to screenshot and use when comparing dealer quotes against my actual take-home, bills and savings."
+   },
+   "shareability": {
+    "pts": 4,
+    "evidence": "At 13s, the jump from the quoted $850 to $1,300 all-in gives me a concrete reason to send this to a friend who just texted me a dealer's monthly payment."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 33s, 'Would it still work with no raise and no bonus?' is a practical test, but not counting money you don't have yet is familiar advice."
+   },
+   "visual_experience": {
+    "pts": 4,
+    "evidence": "At 33s, watching both checkmarks turn into question marks lets me see exactly which parts of Ava's budget stop looking safe when the raise disappears."
+   }
+  },
+  "dm": {
+   "to": "My coworker who just texted me the monthly quote on an SUV she's test-driving Saturday.",
+   "message": "Before Saturday, plug your quote into this with the insurance quote too. Does it still work on your current paycheck, before the bonus?"
+  },
+  "end_emotion": "Mild relief that she didn't sign, then indifference when the share prompt takes over.",
+  "sender_look": "Practical and helpful: I remembered her test drive and sent her a way to check the quote without telling her what to buy.",
+  "total": 68.0
+ }
+}

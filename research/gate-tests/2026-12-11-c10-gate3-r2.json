@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's car shopping",
+    "message": "Hey, thought of you. The jump from $850 to $1,300 once you add insurance and gas got me."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's car shopping",
+    "message": "That $850 payment turning into $1,300 with insurance and everything made me think of your car search."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 56.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's car shopping",
+   "message": "Hey, thought of you. The jump from $850 to $1,300 once you add insurance and gas got me."
+  },
+  {
+   "to": "My friend who's car shopping",
+   "message": "That $850 payment turning into $1,300 with insurance and everything made me think of your car search."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

@@ -1,0 +1,144 @@
+{
+ "early": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "How much higher than $850 would my actual monthly cost be?",
+    "about_at_2s": "What an $850 car payment really costs after a new-job upgrade.",
+    "by_5s": "The $850 payment moves up a row as insurance and other costs start appearing beneath it.",
+    "send_to": "My coworker who's shopping for a new SUV."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "Ava texting her brother after getting approved for a car in her first week at a new job.",
+    "by_5s": "Her text fills the screen and her brother's typing bubble pops up.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What's the fourth question if it isn't about the loan?",
+    "about_at_2s": "Ava's brother has four questions before she commits to an $850 car payment.",
+    "by_5s": "The first question lands as a text bubble, with a small '1 of 4' on screen.",
+    "send_to": "My friend Maya, who's comparing dealer financing offers."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "Someone turning her first paycheck at a new job into a big car payment.",
+    "by_5s": "A paycheck notification cuts to a dealer approval screen with '$850/mo' circled.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What would make the payment unaffordable for me even if the bank says yes?",
+    "about_at_2s": "Whether getting approved means Ava can afford the car.",
+    "by_5s": "The shot holds on the pen before it touches the contract, then cuts to her brother's reply.",
+    "send_to": "My younger cousin who's financing his first car."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What are the four tests?",
+    "about_at_2s": "Four checks that matter more than getting approved for a car.",
+    "by_5s": "'Approved' shrinks into a checkmark and the first test takes over the screen.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Would $850 still feel fine once I put it against my actual take-home pay?",
+    "about_at_2s": "A four-question checklist for deciding whether an $850 car payment fits a new salary.",
+    "by_5s": "The first question replaces the headline, with '$850/mo' still pinned in the corner.",
+    "send_to": "My friend Jordan, who just changed jobs and has been sending me car listings."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Does he mean the monthly cost or the total over the loan?",
+    "about_at_2s": "Ava is about to sign for a new-job celebration car, but her brother wants her to look past the payment.",
+    "by_5s": "The camera zooms in on the $850 payment line, then pulls back to show the rest of the quote.",
+    "send_to": "nobody"
+   }
+  ],
+  "first": 3,
+  "second": 7,
+  "why": "3 makes me want to hear the fourth question. The $850 is concrete, and 'isn't about the loan' makes me think there's something I haven't considered. 7 is the one I'd save before going to a dealership: it gets right to a decision I'm making, even if it gives me less reason to watch all the way through."
+ },
+ "couple": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "What would that $850 actually turn into every month?",
+    "about_at_2s": "The real cost of buying a new car to celebrate a raise.",
+    "by_5s": "The $850 payment stays on screen while insurance, gas, and maintenance get added underneath.",
+    "send_to": "My spouse, who has a car listing saved on their phone."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "Ava texting her brother that she got approved for a car right after starting a new job.",
+    "by_5s": "Her brother's typing dots turn into a reply asking if she's signed yet.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What's the last question if it isn't about the loan?",
+    "about_at_2s": "Ava's brother is asking her to look past the $850 payment before she buys.",
+    "by_5s": "The dealer's approval gives way to a text thread with the first question visible and the last one still hidden.",
+    "send_to": "My spouse, who keeps asking what monthly payment I'd be comfortable with."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "Someone committing to a big car payment as soon as the new paycheck lands.",
+    "by_5s": "A paycheck deposit notification gets replaced by the dealer's $850-a-month offer.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "If the lender thinks I can pay it, what am I missing?",
+    "about_at_2s": "Whether getting approved means the car actually fits your budget.",
+    "by_5s": "The pen freezes over the signature line and the screen splits into 'Approved' and 'Affordable.'",
+    "send_to": "My spouse, who pulled up a preapproval the last time we talked about replacing our car."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "Four unspecified checks to make after getting approved for a car.",
+    "by_5s": "The approval stamp shrinks and the first item on a four-part checklist appears.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Could we pass these four checks without giving up something we already spend on?",
+    "about_at_2s": "A practical checklist for deciding if an $850 payment fits on a new salary.",
+    "by_5s": "The hook clears and question one appears next to a take-home-pay number.",
+    "send_to": "My spouse, so we can run the questions on the car we've been looking at."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Is he asking about the monthly cost or the total over the loan?",
+    "about_at_2s": "A brother asking Ava to price out the car before she signs.",
+    "by_5s": "Ava's pen pauses and the camera zooms in on the payment and loan term.",
+    "send_to": "nobody"
+   }
+  ],
+  "first": 3,
+  "second": 7,
+  "why": "3 makes me want to hear the last question. We can both say '$850 fits' and still disagree about what we'd have to give up every month. 7 is the one I'd send my spouse to use tonight: it gives us a checklist instead of another argument about whether we make enough."
+ }
+}
