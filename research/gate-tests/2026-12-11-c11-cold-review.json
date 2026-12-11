@@ -1,0 +1,302 @@
+{
+ "couple": {
+  "understood_at_2s": "They're having the fight my partner and I have: your takeout, my packages. The payday pill tells me why it's flaring up now.",
+  "changed_by_5s": "The $200,000 card makes me stop blaming either purchase and wonder why a couple earning that much is still counting down to payday.",
+  "scroll_away_second": 47,
+  "question_waiting_on": "Where is the money actually going, and will the four-step audit explain why they're still waiting for payday?",
+  "payoff_answered": "Partly. At 26s I can see that fixed commitments dwarf takeout and packages, and at 30s the receipt goes down. That's a satisfying reversal, but the audit shows where the money is allocated, not why they run short before payday.",
+  "unexplained_premises": "The four categories account for all $12,000, including $1,600 in savings and reserves, but we never see what bill or purchase they can't cover or why the next paycheck matters. The story also never shows which fixed commitment they can change or whether they change anything; it ends the argument, not the money problem.",
+  "spine": {
+   "commit": "7s: The four-step audit promises to distinguish a spending problem from a fixed-expense problem.",
+   "tension": "4s: The $200,000 income card raises the payday question; at 22s, the $800 remainder brings it back into focus.",
+   "reveal": "26s: Discretionary spending is the smallest bar and fixed commitments are 61%; at 30s, Marcus puts down the receipt.",
+   "mirror": "42s: The partner share sheet turns their fight into a prompt about my own."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 4s, '$200,000 a year' next to 'Still waiting for payday?' nails the mismatch my partner and I argue about."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, the 'Your takeout' and 'Your packages' bubbles next to 'Payday: in 2 days' make the fight recognizable before I need the narration."
+   },
+   "retention": {
+    "pts": 4,
+    "evidence": "At 7s, the blank fourth row and its 'spending or fixed?' hint give me a specific answer to wait for."
+   },
+   "payoff": {
+    "pts": 2,
+    "evidence": "At 34s, the verdict calls fixed commitments the problem because they're the biggest line, without showing that they caused a payday shortfall or identifying a commitment the couple can reduce."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 38s, the held four-row card gives me a screenshot I can use to sort our own expenses when I have both statements open."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 42s, 'Run this before our next takeout fight?' has an obvious recipient, but sending it to my partner sounds like reopening the argument with a verdict already attached."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "At 30s, 'It was never your takeout' turns a familiar budget breakdown into a reversal about who gets blamed."
+   },
+   "visual": {
+    "pts": 5,
+    "evidence": "At 26s, the ranked, true-scale bars let me see how small the purchases they're fighting about are before Marcus puts down the receipt."
+   }
+  },
+  "total": 69,
+  "would_share": false,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "A little defensive in the last three seconds: the receipt beat made me feel understood, but the simulated send feels like a nudge to pick a fight.",
+  "sender_look": "I'd look like I was using a Reel to win our last argument, and I'd be admitting we have it often enough to expect another one.",
+  "top_fixes": [
+   "Show one actual payday squeeze: what is due, what is available that day, and why the savings or reserves aren't covering it.",
+   "Replace 'largest adjustable category' and the scripted send with one concrete commitment they change, how much that frees up, and whether it gets them through the next payday without the same fight."
+  ]
+ },
+ "high": {
+  "understood_at_2s": "Two people are blaming each other's purchases, and payday is two days away. I recognize the fight, but I don't yet know what makes this couple's situation unusual.",
+  "changed_by_5s": "The $200,000 household income makes it personal: I earn enough that payday shouldn't feel like a countdown either.",
+  "scroll_away_second": 42,
+  "question_waiting_on": "How can a household making $200,000 still be waiting for payday, and is it really the takeout and packages doing it?",
+  "payoff_answered": "Partial, 3/5. The 61% versus 7% comparison makes the receipt feel like the wrong thing to fight over. It doesn't tell me why they're actually waiting for payday or what they can change.",
+  "unexplained_premises": "The budget allocates all $12,000, including $1,600 to savings and reserves, but never shows what they can't pay before payday or why that money doesn't help. It also calls $7,300 in fixed commitments their largest adjustable category without naming a single bill they can adjust. The fight ends; the cash-flow story doesn't.",
+  "spine": {
+   "commit": "4s — The $200,000 income card makes the payday countdown worth explaining.",
+   "tension": "7s — The audit asks whether small purchases or fixed commitments are the real problem, though the 61% bar at 13s gives away the likely answer.",
+   "reveal": "26s — Takeout and packages land in the smallest category, next to fixed commitments at 61%; Marcus puts down the receipt at 30s.",
+   "mirror": "42s — The share sheet asks me to apply the audit to my own relationship before the next takeout fight."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 4s, '$200,000 a year' beside 'Still waiting for payday?' names the exact gap between what I earn and how financially secure I feel."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s, 'Your takeout,' 'Your packages,' and the payday pill give me a recognizable fight, but the income number that makes me stop doesn't appear until 4s."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 7s, 'spending or fixed?' gives me a question to follow, but the 61% chunk at 13s makes the remaining steps feel like confirmation."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "At 30s, 'It was never your takeout' resolves the argument, but the 34s verdict doesn't explain why they need the next paycheck despite allocating $1,600 to savings and reserves."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 38s, the four-row screenshot gives me a concrete way to sort my own numbers when I have my statements open."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 42s, 'Run this before our next takeout fight?' gives me an obvious recipient, my partner, but sounds like I'm reopening an argument rather than sharing a useful find."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 30s, putting down the receipt makes the shift in blame memorable, but the underlying move is still a familiar budget breakdown."
+   },
+   "visual": {
+    "pts": 4,
+    "evidence": "At 26s, the true-scale bars let me see how small discretionary spending is next to fixed commitments before Marcus says it."
+   }
+  },
+  "total": 65,
+  "would_share": false,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "I'd already have swiped at the share sheet; if I stayed for the last three seconds, I'd feel a little defensive, like the Reel just drafted me into a money argument.",
+  "sender_look": "I'd look like I was using a Reel to tell my partner which expenses are really the problem, while admitting we're tense about payday.",
+  "top_fixes": [
+   "Put '$200,000 a year' and 'Payday: in 2 days' in the first frame so I see why this fight is worth stopping for.",
+   "Show the exact bill or purchase they can't cover before payday, explain whether the $1,600 in savings and reserves is available, then show one fixed commitment they can actually change and what that frees up."
+  ]
+ },
+ "single": {
+  "understood_at_2s": "Two people are blaming each other for takeout and packages two days before payday. I recognize the fight, but I don't yet know why I'd watch this version of it.",
+  "changed_by_5s": "The $200,000 card makes me want an answer: how can a household earning that much still be waiting for payday? That hits home on one good salary that doesn't leave us much room.",
+  "scroll_away_second": 26,
+  "question_waiting_on": "Where is the paycheck going, and is it really the little purchases that are making the last two days tight?",
+  "payoff_answered": "Partly. At 26s I can see that fixed bills dwarf takeout and packages, and the receipt going down at 30s is a satisfying little turn. But the biggest category isn't automatically the problem or the easiest one to change. I'd swipe once the comparison lands.",
+  "unexplained_premises": "Why are they actually waiting for payday if $1,600 a month goes to savings and reserves? The monthly totals don't show what happened to their available cash in those last two days. The story also calls fixed commitments adjustable without showing one they can change, and it ends the fight without showing what they decide to do.",
+  "spine": {
+   "commit": "7s — the audit promises to tell me whether small spending or fixed bills are keeping them stuck.",
+   "tension": "4s — the $200,000 income card clashes with 'Still waiting for payday?'",
+   "reveal": "26s — the ranked bars put fixed commitments at 61% and discretionary spending at about 7%, though the 13s bar already gives away most of the answer.",
+   "mirror": "38s — the held audit card gives me a way to check our own numbers."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 4s, '$200,000 a year' next to 'Still waiting for payday?' gets at the gap I care about: a good salary doesn't guarantee breathing room."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0–2s, 'Your takeout' and 'Your packages' with the payday countdown look like a familiar money fight, but the surprising income figure doesn't arrive until 4s."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The 7s 'spending or fixed?' tease buys some attention, but the bar losing 61% at 13s makes the fourth step feel like confirmation rather than a reveal."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "The 26s comparison earns some relief at 30s when Marcus puts down the receipt, but the 34s verdict never explains the two-day cash crunch or identifies a fixed bill they can actually change."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "The complete card held at 38s is worth screenshotting because I can put our own monthly numbers into the same four buckets."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 42s, 'Run this before our next takeout fight?' gives me a specific recipient in my partner, but it sounds more like reopening an argument than sending a useful tool."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 26s, the $800 discretionary bar is a useful contrast with the $7,300 fixed bar, but sorting bills from optional purchases isn't a fresh insight by itself."
+   },
+   "visual": {
+    "pts": 4,
+    "evidence": "At 13–26s, the true-scale shrinking bar and then the ranked comparison let me see what each bucket does to the paycheck without doing the arithmetic myself."
+   }
+  },
+  "total": 65,
+  "would_share": false,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "In the last three seconds, I feel a little put on the spot: the share prompt turns a useful budget check back into a takeout fight.",
+  "sender_look": "It would mostly tell my partner I'm worried about our money and think they've been blaming the wrong thing.",
+  "top_fixes": [
+   "Put '$200,000 a year. Two days till payday. Checking is nearly empty.' in the first frame, then show why checking is low even though they set aside $1,600 that month.",
+   "End with Jen and Marcus identifying one fixed bill they can realistically change and what that would free up each month; then hold the audit card instead of covering it with the share prompt."
+  ]
+ },
+ "parent": {
+  "understood_at_2s": "They're two days from payday and blaming each other's purchases. I recognize that fight before I know anything about their income.",
+  "changed_by_5s": "The $200,000 household income makes me stop wondering who overspent and start wondering why payday still matters so much.",
+  "scroll_away_second": 38,
+  "question_waiting_on": "Where is their money going, and does that actually explain why they're counting down to payday?",
+  "payoff_answered": "Partly. I see that fixed bills take 61% of their take-home pay and takeout and packages are in the smallest bucket. I don't see why they're short before payday or which bill they can actually lower.",
+  "unexplained_premises": "$800 is left after bills, essentials, and savings, then assigned to discretionary spending. The story never shows whether that $800 is already spent or whether bills come due before the next check. It calls the $7,300 bucket adjustable without naming a bill they can change. The fight ends, but we don't see what they do differently.",
+  "spine": {
+   "commit": "0s — 'Your takeout.' 'Your packages.' I recognize the fight.",
+   "tension": "4s — They earn $200,000 and are still waiting for payday; at 7s the audit promises to explain why.",
+   "reveal": "26s — Discretionary spending is the smallest bar and fixed commitments are 61%; Marcus puts down the receipt at 30s.",
+   "mirror": "42s — 'Run this before our next takeout fight?' puts my partner and me in their place."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 5,
+    "evidence": "At 0s, 'Your takeout,' 'Your packages,' and 'Payday: in 2 days' capture the kind of argument that happens when we're juggling bills and blaming whatever purchase we can see."
+   },
+   "scroll_stopping": {
+    "pts": 4,
+    "evidence": "At 0s, the two accusations and the payday countdown are readable immediately, even though the more surprising $200,000 figure doesn't appear until 4s."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "At 7s the empty fourth row makes me want the verdict, but at 13s the first deduction already takes 61% of the bar and gives away the comparison."
+   },
+   "payoff": {
+    "pts": 2,
+    "evidence": "At 34s the card declares a 'Fixed-expense problem, not a spending problem,' but the category totals don't show why they need the next paycheck or what they can change."
+   },
+   "saveability": {
+    "pts": 4,
+    "evidence": "At 38s I'd screenshot the four labeled rows so I can sort our own expenses the next time we sit down with the bank app."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "At 42s, 'Run this before our next takeout fight?' gives me a specific recipient—my partner—but it reads like restarting the argument by DM."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "At 26s, making the purchases they fought over the smallest bar is a nice reversal, but ranking four spending buckets is familiar."
+   },
+   "visual": {
+    "pts": 4,
+    "evidence": "At 13s I can see most of the paycheck disappear in one deduction, and at 26s the ranked bars let me spot the mismatch before Marcus says it."
+   }
+  },
+  "total": 64,
+  "would_share": false,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly defensive in the last three seconds: 'our next takeout fight' sounds like a jab, even though I liked seeing Marcus put the receipt down.",
+  "sender_look": "It would mostly tell my partner I'm still thinking about our last fight, not that I've found a useful next step.",
+  "top_fixes": [
+   "Show what actually happens two days before payday: what's in the account, what bill is due, and where the $800 went.",
+   "Show one fixed bill they can realistically reduce, how much it frees up, and what changes by the next payday."
+  ]
+ },
+ "early": {
+  "understood_at_2s": "A couple is two days from payday and blaming each other's takeout and packages. I recognize the fight, but nothing in the first two seconds tells me why this couple's version is worth stopping for.",
+  "changed_by_5s": "The $200,000 household income at 4s makes me look back: now I want to know why they're still waiting for payday.",
+  "scroll_away_second": 44,
+  "question_waiting_on": "Where does $12,000 a month actually go, and what makes the couple short right before payday?",
+  "payoff_answered": "Partly. At 26s I can see that fixed commitments dwarf takeout and packages. That's a useful correction to the fight, but the verdict at 34s treats the biggest category as both the cause and the easiest place to make a change without showing either.",
+  "unexplained_premises": "The monthly totals don't explain why they're waiting for this particular payday: is the $800 already spent, are bills hitting before payday, or are savings off-limits? The $7,300 is never broken down, so I don't know what they can actually change. Marcus puts down the receipt, but we don't see what they decide to do or whether the next payday goes any differently.",
+  "spine": {
+   "commit": "4s: The $200,000 income card turns an ordinary argument into a question I want answered.",
+   "tension": "7s: The empty audit promises a choice between a spending problem and a fixed-expense problem.",
+   "reveal": "13s: The fixed commitments take 61% of the bar, giving away the likely answer; 26s confirms it with the ranked comparison.",
+   "mirror": "34s: “Find your largest adjustable category” asks me to apply the audit to my own budget."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "At 4s, seeing a $200,000 household still waiting for payday makes this feel relevant to someone whose income has risen but whose budget still feels tight."
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "At 0s the dueling “Your takeout” and “Your packages” bubbles are easy to read, but the surprising $200,000 detail doesn't land until 4s."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "The empty four-step card at 7s gives me a reason to wait, but the 61% drop at 13s makes the promised step-four verdict easy to guess."
+   },
+   "payoff": {
+    "pts": 2,
+    "evidence": "The 34s verdict calls the $7,300 category the “largest adjustable” one without showing an adjustable bill or explaining what leaves them waiting for payday."
+   },
+   "saveability": {
+    "pts": 3,
+    "evidence": "The screenshot hold at 38s gives me four usable budget buckets, but not a way to tell which bill I could change or how much that would free up."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "The scripted DM at 42s, “Run this before our next takeout fight?”, sounds more like restarting an argument with my partner than offering them something helpful."
+   },
+   "originality": {
+    "pts": 2,
+    "evidence": "“It was never your takeout” at 30s is a neat reversal of the opening fight, but the underlying point is the familiar advice to look at big bills before small purchases."
+   },
+   "visual": {
+    "pts": 4,
+    "evidence": "The true-scale bar at 13s and the ranked comparison at 26s let me see how much larger fixed commitments are before the narrator states the verdict."
+   }
+  },
+  "total": 56,
+  "would_share": false,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly put off in the last three seconds: I liked seeing Marcus put down the receipt, but the staged send feels like a nudge to pick the fight back up.",
+  "sender_look": "Sending it to my partner would say something about our own money fights and might sound like I'd already decided who was wrong.",
+  "top_fixes": [
+   "Put “$200K household. Two days till payday.” on frame zero beside the receipt so I get the contradiction before I scroll.",
+   "Show what actually leaves them short two days before payday, then name one bill they can change and show whether changing it gives them a cushion the next month."
+  ]
+ }
+}

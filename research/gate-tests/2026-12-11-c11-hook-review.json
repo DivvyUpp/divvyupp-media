@@ -1,0 +1,144 @@
+{
+ "couple": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Okay, where did it go? And are you about to sell me an app?",
+    "about_at_2s": "How a couple earning about what we earn can still be waiting for payday.",
+    "by_5s": "Show me the bank balance dropping between paychecks. If it cuts to an app logo, I'm gone.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "What if neither of those things is why they're short?",
+    "about_at_2s": "Two people blaming each other's purchases. I recognize the fight before I even get to the salary.",
+    "by_5s": "Swap the two speech bubbles for one shared transaction list so I can see what actually went out.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Why is this one takeout order worth a video?",
+    "about_at_2s": "A high-earning couple I've never heard of. It feels like the setup to a budgeting lecture.",
+    "by_5s": "The takeout total gets circled, like I'm supposed to gasp at what dinner cost.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Why am I supposed to assume Jen is the problem?",
+    "about_at_2s": "A guy policing his partner's spending.",
+    "by_5s": "Whatever Jen bought pops up with a big red price tag. It already feels like she's on trial.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What are they both missing?",
+    "about_at_2s": "A couple with a good income still counting the days until payday. That's familiar.",
+    "by_5s": "The payday countdown flips to the account activity, and I see a charge neither of them was arguing about.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Why would I want an audit that turns our fight into a scoreboard?",
+    "about_at_2s": "Marcus using a takeout receipt as evidence against Jen.",
+    "by_5s": "A four-step checklist with 'Step 1' highlighted. It reads like an ad for a worksheet.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "You already know it's one expense? Really?",
+    "about_at_2s": "A lecture about how people making that much shouldn't be waiting for payday.",
+    "by_5s": "A four-step graphic promising a reveal instead of showing me where the money went.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Are we really doing the coffee thing again?",
+    "about_at_2s": "Two people blaming each other's little purchases.",
+    "by_5s": "A coffee cup and an Amazon box get dollar totals next to a red balance. I can already hear the lecture.",
+    "send_to": "nobody"
+   }
+  ],
+  "first": 2,
+  "second": 5,
+  "why": "Two gets me before the salary reveal because I've had that exact dumb fight. Five is a close second: I'd send it to my partner because it makes me wonder what we're both missing, not which one of us needs to knock it off."
+ },
+ "high": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Are you going to show me where the money goes, or tell me to stop ordering dinner?",
+    "about_at_2s": "A couple making what we make and still needing the next paycheck to land.",
+    "by_5s": "The $200K turns into an actual paycheck deposit, then the big bills start coming out.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "What if neither the takeout nor the packages is actually the problem?",
+    "about_at_2s": "A couple having the same petty spending fight again.",
+    "by_5s": "The two speech bubbles give way to one shared bank balance, with payday still two days out.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "How tight is the account if one takeout order turns into a fight?",
+    "about_at_2s": "A $200K couple that's tense right before payday.",
+    "by_5s": "The takeout total pops up next to what's left in checking.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to think Jen is the problem?",
+    "about_at_2s": "A guy policing his partner's purchase.",
+    "by_5s": "A zoom-in on whatever Jen bought, like it's evidence.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Would the numbers prove either of them right, or are they both missing something bigger?",
+    "about_at_2s": "A couple with a good income still watching the calendar for payday.",
+    "by_5s": "The finger-pointing gives way to a shared spending breakdown, with the big bills right next to the stuff they're fighting over.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Why would I want an audit to declare a winner in a fight with my spouse?",
+    "about_at_2s": "A guy holding up a receipt to make a point.",
+    "by_5s": "A branded-looking 'Step 1 of 4' checklist takes over the screen. It feels like an ad.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Why are you so sure it's one expense?",
+    "about_at_2s": "A lecture about how a couple on $200K should be doing better.",
+    "by_5s": "A four-step graphic teasing a mystery expense without showing any actual numbers.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Is this just another 'your coffee is why you're broke' video?",
+    "about_at_2s": "Two people blaming each other's little purchases.",
+    "by_5s": "Coffee cups and delivery boxes pile up next to a red bank balance. I feel like I've already seen the whole lecture.",
+    "send_to": "nobody"
+   }
+  ],
+  "first": 1,
+  "second": 5,
+  "why": "One stops me fastest because that's basically our income, and I've absolutely had months where payday felt like a rescue. Five is the one I'd feel best sending to my spouse: it makes the blame the thing to question, not either person."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Want to try this with our budget? I’m curious what our biggest monthly bill actually is."
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "The takeout vs. packages bit made me laugh. Want to see what our fixed bills add up to?"
+   },
+   "visual_hook": 4
+  }
+ ],
+ "visual_hook": 3.5,
+ "combined": 59.7,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Want to try this with our budget? I’m curious what our biggest monthly bill actually is."
+  },
+  {
+   "to": "My partner",
+   "message": "The takeout vs. packages bit made me laugh. Want to see what our fixed bills add up to?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "turn"
+ ],
+ "instruction": 2.0
+}

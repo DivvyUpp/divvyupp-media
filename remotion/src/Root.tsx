@@ -53,6 +53,7 @@ import {E25GiftExchange, E25Cover, END_E25} from './E25GiftExchange';
 import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 import {C08FortyNine, C08FCover, END_C08F} from './C08FortyNine';
 import {C10CarTest, C10Cover, END_C10} from './C10CarTest';
+import {C11PaydayAudit, C11PaydayAuditCover, END_C11} from './C11PaydayAudit';
 import {S162GoodMood, S162Cover, END_S162} from './S162GoodMood';
 import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
 import {S166Counter, S166CounterCover, END_S166} from './S166Counter';
@@ -178,6 +179,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C08FCover" component={C08FCover} durationInFrames={1} {...V}/>
   <Composition id="C10CarTest" component={C10CarTest} durationInFrames={END_C10} {...V}/>
   <Composition id="C10Cover" component={C10Cover} durationInFrames={1} {...V}/>
+  <Composition id="C11PaydayAudit" component={C11PaydayAudit} durationInFrames={END_C11} {...V}/>
+  <Composition id="C11PaydayAuditCover" component={C11PaydayAuditCover} durationInFrames={1} {...V}/>
   <Composition id="S162GoodMood" component={S162GoodMood} durationInFrames={END_S162} {...V}/>
   <Composition id="S162Cover" component={S162Cover} durationInFrames={1} {...V}/>
   <Composition id="S160Desk" component={S160Desk} durationInFrames={END_S160} {...V}/>

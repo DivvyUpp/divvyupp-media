@@ -38,6 +38,28 @@
      "status": "your_call"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-11T11:30:00-05:00",
+   "finished_at": "2026-12-11T12:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built content-playbook concept 11 (couple's household money audit). Gates 2-3 passed (42.9 / 59.7) but the fresh check scored 81 then 80/100 (bar 85; payoff and claims gates), so it is Srini's call, not queued. No Study Reel: no gate1-pass row left. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Hypotheses (pass 2)",
+     "path": "hypotheses/2026-12-11.md"
+    },
+    {
+     "label": "C11 card",
+     "path": "hypotheses/2026-12-11-c11.md"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-11/preflight-create-p2.json"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,7 @@
+C11 guess tests (information only, Artifact format)
+
+Final opening before voice (opening line only): {"reveal_guess": "Their $200,000 income is already spoken for by the mortgage, car payments, and other recurring bills. The takeout and packages are just what they notice when the account runs low.", "last_item_guess": "Pull up last month's bank statement and add up every recurring payment before cutting back on small purchases.", "confidence": "low"}
+Verdict: names the reveal (fixed bills, not the small purchases), low confidence; the last item ("add up every recurring payment") is a near-miss on step 1, not the payoff (largest adjustable category).
+
+Gate 3, opening + frame 0: {"reveal_guess": "It’s not the takeout or the packages: lifestyle creep has pushed their recurring bills so high that most of each paycheck is already spoken for.", "last_item_guess": "Sit down together and give every dollar of the next paycheck a job before it arrives.", "confidence": "low"}
+Verdict: right on the reveal (recurring bills, not takeout/packages), low; wrong on the last item (give every dollar a job vs find the largest adjustable category).

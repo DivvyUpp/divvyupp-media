@@ -1,0 +1,151 @@
+{
+ "house_rules": [
+  {
+   "rule": "Opening and visual cadence",
+   "verdict": "PASS",
+   "evidence": "The first frame already contains the couple, their argument and two unresolved cards. Income is revealed by 1.5 s and the payday countdown by 3.0 s. The supplied stills do not establish the exact 0.5–1 s cadence between samples."
+  },
+  {
+   "rule": "Word-timed headline and number reveals",
+   "verdict": "FAIL",
+   "evidence": "Most sampled lines show the required sharpening and orange highlights, but the full 'Jen and Marcus' is sharp at 0.0 s, before any of those words start in the timing list. The main amount reveals at 19.5, 22.5 and 25.0 s are consistent with their spoken cues."
+  },
+  {
+   "rule": "Progressive artifact, true-scale bars and final hold",
+   "verdict": "PASS",
+   "evidence": "The incomplete audit appears at 10.5 s, adds rows as amounts are spoken and leaves step 4 unresolved until the discretionary reveal. The four fills occupy approximately 61%, 19%, 13% and 7% of equal tracks. The completed card and action prompt remain visible from 43.0 through 49.5 s."
+  },
+  {
+   "rule": "Every deduction is visible and readable",
+   "verdict": "FAIL",
+   "evidence": "At 19.5 and 22.5 s, the balance strip pairs the new amount left with the signed deduction. At 25.0 s, it jumps to '$800 left for the whole month' without showing −$1,600 beside it; the deduction is still absent at 26.5 s. Once the $800 discretionary row is filled at 32.5 s, the same footer does not say whether that $800 is allocated to discretionary spending or still available."
+  },
+  {
+   "rule": "Plain, consistent contrast",
+   "verdict": "FAIL",
+   "evidence": "The contrast is visible, but the Reel moves from 'takes the most' to 'largest adjustable category' and puts 'Start here' on fixed commitments without showing what can change. Largest and largest adjustable are not the same test."
+  },
+  {
+   "rule": "UI, character moods, grid and fit",
+   "verdict": "PASS",
+   "evidence": "The balance strip, chat bubbles, audit rows and share sheet serve distinct purposes. Character expressions change with the story. No clipped labels, overflow, blank transition or broken frame are visible in the samples."
+  },
+  {
+   "rule": "Safe zones, palette, labels and no on-screen equations",
+   "verdict": "PASS",
+   "evidence": "Sampled text and panels appear inside the safe area. No green, emoji or written equations are visible. The illustrative label persists on the audit, and the cover labels its take-home assumption as illustrative."
+  },
+  {
+   "rule": "DivvyUpp branding without a pitch",
+   "verdict": "FAIL",
+   "evidence": "There is no pitch or download dependency, but no visible DivvyUpp wordmark or logo appears in the supplied frames or cover."
+  },
+  {
+   "rule": "Designed cover",
+   "verdict": "PASS",
+   "evidence": "The separate cover pairs the $200K/payday hook with the 61% fixed-commitment and $800 discretionary result. Its essential content is inside the profile-grid crop."
+  },
+  {
+   "rule": "Named-recipient send ending",
+   "verdict": "PASS",
+   "evidence": "The narration and share sheet name 'your partner' and give a reason to send the audit. A tap ripple is visible at 48.6 s, followed by the clean 'Sent' state at 49.5 s. Exact tap onset cannot be verified from these stills."
+  }
+ ],
+ "numbers": [
+  {
+   "item": "$200,000 annual household income",
+   "verdict": "OK",
+   "note": "Stated consistently as annual household income for the illustrative couple."
+  },
+  {
+   "item": "Two days to payday",
+   "verdict": "OK",
+   "note": "Consistent across the narration and payday card; a story detail, not a finding."
+  },
+  {
+   "item": "$12,000 monthly take-home",
+   "verdict": "OK",
+   "note": "An illustrative input, not a universal gross-to-net conversion from $200,000."
+  },
+  {
+   "item": "$7,300 fixed commitments and 61%",
+   "verdict": "OK",
+   "note": "$7,300 is 60.83% of $12,000, which rounds to 61%."
+  },
+  {
+   "item": "$2,300 essential living costs",
+   "verdict": "OK",
+   "note": "Matches the narration and card; 19.17% of take-home."
+  },
+  {
+   "item": "$1,600 savings and reserves",
+   "verdict": "OK",
+   "note": "Matches the narration and card; 13.33% of take-home."
+  },
+  {
+   "item": "$800 discretionary",
+   "verdict": "OK",
+   "note": "Correct as the amount available for discretionary spending after the first three categories; 6.67% of take-home. It is not an additional $800 after all four categories are allocated."
+  },
+  {
+   "item": "Running balances and allocation total",
+   "verdict": "OK",
+   "note": "$12,000 → $4,700 → $2,400 → $800 is correct. All four categories total $12,000, leaving $0 unallocated if the $800 is assigned to discretionary spending."
+  }
+ ],
+ "score_v2": {
+  "hook": [
+   12,
+   "The $200K figure and takeout-versus-packages argument create recognition quickly. The actual payday question does not start until 6.93 s."
+  ],
+  "explicit_promise": [
+   10,
+   "The spoken line explicitly promises a four-step audit showing which expenses keep the viewer stuck, though it starts at 9.48 s."
+  ],
+  "open_loop": [
+   8,
+   "The blank fourth row makes the fixed-versus-discretionary question tangible, but the question is not spoken until 12.44 s."
+  ],
+  "progressive_value": [
+   9,
+   "Each row narrows the amount available, and the bars make the mix easy to compare. The missing third deduction in the balance strip weakens the sequence."
+  ],
+  "final_reveal": [
+   11,
+   "The $800 rehook shifts attention from small purchases to the biggest commitment, and the 61% share is new. That share establishes where the money goes, not why the couple is short before payday."
+  ],
+  "payoff_artifact": [
+   15,
+   "The final card is legible and held long enough to capture. It shows a worked example but does not tell couples how to substitute their own numbers or identify what is actually adjustable."
+  ],
+  "shareability": [
+   9,
+   "The partner is named, and running the audit before blaming each other is a specific reason to send it."
+  ],
+  "credibility": [
+   7,
+   "The arithmetic checks out and the example is labeled. The categorical diagnosis and 'never your takeout' go beyond what the monthly totals establish."
+  ],
+  "total": 81
+ },
+ "mandatory_gates": {
+  "promise_spoken": "PASS",
+  "final_step_new_info": "PASS",
+  "payoff_delivers_promise": "FAIL",
+  "standalone_screenshot": "FAIL",
+  "claims_verified": "FAIL"
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I'd rather send a four-category audit that lets us look at our own numbers together than lead with S10's recommendation to open a shared bills account. S10 gives a clearer immediate action, but this card is the better starting point for a couple that hasn't yet agreed on what's squeezing the budget.",
+ "must_fix": [
+  "Change the claim in narration and on the card from a definitive diagnosis to a supported finding: fixed commitments are the largest slice and worth reviewing first if they can be changed. The example does not show bill dates, pay dates or actual discretionary transactions, so it cannot establish why cash runs short before payday or rule out takeout.",
+  "Make the final screenshot runnable without narration: tell couples to enter their monthly take-home and their own amounts, then mark what they can realistically change and compare the potential savings. Keep 'Start here' on fixed commitments only if the example shows an adjustable item.",
+  "Show −$1,600 next to the drop to $800 and hold it long enough to read. Label the $800 as available for discretionary spending before allocation and as the discretionary budget once step 4 is filled.",
+  "Remove the fully sharp opening headline before the first spoken cue, and add a discreet DivvyUpp mark that does not compete with the audit."
+ ],
+ "nice_to_have": [
+  "Bring the payday question and promise forward by trimming the pauses between the two accusations; the 49.8 s runtime is not itself a gate failure.",
+  "Use the same unit on both sides of the cover comparison so the scale reads instantly: $7,300 vs. $800, with 61% as a secondary label."
+ ],
+ "verdict": "FAIL"
+}

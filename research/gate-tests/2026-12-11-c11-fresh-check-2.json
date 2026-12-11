@@ -1,0 +1,145 @@
+{
+ "house_rules": [
+  {
+   "rule": "Populated opening and frequent visual changes",
+   "verdict": "PASS",
+   "evidence": "At 0.0 s the couple, chat bubbles and stat cards are already visible. Income appears by 1.5 s and the payday countdown by 3.0 s. The supplied stills are too sparse to verify every 0.5–1 s interval."
+  },
+  {
+   "rule": "Word-timed top headline preserves the spoken line",
+   "verdict": "FAIL",
+   "evidence": "Progressive sharpening and key-word highlights are visible, but at 1.5 s the headline starts with “and Marcus make”; the already-spoken “Jen” has disappeared from the line. The stills cannot verify use of the required component."
+  },
+  {
+   "rule": "UI, card fit and visual hierarchy",
+   "verdict": "PASS",
+   "evidence": "The stat cards, chat bubbles, numbered audit and share sheet are readable. Labels and the wrapped share message fit their containers. No obvious clipping or overflow is visible."
+  },
+  {
+   "rule": "True-scale chart and visible deductions",
+   "verdict": "PASS",
+   "evidence": "The four bars use a common $12,000 scale. At 19.5, 22.5 and 25.0 s, each revealed category is paired with a visible deduction and updated remainder. The stills do not establish whether the balances animate between values."
+  },
+  {
+   "rule": "Plain, consistent contrast",
+   "verdict": "FAIL",
+   "evidence": "The card says $800 is the discretionary budget, while the narration presents $800 as the amount for takeout and packages without distinguishing an allowance from actual spending. The closer also contrasts a “fixed-expense problem” with a generic “spending problem,” when the comparison is fixed commitments versus discretionary spending."
+  },
+  {
+   "rule": "Style C characters, palette and no emoji",
+   "verdict": "PASS",
+   "evidence": "The illustrated couple changes expressions, orange highlights payday pressure and the fixed-cost row, and no green or emoji is visible. The mood-change bounce cannot be confirmed from stills."
+  },
+  {
+   "rule": "No on-screen equations",
+   "verdict": "FAIL",
+   "evidence": "At 32.5–39.0 s the balance card reads “$800 left = the discretionary budget.” Use “$800 available for discretionary spending” instead."
+  },
+  {
+   "rule": "Safe zones and designed cover",
+   "verdict": "PASS",
+   "evidence": "No material safe-zone intrusion is visible. The separate cover keeps the hook and the $7,300 versus $800 result in the profile-grid crop area."
+  },
+  {
+   "rule": "Illustrative labeling and non-promotional branding",
+   "verdict": "PASS",
+   "evidence": "The Reel carries an “ILLUSTRATIVE EXAMPLE” label, and the cover pairs its illustrative label with monthly take-home. DivvyUpp is a discreet wordmark, not a pitch or a prerequisite."
+  },
+  {
+   "rule": "Named share recipient and send state",
+   "verdict": "PASS",
+   "evidence": "The timed words and sheet name the viewer’s partner. A tap ripple is visible at 48.6 s on the final word, and the button reads “Sent” by 49.5 s. No study citation is required for the illustrative calculation."
+  }
+ ],
+ "numbers": [
+  {
+   "item": "$200,000 annual household income",
+   "verdict": "OK",
+   "note": "Matches the illustrative premise; the opening card specifies that it is their combined annual income."
+  },
+  {
+   "item": "$12,000 monthly take-home",
+   "verdict": "OK",
+   "note": "A stated scenario assumption, not a verified tax conversion from $200,000."
+  },
+  {
+   "item": "$7,300 fixed commitments and 61% share",
+   "verdict": "OK",
+   "note": "$7,300 divided by $12,000 is 60.83%, which rounds to 61%."
+  },
+  {
+   "item": "$2,300 essentials and $1,600 savings and reserves",
+   "verdict": "OK",
+   "note": "Both values match the illustrative inputs and their displayed deductions."
+  },
+  {
+   "item": "Running balances and $800 discretionary allocation",
+   "verdict": "OK",
+   "note": "$12,000 less $7,300 leaves $4,700; less $2,300 leaves $2,400; less $1,600 leaves $800. Allocating that $800 to discretionary spending accounts for all $12,000; it does not establish actual spending."
+  },
+  {
+   "item": "Bar proportions",
+   "verdict": "OK",
+   "note": "The visible fills are consistent with about 60.8%, 19.2%, 13.3% and 6.7% on equal tracks."
+  },
+  {
+   "item": "Two days to payday",
+   "verdict": "OK",
+   "note": "The card and timed words agree; this is a fictional story detail."
+  }
+ ],
+ "score_v2": {
+  "hook": [
+   12,
+   "The income and blame bubbles establish recognizable tension immediately, but the explicit waiting-for-payday question lands around 7–8 s and is about the characters rather than the viewer."
+  ],
+  "explicit_promise": [
+   10,
+   "The narration explicitly promises a four-step audit showing which expenses keep the viewer stuck."
+  ],
+  "open_loop": [
+   9,
+   "The missing fourth row and fixed-versus-discretionary question give the viewer a specific reason to stay, though the question arrives around 12–16 s."
+  ],
+  "progressive_value": [
+   9,
+   "Each deduction changes the visible remainder, and the chart builds on a common scale. The first calculation arrives around 17 s."
+  ],
+  "final_reveal": [
+   9,
+   "The 61% share and the instruction to start with the largest adjustable category add information. The fourth row itself mostly relabels the already-revealed $800, and the rehook asks which category is largest after the bars have made that clear."
+  ],
+  "payoff_artifact": [
+   15,
+   "The numbered card is legible, stays on screen through the send, and gives couples a worked example and a next step. It does not show how to test whether actual discretionary spending exceeds the allowance or which fixed commitments can realistically change."
+  ],
+  "shareability": [
+   10,
+   "The partner is named, and running the audit before blaming each other is a specific reason to send it."
+  ],
+  "credibility": [
+   6,
+   "The arithmetic and assumptions check out. The totals show where the money is allocated, but they do not prove that fixed commitments caused the payday squeeze or that takeout played no role."
+  ],
+  "total": 80
+ },
+ "mandatory_gates": {
+  "promise_spoken": "PASS",
+  "final_step_new_info": "PASS",
+  "payoff_delivers_promise": "FAIL",
+  "standalone_screenshot": "PASS",
+  "claims_verified": "FAIL"
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I’d send this one. S10 offers a clear action—try one shared account for shared bills—but this gives a couple something they can put their own numbers into and discuss before deciding what to change. The worked example is useful as a screenshot even though its diagnosis is overstated.",
+ "must_fix": [
+  "Distinguish the $800 discretionary allowance from actual discretionary spending. In step four, compare the allowance with what the couple actually spent, then identify a fixed commitment they can realistically change. If the story gives no actual-spending or cash-flow timing data, say fixed commitments are the largest budget pressure to review, not the proven cause of waiting for payday.",
+  "Update the standalone card to show that decision check, and replace “$800 left = the discretionary budget” with a plain-language label.",
+  "Fix the opening headline so “Jen” remains in the spoken line when “and Marcus make” sharpens. Check the rendered line transitions against the timed words."
+ ],
+ "nice_to_have": [
+  "Bring the explicit payday question and spoken promise forward, and trim the receipt beat before the share ending.",
+  "Label the cover metric “Discretionary budget” so it does not suggest the full $800 was spent on takeout alone."
+ ],
+ "verdict": "FAIL"
+}

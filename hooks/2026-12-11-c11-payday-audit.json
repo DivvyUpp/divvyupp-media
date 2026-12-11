@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-c11-payday-audit",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 11, 'Why $200K households wait for payday' (calc; illustrative), Artifact format, the card as written: The Household Money Audit: $12,000 monthly take-home; 1 fixed commitments $7,300 (61%: 7,300/12,000 = 60.8%); 2 essential living costs $2,300; 3 savings and reserves $1,600; 4 discretionary $800 (sum 12,000; 800/12,000 = 6.7%); find the largest adjustable category. Rehook (playbook): you have $800 left; look at which category takes most of your income. Open loop: the last step shows a spending problem or a fixed-expense problem. Told as a scene: Jen and Marcus ($200,000 a year) blame each other's takeout and packages two days before payday; step 4 puts both in the smallest category; Marcus puts the receipt down. Hooks: both persona reviewers stopped on #1, #2 and #5 (#5 second for both). Gate 2: A 48.5, B 47.2, C (A trimmed) 44.3; cold review on C (all five 'nobody': the send read as a jab, no reason for the payday squeeze, no action) -> D 52.8. Voice and words: remotion/public/c11pay.wav, remotion/src/words_c11pay.json.",
+ "scenes": [
+  {
+   "text": "[wry, quick] Jen and Marcus make two hundred thousand a year. Two days before payday:"
+  },
+  {
+   "text": "[annoyed] \"Your takeout.\" \"Your packages.\""
+  },
+  {
+   "text": "[curious] So why are they still waiting for payday?"
+  },
+  {
+   "text": "[upbeat, fast] A four-step audit shows which expenses keep you stuck. The last step: spending problem, or fixed-expense problem?"
+  },
+  {
+   "text": "[upbeat, fast] Twelve thousand a month take-home. Fixed commitments, seventy-three hundred. Essential living costs, twenty-three hundred. Savings and reserves, sixteen hundred."
+  },
+  {
+   "text": "[curious, fast] Eight hundred left. Now look at which category takes most of their income."
+  },
+  {
+   "text": "[playful, fast] Discretionary, the takeout and packages: eight hundred. Fixed commitments: sixty-one percent."
+  },
+  {
+   "text": "[amused] Marcus drops the receipt. \"It was never your takeout.\""
+  },
+  {
+   "text": "[confident, fast] It's a fixed-expense problem. Start with the largest adjustable category."
+  },
+  {
+   "text": "[warm, fast] Run this audit before you blame each other for small purchases. Send it to your partner."
+  }
+ ]
+}
