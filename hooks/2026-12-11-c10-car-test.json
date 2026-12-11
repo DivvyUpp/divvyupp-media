@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-c10-car-test",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 10, 'The car affordability test' (calc; illustrative), Artifact format, the card as written: The Car Affordability Test: 1 can I cover the full cost? ($850 payment + $200 insurance + $150 gas + $100 maintenance = $1,300 a month = 21.7%, 'about 22%', of $6,000 take-home); 2 can I meet existing obligations? 3 can I keep savings and emergency funds? 4 can I afford it without future raises or bonuses? Rehook (playbook): the bank can approve you; can your goals survive? Told as a scene: Ava, two weeks into a new job, is approved for $850 a month; her 'Easily' on question 3 counted the bonus in her offer letter; she takes the test drive, not the car. Hooks: both persona reviewers pick #3 (four questions, the last isn't about the loan) then #7. Gate 2: A 41.5, B 44.3; cold review on B (median 68, all five name a recipient): raise premise unexplained, the raise line telegraphed Q4, no visible consequence -> C: bonus in her offer letter, 'Easily' revealed at Q4, the $1,300 comes out of her savings. C 52.8. Voice and words: remotion/public/c10car.wav, remotion/src/words_c10car.json.",
+ "scenes": [
+  {
+   "text": "[excited] \"You're approved! Eight hundred fifty a month,\" the dealer tells Ava, two weeks into her new job."
+  },
+  {
+   "text": "[curious, quick pace] Four questions to run before you sign. The last one isn't about approval."
+  },
+  {
+   "text": "[upbeat, quick pace] One: the full cost. Add insurance, gas and upkeep: thirteen hundred a month."
+  },
+  {
+   "text": "[surprised, quick pace] About twenty-two percent of her six thousand take-home."
+  },
+  {
+   "text": "[upbeat, quick pace] Two: can she still pay what she owes? Yes. Three: do her savings survive?"
+  },
+  {
+   "text": "[confident] \"Easily.\""
+  },
+  {
+   "text": "[curious, quick pace] The bank said yes. Four: would it work with no raise and no bonus?"
+  },
+  {
+   "text": "[thoughtful, quick pace] Ava goes quiet. \"Easily\" counted the bonus in her offer letter. Without it, the car eats her savings."
+  },
+  {
+   "text": "[amused, quick pace] She hands back the pen. \"I'll take the test drive. Not the car.\""
+  },
+  {
+   "text": "[warm, quick pace] Send this to anyone shopping for a car."
+  }
+ ]
+}

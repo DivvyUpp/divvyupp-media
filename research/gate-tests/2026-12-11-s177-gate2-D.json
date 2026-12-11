@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "What number would actually make us feel okay keeping the rest on the card? I mean for savings, not that random $2k."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "What feels like enough to keep for emergencies before we put extra toward the card?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "What number would actually make us feel okay keeping the rest on the card? I mean for savings, not that random $2k."
+  },
+  {
+   "to": "my partner",
+   "message": "What feels like enough to keep for emergencies before we put extra toward the card?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

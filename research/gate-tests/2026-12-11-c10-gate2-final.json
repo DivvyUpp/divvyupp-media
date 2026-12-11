@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's shopping for a car",
+    "message": "This made me think of your car search. The $850 payment turning into $1,300 with insurance, gas, and upkeep got me."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend shopping for a car",
+    "message": "Before you sign, check what it costs with insurance and gas, and see if it still works without your bonus."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's shopping for a car",
+   "message": "This made me think of your car search. The $850 payment turning into $1,300 with insurance, gas, and upkeep got me."
+  },
+  {
+   "to": "A friend shopping for a car",
+   "message": "Before you sign, check what it costs with insurance and gas, and see if it still works without your bonus."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 3.0
+}

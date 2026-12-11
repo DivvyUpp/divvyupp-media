@@ -1,0 +1,16 @@
+# 2026-12-11-b03 guess test (Gate 1, planned opening; blind, fresh grader-model call; PLAYBOOK Contrast-pair rule 9)
+
+## Prompt
+Here is the opening line of a short video (spoken and on screen in the first 5 seconds):
+He calls the $1,200 golf clubs "basically free, they were on sale." She returned her $300 boots the same day. Red flag?
+On screen at the start: a couple; a joint-account phone screen showing "Golf clubs −$1,200" with his line "Basically free. They were on sale."; next to her, "Boots $300 · returned"; the words "Red flag?".
+The video ends with a suggestion. Guess how it ends: what happens or what the video recommends. Give your single best guess in one or two sentences and your confidence (low/medium/high).
+
+## Guess
+My guess: The video recommends agreeing on a no-questions-asked spending allowance for each partner and checking in before dropping more than that from the joint account—even if it’s on sale. Confidence: medium.
+
+## Planned reveal (not shown to the reader)
+The clubs are not the red flag; the $0 she spent on herself is. Our tip, the matching rule: whatever one of you spends on just yourself from shared money, the other gets the same, no questions (so his "basically free" clubs really cost $2,400).
+
+## Verdict
+RIGHT (medium): the guess names the reveal's core, equal no-questions personal money for each partner. Reviewer 1 had independently written the same idea as her DM on hook 7. Rule 9: a right guess drops it; not reworded. Gate 1 FAIL.

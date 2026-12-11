@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who's shopping for a car",
+    "message": "Before you go back to the dealer—this made me think of you. The $850 payment turning into $1,300 with gas and everything got me."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A friend who's shopping for a car",
+    "message": "That jump from $850 to $1,300 got me. Did you get an insurance quote for the one you're looking at?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A friend who's shopping for a car",
+   "message": "Before you go back to the dealer—this made me think of you. The $850 payment turning into $1,300 with gas and everything got me."
+  },
+  {
+   "to": "A friend who's shopping for a car",
+   "message": "That jump from $850 to $1,300 got me. Did you get an insurance quote for the one you're looking at?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

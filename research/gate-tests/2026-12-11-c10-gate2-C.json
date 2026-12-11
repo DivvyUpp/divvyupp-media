@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's car shopping",
+    "message": "That $850 payment turning into $1,300 got me. Worth checking before you sign."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's car shopping",
+    "message": "The jump from $850 to $1,300 got me. Did you get an insurance quote for the one you’re looking at?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's car shopping",
+   "message": "That $850 payment turning into $1,300 got me. Worth checking before you sign."
+  },
+  {
+   "to": "My friend who's car shopping",
+   "message": "The jump from $850 to $1,300 got me. Did you get an insurance quote for the one you’re looking at?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "turn"
+ ],
+ "instruction": 3.0
+}

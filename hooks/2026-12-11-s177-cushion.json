@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-11-s177-cushion",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "savings vs card debt (co-holding)",
+ "note": "Study Reel S177. Batista, R. M., Mao, E., Sussman, A. B., Mahoney, N., & Min, J. (2026). Disclosing the costs of co-holding liquid assets and high-interest debt has limited impact on behavior. PNAS Nexus 5(8): pgag256, doi 10.1093/pnasnexus/pgag256 (full text PMC13436428, read 2026-12-11). Pre-registered three-arm field RCT, Commonwealth Bank of Australia, 17 Feb - 18 Mar 2020; 125,328 co-holders randomized (>= AUD$500 interest-bearing card debt and >= AUD$500 liquid assets for three billing periods), 124,251 analysed. Notice + Cost message: 'Every $100 you pay off could reduce your interest charges by about $20 per year. Saving $100 only earns about $1 in interest per year.' The two message arms did not differ and were pooled: repaid AUD$1,383 vs AUD$1,364 (diff AUD$19.63, 95% CI -7.86 to 47.12, p = 0.162). 35% expanded the message, 5% tapped Pay Now. Supplemental survey (different sample): 76% of self-identified co-holders already knew they could save by paying the card down with their cash; 7% did not. Co-holders described motives incl. emergency preparedness. Limits: one bank, one country, light-touch message (at most two views in one month), early COVID timing, two authors are former bank employees. The couple, their phones and the $2,000 cushion are illustrative; the cushion number is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "[quick pace] Her app spells out what her card costs her. His says nothing. Who pays more off the card?"
+  },
+  {
+   "text": "[quick pace] One number decides it."
+  },
+  {
+   "text": "[upbeat, quick pace] One bank, a hundred twenty-four thousand customers. Thirteen eighty-three paid with the message, thirteen sixty-four without. Basically the same."
+  },
+  {
+   "text": "[playful, quick pace] \"You saw that and kept the cash?\" \"Of course, it's our just-in-case money.\""
+  },
+  {
+   "text": "[warm, quick pace] Our tip, pick one number together. Two thousand stays, the rest goes to the card."
+  },
+  {
+   "text": "[warm, quick pace] Send this to your partner."
+  }
+ ]
+}

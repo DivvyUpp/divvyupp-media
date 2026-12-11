@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "What number would make us both comfortable leaving the rest for the card?"
+   }
+  },
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The reminder barely made a difference lol. What would we actually feel okay keeping as just-in-case money?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "What number would make us both comfortable leaving the rest for the card?"
+  },
+  {
+   "to": "my partner",
+   "message": "The reminder barely made a difference lol. What would we actually feel okay keeping as just-in-case money?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

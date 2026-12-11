@@ -1,0 +1,43 @@
+S177 hook review, 2026-12-11 (two blind persona reviewers, separate fresh grader-model calls, gpt-6.2-sol via research/experience-grader MODEL; each saw only the 8 lines).
+
+1. Same savings, same card balance. Her bank app spells out what that's costing her; his says nothing. Who pays more off the card?
+2. They both keep a few thousand in savings and carry a card balance. Her app shows the cost, his doesn't. A month later, who's paid more off?
+3. Her bank app tells her: every $100 she pays off saves about $20 a year. His tells him nothing. Who pays down more?
+4. Two sisters, same savings, same card debt. One sister's bank shows her exactly what it costs; the other's doesn't. Who pays off more?
+5. He and she both have cash in savings and a card charging interest. Only her app does the math for her. Who moves the money?
+6. Same card balance, same savings. She gets the cost spelled out and a "Pay Now" button; he gets nothing. Whose card balance drops more?
+7. Both have money sitting in savings while their cards charge interest. Her bank finally shows her the math; his never does. Who pays off more that month?
+8. Same savings, same card. Her app says "$100 in savings earns you $1. $100 off your card saves $20." His says nothing. Who pays more off?
+
+Reviewer 1 (33F, two-income couple ~$150K, ~$6,000 joint savings, carries a card balance):
+| # | STOP or SCROLL | The question in my head | What I think it’s about at 2 seconds | Who I’d send it to |
+|---|---|---|---|---|
+| 1 | SCROLL | “Isn’t it obviously her?” | A test of whether seeing interest charges changes what you pay. | Nobody |
+| 2 | SCROLL | “Okay, but what’s it costing them?” | Two people with savings and card debt, and a one-month payoff comparison. | Nobody |
+| 3 | STOP | “Wait, would putting $500 toward our card save us $100?” | What an extra card payment could actually save me. | My partner |
+| 4 | SCROLL | “Why does it matter that they’re sisters?” | A side-by-side bank app comparison. | Nobody |
+| 5 | SCROLL | “Move how much? I’m not draining our savings.” | Whether to pull from savings to pay the card. | Nobody |
+| 6 | SCROLL | “So the person with the payment button makes a payment?” | A test of whether a bank app can nudge people into paying. | Nobody |
+| 7 | SCROLL | “What math? Just show me.” | Another ‘who paid more?’ reveal about two bank apps. | Nobody |
+| 8 | STOP | “Is our savings earning that little while our card costs that much?” | A dollar-for-dollar comparison of keeping cash in savings versus paying down the card. | My partner, with “Can we check our rates?” |
+
+**Top 2:**
+1. **#8** — The $1 versus $20 makes me think about our own money before I even hear the quiz.
+2. **#3** — I can picture making a $100 payment; I don’t have to wait for the reveal to get something useful.
+
+=========
+Reviewer 2 (38M, single income ~$120K, two kids, emergency fund + card balance most months):
+| # | STOP or SCROLL | The question in my head | What I think it’s about at 2 seconds | Who I’d send it to |
+|---|---|---|---|---|
+| 1 | SCROLL | “Wouldn’t she pay more? Isn’t that the whole setup?” | A comparison of two bank apps. | Nobody |
+| 2 | SCROLL | “How much is ‘a few thousand’? That might barely cover a rough month.” | People who keep a cash cushion while carrying card debt. Sounds familiar, but it takes too long to get to the point. | Nobody |
+| 3 | STOP | “Wait, how much is my balance costing me in a year?” | What I’d actually save by knocking $100 off my card. | My brother Mike, who also carries a balance most months. |
+| 4 | SCROLL | “Does it matter that they’re sisters?” | A made-up story about one person getting a better bank notification. | Nobody |
+| 5 | SCROLL | “What math? Just show me the number.” | Whether to move money from savings to the card. Relevant to me, but too vague to stop for. | Nobody |
+| 6 | SCROLL | “The one with the Pay Now button, obviously. What else is there?” | A bank-app design test, not something I can use. | Nobody |
+| 7 | SCROLL | “Is this about how much cash I should keep, or just another ‘pay off your card’ video?” | A familiar debt tip with a bank-app story wrapped around it. | Nobody |
+| 8 | STOP | “Am I really earning a buck here and paying twenty there? How much of my cushion would I actually part with?” | The trade-off between keeping $100 in savings and putting it toward the card. | My coworker Dan, who’s been debating whether to use part of his tax refund to pay down his card. |
+
+**Top 2**
+1. **#8** — The $1 vs. $20 comparison makes me rethink what I’m doing with my own money before I even get to the quiz.
+2. **#3** — “Every $100” makes it feel like I could do something useful without draining my emergency fund.

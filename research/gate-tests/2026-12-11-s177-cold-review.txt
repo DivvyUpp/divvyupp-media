@@ -1,0 +1,219 @@
+S177 cold review, 2026-12-11: five audience judges (VIEWER-FIRST 'Audience judges'), separate fresh grader-model calls (gpt-6.2-sol), each seeing only script A2 (research/gate-tests/2026-12-11-s177-words-A2.txt), the shot plan below and the reviewer sections of VIEWER-FIRST.md. Advice only.
+
+SHOT PLAN (about 28 s, vertical 9:16, flat illustrated style; the spoken words appear one at a time in a headline at the top; small grey label under it all the time: "ILLUSTRATIVE PAIR · REAL STUDY")
+0.0 s  Frame 0: a woman and a man (drawn characters) side by side, big. Above her, her bank-app notification card: "$100 in savings earns you about $1 a year. $100 off your card saves about $20 a year." Above him, his phone lock screen: "No notifications". Headline: "Her app: her savings earn a dollar, her card costs twenty."
+~3 s   His phone stays empty; an orange "?" pops between them; headline "Who pays more off the card?"
+~5 s   His face says "obviously her"; a chip "Watch for one number" with an empty number slot "$ ____".
+~7 s   A white card drops in: "Card repayment that month" with two bars drawn to true scale: "Shown the message A$1,383" (orange) and "No message A$1,364" (dark); they fill as the numbers are spoken; chip "one Australian bank · 124,251 customers · randomized"; then "Basically the same" stamp-free label.
+~14 s  Her savings card stays full. He turns to her, speech bubble: "You saw that and kept the cash?" Her bubble: "Of course. I already knew."
+~18 s  A card: "76% already knew" (survey of people holding both savings and card debt), donut fills to 76%. Line: "They keep that cash on purpose."
+~21 s  "Our tip, not the study's" card: a savings bar with a line drawn across it labelled "Our cushion: $____" ; everything above the line slides over to the card balance, which drops.
+~25 s  Share sheet: "Pick our cushion number tonight?" to "Partner", a tap on Send. Citation small: "Batista, Mao, Sussman, Mahoney & Min 2026 · PNAS Nexus" + chip "Full study in the caption". Last frame cuts back to frame 0.
+
+=========== Judge 1: a two-income couple: you (34) and your partner earn about $170K together and still argue about where the money went
+**I’d scroll at 00:05.** The $1 versus $20 comparison gets me to stop: we have money in savings and still argue about the card. But when the clip gives me an empty dollar slot and says “Watch for one number,” I’m expecting a quiz with an obvious answer, not an explanation of why we do this.
+
+- **At 00:02, I understood:** Her bank is telling her that $100 in savings earns about $1 a year, while putting that $100 toward the card saves about $20 a year. He didn’t get that message.
+- **By 00:05, I saw:** An orange question mark pop up between them, then a “Watch for one number” chip with an empty dollar slot. His phone was still blank; neither balance had moved.
+- **Payoff if I watch through: 2/5.** The A$19 gap surprised me. The ending gave me a better question to ask my partner—“How much cash do we need to feel okay?”—but no help answering it, and I never saw this couple answer it either.
+- **Who I’d send it to: nobody.** My partner is the obvious person, but “Pick our cushion number tonight?” would land as me reopening our card argument via Reel. I’d rather ask directly.
+- **Last three seconds:** I feel a little sad. The fake Send tap makes a conversation we keep putting off look like a one-tap fix. Sending it would mostly expose that we earn good money and still don’t agree on what’s safe to spend.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 00:00 | Two phones, one alert: I expect to find out whether seeing the comparison changes what she pays. |
+| Tension | 00:03 | “Who pays more off the card?” sets up the obvious bet that she does. |
+| Reveal | ~00:07 | The repayment bars come in at A$1,383 versus A$1,364: the gap is much smaller than I expected. |
+| Mirror | ~00:21 | “Our cushion: $____” turns the example into a decision my partner and I actually fight about. |
+
+**Unexplained premise:** “I already knew” explains why the alert wasn’t news, not why she kept the cash. The 76% survey figure speaks to what respondents knew, not why they held onto savings; “They keep that cash on purpose” skips that distinction.
+
+**Unfinished story:** The study comparison gets an answer, but “Who pays more?” never gets answered for *her and him*. The cushion animation shows what could happen, not what they chose, what they paid, or how the disagreement ended.
+
+### Stranger Test
+
+1. **Stop: Yes.** The opening puts a dollar cost on keeping savings while carrying card debt—a tradeoff I recognize from our own accounts.
+2. **Keep watching: No.** At 00:05, the blank slot asks me to wait for a number without giving me a reason to doubt “obviously her.”
+3. **Save: No.** I can remember “keep a cushion, pay the rest”; there’s no method for choosing the cushion that I’d need to come back to.
+4. **Send: No.** It reminds me of my partner, but forwarding it feels like taking a side in our argument rather than helping us settle it.
+
+**Stranger Test: Fail.**
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At 00:00, the $1 earned versus $20 saved comparison puts a price on a tradeoff my partner and I actually argue about. |
+| Scroll-stopping power | 4/5 | At 00:00, the two phones make me compare what each person sees, and the $1/$20 gap makes me pause. |
+| Retention incentive | 2/5 | At 00:05, “Watch for one number” and the empty slot delay the answer without complicating my guess that she pays more. |
+| Payoff | 2/5 | The A$19 gap at ~00:07 is a real surprise, but the blank cushion at ~00:21 leaves the couple’s decision unresolved. |
+| Saveability | 2/5 | At ~00:21, the animation gives me a rule for what to do above the cushion but nothing to consult when choosing the number. |
+| Shareability | 0/5 | At ~00:25, “Pick our cushion number tonight?” reads like a nudge in an existing argument, not a DM I’d actually send. |
+| Originality | 3/5 | At ~00:07, the near-tie undercuts the familiar advice that showing people the interest math will get them to pay more. |
+| Visual experience | 4/5 | At ~00:07, the nearly equal bars let me see how small the difference is before “Basically the same” tells me what to think. |
+
+TOTAL = 49/100  
+DM = nobody
+
+=========== Judge 2: a high earner (37, $190K) who 'should have more saved' at your income and age
+**I’d scroll at 0:20**, on “They keep that cash on purpose.” I stayed to see whether the notification changed what people paid. I got that answer at 0:07. Then the video raised a more personal question—why keep the cash when you already know what the debt costs?—and “on purpose” sounded like an answer without being one. I watched the rest for this review; I wouldn’t have seen the tip in my feed.
+
+**At 0:02:** I understood that she got a bank alert saying $100 in savings earns about $1 a year while putting $100 toward the card saves about $20. He got no alert. My first thought was, “Does seeing the math actually make you move the money?”
+
+**By 0:05:** An orange question mark had appeared between them, his expression sold “obviously her,” and a blank dollar slot promised a number. Neither balance had changed yet.
+
+### Stranger Test
+
+- **Stop:** Yes. I make enough that I feel like I should have more saved, and the $1-versus-$20 contrast makes keeping cash look like a choice I might have to defend.
+- **Keep watching:** Yes, through the reveal. “Who pays more off the card?” gives me a specific prediction to test, and the two bars show up quickly enough to settle it.
+- **Save:** No. “Pick a cushion” is useful, but there’s nothing to return to when I’m looking at my own savings balance and trying to decide where to draw that line.
+- **Send:** Nobody. My partner is the obvious recipient, but “Pick our cushion number tonight?” would land as “I’m worried about our money and want to talk.” I’d send that directly rather than make the Reel say it for me.
+
+**Payoff: 3/5.** A$1,383 versus A$1,364 is a real answer to the opening question: the shown-message group paid A$19 more that month. The weak part is the turn from “I already knew” to “They keep that cash on purpose.” Knowing the tradeoff doesn’t explain *why* someone keeps the cash. The 76% figure, as presented, measures awareness, not motive; the repayment figures don’t establish that motive either.
+
+**Unfinished story:** I never learn what she needed the cash for, what keeping it cost *her*, or whether she and he ever picked a cushion and made a payment. The bar animation shows what the tip *would* do; the final send tap doesn’t show what happened to the couple.
+
+**Spine:** **0:03 — Commit:** “Who pays more off the card?” gives me a question I’ll wait to have answered. **0:05 — Tension:** “Obviously her?” makes me pick a side before the number arrives. **0:07 — Reveal:** The nearly equal bars undercut my prediction. **0:14 — Mirror:** “Of course. I already knew” sounds like what I’d say if someone assumed my problem was that I hadn’t done the math.
+
+**Last three seconds:** Watching them for the review, I feel exposed, not sad. Sending it would say, “I’m not sure we’re as financially secure as we should be,” more than it would say, “I found something useful for you.”
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At 0:00, the $1 earned versus $20 saved puts a concrete price on holding cash while carrying card debt. |
+| Scroll-stopping power | 4/5 | At 0:00, the side-by-side phones give me a useful contrast immediately: she gets the financial nudge and he gets nothing. |
+| Retention incentive | 4/5 | At 0:03, “Who pays more off the card?” gives me a specific prediction that the blank dollar slot at 0:05 promises to check. |
+| Payoff | 3/5 | At 0:07, A$1,383 versus A$1,364 answers the repayment question, but at 0:18 “They keep that cash on purpose” leaves her reason unexplained. |
+| Saveability | 2/5 | At 0:21, “Our cushion: $____” shows what to do once I have a number, but gives me no way to choose it. |
+| Shareability | 1/5 | At 0:25, “Pick our cushion number tonight?” names a plausible recipient but makes the send feel like a disclosure about our finances. |
+| Originality | 3/5 | At 0:07, the A$19 gap is a fresher finding than the opening interest-rate comparison, but “I already knew” at 0:14 doesn’t explain what’s driving the choice. |
+| Visual experience | 4/5 | At 0:07, the true-scale bars let me see how close the repayments are before I finish processing the two amounts. |
+
+**Stranger Test: Fail.** I have a specific reason to stop and stay for the reveal, but not to save or send it.
+
+TOTAL = 62/100  
+DM = nobody
+
+=========== Judge 3: a single-income family: one good salary ($130K), two kids, not much left saved
+**I’d scroll at 0:19.** I stayed past the two bars because I wanted to know why she kept the cash. “I already knew” tells me she saw the trade-off. “76% already knew” tells me she wasn’t alone. Neither tells me what she was afraid of not having cash for.
+
+**Payoff: 3/5.** The A$19 gap is a real surprise: I expected the warning to make a much bigger difference. But the ending asks me to pick a savings cushion without helping me make the hard call: with two kids and one paycheck, how much can I actually spare?
+
+### The Stranger Test
+
+1. **Why would I stop?** At **0:02**, I understood that the same $100 earns about $1 in savings but could save about $20 in card interest. That’s my kind of trade-off, though it looks like familiar debt advice at first. I don’t yet know I’m being asked to guess what two people will do.
+2. **Why would I keep watching?** At **0:03**, “Who pays more off the card?” makes me want to see if the obvious answer is wrong. By **0:05**, the orange question mark has broken up the two-phone layout, his expression suggests “obviously her,” and the blank dollar slot promises a number.
+3. **Why would I save it?** I wouldn’t. I can remember “keep a cushion, put the rest on the card” without saving the Reel. The blank is the part I’d need help filling in.
+4. **Why would I send it, and to whom?** **Nobody.** My partner is the only person I’d think of, but sending this would mostly expose how worried I am about what we have saved. I’d rather bring up our actual balance than send a Reel that asks us to pick a number.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | **0:05** | I make the obvious bet—she pays more—and the blank dollar slot makes me wait to see by how much. |
+| Tension | **0:03** | “Who pays more off the card?” turns the unequal notifications into a contest. |
+| Reveal | **0:07** | The bars start filling in: A$1,383 versus A$1,364; she’s on the side that paid more, but barely. |
+| Mirror | **0:21** | “Pick one number together” puts me and my partner in the same cash-versus-card decision. |
+
+**Unexplained premise:** At **0:18**, “They keep that cash on purpose” is presented as the explanation, but knowing the math doesn’t tell me why she chose to keep the cash. The survey establishes awareness, not her motive.
+
+**Unfinished story:** The study comparison ends, but the couple’s story doesn’t. I never see what she needed the cushion for, what keeping it cost her, or whether they chose a number and made a payment. The only thing I see get sent is the Reel.
+
+**Last three seconds, if I stay:** A little sad. “Pick our cushion number tonight?” makes me think about how small ours is. Sending it would say, “I’m worried we don’t have enough cash if something happens,” more than it would say, “I found something that helps us decide.”
+
+### Scorecard
+
+| Dimension | Score | Weighted | Evidence |
+|---|---:|---:|---|
+| Audience relevance | 5/5 | 15 | At **0:21**, “the cushion you’d keep no matter what” names the real problem for me: paying down the card without leaving the family short on cash. |
+| Scroll-stopping power | 3/5 | 9 | At **0:00–0:02**, the $1-versus-$20 contrast is relevant but reads like familiar interest-rate advice before the question appears. |
+| Retention incentive | 4/5 | 12 | At **0:05**, “Watch for one number” and the empty dollar slot make me want to see how big the repayment gap is. |
+| Payoff | 3/5 | 12 | The **0:07** bars deliver a surprisingly small A$19 gap, but **0:18** says people keep cash “on purpose” without explaining why she does. |
+| Saveability | 2/5 | 4 | At **0:21**, “Our cushion: $____” gives me a rule I can remember but nothing to come back to when I need to choose the amount. |
+| Shareability | 2/5 | 6 | At **0:25**, “Pick our cushion number tonight?” has a specific recipient—my partner—but from me it would land as a confession of worry, not a helpful find. |
+| Originality | 4/5 | 4 | At **0:07**, the near-identical bars undercut the familiar assumption that showing people the interest math will make them pay meaningfully more. |
+| Visual experience | 4/5 | 4 | At **0:07**, the true-scale bars let me see how little separates the groups before “Basically the same” tells me what to think. |
+
+**Stranger Test: Fail.** There’s a reason to wait for the reveal, but not a convincing reason to save or send it.
+
+TOTAL = 66/100  
+DM = nobody
+
+=========== Judge 4: a parent (36) juggling daycare and household bills with your partner
+**I’d scroll at 0:18.** The $19 gap is enough of a surprise to keep me through the reveal. But “They keep that cash on purpose” is where I lose interest: I was waiting to hear *why* she’d rather keep the cash, and the video treats “I already knew” as the answer. **Payoff: weak, 2/5.**
+
+- **At 0:02:** I understood that the same $100 earns her about $1 in savings but would save her about $20 if she put it toward the card. I could see his phone was blank, but I didn’t yet know why I was looking at two people.
+- **By 0:05:** An orange question mark appeared between them, his expression suggested “obviously her,” and an empty dollar slot appeared. Now I was watching to see whether the obvious answer was wrong.
+- **Last three seconds, on a full watch:** I feel a little sad. “Pick our cushion number tonight?” makes me think about whether we have enough left after daycare to call it a cushion. I’d think of my partner, the person who actually makes that call with me, but I wouldn’t send it. Sending it would mostly say, “I’m worried we can’t afford to pay down the card,” rather than give them something useful.
+
+### Spine and unfinished story
+
+| Beat | Second | What I experienced |
+|---|---:|---|
+| Commit | 0:00 | The $1 versus $20 comparison makes me stop and think about our own card. |
+| Tension | 0:03 | “Who pays more off the card?” makes me want to see if the obvious answer holds. |
+| Reveal | 0:07 | The study card starts revealing two nearly identical bars: A$1,383 versus A$1,364. |
+| Mirror | 0:21 | “Our cushion: $____” turns the result into a decision my partner and I actually face. |
+
+The randomized study card explains why one phone gets the message and the other doesn’t. What goes unexplained is **why she keeps the cash**. Knowing the interest trade-off doesn’t tell me what she needs the cash for, and the 76% survey figure measures awareness, not motive. The study answers the average repayment question, but the illustrated pair never gets an ending: I don’t find out what either person paid, what keeping the cash cost her, or what they decided together. The share-sheet tap isn’t that decision.
+
+### Stranger Test
+
+1. **Stop:** Yes — $100 earning $1 in one place and saving $20 in another sounds like a decision I might be getting wrong.
+2. **Keep watching:** Yes — the blank phone and “obviously her” make me want to see whether the message actually changes what people pay.
+3. **Save:** No — I can remember “agree on a cushion,” and the video gives me no way to work out what ours should be.
+4. **Send:** No — my partner is the obvious recipient, but I’d rather ask them directly than send a Reel that hints at what I’m worried about.
+
+**Stranger Test: Fail.** I have a reason to stop and stay for the reveal, but not to save or send.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At 0:00, the savings-versus-card comparison gets at a real choice I make when the daycare bill is coming and there’s still a balance on the card. |
+| Scroll-stopping power | 4/5 | The opening “her savings earn a dollar, her card costs twenty” makes me pause because the gap is big enough to make my own choice feel questionable. |
+| Retention incentive | 4/5 | At 0:03–0:05, “Who pays more off the card?” and the empty dollar slot give me a specific answer to wait for. |
+| Payoff | 2/5 | The A$19 gap revealed on the 0:07 card answers whether the message moved average repayment much, but at 0:18 “They keep that cash on purpose” asserts the motive I was waiting to hear explained. |
+| Saveability | 2/5 | At 0:21, “Our cushion: $____” gives me a prompt I can remember without saving, but no method for filling in the blank. |
+| Shareability | 2/5 | At 0:25, “Pick our cushion number tonight?” has a clear recipient in my partner, but sending it would mostly disclose my money anxiety rather than help them make the decision. |
+| Originality | 3/5 | The 0:07 comparison puts a number on a genuinely surprising result: the apparently obvious reminder barely changed average repayment. |
+| Visual experience | 4/5 | At 0:07, the true-scale bars let me see how small the difference is before “Basically the same” tells me what to think. |
+
+TOTAL = 61/100  
+DM = nobody
+
+=========== Judge 5: an early-career professional (28) who started at $105K three years ago
+**I’d scroll at 0:20. Payoff: 2/5.** I stayed to find out whether the notification changed what people paid. The A$19 gap was a real surprise. Then “They keep that cash on purpose” sounded like the start of an explanation, but the video never told me what they were keeping it for.
+
+### The Stranger Test
+
+1. **Why would I stop?** By **0:02**, I understood that the same $100 could earn her about $1 in savings or save her about $20 in card interest, and that only her app pointed it out. I started at $105K three years ago; I’d still pause at a question about how much cash I’d actually feel okay giving up.
+2. **Why would I keep watching?** By **0:05**, his phone was still blank, an orange question mark had popped up between them, and “Watch for one number” gave me an empty dollar slot. I wanted to see whether the people who got the nudge actually paid more, even though “obviously her” made me suspect a reversal.
+3. **Why would I save it?** I wouldn’t. I can remember “keep a cushion and put the rest toward the card”; what I’d need to look up later is how to choose that cushion.
+4. **Who would I send it to, and why?** **Nobody.** A partner I was already making this decision with is the only plausible recipient, and I’d rather ask them directly. Sending the Reel would mostly disclose that I’m worried about our cash or hint that I think they’re handling debt wrong.
+
+**Spine:** **Commit — 0:00**, the two phones show who gets the nudge. **Tension — 0:03**, “Who pays more off the card?” **Reveal — 0:07**, the bars show A$1,383 versus A$1,364. **Mirror — 0:21**, the blank “Our cushion” line turns the comparison into my own decision.
+
+**What’s unexplained:** At **0:14**, “I already knew” explains why the notification wasn’t news to her, not why she kept the cash. At **0:18**, the 76% figure measures prior knowledge; it doesn’t establish the reason people held onto savings. **What’s unfinished:** The study comparison ends, but the couple’s story doesn’t. They never name a cushion, make a payment, or find out whether keeping the cash helped. The balance dropping at **0:21** is a demo, not their outcome.
+
+**Last three seconds, if I watch past my scroll point:** A little sad. “Pick our cushion number tonight?” feels like a money conversation I’ve put off. Sending it would say more about my own unease than about anything useful I’d found for the recipient.
+
+### Scorecard
+
+| Dimension | Score | Evidence |
+|---|---:|---|
+| Audience relevance | 4/5 | At **0:00**, the $1 earned versus $20 saved makes the conflict between keeping cash and paying down debt concrete. |
+| Scroll-stopping power | 4/5 | At **0:00–0:02**, the $1/$20 contrast next to his blank phone gives me a question before the narration asks it. |
+| Retention incentive | 3/5 | At **0:05**, the empty dollar slot makes me wait for a result, but “obviously her” telegraphs the reversal. |
+| Payoff | 2/5 | At **0:07** the A$19 gap answers who paid more, but at **0:18** “They keep that cash on purpose” leaves the more interesting question unanswered. |
+| Saveability | 2/5 | At **0:21**, “Our cushion: $____” gives me a rule I can remember but no way to fill in the blank. |
+| Shareability | 1/5 | At **0:25**, “Pick our cushion number tonight?” only feels natural if I’m already ready to start that specific money conversation. |
+| Originality | 3/5 | At **0:07**, seeing A$1,383 beside A$1,364 is a fresher point than the familiar interest math in the opener. |
+| Visual experience | 4/5 | At **0:07**, the nearly equal bars let me see the small gap before I’ve finished processing the two dollar amounts. |
+
+**Stranger Test: Fail.** I’d stop and wait for the comparison, but I wouldn’t save or send it.
+
+TOTAL = 55/100 and DM = nobody

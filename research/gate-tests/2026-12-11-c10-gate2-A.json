@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's car shopping",
+    "message": "Wait, the $850 payment is really $1,300 a month with everything added in. Worth checking that on the one you're looking at."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My brother, who's shopping for a car",
+    "message": "This made me think of your car search. Wild how fast $850 turns into $1,300."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's car shopping",
+   "message": "Wait, the $850 payment is really $1,300 a month with everything added in. Worth checking that on the one you're looking at."
+  },
+  {
+   "to": "My brother, who's shopping for a car",
+   "message": "This made me think of your car search. Wild how fast $850 turns into $1,300."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 4.0
+}
