@@ -1,0 +1,56 @@
+## E. Verdict: FAIL
+
+The repayment amounts are transcribed correctly, but the Reel assigns them to the wrong treatment, reports the wrong gap, and turns a statistically inconclusive average result into a claim about every customer in the share card. The rehook also promises a deciding number that the ending never delivers. I’d send the OTHER Reel.
+
+## A. House rules — still-by-still review
+
+The stills show what changed between samples, not whether something changed **every** 0.5–1 s. I can flag exposed problems, but I can’t certify cadence, mood bounces, chart drawing, or the Send tap without playback.
+
+| Time | What the rendered still shows |
+|---|---|
+| **0.0, 1.7** | Frame 0 is populated: both people, both balances, and the message/no-message contrast. But the entire headline is sharp **before the first spoken word at 0.1**, and at **1.7** it still exposes the final “her” before **2.0**. The highlights change; the main scene looks essentially unchanged across the sampled 1.7 s. The app notice is dense and the gray “No new messages” has weak contrast. |
+| **3.2, 4.4, 6.5** | The faces change, a question mark appears, and the headline now shows the intended blur treatment. At **6.5**, the separate pill gives away “One number decides it” before “decides” at **6.6** and “it” at **7.2**. It duplicates the headline and sits centered rather than on the left-aligned callout grid. |
+| **8.5, 11.5, 13.8, 15.7** | The comparison card starts with both labeled rows and placeholders, so it isn’t an empty card. The amounts reveal in sequence, then the takeaway appears. The final bars look near-equal, as they should; the stills don’t establish exact scale or animation. The evidence and significance lines are small for the amount of work they do. The treatment label and A$19 pill are factual failures, detailed below. |
+| **17.2, 19.5** | The savings card and chat give the scene a new visual beat; expressions change. At **19.5** the chat bubble already shows the complete reply while “money” is still unspoken until **19.9**. “Savings,” “cash,” and “just-in-case money” refer to the same balance without giving the viewer one consistent term to carry into the tip. |
+| **21.2, 23.0, 24.6, 25.6** | The tip card arrives populated and explicitly says “OUR TIP, NOT THE STUDY’S.” At **21.2**, the low-opacity “Our number: $2,000 stays” is hard to read and previews the amount before **22.8–23.1**. The bars do show the before/after balances, but at **24.6** and **25.6** the **−$1,000** is shown only beside the card balance. Savings also falls by $1,000, with no corresponding deduction or transfer line. That misses the visible-money-change rule. |
+| **27.4, 27.9** | **27.4** shows a named recipient, “Sent,” and a small bottom citation; it does not establish a cursor tap on the last spoken word, “partner” at **26.4**. **27.9** returns to the opening composition, which supports the visual loop, but also repeats the fully sharp, pre-spoken headline. |
+
+**Safe zones and polish:** No clear Reel-still breach of the top, bottom, or lower-right safe zones is visible at this sampling resolution. I see no white-on-white text, green, obvious emoji, or text spilling out of a card. The weak spots against the ~30 px readability target are the opening notification/status text, study qualifiers, and share supporting copy; the deliberately small citation is a separate case. The characters show changing moods, and the bank UI, chats, and share sheet read as interfaces rather than generic boxes. The stills cannot verify that the actual `Headline` component is used or that the required bounces occur.
+
+**Cover:** It’s designed, not a video frame, and the main composition fits the **y 300–1600** profile-grid crop. But it shows two amounts without giving the actual result—**no statistically significant difference**—and “with it” points to the cost notice pictured above, repeating the treatment error. If the Reel’s lower-right exclusion also applies to the cover, the result card extends past **x 905** below **y 1150**.
+
+## B. Numbers and evidence — FAIL
+
+| Number or claim | Check against the study row |
+|---|---|
+| **One bank; 124,000 spoken at 8.2–10.0; 124,251 on screen from 8.5, on the cover, and at 27.4** | One Australian bank and **124,251 analyzed customers** are correct. Spoken **124,000** is rounded **down**, not up, but should be introduced as “about 124,000” if retained. The evidence chip correctly gives the exact analyzed sample and says randomized. The share card uses the exact count to support a claim it cannot support. |
+| **A$1,383 vs A$1,364, spoken at 10.8–13.6 and displayed at 11.5–15.7 and on the cover** | Correct **average amounts repaid that month** for **the two message arms pooled** versus no message. “Shown a message about the cost” incorrectly makes A$1,383 look like the result for the specific cost-notice arm. Both message arms mentioned reducing interest charges, but only one included the numerical cost comparison. Label the comparison **“Either message (pooled)” vs “No message,”** and mark the amounts as averages. The cover’s “with it” needs the same correction. |
+| **“A$19 apart” at 15.7 and 27.4** | **Wrong as the reported study estimate.** A$19 is what you get by subtracting the two displayed whole-dollar averages; the paper reports **A$19.63**, **p = 0.162**. Use A$19.63 or omit the gap. “Basically the same” at **14.3–15.2** is a reasonable plain-language summary with the on-screen significance qualifier, not proof of identical outcomes. |
+| **“Knowing the cost didn’t move 124,251 people” at 27.4** | **Overstated.** The experiment found no statistically significant difference in average repayment for the pooled message arms. It did not establish who learned the cost or that none of the 124,251 individuals changed behavior. This is the most misleading claim because it travels in the share card. |
+| **$100 paid off, about $20/year; $100 saved, about $1 at 0.0–6.5, 27.9, and on the cover** | The quantities match the notice, but **“per year” applies to the $1 too**. Restore it; otherwise the visible comparison gives a time period for only one side. |
+| **$3,000 savings and card balances; $2,000 kept; −$1,000 payment; $2,000 left on the card** | The **$3,000** amounts in the opening, cover, and **17.2–23.0** are illustrative, not observed study balances. The arithmetic at **24.6–25.6** is correct, and the **$2,000** spoken at **22.8–23.5** is labeled as a tip in the Reel. Make clear in the share card too that $2,000 is **this pair’s example**, not the study’s cutoff or a recommended amount for every recipient. |
+| **“One number” at 6.1 and 21.6; citation year 2026 at 27.4** | The citation year matches. Picking one buffer is a valid editorial suggestion at **21.6**; no study result supports the claim at **6.1** that one number decides who repays more. No “pay the minimum” line. |
+
+## C. Contrast-pair rules
+
+| Rule | Verdict |
+|---|---|
+| **Two people, sound-off stakes, no winner at frame 0** | **PASS visually.** At **0.0**, both people have savings and card debt, and only one sees a notice. No winner is shown. **FAIL on the strict spoken format:** the opening separates “Her…” at **0.1** from “His…” at **2.5**, with the question arriving at **4.0–5.3**, rather than tying the pair, shared stakes, and question into one opening line. |
+| **A recognizable pair the viewer can send it to** | **FAIL in the opening; pass at the send.** Frame 0 identifies them only as “his” and “her” with separate app cards. “Our” money at **19.2** and “your partner” at **26.2–26.4** finally establish the relationship. Make them partners from frame 0. |
+| **Rehook by ~5 s and near the middle, paid off at the end** | **FAIL.** “Who pays more?” starts at **4.0**, on time, but is answered by **13.6–15.2**, not at the ending. “One number decides it” at **6.1–7.2** bridges neither story: the study finds no clear repayment difference, and the **$2,000** at **22.8–23.5** is a budgeting example, not what decided the result. The question at **16.0** is answered at **17.7–19.9** and doesn’t open a question the final move resolves. |
+| **Send is useful, joint, and not insulting** | **PASS.** “Pick one number together” at **21.1–22.0**, then “Send this to your partner” at **25.9–26.4**, is a joint suggestion, not a put-down. The share copy needs the factual corrections above. |
+| **25–30 s, result-first pacing, loop** | **PASS** on **28.1 s** and the visible return at **27.9**. **FAIL** on result-first pacing: the **6.1–10.0** promise and sample narration delay the first outcome amount to **10.8**. Keep the sample in the evidence chip and get to the reveal sooner without spoiling frame 0. |
+| **Adult money cues, no series label** | **PASS** on savings and card debt at **0.0**, and no named series or “He vs She” label. **FAIL** on “few numbers”: four balance amounts plus the notice’s dollar figures compete for attention in frame 0. |
+| **Surprise, proof, and a concrete joint payoff** | **PASS** on a concrete joint action and explicit tip attribution at **21.2–25.6**. **FAIL** on proof as rendered: the study supports a result about messaging, not a $2,000 buffer, and the send card blurs that distinction. |
+| **Binding blind guess test** | **Not cleared.** The study row records a wrong Gate 1 guess on an earlier opening. No final pre-voice or Gate 3 result is supplied. I’ve seen the reveal, so I can’t supply a blind verdict. |
+
+## D. Which would I send?
+
+**OTHER.** “Try one shared account, just for shared bills” is a low-pressure joint decision I’d send to a partner, and it follows more directly from the intervention tested than a $2,000 buffer follows from a bank-message trial.
+
+## Must fix before release
+
+1. **Correct the study claim everywhere:** pooled message arms, average monthly repayments, and no statistically significant difference. Remove or correct **A$19**; replace the share card’s claim about all **124,251** people; restore **“per year”** to the $1 line.
+2. **Rebuild the opening and rehooks:** establish partners and shared stakes at **0.0**, ask what the study can answer, and replace “One number decides it” with a question the ending actually answers. Record the required blind tests; this review doesn’t substitute for either.
+3. **Make the send about choosing *your* buffer tonight.** Keep $2,000 clearly illustrative and show the example $1,000 transfer on both the savings and card sides. Make the cover state the null result plainly.
+4. **Fix and verify the final render in motion:** word timing at **0.0–2.0** and on the loop, first-three-second visual cadence, small-text legibility, and the cursor tap on **“partner” at 26.4**, followed by the citation.

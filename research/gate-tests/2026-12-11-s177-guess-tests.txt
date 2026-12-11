@@ -1,0 +1,24 @@
+S177 guess tests (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (gpt-6.2-sol, no tools), given only the opening line (and frame 0 at Gate 3) and 'it is about a real study and ends with a suggestion'.
+Actual: the message did not change repayment (AUD$1,383 with a message vs $1,364 without, p = 0.162).
+
+1) Create, before voice. Opening: "Her app: her savings earn a dollar, her card costs twenty. His says nothing. Who pays more off the card?"
+My guess: **she pays more toward the card.** The study likely found that people paid down more credit-card debt when they saw the interest they were paying on the card next to the interest they were earning on savings.
+
+The suggestion: **compare those two dollar amounts in your own accounts.** If you’re paying $20 in card interest while earning $1 on savings over the same period, consider putting some savings toward the card while keeping an emergency cushion.
+
+**Confidence: medium** on the takeaway. I don’t recognize the study from the opening alone.
+Verdict: WRONG (she pays more; medium) -> PASS. Not voiced: question landed at ~7 s, too late for the rehook rule.
+
+2) Create, before voice (committed in advance: a right guess drops the study). Opening: "Her app spells out what her card costs her. His says nothing. Who pays more off the card?"
+My guess: **she pays more toward her balance.** The study likely found that making the cost of carrying credit-card debt visible prompted people to pay down more of it. The suggestion: check what carrying the balance will cost you in interest, then set a payment above the minimum if you can afford it.
+
+**Confidence: low.** A possible match is Keys and Wang’s *Minimum Payments and Debt Paydown in Consumer Credit Cards*, but that study looked at statement disclosures, not an app. It also found that few borrowers adopted the suggested payment amount, so I wouldn’t infer a big effect from the opening alone.
+Verdict: WRONG (she pays more; low) -> PASS. Voiced.
+
+3) Gate 3, the same opening + frame 0 of the render, a fresh reader.
+My guess: **neither paid meaningfully more.** People who got the message didn’t pay down noticeably more credit-card debt than people who got no message. Spelling out the interest savings wasn’t enough to change what they did.
+
+I’d guess the video ends with a practical suggestion: keep a cash cushion for emergencies, then set up an automatic extra payment toward high-interest card debt rather than counting on a notification to prompt you.
+
+**Confidence: low.** The setup reminds me of research on why people hold savings and credit-card debt at the same time, but I don’t recognize the specific study.
+Verdict: RIGHT (neither paid meaningfully more; low) -> FAIL. Rule 9: a right guess at any confidence drops the Reel; never overridden.

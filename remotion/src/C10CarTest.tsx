@@ -33,24 +33,24 @@ const {at, ln, end} = clock(RAW);
 export const END_C10 = end + 3;
 const S2 = at(17) - 6, S5 = at(98) - 6;
 const SHEET = ln(111);
-const TAP = at(118) + 2;
+const TAP = at(118) + 8;
 
 const TITLE = 'Car Affordability Test';
 const Label30: React.FC = () => <div style={{position: 'absolute', left: GRID.l, top: 572, fontFamily, fontSize: 30, fontWeight: 800, color: GREY, letterSpacing: 1.2}}>ILLUSTRATIVE EXAMPLE</div>;
 
 const Q = ['Can I cover the full cost?', 'Can I still pay what I already owe?', 'Can I keep my savings and emergency fund?', 'Can I afford it with no raise and no bonus?'];
 const rowsAt = (f: number): RowSpec[] => [
-  {label: Q[0], value: f >= ln(39) ? '$1,300 a month, not $850' : '…', sub: f >= ln(48) ? 'about 22% of her $6,000 take-home' : f >= ln(44) ? 'about 22% of her take-home' : undefined},
-  {label: Q[1], value: 'Yes'},
-  {label: Q[2], value: f >= ln(86) ? 'Only with her bonus' : 'Yes', sub: f >= ln(86) ? '“Easily” counted the bonus in her offer letter' : '“Easily.”'},
-  {label: Q[3], value: f >= ln(94) ? 'No' : '…', sub: f >= ln(94) ? 'without it, the car eats her savings' : undefined},
+  {label: Q[0], value: f >= ln(39) ? '$1,300 a month, not $850' : '?', sub: f >= ln(48) ? 'about 22% of her $6,000 take-home' : f >= ln(44) ? 'about 22% of her take-home' : undefined},
+  {label: Q[1], value: 'Yes, she says'},
+  {label: Q[2], value: f >= ln(86) ? 'Only with her bonus' : '“Easily,” she says', sub: f >= ln(86) ? '“Easily” counted the bonus in her offer letter' : undefined},
+  {label: Q[3], value: f >= ln(94) ? 'No' : '?', sub: f >= ln(94) ? 'without the bonus, the car comes out of her savings' : undefined},
 ];
-const fillsAt = (f: number) => [f >= ln(34) ? 1 : f >= ln(30) ? 0.6 : 0, f >= ln(59) ? 1 : f >= ln(51) ? 0.6 : 0,
+const fillsAt = (f: number) => [f >= ln(34) ? 1 : f >= S2 + 10 ? 0.6 : 0, f >= ln(59) ? 1 : f >= ln(51) ? 0.6 : 0,
   f >= ln(65) ? 1 : f >= ln(60) ? 0.6 : 0, f >= ln(80) ? 1 : f >= ln(70) ? 0.6 : 0];
 const hotAt = (f: number) => (f >= ln(70) ? 3 : f >= ln(60) ? 2 : f >= ln(51) ? 1 : f >= ln(30) ? 0 : -1);
 
-const Pill: React.FC<{p: number; t: React.ReactNode; dark?: boolean}> = ({p, t, dark}) => (
-  <span style={{display: 'inline-block', fontFamily, fontWeight: 700, fontSize: 32, borderRadius: 999, padding: '10px 26px', whiteSpace: 'nowrap',
+const Pill: React.FC<{p: number; t: React.ReactNode; dark?: boolean; size?: number}> = ({p, t, dark, size = 32}) => (
+  <span style={{display: 'inline-block', fontFamily, fontWeight: 700, fontSize: size, borderRadius: 999, padding: '10px 26px', whiteSpace: 'nowrap',
     background: dark ? C.ink : WHITE, color: dark ? WHITE : C.ink, boxShadow: SHADOW, opacity: p > 0 ? Math.min(p * 1.6, 1) : 0,
     transform: `scale(${0.7 + 0.3 * Math.min(p, 1.08)})`, transformOrigin: 'left center'}}>{t}</span>
 );
@@ -133,8 +133,8 @@ const Build: React.FC = () => {
   const slots = [0, 1, 2, 3].map(i => sp(f, S2 + 6 + i * 4, soft));
   const cost = f >= ln(30) - 2 && f < ln(51) + 4;
   const costP = sp(f, ln(30), soft), costO = interpolate(f, [ln(51) - 6, ln(51)], [1, 0], CL);
-  const people = f >= ln(51) - 2;
-  const pO = interpolate(f, [ln(51) - 2, ln(51) + 6], [0, 1], CL);
+  const people = f >= ln(51) - 2 || f < ln(30) + 4;
+  const pO = f < ln(30) + 4 ? interpolate(f, [ln(30) - 4, ln(30) + 2], [1, 0], CL) : interpolate(f, [ln(51) - 2, ln(51) + 6], [0, 1], CL);
   const ava: Mood = f >= ln(98) ? 'happy' : f >= ln(80) ? 'worried' : f >= ln(65) ? 'happy' : 'neutral';
   const dealer: Mood = f >= ln(80) ? 'confused' : 'happy';
   const easy = sp(f, ln(65), bounce), easyO = interpolate(f, [ln(66) + 6, ln(66) + 14], [1, 0], CL);
@@ -144,12 +144,12 @@ const Build: React.FC = () => {
   return (
     <AbsoluteFill>
       <Label30/>
-      <At y={615}><Formula title={TITLE} side="4 questions" rows={rowsAt(f)} slots={slots} fills={fillsAt(f)} ph="Question" tight hot={hotAt(f)}
+      <At y={615}><Formula title={TITLE} side="Ava’s answers" rows={rowsAt(f)} slots={slots} fills={fillsAt(f)} ph="Question" tight hot={hotAt(f)}
         hints={['', '', '', 'not about approval']} hintO={[0, 0, 0, sp(f, ln(27), soft)]}/></At>
       {cost && <div style={{position: 'absolute', left: GRID.l, top: 1275, opacity: Math.min(costP * 1.6, 1) * costO, transform: `translateY(${(1 - Math.min(costP, 1)) * 40}px)`}}><CostPanel/></div>}
       {people && <div style={{opacity: pO}}>
         {f < ln(66) + 14 && <Say p={easy} who="her" text="“Easily.”" y={1290} o={easyO} size={40}/>}
-        {bank && <div style={{position: 'absolute', left: GRID.l, top: 1300, opacity: bankO}}><Pill p={sp(f, ln(67), bounce)} t={<>Bank: <span style={{color: C.orange}}>approved</span></>} dark/></div>}
+        {bank && <div style={{position: 'absolute', left: GRID.l, top: 1300, opacity: bankO, display: 'flex', gap: 14}}><Pill p={sp(f, ln(67), bounce)} t="Bank: approved" dark/><Pill p={sp(f, ln(70), bounce)} t={<>Her savings: <span style={{color: C.orange}}>?</span></>}/></div>}
         {quiet && <div style={{position: 'absolute', left: GRID.l, top: 1300, width: CW, display: 'flex', justifyContent: 'flex-end'}}>
           <Pill p={sp(f, ln(86), bounce)} t={<>Offer letter: <span style={{color: C.orange}}>bonus</span> not paid yet</>}/></div>}
         <Pair y={1400} h={260} him={dealer} her={ava} changedAt={f >= ln(80) ? ln(80) : f >= ln(65) ? ln(65) : ln(51)}/>
@@ -165,11 +165,12 @@ const EndScene: React.FC = () => {
   return (
     <AbsoluteFill>
       <Label30/>
-      <At y={615}><Formula title={TITLE} side="4 questions" rows={rowsAt(99999)} fills={[1, 1, 1, 1]} hot={3} ph="Question" tight/></At>
+      <At y={615}><Formula title={TITLE} side="Ava’s answers" rows={rowsAt(99999)} fills={[1, 1, 1, 1]} hot={3} ph="Question" tight/></At>
       <div style={{opacity: out}}>
         <div style={{position: 'absolute', left: GRID.l, top: 1300, display: 'flex', gap: 14}}>
-          <Pill p={sp(f, ln(100), bounce)} t="Pen: handed back" dark/>
-          <Pill p={sp(f, ln(106), bounce)} t={<>Test drive: <span style={{color: C.orange}}>yes</span></>}/>
+          <Pill size={27} p={sp(f, ln(100), bounce)} t="Pen: handed back" dark/>
+          <Pill size={27} p={sp(f, ln(106), bounce)} t="Test drive: yes"/>
+          <Pill size={27} p={sp(f, ln(108), bounce)} t={<>Car: <span style={{color: C.orange}}>not today</span></>}/>
         </div>
         <Pair y={1400} h={260} him="neutral" her="happy" changedAt={ln(98)}/>
       </div>
@@ -209,12 +210,13 @@ export const C10Cover: React.FC = () => (
   <AbsoluteFill style={{fontFamily}}>
     <Background/>
     <div style={{position: 'absolute', top: 290, left: 60, right: 60, textAlign: 'center', fontWeight: 800, fontSize: 62, lineHeight: 1.14, letterSpacing: -1.5, color: C.ink}}>
-      <div>“You’re approved! $850 a month.”</div>
+      <div>“You’re approved!</div>
+      <div>$850 a month.”</div>
       <div>The real cost: <span style={{color: C.orange}}>$1,300 a month</span></div>
       <div style={{fontSize: 36, marginTop: 10, color: GREY}}>4 questions before you sign · illustrative</div>
     </div>
     <div style={{position: 'absolute', left: GRID.l, width: CW, top: 640}}>
-      <Formula title={TITLE} side="4 questions" rows={rowsAt(99999)} fills={[1, 1, 1, 1]} hot={3} ph="Question" tight/>
+      <Formula title={TITLE} side="Ava’s answers" rows={rowsAt(99999)} fills={[1, 1, 1, 1]} hot={3} ph="Question" tight/>
     </div>
     <Pair y={1330} h={270} him="neutral" her="happy"/>
   </AbsoluteFill>
