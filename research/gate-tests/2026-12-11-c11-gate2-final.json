@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Curious what our fixed bills add up to. Want to check together this weekend?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder how much of our budget is already spoken for before we order anything."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Curious what our fixed bills add up to. Want to check together this weekend?"
+  },
+  {
+   "to": "my partner",
+   "message": "This made me wonder how much of our budget is already spoken for before we order anything."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Curious what our numbers would look like split up this way."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Should we try this with our budget? I'm curious what our biggest category actually is."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Curious what our numbers would look like split up this way."
+  },
+  {
+   "to": "my partner",
+   "message": "Should we try this with our budget? I'm curious what our biggest category actually is."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

@@ -39,6 +39,32 @@
      "path": "runlog/2026-12-11/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-11T11:27:00-05:00",
+   "finished_at": "2026-12-11T12:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Paycheck and six-figure 'waiting for payday' titles: 0 of 19 at 3x+ in 90 days (base 10%), so that pain moment stays leaning fail. Gump's finance top 30 has a two-person 'same purchase, two cards, one shared event' skit at 1.79M (no baseline). All 5 new study pitches (S180-S184) were guessed; S146 still blocked on Wiley. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief p2",
+     "path": "research/2026-12-11-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-11-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-11-p2-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    }
+   ]
   }
  ]
 }

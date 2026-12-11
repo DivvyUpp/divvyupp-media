@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder if we spend more time talking about takeout than about our big monthly bills. Want to look at the numbers together?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "The takeout part made me laugh. Kinda curious what our fixed bills add up to."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me wonder if we spend more time talking about takeout than about our big monthly bills. Want to look at the numbers together?"
+  },
+  {
+   "to": "my partner",
+   "message": "The takeout part made me laugh. Kinda curious what our fixed bills add up to."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

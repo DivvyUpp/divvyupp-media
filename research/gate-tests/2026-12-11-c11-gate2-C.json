@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder how much of our pay is already spoken for before we order dinner. Want to check together?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me wonder how much of our budget is already spoken for before we order anything. Want to check together?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me wonder how much of our pay is already spoken for before we order dinner. Want to check together?"
+  },
+  {
+   "to": "my partner",
+   "message": "This made me wonder how much of our budget is already spoken for before we order anything. Want to check together?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

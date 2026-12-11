@@ -1,0 +1,28 @@
+Blind guess tests, research 2026-12-11 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader: a fresh grader-model call (no tools, research/experience-grader MODEL), given only the opening line and "it is about a real study and ends with a suggestion". Pitches P1-P5 = S180-S184 (research/gate-tests/2026-12-11-p2-pitches.md).
+
+P1
+Opening: Same store, same $150 budget. She walks in starving for her usual weekly shop; he's just eaten and drops in to look around. Who leaves with stuff they never planned?
+Guess: The twist is that he makes more unplanned purchases. Even though he’s eaten, browsing without a clear goal makes him more susceptible to impulse buys than she is on her usual weekly shop. Suggestion: Go in with a specific list and stick to it rather than relying on a full stomach or a budget alone. Confidence: medium
+
+P2
+Opening: Two sisters, same paycheck. One moves back home and stops paying rent; the other keeps her apartment. Two years later, how much more has the sister at home actually saved?
+Guess: The sister who moved home saved more, but much less than two years’ worth of rent. Some of the money she freed up went toward other spending. Suggestion: If you move home to save money, set up an automatic transfer for what you would have paid in rent. Confidence: medium
+
+P3
+Opening: Same paycheck, same bills. She switches on her bank's round-up savings; he changes nothing. Eight weeks later, whose checking account looks worse?
+Guess: Her checking account looks worse. The round-ups moved money into savings, so her lower checking balance didn't necessarily mean she had less money overall. It did leave her with less of a cushion for bills. Suggestion: Keep a buffer in checking before turning on round-ups. If money is tight, try a small scheduled transfer after payday instead. Confidence: low
+
+P4
+Opening: Two coworkers with job offers. She pays $250 for a negotiation coach; he reads one short note about how often people ask. Which one is likelier to push for more?
+Guess: He was likelier to ask for more. The twist was that a short note showing that negotiation is common could get people to ask without expensive coaching. Suggestion: When making an offer, tell candidates explicitly that pay is negotiable and that it's normal to ask for more. Confidence: medium
+
+P5
+Opening: Two couples, both had a money fight this week. One argued about the budget for their kid's birthday party; the other about who covers more of the rent. Which couple is happier?
+Guess: The couple arguing about the birthday budget was likely happier. Disagreements about a specific expense were linked to higher relationship satisfaction than fights about whether each partner was paying their fair share. Suggestion: If you keep fighting about who pays more, talk about what would feel fair to both of you and agree on a split you can revisit when circumstances change. Confidence: medium
+
+Verdicts:
+S180 (P1 Durgun, Cetinkaya & Koc 2026): actual = hunger didn't predict unplanned buying overall (only snacks/sweets); trip purpose did, browsers bought far more unplanned. Reader named it (browsing beats hunger, medium) -> RIGHT -> FAIL. (Abstract only; ScienceDirect 403.)
+S181 (P2 Atkinson, Boileau & Sturrock 2025, IFS): actual = ~£560/month rent avoided, savings only ~£880 more over two years, not statistically different from zero. Reader said saved more but much less than the rent, some went to spending (medium) -> RIGHT on the twist -> FAIL.
+S182 (P3 Putz 2022): actual = round-up enrollees spent ~$300/month more, overdrafts crept up. Reader said her checking looks worse (low), for the wrong reason (transfers) -> RIGHT on the direction -> FAIL (a right guess at low confidence is a fail). Also "do not cite" on the paper.
+S183 (P4 Cullen, Pakzad-Hurson & Perez-Truglia 2025): actual = coaching discount didn't raise negotiation (+1.4 pts, p=.648); the short note raised attempts 53.7% -> 61.0%. Reader named it (medium) -> RIGHT -> FAIL.
+S184 (P5 Peetz, Meloff & Royle 2023): actual = everyday-cost fights went with higher satisfaction (4.92 vs 4.68) than contribution fights. Reader named it (medium) -> RIGHT -> FAIL.
