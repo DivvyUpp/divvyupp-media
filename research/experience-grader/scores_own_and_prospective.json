@@ -292,6 +292,14 @@
    "skip": 0.426,
    "sends_per_1k": 2.9,
    "read": "72h 2026-12-09 (Gate 3 experience score from the card, not re-graded on posted audio)"
+  },
+  {
+   "id": "2026-12-09-c08-49-a-day",
+   "experience_score": 50.0,
+   "reach": 1099,
+   "skip": 0.36,
+   "sends_per_1k": 0.0,
+   "read": "72h 2026-12-12 (Gate 3 experience score from the card, not re-graded on posted audio)"
   }
  ],
  "prospective_logged_2026-11-30": [

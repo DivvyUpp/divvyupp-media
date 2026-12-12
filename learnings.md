@@ -126,6 +126,14 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Early read (d1, 12.7 h): 2026-12-09-c08-49-a-day** 0 sends and 4.2 saves/1k on 474 reached, skip 36.2%, watch 0.34
   of 47.6 s. Too early for a verdict; read at 72 h on 2026-12-12.
 
+## Update 2026-12-12 (72 h read)
+- **Refuted: 2026-12-09-c08-49-a-day** (first-$100K salary-to-daily-number card, one person + sister): skip 36.0% on
+  1,099 reached, but 0 sends and 2.7 saves/1k, watch 0.36. Fresh check 88/100 and gate3 62.0 rated it well; the five
+  cold-review judges sent it to nobody, and they were right. Adds one more one-person frame to the run since C02 with
+  no sends (A38, paycheck-stops, X01, C08f): promising signal, not a rule yet (the frames differ in more than one way).
+- **Grader calibration (n = 39):** one more high-scored Reel (50.0) with 0 sends. No change: weak skip predictor, no
+  sends predictor.
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a
