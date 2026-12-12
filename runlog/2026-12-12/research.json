@@ -1,0 +1,11 @@
+{"run": "research", "date": "2026-12-12", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-12T05:57:00-05:00", "finished_at": "2026-12-12T06:45:00-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "The partner money red-flag verdict now clears the proof bar (NerdWallet, Ramsey Solutions and Karlton Dennis at 3x+ in 90 days); added bet #26 'Red flag or not?', settled by Northwestern Mutual's 2026 deal-breaker numbers. 0 of 4 new study pitches passed Gate 1: the blind reader recognised every paper. NBER blocked.",
+  "outputs": [{"label": "Research brief", "path": "research/2026-12-12.md"},
+              {"label": "Shorts pull", "path": "research/shorts-2026-12-12.csv"},
+              {"label": "Study pitches", "path": "research/gate-tests/2026-12-12-pitches.md"},
+              {"label": "Guess tests", "path": "research/gate-tests/2026-12-12-guess-tests.txt"},
+              {"label": "Backlog", "path": "backlog.md"}]
+}]}

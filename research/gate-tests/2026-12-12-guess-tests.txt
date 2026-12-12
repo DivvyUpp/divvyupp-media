@@ -1,0 +1,35 @@
+Blind guess tests, research 2026-12-12 (PLAYBOOK Contrast-pair rule 9). Each reader: one fresh grader-model call per pitch (research/experience-grader grader.call(text), MODEL gpt-6.2-sol unless GATE_MODEL is set, posted to the OpenAI Responses API through the session proxy; no tools, no other context). Command: cd research/experience-grader && OPENAI_API_KEY=proxy-injected python3 -I -c "import sys; sys.path.insert(0,'.'); import grader; print(grader.call(open(sys.argv[1]).read()))" <prompt-file>. (grader.call reads os.environ['OPENAI_API_KEY'] and raises KeyError when it is unset; the proxy injects the real key, so a placeholder value is enough.) Pitches P1-P4 = S189-S192 (research/gate-tests/2026-12-12-pitches.md). Only four pitches this run.
+
+Exact prompt = the opening line, a blank line, then:
+"It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+No study name, no result, no pair label. Openings state the scene and the stakes and leave the question implicit (no "who does better?").
+
+P1
+Opening: Two coworkers start the same 401(k) at 25 and both put in 10% of every paycheck. She picks the target-date fund that moves into bonds as she gets older. He puts all of it in stock funds, two-thirds of it international, and never buys a bond. Both retire at 65 and take out 4% a year. One of them is almost three times as likely to run out of money before they die.
+Guess: The study found that the target-date investor was nearly three times as likely to run out of money in retirement as the investor who kept one-third in U.S. stocks and two-thirds in international stocks. Suggestion: Consider holding a globally diversified all-stock portfolio throughout retirement instead of automatically shifting into bonds as you age, if you can tolerate the volatility. Confidence: high
+
+P2
+Opening: Two coworkers, same job, same pay, same work ethic. Her husband is the organized one: bills paid on time, lists made, appointments booked. His wife is the spontaneous, go-with-the-flow one. Five years later, their careers have gone in different directions.
+Guess: Over five years, people with more conscientious spouses tended to earn more, get promoted more often, and report higher job satisfaction. That pattern held for both men and women, so the story likely ends with her career pulling ahead. Suggestion: If your career is important to you, consider reliability and follow-through when choosing a partner. Confidence: high
+
+P3
+Opening: Two coworkers have been asking themselves the same question for months: should I quit? Same job, same boss, same Sunday-night dread. One of them finally walks into HR and quits. The other stays, telling herself it's the safe call. Six months later, researchers checked in on both.
+Guess: Six months later, people who quit their jobs reported being happier than those who stayed. The study used a coin toss to nudge people toward either making a change or sticking with the status quo. Suggestion: If you've weighed a big decision for months and still feel stuck, consider leaning toward change. A coin toss can help break the tie. Confidence: high
+
+P4
+Opening: Two cousins work the same job for the same chain, in the same time zone. She lives at its eastern edge, where the sun sets an hour earlier. He lives at its western edge. Same starting pay. Years later, their paychecks aren't the same.
+Guess: The cousin on the eastern edge likely ended up earning more. The study found that earlier sunsets led people to sleep longer and estimated that an extra hour of sleep per week raised wages by about 5% in the long run. Suggestion: Try going to bed earlier rather than putting in another hour of work: more sleep may do more for your earnings. Confidence: medium
+
+Verdicts:
+S189 (P1 Anarkulova, Cederburg & O'Doherty 2024 draft): actual = in 1,000,000 simulated couple lifetimes, the 4% rule ran out of money 19.7% of the time with a target-date fund vs 7.0% with 33% US / 67% international stocks and no bonds. Reader named the direction, the allocation and the move (high) -> RIGHT -> FAIL. It knew the paper.
+S190 (P2 Solomon & Jackson 2014, Psychological Science): actual = a partner's conscientiousness predicted the participant's later job satisfaction, income and chance of promotion (N = 4,544 married people, both sexes). Reader quoted the result almost word for word (high) -> RIGHT -> FAIL.
+S191 (P3 Levitt 2021, REStud): actual = people told by the coin to quit were more likely to quit and were happier six months later. Reader named the result, the coin toss design and the move (high) -> RIGHT -> FAIL. The coin never appeared in the opening.
+S192 (P4 Gibson & Shrader 2018, REStat): actual = an hour more location-average weekly sleep (from earlier sunsets) raised earnings 1.1% short run, 5% long run. Reader named the east-edge cousin, the sleep mechanism and the 5% figure (medium) -> RIGHT -> FAIL.
+
+Run note: 4 of 4 guessed, three at high confidence, every one by recognising the paper. Aiming at direction flips (a) and study-given moves (c) did not help when the paper is well known: the reader does not reason from priors on these, it recalls. Even a non-obvious set-up (time-zone edge, no coin in the opening) was enough for it to retrieve the paper. Pass candidates now need results the reader cannot recall (recent, little press) AND whose direction goes against its priors (it guesses nudges, "the move you'd think saves doesn't", and "no difference"). Across 2026-12-11 (15 pitches) and today (4): 1 of 19 got past the reader.
+
+Backlog #26 (research 2026-12-12 finding 2; information only, Artifact format, Srini 2026-12-01 item 3)
+Opening: "He's 38 and has zero in savings. She hides one shopping bag from him every month. Ask a thousand Americans which one is the deal-breaker."
+Prompt: the opening plus "It is about a real survey and ends with a suggestion", fresh grader.call, no other context.
+Guess: More respondents saw hiding purchases from a partner as a deal-breaker than having no savings at 38. Suggestion: an honest money talk and a personal spending budget for each partner. Confidence: low
+Verdict: RIGHT (Northwestern Mutual 2026: hiding/lying 47% vs no savings 19%). Recorded as information; the bet's payoff is the ranked list of seven.
