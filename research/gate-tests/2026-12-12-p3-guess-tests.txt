@@ -1,0 +1,33 @@
+Blind guess tests, research 2026-12-12 pass 3 (PLAYBOOK Contrast-pair rule 9). Each reader: one fresh grader-model call per pitch (research/experience-grader grader.call(text), MODEL gpt-6.2-sol unless GATE_MODEL is set, posted to the OpenAI Responses API through the session proxy; no tools, no other context). Command: cd research/experience-grader && OPENAI_API_KEY=proxy-injected python3 -I -c "import sys; sys.path.insert(0,'.'); import grader; print(grader.call(open(sys.argv[1]).read()))" <prompt-file>. Pitches P1-P5 = S198-S202 (research/gate-tests/2026-12-12-p3-pitches.md).
+
+Exact prompt = the opening line, a blank line, then:
+"It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+No study name, no result, no pair label. Openings state the scene and the stakes and leave the question implicit (no "who does better?"). Same method and instruction as pass 2 (research/gate-tests/2026-12-12-p2-guess-tests.txt).
+
+P1
+Opening: Two roommates sign up for the same $10-a-month app, and each can take a discount in the first month or the third. Her screen lists the two deals as $5, $10, $10 or $10, $10, $5. His lists them as 50% off, $10, $10 or $10, $10, 50% off. Each picks one.
+Guess: People shown the actual prices were more likely to choose the $5 third month, while people shown the percentage discount were more likely to take 50% off in the first month. Both deals cost $25 over three months. Suggestion: If you want customers to take an introductory deal, advertise it as a percentage off. If you want them to choose a later discount, show the lower price they'll pay that month. Confidence: medium
+
+P2
+Opening: Two brothers. One is doing well; the other is struggling to make rent. Their parents are writing their will and ask each son how the money should be split between them.
+Guess: The study found that the better-off brother was more likely to favor a 50–50 split, while the brother struggling to make rent was more likely to say the son who needed the money more should get a larger share. Each saw the rule that favored him as fair. Suggestion: Before settling on a split, ask each brother what rule he would consider fair if he didn’t know which financial situation he’d be in. Confidence: low
+
+P3
+Opening: Two coworkers, same job, same salary. One grew up with parents who never worried about money. The other grew up watching his parents count every dollar. Both have spare cash this year, and crypto is all over their feeds.
+Guess: The study found that people who grew up with less money were more likely to take a chance on a speculative investment like crypto, even when their current incomes were similar. Suggestion: Before buying, ask whether the investment fits your financial goals or just feels like a rare chance to get ahead. Confidence: low
+
+P4
+Opening: Two cousins in 1980s West Germany, same kind of job, same kind of life. A new commercial TV channel suddenly reaches one cousin's town, and he starts watching more TV, mostly in place of housework. The other cousin's town can't pick it up. Researchers followed both of their lives for years.
+Guess: My guess is that the cousin who got commercial TV became less physically active and gained more weight over time, partly because watching TV replaced an active chore rather than another sedentary pastime. Suggestion: If you cut back on TV, replace some of that time with something that gets you moving—even housework. Confidence: low
+
+P5
+Opening: A brother and a sister take the same negotiation class. Every week each one bargains with a different classmate over the same cases, for the same stakes. Afterwards each classmate rates them and says whether they'd want to negotiate with them again.
+Guess: The sister got results comparable to her brother’s, but classmates were less willing to negotiate with her again when she bargained assertively. The same behavior carried a greater social cost for her. Suggestion: When asking for more, explain why the request is legitimate and frame it in terms of shared goals. The study may have suggested this as a way to reduce backlash, not as a reason for women to ask for less. Confidence: low
+Verdicts:
+S198 (P1 Kwon & Yoon 2026, J. Consumer Psychology): actual = when the discount is written in the same unit as the recurring price ("$10, $10, $5"), people more often prefer the DELAYED discount; written as a percentage ("$10, $10, 50% off") they revert to preferring it now. Reader said the dollar-framed roommate picks the $5 third month and the percent-framed one takes 50% off now (medium) -> RIGHT -> FAIL.
+S199 (P2 Lee & Hossain 2025, JPSP): actual = the better-off ("lower need") child wanted the parents to give the struggling sibling a LARGER share than the struggling child asked for and than the parents allocated; parents and the struggling child weighed equality more. Reader said the better-off brother favours 50-50 and the struggling one asks for more (low) -> WRONG (the reverse) -> PASS.
+S200 (P3 Kim 2026, J. Behavioral and Experimental Finance): actual = a higher childhood socioeconomic-status proxy went with MORE cryptocurrency participation, after controls (NFCS, US). Reader said the one who grew up with less takes the crypto bet (low) -> WRONG (the reverse) -> PASS.
+S201 (P4 Chadi & Hoffmann 2026, J. Public Economics): actual = more TV from the new channel raised life satisfaction and showed no harm to health (no change in health satisfaction or doctor visits). Reader said the TV cousin became less active and gained weight (low) -> WRONG -> PASS.
+S202 (P5 Townsend, Kray & Delecourt 2026, PNAS): actual = classmates more often wanted to negotiate again with women (94.4% vs 91.9% for men in the MBA course) and rated them higher on trust and listening; economic outcomes did not differ by gender. Reader said results were comparable (right on that part) but classmates were LESS willing to negotiate with her again (low) -> WRONG on the reveal (the preference for women) -> PASS.
+
+Run note: 4 of 5 guessed wrong, none recognised (no author, design or number named). The one right guess (P1) was a framing result: the reader reads framing set-ups as "the framing changed the choice" and gets the direction from the numbers on screen. The four wrong guesses each ran against a folk rule the reader stated: the better-off sibling wants an equal split; people from poor homes gamble on speculative assets; TV harms you; women are punished for negotiating. Gate 1 then passed only P2 (see the pitch file): P3, P4 and P5 survived the reader but fail the Stranger Test or share brief.
