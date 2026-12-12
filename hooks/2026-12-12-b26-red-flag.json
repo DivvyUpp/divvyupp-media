@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-12-b26-red-flag",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Backlog #26 'Red flag or not?' (research/2026-12-12.md findings 1-3), Artifact format. Source: Northwestern Mutual, 2026 Planning & Progress Study, 'Money habits Americans want in a partner' (2026-09-24): financial red flags cited by Americans: gambling and risk-taking 49%, hiding or lying about purchases 47%, high credit card debt 41%, frequent impulse spending 32%, expecting a partner to pay for everything 28%, living paycheck to paycheck 23%, lack of savings 19%. Couple illustrative. Hooks: both persona reviewers top-pick #6 (moving in) and stop on #3/#5. Gate 2: A 51.4, B 48.6; cold review on A (median 67): vote at frame 0, compress the middle, 'more people named it' not 'by a mile', replace the tally with 'each pick your top three, then compare' -> C 55.7. Take 1 ran 60.9 s; words trimmed. Take 2 50.8 s with a lead-in cut near sound; trimmed again for take 3. Take 3 (52.1 s, clean cuts): Whisper heard 'card debt' as 'car debt', so take 4 says 'credit card debt'. Take 4 (51.2 s): Whisper heard 'in a partner' as 'and a partner'; take 5 rewords the line. Take 5 (54.8 s, lead-in cut near sound, 'and a partner' again): take 6 drops 'in a partner' from the voice (the card title keeps it). Take 6 (52.4 s) passed Whisper; fresh check 1 (78/100) asked for the source's exact terms, so take 7 says 'frequent impulse spending', 'high credit card debt', 'excessive gambling and risk-taking', 'sports betting can count'.",
+ "scenes": [
+  {
+   "text": "[curious, quick pace] Moving in next month. He has zero savings. She hides shopping bags in the trunk. Which is the bigger red flag?"
+  },
+  {
+   "text": "[intrigued, quick pace] Northwestern Mutual asked Americans which money habits are red flags. Here are seven, ranked. One of these two came last."
+  },
+  {
+   "text": "[upbeat, quick pace] Number seven: no savings. Just nineteen percent. He's relieved."
+  },
+  {
+   "text": "[upbeat, quick pace] Then paycheck to paycheck, expecting your partner to pay for everything, frequent impulse spending, high credit card debt."
+  },
+  {
+   "text": "[surprised, quick pace] Number two: hiding or lying about what you buy. Forty-seven percent. More than twice as many."
+  },
+  {
+   "text": "[sheepish] \"It was one bag,\" she says."
+  },
+  {
+   "text": "[playful, quick pace] But number one is neither. Forty-nine percent: excessive gambling and risk-taking. Sports betting can count."
+  },
+  {
+   "text": "[amused] He goes very quiet."
+  },
+  {
+   "text": "[warm, quick pace] Before you sign the lease, each pick your top three, then compare. Send this to whoever you're moving in with."
+  }
+ ]
+}

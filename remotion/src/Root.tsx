@@ -52,9 +52,11 @@ import {X25Bachelorette, X25Cover, END_X25} from './X25Bachelorette';
 import {E25GiftExchange, E25Cover, END_E25} from './E25GiftExchange';
 import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 import {C08FortyNine, C08FCover, END_C08F} from './C08FortyNine';
+import {B26RedFlag, B26Cover, END_B26} from './B26RedFlag';
 import {C10CarTest, C10Cover, END_C10} from './C10CarTest';
 import {C11PaydayAudit, C11PaydayAuditCover, END_C11} from './C11PaydayAudit';
 import {C13QuitNumber, C13QuitNumberCover, END_C13} from './C13QuitNumber';
+import {C14BonusTwice, C14BonusTwiceCover, END_C14} from './C14BonusTwice';
 import {S162GoodMood, S162Cover, END_S162} from './S162GoodMood';
 import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
 import {S166Counter, S166CounterCover, END_S166} from './S166Counter';
@@ -184,6 +186,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C11PaydayAuditCover" component={C11PaydayAuditCover} durationInFrames={1} {...V}/>
   <Composition id="C13QuitNumber" component={C13QuitNumber} durationInFrames={END_C13} {...V}/>
   <Composition id="C13QuitNumberCover" component={C13QuitNumberCover} durationInFrames={1} {...V}/>
+  <Composition id="C14BonusTwice" component={C14BonusTwice} durationInFrames={END_C14} {...V}/>
+  <Composition id="C14BonusTwiceCover" component={C14BonusTwiceCover} durationInFrames={1} {...V}/>
   <Composition id="S162GoodMood" component={S162GoodMood} durationInFrames={END_S162} {...V}/>
   <Composition id="S162Cover" component={S162Cover} durationInFrames={1} {...V}/>
   <Composition id="S160Desk" component={S160Desk} durationInFrames={END_S160} {...V}/>
@@ -192,4 +196,6 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S166CounterCover" component={S166CounterCover} durationInFrames={1} {...V}/>
   <Composition id="S177Cushion" component={S177Cushion} durationInFrames={END_S177} {...V}/>
   <Composition id="S177CushionCover" component={S177CushionCover} durationInFrames={1} {...V}/>
+  <Composition id="B26RedFlag" component={B26RedFlag} durationInFrames={END_B26} {...V}/>
+  <Composition id="B26Cover" component={B26Cover} durationInFrames={1} {...V}/>
 </>);

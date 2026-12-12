@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 55.7,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner I'm about to move in with",
+    "message": "Wait, hiding purchases ranked more than twice as high as having zero savings? Pick your top 3 and I’ll pick mine 👀"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Wait, zero savings came LAST? What would your top three be?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner I'm about to move in with",
+   "message": "Wait, hiding purchases ranked more than twice as high as having zero savings? Pick your top 3 and I’ll pick mine 👀"
+  },
+  {
+   "to": "My partner",
+   "message": "Wait, zero savings came LAST? What would your top three be?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

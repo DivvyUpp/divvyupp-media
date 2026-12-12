@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I thought zero savings would rank way higher. Wanna go through this before we sign the lease?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "the partner I'm moving in with",
+    "message": "I thought zero savings would rank way higher lol. Want to go through this before we sign the lease?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "I thought zero savings would rank way higher. Wanna go through this before we sign the lease?"
+  },
+  {
+   "to": "the partner I'm moving in with",
+   "message": "I thought zero savings would rank way higher lol. Want to go through this before we sign the lease?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

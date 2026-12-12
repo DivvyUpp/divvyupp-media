@@ -1,0 +1,200 @@
+{
+ "house_rules": [
+  {
+   "rule": "Start populated; introduce a visual change every 0.5\u20131 s, especially in the first 3 s.",
+   "verdict": "FAIL",
+   "evidence": "The 0 s frame starts populated, but the 0 and 2 s samples show essentially the same balance card, trunk card, and character poses; the headline is the only clear change. The sampled frames cannot establish the required subsecond cadence or confirm springs and camera motion."
+  },
+  {
+   "rule": "Use a word-timed top headline in the y 300\u2013575 band, with orange emphasis.",
+   "verdict": "FAIL",
+   "evidence": "Placement is correct, and 2, 4, 8.5, and 10.5 s show the expected sharpen-as-spoken treatment. But at 0 s the entire opening line is already sharp, before its first word at 0.3 s. The opening does not follow the word-timed treatment used later."
+  },
+  {
+   "rule": "Use recognizable UI and draw charts to true scale.",
+   "verdict": "PASS",
+   "evidence": "The savings-account card, chat bubble, and named-recipient share sheet read as recognizable UI. The sampled bars use a common track and match the displayed percentages, including the small 49% versus 47% gap. Stills verify the scale, not the draw-on animation."
+  },
+  {
+   "rule": "State the contrast plainly in narration and on screen; use consistent terms.",
+   "verdict": "FAIL",
+   "evidence": "The hook asks which is the 'bigger' red flag, but the survey establishes which was cited more often, not which is more serious. The story shorthand 'hidden bags' also becomes 'hiding or lying about purchases'; make that example-to-category bridge explicit."
+  },
+  {
+   "rule": "Use Style C characters with story-driven mood changes and a small bounce.",
+   "verdict": "FAIL",
+   "evidence": "The characters and expressions fit the story: he is relieved by 22 s, she reacts at 35 s, and he looks worried at 46 s. The required bounce cannot be signed off from the supplied stills."
+  },
+  {
+   "rule": "Use clean callouts, legible pill text, the prescribed palette, no equations, and an illustrative-example label.",
+   "verdict": "FAIL",
+   "evidence": "The illustrative-couple label is clear; white question pills use dark text, and there are no equations or rubber stamps. But the white-on-orange supporting pills and blue sweat accents depart from the prescribed treatment. The sports-betting note is especially small on the end card."
+  },
+  {
+   "rule": "Use the published reelkit.tsx Headline component, not a static line.",
+   "verdict": "FAIL",
+   "evidence": "The later frames look consistent with Headline, but the stills cannot verify the component import. The fully sharp opening line is a visible exception to the required behavior."
+  },
+  {
+   "rule": "Keep content inside the Instagram safe zones.",
+   "verdict": "FAIL",
+   "evidence": "Text is within the vertical band and clear of the right rail. On a strict content-edge check, the wide ranking card and share sheet reach about x 906 below y 1150, essentially on or just past the x 905 cutoff. This is a small edge issue, not visible text clipping; add a real inset."
+  },
+  {
+   "rule": "No emoji; use drawn icons and a ripple for the tap.",
+   "verdict": "PASS",
+   "evidence": "The flag, shopping bags, and character details read as drawn graphics, not inserted emoji. The 54 s frame shows a ripple on the Sent control, not a pointing hand."
+  },
+  {
+   "rule": "Use one white-card style with gray caps labels and ink or orange key values.",
+   "verdict": "FAIL",
+   "evidence": "The core cards are white and there are no tinted cards with orange outlines, but the opener uses sentence-case card labels and the final ranking card adds a heavy black action panel plus white-on-orange supporting chips. It is not consistently the specified label-and-value system."
+  },
+  {
+   "rule": "Keep layouts on one grid with tidy, left-aligned pill rows.",
+   "verdict": "FAIL",
+   "evidence": "The opening cards and main ranking card share a clear left edge. The opening question floats near center before moving into a left-aligned row at 6 s; during sharing, the ranking card shrinks and moves to a new inset while the sheet stays on the original grid."
+  },
+  {
+   "rule": "Show each money change and keep it readable.",
+   "verdict": "PASS",
+   "evidence": "No money changes occur. The $0.00 balance is an illustrative starting state, not a transaction or deduction, so a ledger would add no information."
+  },
+  {
+   "rule": "Fit text within cards, including the share card.",
+   "verdict": "PASS",
+   "evidence": "Ranking rows, percentages, and share text fit their cards. The final action wraps within its panel. The share sheet temporarily covers that panel, but this is an overlay, not text overflow."
+  },
+  {
+   "rule": "Avoid empty beats; show the first row with the card and keep the top row occupied during transitions.",
+   "verdict": "FAIL",
+   "evidence": "At 8.5 s the ranking card is already on screen but its upper area is blank; only faint bottom placeholders are visible. At 10.5 s all seven placeholders are present. Mount the labeled scaffold with the card rather than filling it in after entry."
+  },
+  {
+   "rule": "Use a designed cover with the hook and result inside the profile-grid crop.",
+   "verdict": "PASS",
+   "evidence": "The cover is a distinct composition with the question and all seven results. The title and ranking remain legible in the intended crop. Give the headline a little more top inset: the dollar sign sits right at the y 300 design boundary."
+  },
+  {
+   "rule": "End with a named-recipient share sheet, last-word tap, and bottom citation.",
+   "verdict": "PASS",
+   "evidence": "At 52.5 s the sheet names Sam and shows Send; by 54 s it shows Sent and a tap ripple, consistent with 'with' starting at 53.8 s. The 56.3 s sample shows the restored card and small bottom citation. Exact last-word sync still needs a playback check."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "Moving in next month; $0.00 in savings; age 38; four bags in the trunk.",
+   "ok": true,
+   "note": "These are fictional scene details, not survey findings. The Reel labels the couple illustrative. Add that label to the cover as well, where the story can be seen without the Reel."
+  },
+  {
+   "claim": "'It was one bag'; he is relieved, then goes quiet.",
+   "ok": true,
+   "note": "These are fictional reactions. 'One bag' reads as her minimizing the four we saw, not a revised data point. His silence can suggest a conversation, but it does not establish that he bets."
+  },
+  {
+   "claim": "Northwestern Mutual asked Americans about money red flags; '% of Americans who named it.'",
+   "ok": false,
+   "note": "The attribution is right, but the denominator reads as a verified population estimate and the narration sounds like a verified account of the survey question. The article excerpt reports percentages without publishing the sample, methodology, or exact question wording. Use '% citing each item in the survey' and 'Northwestern Mutual reported which money habits people flagged.'"
+  },
+  {
+   "claim": "#7, no savings: 19%, spoken and shown.",
+   "ok": false,
+   "note": "19% and #7 among the seven supplied findings are correct. The source says 'a lack of savings' was a top deterrent; 'no savings' narrows the result to literal zero, which the excerpt does not establish. Keep $0 as the fictional example and label the survey row 'Lack of savings.' Drop 'just,' which makes a lower citation rate sound like a reason not to worry."
+  },
+  {
+   "claim": "#6, living paycheck to paycheck: 23% on screen; behavior spoken.",
+   "ok": true,
+   "note": "Matches the source and the descending order of the seven reported figures."
+  },
+  {
+   "claim": "#5, expecting a partner to pay for everything: 28% on screen; behavior spoken.",
+   "ok": true,
+   "note": "Matches the source. 'Expects you to pay for everything' is a faithful restatement."
+  },
+  {
+   "claim": "#4, frequent impulse spending: 32% on screen; behavior spoken.",
+   "ok": true,
+   "note": "Matches the source, including the 'frequent' qualifier."
+  },
+  {
+   "claim": "#3, high credit card debt: 41% on screen; behavior spoken.",
+   "ok": true,
+   "note": "Matches the source, including the 'high' qualifier."
+  },
+  {
+   "claim": "#2, hiding or lying about purchases: 47%, spoken and shown.",
+   "ok": true,
+   "note": "Matches the source. Concealing bags is the fictional example; the measured category is hiding or lying about purchases, not keeping bags in a trunk."
+  },
+  {
+   "claim": "#1, excessive gambling and risk-taking: 49%, spoken and shown.",
+   "ok": true,
+   "note": "Matches the source. It is the most cited item in the reported list; the 49% versus 47% difference does not establish a statistically meaningful lead or greater harm."
+  },
+  {
+   "claim": "Sports betting can count.",
+   "ok": true,
+   "note": "The article explicitly says the top category can include sports betting. Keep 'can' and retain the link to excessive gambling and risk-taking; the source does not say all sports betting is a red flag."
+  },
+  {
+   "claim": "Seven ranked; one of these two came last; number one is neither.",
+   "ok": true,
+   "note": "All seven ranks follow the reported percentages. The savings item is last among these seven, purchase concealment is second, and neither is first. Say 'last of these seven' so it does not sound like a claim about every option the survey offered."
+  },
+  {
+   "claim": "More than twice as many.",
+   "ok": true,
+   "note": "47% is about 2.47 times 19%. The comparison is about how often the behaviors were cited, not how severe they are or how much relationship risk they create."
+  },
+  {
+   "claim": "The survey answers which behavior is the 'bigger red flag.'",
+   "ok": false,
+   "note": "It answers which behavior was cited more often. It does not settle which behavior is worse for this couple or predict the outcome of signing their lease."
+  },
+  {
+   "claim": "Northwestern Mutual, 2026 Planning & Progress Study; article Sept 24, 2026; sample not published.",
+   "ok": true,
+   "note": "Name, year, and date match the supplied source. Say 'sample and methodology not published in the article' so the limitation is not presented as a claim about all study materials. The separate 60% deal-breaker figure is not used."
+  },
+  {
+   "claim": "Before signing the lease, each pick your top three and compare.",
+   "ok": true,
+   "note": "This is an editorial conversation prompt, not a survey result or a validated screening method."
+  }
+ ],
+ "quality_score": {
+  "hook": 13,
+  "explicit_promise": 8,
+  "open_loop": 9,
+  "progressive_value": 8,
+  "final_reveal": 13,
+  "payoff_artifact": 16,
+  "shareability": 9,
+  "credibility": 7,
+  "total": 83
+ },
+ "mandatory_gates": {
+  "promise_spoken": "PASS \u2014 'Here are seven, ranked' explicitly promises the ranking at 11.8 s. It does not yet promise a card to use together.",
+  "final_step_new": "PASS \u2014 The #1 reveal adds a behavior outside the opening pair, and the close adds the separate-picks-and-compare exercise.",
+  "payoff_delivers": "PASS \u2014 The completed card delivers all seven ranked entries and adds the discussion prompt.",
+  "standalone_screenshot": "PASS \u2014 At 56.3 s the unobstructed card has a title, all seven items and percentages, an action, and a citation. It works without the narration, though 'before you sign the lease' would be clearer than 'before you sign,' and the full-size hold is brief.",
+  "claims_verified": "FAIL \u2014 All seven percentages and the ratio check out against the supplied excerpt. The literal-zero label, population-denominator wording, and implication that frequency establishes severity do not."
+ },
+ "prefers_payoff": "this",
+ "why_payoff": "I'd send this card before moving in: both people can pick independently and use their differences to start a conversation. S10 has the more concrete next action\u2014try one shared account for shared bills\u2014but this is the more reusable screenshot. To make it more useful, tell couples what to do with their first disagreement.",
+ "must_fix": [
+  "Keep the opening vote, but resolve it precisely in both narration and graphics: 'Which did people in the survey flag more often?' Label the data 'Lack of savings' and '% citing each item in the survey.' Keep $0 only as the illustrative case.",
+  "Bring the spoken payoff forward and name the artifact: 'I'll give you seven money red flags ranked by the survey, plus a card you can use before you sign a lease.' Trim the setup rather than adding runtime.",
+  "Fix the 8.5 s card entry: mount the title and all seven labeled placeholders together, then reveal the rows progressively. Start the headline blur-to-sharp on the actual first word and review the first 3 s at full speed for subsecond visual changes.",
+  "Give the full-size, unobstructed finished card a clean 3\u20134 s hold after the share animation. Put 'Before you sign the lease' on the card, and inset the lower card and share sheet from the right UI rail.",
+  "Check the actual render and source before sign-off: confirm the published Headline component, mood bounces, and send tap on the last word. Normalize the callouts and remove the off-palette accents."
+ ],
+ "nice_to_have": [
+  "Make the exercise lead to a decision: 'Pick three separately. Compare. On one mismatch, agree what you'd need to see before signing.' Mark it as a conversation prompt, not a test.",
+  "Replace 'his' and 'hers' on the final screenshot with neutral labels or omit them once the story is resolved. Add 'Illustrative couple' to the cover.",
+  "Link the named article in the post caption, and add a restrained DivvyUpp mark if there is no branding in the final export.",
+  "Use the last hold to distinguish survey rank from personal priorities: 'Most cited doesn't mean most important for you.'"
+ ],
+ "verdict": "FAIL"
+}

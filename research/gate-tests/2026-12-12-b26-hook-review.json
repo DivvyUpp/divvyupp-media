@@ -1,0 +1,142 @@
+{
+ "hooks": [
+  "He's 38 with zero savings. She hides one shopping bag a month. Which one would you walk away over?",
+  "He has zero in savings. She hides her shopping bags in the trunk. Which one is the red flag?",
+  "\"Zero savings? That's a red flag,\" she says. He opens her trunk. Four shopping bags.",
+  "Two money habits. One partner has each. Americans ranked which one is the bigger red flag.",
+  "Her: hides what she buys. Him: nothing in savings. One of these didn't even make the top five red flags.",
+  "Moving in next month. He just found out she has zero savings. She just found out he hides his card bill.",
+  "Red flag or not: your partner has nothing saved. Northwestern Mutual asked Americans.",
+  "He's never saved a dollar. She hides receipts. Only one of them is a top-three red flag."
+ ],
+ "couple": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I actually walk away over either of those?",
+    "about_at_2s": "Which would be a bigger dealbreaker: having no savings at 38 or regularly hiding a purchase?",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why can't they both be red flags?",
+    "about_at_2s": "A pick-a-side debate about no savings versus secret shopping.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, what does she say when he opens the trunk?",
+    "about_at_2s": "A funny couple skit where she calls him out and immediately gets caught hiding purchases.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "A survey ranking two relationship money habits, but I don't know which habits yet.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Which one didn't make the top five? And what did?",
+    "about_at_2s": "A surprising survey result about whether people judge secret spending or zero savings more harshly.",
+    "send_to": "my friend who just moved in with their partner"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Have we actually looked at each other's savings and card balances before moving in?",
+    "about_at_2s": "A couple finding out what they hadn't talked about financially right before moving in together.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "A branded poll about whether having no savings is a dating red flag.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Is hiding receipts really in the top three, or is it the no-savings thing?",
+    "about_at_2s": "A ranking that teases which of two money habits people judge more harshly.",
+    "send_to": "nobody"
+   }
+  ],
+  "top2": [
+   6,
+   3
+  ],
+  "why": "6 hits closest to home: we both earn well, but that doesn't mean we've compared balances or know what we're walking into next spring. 3 gets me with the trunk reveal. I'd stay for her reaction and send it to my partner because it's funny, not because I'm trying to make a point."
+ },
+ "single_dating": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Is having zero savings at 38 worse than hiding what you buy?",
+    "about_at_2s": "Which money habit would make me end a relationship.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Is she hiding the bags because she overspent or because she doesn't want a fight?",
+    "about_at_2s": "Whether having no savings or hiding purchases is the bigger red flag.",
+    "send_to": "my best friend"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, was she hiding those bags from him?",
+    "about_at_2s": "A couple calling each other out over money.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "A survey about dating and money, but I don't know which habits yet.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Which one didn't make the top five? Hiding purchases feels like a trust issue.",
+    "about_at_2s": "A ranking where one of two seemingly big money red flags doesn't rank that high.",
+    "send_to": "my best friend"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Would I still sign the lease if I found either of those things out?",
+    "about_at_2s": "Two people finding out what they don't know about each other's finances right before moving in.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "none",
+    "about_at_2s": "A branded survey on whether having no savings is a dating red flag.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Did people really rank hiding receipts below never saving?",
+    "about_at_2s": "Which of two money habits people ranked among the three biggest dating red flags.",
+    "send_to": "nobody"
+   }
+  ],
+  "top2": [
+   6,
+   1
+  ],
+  "why": "6 makes me picture an actual decision: would we still move in? 1 makes me pick a dealbreaker, and the age and once-a-month detail give me something specific to argue about."
+ }
+}

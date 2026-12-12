@@ -1,0 +1,5 @@
+Pre-voice guess test (fresh model call, opening line only):
+{"guess_reveal": "Hiding purchases ranks as the bigger red flag, even though having zero savings is a serious concern. The survey also finds that plenty of people admit to hiding spending from a partner.", "guess_ending": "Before you move in together, have a money date: compare savings, debts, and spending habits, then agree on how you'll split bills and what purchases you'll discuss.", "confidence": "low"}
+Actual reveal: hiding purchases 47% vs no savings 19% (last of 7); #1 is gambling and risky bets 49%; move: each pick top three, compare.
+Gate 3 guess test (fresh model call, opening line + frame 0):
+{"guess_reveal": "Hiding purchases ranks higher than having no savings. The Reel frames zero savings as a problem you can plan around, but secret spending as a breach of trust.", "guess_ending": "Before moving in, have a money date: put savings, debts, and spending habits on the table and agree on how you'll split bills and handle shared expenses.", "confidence": "low"}

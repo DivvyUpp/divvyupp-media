@@ -1,0 +1,191 @@
+{
+ "house_rules": [
+  {
+   "rule": "First screen is populated; something changes every 0.5\u20131 s, especially in the first 3 s",
+   "verdict": "FAIL",
+   "evidence": "The 0 s frame is fully populated, which passes the opening requirement. The same balance card, trunk card and character poses persist at 2 s while the headline changes. The sampled stills cannot establish the required subsecond cadence, especially during the long placeholder sequence."
+  },
+  {
+   "rule": "Word-timed top headline in the y 300\u2013575 frosted band with orange key-word highlights",
+   "verdict": "FAIL",
+   "evidence": "The sharpening and highlights are visible at 2, 4, 16 and 29.5 s. At 11 s, the four-line headline drops out of its band and overlaps the illustrative-couple label and the top of the chart. This is a broken frame."
+  },
+  {
+   "rule": "Use recognizable UI and animate charts to true scale",
+   "verdict": "PASS",
+   "evidence": "The opener has a balance card, and the dialogue and ending use chat bubbles and a recognizable share sheet. The chart builds progressively, and the settled bars in the cover and Reel appear proportional to their percentages on a common track."
+  },
+  {
+   "rule": "State the contrast plainly in narration and on screen; use consistent terms",
+   "verdict": "FAIL",
+   "evidence": "The 31.5 s comparison pill makes 47% versus 19% clear on screen, but the narration never explicitly says 'more respondents cited hiding purchases than lack of savings.' The copy also shifts between judging 'him/her' and ranking behaviors, and the narration drops qualifiers that the card retains."
+  },
+  {
+   "rule": "Use Style C characters, with mood changes and a small bounce",
+   "verdict": "FAIL",
+   "evidence": "Style C and the mood changes are visible: he looks relieved at 20.5 s and anxious at 44.5 s. The required bounce cannot be verified from the sampled stills."
+  },
+  {
+   "rule": "Use clean callouts, dark pill text on white, no green, no equations, and label the fictional example",
+   "verdict": "FAIL",
+   "evidence": "The opening clearly says 'Illustrative couple \u00b7 real survey,' and there are no green elements, equations, stamps or pointing hands. But the orange 'his,' 'hers' and sports-betting pills on the white chart use white text, contrary to the literal dark-text rule."
+  },
+  {
+   "rule": "Use the published reelkit.tsx Headline component exactly",
+   "verdict": "FAIL",
+   "evidence": "The stills show the intended word-by-word blur and highlight behavior, not static captions. They cannot verify the exact component or word-level sync, and the 11 s overflow fails the rendered headline requirement regardless of implementation."
+  },
+  {
+   "rule": "Keep content inside Instagram's safe zones",
+   "verdict": "FAIL",
+   "evidence": "The lower card and share-sheet edges sit essentially on the x 905 right-rail boundary, and the share sheet reaches roughly y 1660 at 50\u201352 s. The 23 s headline also appears to enter the right-side 55 px margin. The key chart numbers remain inside the rail, but the layout needs an inset and a full-resolution overlay check."
+  },
+  {
+   "rule": "No emoji; use custom shapes and a ripple for taps",
+   "verdict": "FAIL",
+   "evidence": "The bag and flag graphics look drawn, with no obvious emoji glyphs. The 50 s Send and 52 s Sent states do not establish that the required tap ripple was rendered."
+  },
+  {
+   "rule": "Use the prescribed white-card style; reserve orange boxes for headline highlights",
+   "verdict": "FAIL",
+   "evidence": "The chart mostly uses a white card with ink or orange numbers, but the opening balance/trunk labels are not grey caps, and the completed card introduces a large near-black instruction panel rather than the prescribed white-card treatment. No tinted orange-border card is visible."
+  },
+  {
+   "rule": "Use one grid with aligned columns and tidy chip rows",
+   "verdict": "FAIL",
+   "evidence": "The main chart and opening card pair are aligned, but the standalone flag and vote chips float inward independently of the card grid, and the ranking card shrinks to a different inset when the share sheet appears."
+  },
+  {
+   "rule": "Show every money change; do not flash values too quickly",
+   "verdict": "PASS",
+   "evidence": "No deductions or balance changes are depicted, so a ledger is not required. The fictional $0.00 and the survey percentages persist on screen after they are introduced."
+  },
+  {
+   "rule": "Fit all text inside its card, including the share card",
+   "verdict": "FAIL",
+   "evidence": "The chart rows and share-sheet labels fit their own containers, but the share sheet at 50\u201352 s physically covers and clips the completed card's instruction panel. The 11 s headline also collides with the chart area."
+  },
+  {
+   "rule": "No empty beats; introduce the card with content and keep the top row occupied during transitions",
+   "verdict": "FAIL",
+   "evidence": "At 8.5 s, the chart arrives with a largely blank body and only faint lower placeholders. At 11\u201316 s it is still an all-question-mark list. Keep #1 unresolved, but give the card meaningful content as soon as it appears."
+  },
+  {
+   "rule": "Use a designed cover with the hook and result inside the profile crop",
+   "verdict": "PASS",
+   "evidence": "The cover is a distinct composition with the $0-versus-hidden-bags hook and the full ranked result. The important elements sit within the intended profile crop."
+  },
+  {
+   "rule": "End with a named-recipient share sheet, a last-word tap on Send, then a small bottom citation",
+   "verdict": "FAIL",
+   "evidence": "The sheet names Sam and changes from Send to Sent. The stills do not establish a visible cursor tap timed to the last word at 50.5 s. There is no post-send bottom citation in the 52 s frame; the inline source credit is not the required end citation."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "Northwestern Mutual, 2026, surveyed Americans about financial red flags in a partner.",
+   "ok": true,
+   "note": "Matches the supplied 2026 Planning & Progress Study article. The article does not publish the sample or methodology. Use 'survey respondents' rather than implying an independently established result for all Americans."
+  },
+  {
+   "claim": "Seven ranked flags, with lack of savings last and hiding purchases second.",
+   "ok": true,
+   "note": "The order is correct for the seven items reported in the article. Say 'of these seven' rather than implying this is an exhaustive ranking of all possible money behaviors."
+  },
+  {
+   "claim": "#7, 19%: no savings; 'just 19%.'",
+   "ok": true,
+   "note": "The source says 19% cited 'a lack of savings' as a top deterrent. 'No savings' is narrower, and 'just' editorializes. The character's $0 is an illustration, not necessarily the threshold respondents were asked about."
+  },
+  {
+   "claim": "#6, 23%: living paycheck to paycheck.",
+   "ok": true,
+   "note": "The card and spoken shorthand match the source."
+  },
+  {
+   "claim": "#5, 28%: expecting a partner to pay for everything.",
+   "ok": true,
+   "note": "The card's 'expects you to pay for everything' and the spoken wording preserve the meaning."
+  },
+  {
+   "claim": "#4, 32%: frequent impulse spending on the card; 'impulse spending' in narration and the timed headline.",
+   "ok": false,
+   "note": "32% is correct and the card is accurate. Dropping 'frequent' broadens the finding to occasional impulse spending."
+  },
+  {
+   "claim": "#3, 41%: high credit card debt on the card; 'credit card debt' in narration and the timed headline.",
+   "ok": false,
+   "note": "41% is correct and the card is accurate. Dropping 'high' broadens the finding to any credit card debt."
+  },
+  {
+   "claim": "#2, 47%: hiding or lying about purchases.",
+   "ok": true,
+   "note": "Both the number and the spoken paraphrase match the source."
+  },
+  {
+   "claim": "47% versus 19% is 'more than twice as many.'",
+   "ok": true,
+   "note": "47 divided by 19 is about 2.47. This compares the reported shares who cited each behavior, not the severity of the behaviors."
+  },
+  {
+   "claim": "Hiding purchases is the 'bigger red flag.'",
+   "ok": false,
+   "note": "It was cited more often. The survey does not establish which behavior is objectively worse or which should matter more to a particular couple."
+  },
+  {
+   "claim": "#1 is neither opening behavior; 49% cited 'gambling and risky bets.'",
+   "ok": false,
+   "note": "The reported rank, the twist and 49% are correct. The source category is 'excessive gambling and risk-taking.' Omitting 'excessive' broadens the claim on the cover, chart and narration. The descriptive ranking also does not establish that 49% differs meaningfully from 47%."
+  },
+  {
+   "claim": "'Sports betting counts.'",
+   "ok": false,
+   "note": "The article says the category 'can include' sports betting and prediction markets. The Reel's categorical phrasing implies any sports betting qualifies. Use 'can include sports betting.'"
+  },
+  {
+   "claim": "The couple moves in next month; he is 38 with $0.00 saved; four bags are shown; she says it was one bag; he is relieved and later goes quiet.",
+   "ok": true,
+   "note": "These are fictional story details, not survey findings. Four bags versus 'one bag' reads as an intentional contradiction in dialogue. The in-Reel illustration label is clear; the cover lacks it."
+  },
+  {
+   "claim": "Before signing the lease, each person picks a top three and compares; the share sheet names Sam.",
+   "ok": true,
+   "note": "Three is an editorial exercise parameter, not a survey statistic or a validated cutoff. Sam is an illustrative recipient."
+  }
+ ],
+ "quality_score": {
+  "hook": 13,
+  "explicit_promise": 7,
+  "open_loop": 9,
+  "progressive_value": 8,
+  "final_reveal": 13,
+  "payoff_artifact": 14,
+  "shareability": 8,
+  "credibility": 6,
+  "total": 78
+ },
+ "mandatory_gates": {
+  "promise_spoken": "PASS",
+  "final_step_new": "PASS",
+  "payoff_delivers": "PASS",
+  "standalone_screenshot": "FAIL",
+  "claims_verified": "FAIL"
+ },
+ "prefers_payoff": "this",
+ "why_payoff": "I'd send this to someone about to sign a lease with me. The ranked card gives both partners the same list and a concrete task: pick three independently, then compare. S10's shared-bills account is a clearer single action, but it assumes the couple is ready to choose an account setup. This is the more useful conversation starter for the stated audience. I'd screenshot 48.5 s, where the complete card works on its own, not the actual last frame, where the share sheet hides the exercise.",
+ "must_fix": [
+  "Fix the 11 s collision. Break the source narration into shorter Headline phrases, then check the full render for text overlaps and safe-zone violations.",
+  "Correct all survey wording across voiceover, timed headline, cover and cards: 'lack of savings,' 'frequent impulse spending,' 'high credit card debt,' 'excessive gambling and risk-taking,' and 'can include sports betting.' Answer the hook with 'more respondents cited it,' not an objective verdict.",
+  "Move the spoken promise earlier and name the tool: 'Here are seven money red flags ranked by how often people cited them, plus a quick way to compare yours before you sign.' The current 'Here are seven, ranked' passes the minimum spoken-promise gate, but it comes at 11.5 s and promises only the list.",
+  "Bring in the ranking card with a substantive first row or comparison, pace the middle entries so each can be read, and leave #1 unresolved until the reveal. Verify the first-three-second cadence and character bounces in the moving render.",
+  "After the share animation, restore and hold the full-size card as the last frame. Keep all seven rows and the complete prompt visible: 'Before signing the lease: each pick your three biggest concerns, then compare.' Show the last-word tap ripple before returning to the card.",
+  "Add a small, traceable study citation on the final card and use 'share of survey respondents who cited each item.' Put the article title and date in the caption and note that the article does not report its sample or methodology.",
+  "Conform the chips, card labels and share layout to the house grid and card styles. Verify the exact Headline component, safe zones and tap timing from the source or full render rather than inferring them from stills."
+ ],
+ "nice_to_have": [
+  "Change the voting chips from 'HIM / HER' to 'NO SAVINGS / HIDDEN PURCHASES' so the viewer judges the behaviors, not the people.",
+  "After the top-three comparison, ask each partner to name one concern they want to discuss before signing. That makes the exercise more useful without presenting it as a validated tool.",
+  "Add a subtle DivvyUpp mark and an 'illustrative couple' label to the cover without crowding the result."
+ ],
+ "verdict": "FAIL"
+}

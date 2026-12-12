@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner, who I'm about to move in with",
+    "message": "Okay, no savings being dead last surprised me. Want to pick our top three before we sign?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, hiding shopping bags beat having $0 saved? What would your top three be?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 53.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner, who I'm about to move in with",
+   "message": "Okay, no savings being dead last surprised me. Want to pick our top three before we sign?"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, hiding shopping bags beat having $0 saved? What would your top three be?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}
