@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 25.7,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Could we set up our spending like this? I like the idea of both seeing what's left without having to text each other."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try this for our shared spending? I like the idea of both seeing what’s left without having to text each other."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "Could we set up our spending like this? I like the idea of both seeing what's left without having to text each other."
+  },
+  {
+   "to": "my partner",
+   "message": "Could we try this for our shared spending? I like the idea of both seeing what’s left without having to text each other."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}

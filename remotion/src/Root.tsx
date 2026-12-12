@@ -53,14 +53,17 @@ import {E25GiftExchange, E25Cover, END_E25} from './E25GiftExchange';
 import {A07Upgrade, A07Cover, END_A07} from './A07Upgrade';
 import {C08FortyNine, C08FCover, END_C08F} from './C08FortyNine';
 import {B26RedFlag, B26Cover, END_B26} from './B26RedFlag';
+import {C23SharedNumber, C23SharedNumberCover, END_C23} from './C23SharedNumber';
 import {C10CarTest, C10Cover, END_C10} from './C10CarTest';
 import {C11PaydayAudit, C11PaydayAuditCover, END_C11} from './C11PaydayAudit';
 import {C13QuitNumber, C13QuitNumberCover, END_C13} from './C13QuitNumber';
 import {C14BonusTwice, C14BonusTwiceCover, END_C14} from './C14BonusTwice';
+import {C15PaymentTest, C15PaymentTestCover, END_C15P} from './C15PaymentTest';
 import {S162GoodMood, S162Cover, END_S162} from './S162GoodMood';
 import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
 import {S166Counter, S166CounterCover, END_S166} from './S166Counter';
 import {S177Cushion, S177CushionCover, END_S177} from './S177Cushion';
+import {S193Windfall, S193WindfallCover, END_S193W} from './S193Windfall';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
 const V = {fps: 30, width: 1080, height: 1920};
@@ -198,4 +201,10 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S177CushionCover" component={S177CushionCover} durationInFrames={1} {...V}/>
   <Composition id="B26RedFlag" component={B26RedFlag} durationInFrames={END_B26} {...V}/>
   <Composition id="B26Cover" component={B26Cover} durationInFrames={1} {...V}/>
+  <Composition id="C15PaymentTest" component={C15PaymentTest} durationInFrames={END_C15P} {...V}/>
+  <Composition id="C15PaymentTestCover" component={C15PaymentTestCover} durationInFrames={1} {...V}/>
+  <Composition id="C23SharedNumber" component={C23SharedNumber} durationInFrames={END_C23} {...V}/>
+  <Composition id="C23SharedNumberCover" component={C23SharedNumberCover} durationInFrames={1} {...V}/>
+  <Composition id="S193Windfall" component={S193Windfall} durationInFrames={END_S193W} {...V}/>
+  <Composition id="S193WindfallCover" component={S193WindfallCover} durationInFrames={1} {...V}/>
 </>);

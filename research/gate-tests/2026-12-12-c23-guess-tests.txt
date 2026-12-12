@@ -1,0 +1,10 @@
+2026-12-12-c23-shared-number guess tests (information only under the Artifact format, PLAYBOOK Artifact item 3). Fresh grader-model calls; each saw only the opening line (and frame 0 at Gate 3) plus "illustrative story, ends with a practical system".
+Planned reveal: one $70 weekly allowance, both see it, every purchase updates both views (check before you pay); his $40 shows on her phone, she sees $30 left and puts $30 back: $0 over instead of $30 over.
+
+1. Before the voice, opening "One $70 budget for the week. His phone says $70 left. Hers says $70 left." (cold-review draft, not built)
+   Guess (high): they each spend from the same $70 and go over; fix = one shared tracker, log purchases as they happen. Verdict: right.
+2. Gate 3, render 1, opening "Saturday. He checks the budget: $70 left for the week. So does she." + frame 0
+   Guess (medium): both treat the same $70 as theirs; fix = one shared tracker so both phones show what's left. Verdict: right.
+3. Gate 3, render 2 (final), opening "He spent $40 on takeout. She spent $60 at the market. Both checked first: $70 left for the week." + frame 0
+   Guess (medium): both saw the same $70 before either purchase showed; fix = one shared tracker, log before paying, so $30 is left for the second purchase. Verdict: right.
+The mechanism is guessable from the opening; the playbook concept states it in its own hook and rehook, so this was expected.

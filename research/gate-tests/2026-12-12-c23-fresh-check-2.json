@@ -1,0 +1,259 @@
+{
+ "house_rules": [
+  {
+   "rule": "Build concept 23 as written",
+   "verdict": "FAIL",
+   "evidence": "The hook, permission-free promise, three rules, $70/$140 rehook and closing line are present (0.1–45.6 s), but the open loop broadens overlapping spending to any spending on 'the same day' (17.7–20.0 s), while the demo only works because his purchase registers before she pays (38.8–42.5 s)."
+  },
+  {
+   "rule": "Timing guide: about 40–43 seconds",
+   "verdict": "FAIL",
+   "evidence": "The Reel runs 50.6 s, 7.6 s beyond the top of the guide; the third rule starts at 32.9 s and the share CTA does not start until 46.2 s."
+  },
+  {
+   "rule": "Use a two-person opening only where it fits the pillar",
+   "verdict": "PASS",
+   "evidence": "The two partners and their separate purchases at 0.0–3.0 s set up a genuinely shared-budget problem."
+  },
+  {
+   "rule": "Open on a populated screen and add something new every 0.5–1 second",
+   "verdict": "FAIL",
+   "evidence": "The screen is populated at 0.0 s, and the takeout row, headline change and market row give the first three seconds visible motion; later, the body barely changes from 14.5 to 17.5 s and again from 33.5 to 36.4 s while the headline carries the beat."
+  },
+  {
+   "rule": "Use the house word-timed headline throughout, with card numbers cued to speech",
+   "verdict": "FAIL",
+   "evidence": "The top placement, faint upcoming words and orange highlights are visible at 2.0, 9.2 and 36.4 s, but the entire opening sentence is already sharp at 0.0 s before speech starts, and both cards already show $30 at 38.8 s before 'thirty' starts at 39.7 s."
+  },
+  {
+   "rule": "Use recognizable UI rather than generic boxes",
+   "verdict": "FAIL",
+   "evidence": "The ledger at 7.8 s, chat bubbles at 9.2–10.6 s and Send strip at 46.5 s read as UI, but the opening phone views at 0.0–6.5 s and the update at 38.8 s are generic labeled cards rather than recognizable account views or a transaction notification."
+  },
+  {
+   "rule": "Draw charts to true scale",
+   "verdict": "PASS",
+   "evidence": "The visible bar at 7.8–12.0 s splits about 70% ink and 30% orange, correctly showing the $70 budget and $30 overage as shares of the $100 spent; the samples do not establish how the bar animates in."
+  },
+  {
+   "rule": "State the contrast plainly in speech and on screen, using consistent terms",
+   "verdict": "FAIL",
+   "evidence": "The $70 versus $140 rehook (29.0–31.4 s) and $30 over versus $0 over card (44.5 s) are clear, but the shared amount left is variously called 'budget,' 'allowance' and 'spending number' (33.5–45.6 s), making the fixed cap and the running remainder less distinct."
+  },
+  {
+   "rule": "Use Style C characters with story-driven moods and a small bounce on changes",
+   "verdict": "PASS",
+   "evidence": "The Style C faces move from pleased at 3.0 s to puzzled at 7.8 s, irritated at 10.6 s and relaxed at 22.5–26.5 s; the sampled frames establish the mood changes but not the bounce."
+  },
+  {
+   "rule": "Use clean callouts, legible text, brand colors and no emoji or stamps",
+   "verdict": "PASS",
+   "evidence": "The quote bubbles at 10.6 s and the result pills and cards at 7.8 and 44.5 s use legible contrast, ink and orange, with no visible green, rubber stamps or emoji."
+  },
+  {
+   "rule": "Use one white-card style with gray labels and ink or orange key numbers",
+   "verdict": "FAIL",
+   "evidence": "The phone cards broadly follow the style at 33.5 s, but the dashed budget strip at 0.0 s and black comparison panels at 29.0 and 44.5 s break the one-card rule."
+  },
+  {
+   "rule": "Keep cards and pills on the house grid",
+   "verdict": "PASS",
+   "evidence": "The phone cards share aligned two-column edges at 0.0 and 38.8 s, and the comparison and Send rows stack on the same left edge at 46.5 s."
+  },
+  {
+   "rule": "Show each money change as a readable ledger line with date, purchase, deduction and amount left",
+   "verdict": "FAIL",
+   "evidence": "Both original deductions are readable at 7.8 s, and the corrected balances and deductions are visible at 38.8 and 42.5 s; the rows omit dates and the original ledger does not show the amount left after each purchase, while the samples cannot establish a running tick-down."
+  },
+  {
+   "rule": "Fit all text inside its card",
+   "verdict": "PASS",
+   "evidence": "The long Rule 3 instruction wraps inside the card at 36.4 s, and both the comparison and the named Send row fit at 46.5 s."
+  },
+  {
+   "rule": "Avoid empty beats; cards enter with their first substantive row",
+   "verdict": "FAIL",
+   "evidence": "The checklist at 14.5 s contains only numbered placeholders, and the first actual rule is not visible until 22.5 s; the title and subtitle do not substitute for a useful first row."
+  },
+  {
+   "rule": "Protect Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "At 0.0 s the headline and character art stay within the vertical safe area, and at 38.8–48.4 s the lower balance text and Send button stay left of the right-side exclusion zone; the lower card edges sit very close to that boundary."
+  },
+  {
+   "rule": "Use a designed, crop-safe cover with the hook and result",
+   "verdict": "PASS",
+   "evidence": "The separate cover is not the 0.0 s frame: it pairs the $40/$60/$70 setup with the $30-over versus $0-over result, with the essential content inside the profile-grid crop."
+  },
+  {
+   "rule": "End with a named share sheet, a tap on the last word and a citation when studies are used",
+   "verdict": "PASS",
+   "evidence": "The Send strip names Sam at 46.5 s, and its button shows a tap ripple at 48.4 s, when 'with' starts; no study is cited or relied on in this illustrative Reel."
+  },
+  {
+   "rule": "Label illustrative examples and show the numbers behind claims",
+   "verdict": "PASS",
+   "evidence": "The cover says 'illustrative,' the Reel labels the example from 0.0 s through the final card, and the transactions and outcomes are shown at 7.8, 42.5 and 44.5 s."
+  },
+  {
+   "rule": "Keep the payoff useful as a standalone screenshot",
+   "verdict": "PASS",
+   "evidence": "The 49.6–50.4 s frame contains the named checklist, the weekly example, the instruction to check before paying and the before/after comparison without needing narration or the Send overlay."
+  },
+  {
+   "rule": "No on-screen equations, competitor names, product pitch, app dependency or minimum-payment advice",
+   "verdict": "PASS",
+   "evidence": "The math appears as transaction rows and outcomes at 7.8 and 44.5 s, the DivvyUpp mark is small, and Rule 3 explicitly offers a shared note at 36.4 s; the supplied frames and transcript contain no competitor mention, sales pitch or payment-minimum advice."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "He spends $40 on takeout and she spends $60 at the market; both checked and saw $70 left for the week.",
+   "ok": true,
+   "note": "The amounts match the spoken setup, cover and 6.5 s phone cards. Each purchase is individually below the amount seen, and the two displays show the same allowance, not separate funds."
+  },
+  {
+   "claim": "$100 spent and $30 over the $70 weekly allowance.",
+   "ok": true,
+   "note": "$40 plus $60 is $100, and $100 minus $70 is $30. The ledger and bar at 7.8 s agree."
+  },
+  {
+   "claim": "'They're both right.'",
+   "ok": true,
+   "note": "At 11.7–12.9 s this refers to the two accurate individual spending reports, not to a claim that the household stayed on budget."
+  },
+  {
+   "claim": "If both treat the same $70 as available to them, they treat $70 like $140.",
+   "ok": true,
+   "note": "Two independent $70 spending decisions could commit $140 against a single $70 allowance. The spoken line at 30.2–31.4 s describes double-counted capacity, not the $100 actually spent in the example."
+  },
+  {
+   "claim": "There are three rules: one shared allowance, visibility for both partners, and updates after each purchase.",
+   "ok": true,
+   "note": "All three are spoken and pictured by 36.4 s. The third adds a running amount left and a pre-payment check; this is editorial guidance, not a validated method."
+  },
+  {
+   "claim": "His $40 purchase leaves $30 on both phones.",
+   "ok": true,
+   "note": "$70 minus $40 is $30, shown on both phones at 38.8–41.2 s."
+  },
+  {
+   "claim": "She puts $30 back, spends $30 and finishes at $0 left and $0 over.",
+   "ok": true,
+   "note": "The visuals mean she removes $30 from a planned $60 shop, not that she deposits or refunds $30. The corrected $40 and $30 purchases use exactly $70, as shown at 42.5–44.5 s and on the cover."
+  },
+  {
+   "claim": "The same-day example works without a permission text and ends with 'No fight.'",
+   "ok": true,
+   "note": "This is an explicitly illustrative outcome: she adjusts after his purchase is reflected and before she pays. It does not demonstrate that delayed alerts or simultaneous checkouts are safe, or that the rules prevent arguments in general."
+  },
+  {
+   "claim": "'Two people. One spending number.'",
+   "ok": true,
+   "note": "The close at 43.9–45.6 s matches the demo: two views display one shared amount left."
+  }
+ ],
+ "quality_score": {
+  "hook": {
+   "score": 12,
+   "evidence": "The $40/$60 purchases and matching $70 balances make a concrete puzzle, but the spoken question arrives only at 6.9–7.8 s."
+  },
+  "explicit_promise": {
+   "score": 10,
+   "evidence": "At 13.7–16.9 s the Reel explicitly promises three rules to stay on budget together without texting for permission."
+  },
+  "open_loop": {
+   "score": 8,
+   "evidence": "The Rule 3 tease at 17.7–20.0 s gives viewers a reason to stay, but 'same day' is less precise than the overlapping-checkout problem."
+  },
+  "progressive_value": {
+   "score": 7,
+   "evidence": "The Reel moves from a shared cap to shared visibility to the $140 rehook, but the placeholder hold and slow first two rule reveals dilute the progression."
+  },
+  "final_reveal": {
+   "score": 13,
+   "evidence": "The synced $70-to-$30-to-$0 demo makes the new rule concrete, though the spoken 'puts $30 back' is less clear than the ledger."
+  },
+  "payoff_artifact": {
+   "score": 17,
+   "evidence": "The final frame is a usable checklist with a worked comparison, but the small comparison text and the bundled Rule 3 instruction slow a quick read."
+  },
+  "shareability": {
+   "score": 9,
+   "evidence": "'Two people. One spending number.' and the named 'Rule 3 before Saturday?' message give a partner a concrete reason to send it."
+  },
+  "credibility": {
+   "score": 8,
+   "evidence": "The example is labeled and the arithmetic checks out, but listing alerts beside a shared note or tracker leaves it unclear that the tool must actually keep the shared amount left current."
+  },
+  "total": 84
+ },
+ "mandatory_gates": {
+  "promise_spoken": {
+   "verdict": "PASS",
+   "evidence": "The narration explicitly promises three rules for staying on budget together without texting for permission at 13.7–16.9 s."
+  },
+  "final_step_new": {
+   "verdict": "PASS",
+   "evidence": "At 32.9–36.9 s Rule 3 adds purchase-by-purchase updates and a check before paying, which is different from both partners seeing the same starting number."
+  },
+  "payoff_delivers": {
+   "verdict": "PASS",
+   "evidence": "All three rules are delivered, and at 38.8–44.5 s the example shows how a current shared amount lets her trim the shop without asking permission."
+  },
+  "standalone_screenshot": {
+   "verdict": "PASS",
+   "evidence": "At 49.6–50.4 s the checklist names the system, gives the illustrative cap, explains what to check and shows both outcomes without depending on audio or an app."
+  },
+  "claims_verified": {
+   "verdict": "PASS",
+   "evidence": "The amounts, scaled bar and before/after outcomes reconcile with the displayed transactions, and the spending behavior and conflict-free ending are presented as part of an illustrative scenario, not as research findings."
+  }
+ },
+ "prefers_payoff": "this",
+ "why_payoff": "I'd send this because it gives us a routine we can try before the next shop and a screenshot we can refer back to. s10 gives me a clear conversation starter about sharing bills, but its supplied payoff does not tell us how to keep two purchases from spending the same remaining dollars.",
+ "must_fix": [
+  "Bring the cut toward 40–43 s without dropping a playbook beat: shorten the placeholder hold and tighten the pauses around Rules 1 and 2.",
+  "Fix the 0.0 s headline so only spoken words sharpen, and audit the money cues so the $30 card reveal does not precede the spoken amount.",
+  "Make the open loop about overlapping spending decisions. Show that his purchase updates the shared amount before her final check, and say she takes $30 of items out of her basket so it cannot sound like a refund.",
+  "Name the fixed weekly allowance and the shared amount left consistently. Show the running remainder beside each dated transaction in a recognizable account view, using the approved card style.",
+  "Put useful content on the checklist as soon as it enters, and keep visible changes going through the longer setup and reveal beats."
+ ],
+ "nice_to_have": [
+  "Increase the comparison text slightly and make the pre-payment check a separate line on the final card.",
+  "Check the mood bounce and chart draw-in on full playback; the stills show their end states, not their motion.",
+  "Blind guess, informational only: from the hook I would guess stale shared balances, but not the exact update-and-recheck rule."
+ ],
+ "verdict": "FAIL",
+ "_frames_s": [
+  0.0,
+  1.0,
+  2.0,
+  3.0,
+  4.8,
+  6.5,
+  7.8,
+  9.2,
+  10.6,
+  12.0,
+  14.5,
+  17.5,
+  20.5,
+  22.5,
+  24.5,
+  26.5,
+  29.0,
+  30.5,
+  33.5,
+  36.4,
+  38.8,
+  39.8,
+  41.2,
+  42.5,
+  44.5,
+  46.5,
+  48.4,
+  49.6,
+  50.4
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, have we both been counting the same leftover money? 😂"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, we can both check the budget and still spend the same $70 😂 Can we make ours update for both of us?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, have we both been counting the same leftover money? 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, we can both check the budget and still spend the same $70 😂 Can we make ours update for both of us?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.5
+}

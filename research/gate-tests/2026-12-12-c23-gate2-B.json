@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "This is us when we both do a grocery run 😂 Can we get one balance that updates for both of us?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we get our grocery and takeout spending to show one balance on both our phones?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This is us when we both do a grocery run 😂 Can we get one balance that updates for both of us?"
+  },
+  {
+   "to": "my partner",
+   "message": "Could we get our grocery and takeout spending to show one balance on both our phones?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 3.5
+}

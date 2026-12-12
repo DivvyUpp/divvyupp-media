@@ -1,0 +1,162 @@
+{
+ "hooks": [
+  "1. You spent $40. Your spouse spent $60. Neither of you thought you overspent. So how did your family go over budget?",
+  "2. He spent $40. She spent $60. Both checked first: $70 left for the week. So why are they $30 over?",
+  "3. Two responsible spenders. One $70 budget. $30 over by Sunday.",
+  "4. \"I only spent forty.\" \"I only spent sixty.\" The budget was seventy.",
+  "5. You both checked the budget before you spent. That's exactly how you went over.",
+  "6. Sunday night: they're $30 over budget. Neither of them spent more than $70.",
+  "7. Couples don't overspend because one of them is bad with money.",
+  "8. Your app says $70 left. Your partner's says $70 left. You don't have $140."
+ ],
+ "personas": {
+  "two_income_couple": "You are 34, married, both of you earn well (about $160,000 together) and you still argue about where the money went each month. You share a card for groceries and eating out.",
+  "newlywed": "You are 29, married last year, you each have your own card plus a joint account for 'fun money', and you often find out what your spouse spent only when the statement comes."
+ },
+ "two_income_couple": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "What was the budget in the first place?",
+    "about_at_2s": "A reminder that two ordinary purchases can add up.",
+    "by_5s": "Put the $70 limit and both purchases on one shared-card screen. I need to see what each of us thought was left.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Did they both see $70 before either charge showed up?",
+    "about_at_2s": "Two people checking the same grocery and takeout budget and still going over.",
+    "by_5s": "Show two phones with $70 left, then timestamp the $40 grocery run and the $60 takeout order.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What did they each think they had left?",
+    "about_at_2s": "How a couple can blow a weekly budget without either person making a wild purchase.",
+    "by_5s": "Swap the text for two receipts and show what the shared balance said when each person paid.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Did either of them know the other had already spent money?",
+    "about_at_2s": "A reenactment of a budget argument where the math is already obvious.",
+    "by_5s": "Cut from the argument to what each person saw before paying. Another line of dialogue wouldn't hold me.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Wait, how does checking the budget make us go over?",
+    "about_at_2s": "Why checking our shared budget might not be enough.",
+    "by_5s": "Show both of us checking the same $70 balance before either purchase is recorded.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Was $70 supposed to cover both of them?",
+    "about_at_2s": "A math riddle about two people sharing one spending limit.",
+    "by_5s": "Label the $70 as one shared budget and show what they actually bought. Otherwise it still feels like a riddle.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Okay, so what are we actually doing wrong?",
+    "about_at_2s": "General advice about not blaming your partner for money problems.",
+    "by_5s": "Show a concrete shared-card example where both purchases seemed fine at the time.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Is this what's happening when we both check the app before we use the card?",
+    "about_at_2s": "Mistaking a shared balance for money each of us can spend.",
+    "by_5s": "Show both phones side by side, draw a line from each to the same card, then put the two purchases against that one $70 balance.",
+    "send_to": "my spouse"
+   }
+  ],
+  "top2": [
+   8,
+   5
+  ],
+  "why": "8 feels like our exact setup before I even have to think about the math. 5 makes me want the explanation because checking first is the thing I'd point to as proof we were being careful."
+ },
+ "newlywed": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "What was the budget in the first place?",
+    "about_at_2s": "A basic lesson about adding up what you and your spouse spend.",
+    "by_5s": "Show both of us looking at the same amount left before either purchase shows up. The total alone isn't a reveal.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Did they both see the same $70 before either purchase hit?",
+    "about_at_2s": "How two people can check a shared budget and still go over.",
+    "by_5s": "Put the two $70 balance checks side by side, then show the $40 and $60 purchases coming in.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What did they do that felt responsible but still put them $30 over?",
+    "about_at_2s": "A couple overshooting their weekend fun money without either person going wild.",
+    "by_5s": "Show each person checking what's left before paying, so I can see why neither thought they were overspending.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Is this just going to be a skit about a couple arguing over money?",
+    "about_at_2s": "Two people defending their purchases after going over budget.",
+    "by_5s": "Cut from the argument to what each person saw before they paid. That's the part I'd recognize from my own life.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Wait, how did checking make it worse?",
+    "about_at_2s": "Why checking our fun-money balance might give us false confidence.",
+    "by_5s": "Show my card purchase going through while my spouse's view still says $70 left.",
+    "send_to": "my spouse"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Was $70 supposed to cover both of them? If so, isn't that the answer?",
+    "about_at_2s": "A math riddle about one shared limit versus two individual limits.",
+    "by_5s": "Show why each person reasonably thought there was enough left, not just that two purchases add up to more than $70.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Okay, so what actually makes couples overspend?",
+    "about_at_2s": "General advice about not blaming your partner for money problems.",
+    "by_5s": "Show two separate card charges that neither person sees together until the statement arrives.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Are we both treating the same $70 like it's ours to spend?",
+    "about_at_2s": "Two people seeing the same shared fun-money balance and making separate spending decisions.",
+    "by_5s": "Start with two phones showing $70, then have both purchases land against one shared balance that drops to negative $30.",
+    "send_to": "my spouse"
+   }
+  ],
+  "top2": [
+   8,
+   5
+  ],
+  "why": "8 makes me picture us both looking at our phones and thinking we have $70 to work with. 5 makes me stop for a different reason: checking first is what I already do to be careful, so I want to see why that wasn't enough."
+ }
+}

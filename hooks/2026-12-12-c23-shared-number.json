@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-12-c23-shared-number",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 23, 'Two responsible spenders overspend together' (calc; illustrative), Artifact format, couples pillar (two-person opening). The Shared Spending Rule: 1 one shared allowance, $70 for the week; 2 both partners see it; 3 every purchase updates both views. Illustration (re-checked 2026-12-12): he spends $40, she spends $60; each saw $70 left; $40 + $60 = $100, $100 - $70 = $30 over; two people each seeing $70 treat it like $140 (2 x $70). With rule 3: his $40 shows on her phone, $70 - $40 = $30 left; she puts $30 back (spends $30, not $60): $70 spent, $0 over. Hooks: both persona reviewers stopped on #2/#3/#5/#8. Gate 2: A 25.7 fail, B 41.5 pass; rewrites A2 44.3 / B2 45.8; cold review (5 judges 67-77, all would send to a partner): conflict and both $70 screens in the first 2 s, show rule 3 changing a decision at the market; trimmed for 40-43 s: final2 45.8. Fix round after fresh check 1 (81/100; payoff_delivers and claims_verified failed): opening as the puzzle (hook #2), rehook in the playbook's words ('you treat seventy like one-forty'), rule 3 adds 'and you check before you pay', 'Seventy,' dropped from rule 1 (on the card). Voice (fix round): the first scene tag is [curious, fast]; that take is the only one of five with cuts near sound: [] (the others cut 0.03-0.09 s at the lead-in before 'He'); 50.4 s file, Whisper (whisper-1) matched every word.",
+ "scenes": [
+  {
+   "text": "[curious, fast] He spent forty on takeout. She spent sixty at the market. Both checked first: seventy left for the week."
+  },
+  {
+   "text": "[fast] So why are they thirty over? \"I only spent forty!\" \"I only spent sixty!\" They're both right."
+  },
+  {
+   "text": "[fast] Here are three rules to stay on budget together, without texting for permission. The third makes it work when you spend the same day."
+  },
+  {
+   "text": "[fast] One: one shared allowance, not his and hers. Two: you both see it."
+  },
+  {
+   "text": "[curious, fast] They did. But if neither sees the other's purchases, you treat seventy like one-forty."
+  },
+  {
+   "text": "[confident, fast] Three: every purchase updates both views, and you check before you pay. His forty hits her phone: thirty left. She puts thirty back. No fight."
+  },
+  {
+   "text": "[warm, fast] Two people. One spending number. Send this to whoever you share yours with."
+  }
+ ]
+}

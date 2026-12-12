@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 34.3,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Could we try this for groceries and takeout? One number we can both see."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 1,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Could we try this? One number that updates for both of us sounds easier than texting every time."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 42.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "Could we try this for groceries and takeout? One number we can both see."
+  },
+  {
+   "to": "my partner",
+   "message": "Could we try this? One number that updates for both of us sounds easier than texting every time."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "turn",
+  "story"
+ ],
+ "instruction": 4.0
+}

@@ -1,8 +1,72 @@
-{"run": "create", "date": "2026-12-12", "attempts": [{
-  "pass": 1,
-  "started_at": "2026-12-12T06:27:00-05:00", "finished_at": "2026-12-12T07:08:09-05:00",
-  "status": "ok", "trigger": "scheduled",
-  "summary": "c08 '$49 a day' refuted at 72 h (0 sends/1k on 1,099 reached). Built 2 bets: backlog #26 red-flag verdict passed Gates 2-3 but scored 78 then 83/100 on the fresh check (bar 85; claims verified): your call; concept 14 bonus plan dropped (75/100 twice). No Study Reel (no gate1-pass row). Nothing queued.",
-  "outputs": [{"label": "Day card", "path": "hypotheses/2026-12-12.md"}, {"label": "Red flag card", "path": "hypotheses/2026-12-12-b26.md"}, {"label": "Bonus card", "path": "hypotheses/2026-12-12-c14.md"}, {"label": "c08 postmortem", "path": "hypotheses/2026-12-09-c08.md"}],
-  "reels": [{"id": "2026-12-12-b26-red-flag", "hook": "Moving in next month. He has zero savings. She hides shopping bags in the trunk. Which is the bigger red flag?", "status": "your_call"}]
-}]}
+{
+ "run": "create",
+ "date": "2026-12-12",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-12T06:27:00-05:00",
+   "finished_at": "2026-12-12T07:08:09-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "c08 '$49 a day' refuted at 72 h (0 sends/1k on 1,099 reached). Built 2 bets: backlog #26 red-flag verdict passed Gates 2-3 but scored 78 then 83/100 on the fresh check (bar 85; claims verified): your call; concept 14 bonus plan dropped (75/100 twice). No Study Reel (no gate1-pass row). Nothing queued.",
+   "outputs": [
+    {
+     "label": "Day card",
+     "path": "hypotheses/2026-12-12.md"
+    },
+    {
+     "label": "Red flag card",
+     "path": "hypotheses/2026-12-12-b26.md"
+    },
+    {
+     "label": "Bonus card",
+     "path": "hypotheses/2026-12-12-c14.md"
+    },
+    {
+     "label": "c08 postmortem",
+     "path": "hypotheses/2026-12-09-c08.md"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-12-b26-red-flag",
+     "hook": "Moving in next month. He has zero savings. She hides shopping bags in the trunk. Which is the bigger red flag?",
+     "status": "your_call"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-12T11:27:00-05:00",
+   "finished_at": "2026-12-12T13:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built 3 Reels; none queued. Concept 15 'payment vs purchase' is borderline, your call: fresh check 88/100, but Gate 3 fell to 46.6 after the fix round. Concept 23 (shared spending number) dropped at Gate 3 (42.3). S193 windfall Study Reel dropped: the fresh check preferred S10's payoff twice.",
+   "outputs": [
+    {
+     "label": "Day card, pass 2",
+     "path": "hypotheses/2026-12-12.md"
+    },
+    {
+     "label": "c15 card",
+     "path": "hypotheses/2026-12-12-c15.md"
+    },
+    {
+     "label": "c23 card",
+     "path": "hypotheses/2026-12-12-c23.md"
+    },
+    {
+     "label": "s193 card",
+     "path": "hypotheses/2026-12-12-s193.md"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-12-c15-payment-test",
+     "hook": "'Once rates drop, I'll refinance.' Nina can afford the $2,800 payment. Can she afford the house?",
+     "status": "borderline"
+    }
+   ]
+  }
+ ]
+}
