@@ -1,0 +1,162 @@
+{
+ "hooks": [
+  "1. You can afford the monthly payment. That doesn't mean you can afford the purchase.",
+  "2. Nina can afford the $2,800 payment. That doesn't mean she can afford the house.",
+  "3. The listing says $2,800 a month. Nina takes home $9,000. Easy, right?",
+  "4. \"Once I refinance, it's fine.\" Nina is about to make an offer on that sentence.",
+  "5. The lender says Nina can do $2,800 a month. Four questions say something else.",
+  "6. The bank approves the payment. Nobody checks the purchase.",
+  "7. Nina can pay $2,800 a month for the house. Freeze her pay for three years and watch what happens.",
+  "8. Before you make an offer, ask the one question your lender never will."
+ ],
+ "personas": {
+  "house_hunter": "31, single, $140,000 a year (about $9,000 a month take-home), pre-approval in the inbox",
+  "family": "38, married, two kids, one good income, weighing a kitchen remodel or second car on a monthly payment"
+ },
+ "house_hunter": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "What am I missing besides the payment?",
+    "about_at_2s": "A general warning about buying more house than I can afford.",
+    "by_5s": "Show the same monthly payment on two houses, but wildly different amounts of cash left after closing.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "What makes $2,800 affordable on paper but not in real life?",
+    "about_at_2s": "A worked example of what a house costs Nina beyond the payment.",
+    "by_5s": "Put Nina's actual numbers up: $2,800 a month on one side, cash left after closing on the other.",
+    "send_to": "My friend Maya, who just texted me a listing with a payment around $2,800."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "That's my take-home. What isn't in that $2,800?",
+    "about_at_2s": "A reality check on a listing estimate I might use to decide whether to tour a house.",
+    "by_5s": "Show the listing's payment breakdown and add one real cost it leaves out. Don't just flash 'WRONG.'",
+    "send_to": "My friend Alex, who sends me listings and asks if I could swing the payment."
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Can Nina actually carry the house if refinancing never makes sense?",
+    "about_at_2s": "Someone making an offer based on a cheaper payment she doesn't have yet.",
+    "by_5s": "Show Nina's budget at today's payment, with the refinance crossed out and the amount she'd have left each month visible.",
+    "send_to": "My friend Ben, who told me I could always refinance later."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Are these four questions anything I haven't already heard?",
+    "about_at_2s": "A home affordability checklist dressed up as a story about Nina.",
+    "by_5s": "Skip the title card. Ask the first question and show Nina's answer in dollars.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Nobody checks what, exactly?",
+    "about_at_2s": "A vague warning that the bank's approval isn't the same as my own budget.",
+    "by_5s": "Show a pre-approval next to a real post-closing budget and point to the one number the approval didn't answer.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Does this house only work if Nina keeps getting raises?",
+    "about_at_2s": "A three-year stress test for buying on a salary that stays flat.",
+    "by_5s": "Keep her take-home pay fixed on screen and show one concrete expense rising, with the hit to her monthly cushion.",
+    "send_to": "My coworker Jess, who's house hunting while our raises are on hold."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "",
+    "about_at_2s": "A teaser for a homebuying tip, but I can't tell whether it's about money, inspections, or negotiating.",
+    "by_5s": "Put the exact question on screen and show how the answer could change my offer.",
+    "send_to": "no one"
+   }
+  ],
+  "top2": [
+   3,
+   4
+  ],
+  "why": "3 stops me first because $9,000 is my take-home and $2,800 looks like a number I'd trust while scrolling listings. I want to see whether I'm making the same snap judgment as Nina. 4 is a close second: I've heard 'you can refinance later,' but hearing it as the reason someone is about to make an offer makes me want to see the budget without it."
+ },
+ "family": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Okay, then how do we tell if we can actually afford the second car?",
+    "about_at_2s": "The difference between fitting a payment into our budget and being able to take on the whole purchase.",
+    "by_5s": "Replace the quote with a real example: a $450 car payment, then the insurance and upkeep added underneath. If it's still just the quote, I'm gone.",
+    "send_to": "My spouse, before we go back to the dealership."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "What's missing from Nina's $2,800?",
+    "about_at_2s": "Why one buyer's mortgage payment doesn't tell her whether she can afford the house.",
+    "by_5s": "Show me exactly what the $2,800 includes, then add one big cost it leaves out. I don't need Nina's backstory.",
+    "send_to": "no one"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Honestly, that does sound doable. What am I missing?",
+    "about_at_2s": "A real budget test for someone taking home $9,000 and looking at a house advertised at $2,800 a month.",
+    "by_5s": "Turn those two numbers into a budget. Show what's left after the payment, then start subtracting the bills that already have a claim on it.",
+    "send_to": "My spouse, because we'd both look at those numbers and say, 'Seems fine.'"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What happens if she never gets a lower rate?",
+    "about_at_2s": "A buyer making an offer she may only be able to afford if she refinances.",
+    "by_5s": "Put 'payment today' next to 'payment if rates drop,' then cross out the second one. Show me the payment she's actually signing up for.",
+    "send_to": "My brother, who keeps saying he'll refinance when rates drop."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Is there anything here I haven't already heard in a mortgage checklist?",
+    "about_at_2s": "Four things to check before borrowing what a lender says you qualify for.",
+    "by_5s": "Skip the intro and put question one on screen: 'How much cash will you have left after closing?' Show Nina's answer right under it.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What do you mean, nobody checks the purchase?",
+    "about_at_2s": "A broad warning that bank approval isn't the same as household affordability.",
+    "by_5s": "Drop the slogan and show one side-by-side example: the numbers the bank uses versus what the family actually spends each month.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "If her pay stays flat, what gets more expensive enough to make the same payment a problem?",
+    "about_at_2s": "A three-year test of the same house payment on the same paycheck while other bills rise.",
+    "by_5s": "Show year one next to year three. Keep the paycheck and mortgage payment fixed, bump up a real bill like home insurance, and make the leftover cash shrink on screen.",
+    "send_to": "My spouse, because I'd want to run our remodel payment without counting on my next raise."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "",
+    "about_at_2s": "A home-buying tip that's withholding the tip.",
+    "by_5s": "Put the actual question on screen. If I'm still hearing why it's so important, I've already swiped.",
+    "send_to": "no one"
+   }
+  ],
+  "top2": [
+   3,
+   1
+  ],
+  "why": "3 wins because I can do the math while I'm scrolling, and my first reaction is genuinely 'Yeah, probably.' Now I want to see what I missed. 1 is the one I'd share: it sounds like the conversation my spouse and I are already having about the car or kitchen. It lands even if I'm not shopping for a house."
+ }
+}

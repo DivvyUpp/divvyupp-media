@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-12-c15-payment-test",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 15, 'Affording the payment vs the purchase' (insight; illustrative numbers), Artifact format. The Real Affordability Test (concept 10's four questions with 'without future raises, bonuses or refinancing'): 1 can I cover the full cost? ($2,800 payment + $1,000 taxes, insurance, upkeep = $3,800); 2 can I still pay what I already owe? ($3,500 loans and living costs, covered); 3 can I keep my savings and emergency fund? ('once I refinance'); 4 can I afford it without raises, bonuses or refinancing? ($9,000 - $3,800 - $3,500 = $1,700 left vs a $2,000 savings plan: $300 short a month, x 36 = $10,800 behind her plan in three years). Limit: full cost must drop $300 -> $3,500 -> payment about $2,500 with the same $1,000 on top. Scene: Nina about to make an offer on a house, counting on a refinance; her friend Jo sends the questions; the playbook rehook (salary frozen three years) is Jo's line. Hooks: both personas stopped on #3, #4, #7. Gate 2: A 34.3 borderline, B 51.5, A2 47.1, B2 50.0, C 52.8 (cold-review fixes: 'less saved', not 'out of savings'; why the refinance; Nina's decision). Fix round after fresh check 1 (79/100, lost to S10): payment-vs-purchase contrast spoken in the opening; 'Nina skips this house'; 'Her payment limit'; final card shows the $3,500 all-in cap and the $1,000 on top.",
+ "scenes": [
+  {
+   "text": "[breezy] \"Once rates drop, I'll refinance.\" [fast] Nina can afford the payment. Can she afford the house?"
+  },
+  {
+   "text": "[fast] Twenty-eight hundred a month, on nine thousand take-home."
+  },
+  {
+   "text": "[curious, fast] Her friend Jo sends four questions to tell if you can genuinely afford something. The fourth keeps you from getting trapped."
+  },
+  {
+   "text": "[upbeat, fast] One: the full cost, with taxes, insurance and upkeep: thirty-eight hundred."
+  },
+  {
+   "text": "[fast] Two: everything she already pays, thirty-five hundred, still covered? Yes."
+  },
+  {
+   "text": "[fast] Three: does she keep saving two thousand a month? [breezy] \"Once I refinance.\""
+  },
+  {
+   "text": "[teasing, fast] Jo: \"Freeze your pay and your rate for three years.\""
+  },
+  {
+   "text": "[serious, fast] Four: no raise, no bonus, no refinance. Seventeen hundred left. Three hundred short, every month."
+  },
+  {
+   "text": "[surprised, fast] Ten thousand eight hundred behind her plan in three years."
+  },
+  {
+   "text": "[amused, fast] Nina skips this house. Her payment limit: twenty-five hundred."
+  },
+  {
+   "text": "[warm, fast] Save this before your next major purchase."
+  }
+ ]
+}

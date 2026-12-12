@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 34.3,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "This made me think of your house search. The ‘what if you can’t refinance?’ part is worth running on the places you’re looking at."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "This made me think of that place you sent me. Does the monthly number include taxes and insurance?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend who's house hunting",
+   "message": "This made me think of your house search. The ‘what if you can’t refinance?’ part is worth running on the places you’re looking at."
+  },
+  {
+   "to": "My friend who's house hunting",
+   "message": "This made me think of that place you sent me. Does the monthly number include taxes and insurance?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "story",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

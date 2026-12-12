@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who’s house hunting",
+    "message": "This made me think of that place you sent me. The $2,800 payment turning into $3,800 with taxes, insurance, and upkeep got me."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who’s been looking at listings with me",
+    "message": "That $2,800 turning into $3,800 got me. Can we run the numbers on the place we liked assuming we never refinance?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who’s house hunting",
+   "message": "This made me think of that place you sent me. The $2,800 payment turning into $3,800 with taxes, insurance, and upkeep got me."
+  },
+  {
+   "to": "My partner, who’s been looking at listings with me",
+   "message": "That $2,800 turning into $3,800 got me. Can we run the numbers on the place we liked assuming we never refinance?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 3.0
+}

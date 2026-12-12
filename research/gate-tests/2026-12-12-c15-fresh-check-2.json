@@ -1,0 +1,64 @@
+{
+ "house_rules": {
+  "build_as_written": "pass: Nina's story preserves the payment-versus-purchase contrast, the four questions in order, the three-year stress test, and the spoken save CTA. The card includes the emergency-fund check even though the narration only mentions monthly savings.",
+  "timing_guide": "fail: The hook lands, but the payment-versus-house contrast is not complete until about 4.6 s. The promise starts around 9.4 s, the open loop at 12.5 s, and step 3 at 25.6 s. Jo's rehook starts around 30 s, the payment cap lands around 47.5 s, and the CTA starts at 48.4 s. The 52 s cut runs well past the 40–43 s guide.",
+  "one_person_opening": "pass: The opening shows Nina, her listing, and her own refinance assumption. Jo enters later by text.",
+  "visual_change_every_0_5_to_1_s": "fail: Headline sharpening provides frequent changes during speech, but the 50.5 s and 51.8 s samples show the same completed layout and Sent state. The supplied frames do not demonstrate the required cadence through the final hold.",
+  "first_screen_never_empty": "pass: At 0 s the headline, listing, quote, and Nina are already visible.",
+  "word_timed_top_headline": "pass: Sampled headlines sharpen with the narration and box key terms, including 'full' at 16 s, 'Freeze' at 30.5 s, and '$300' at 38.5 s.",
+  "real_ui_not_boxes": "pass: The mockups use recognizable interface patterns: a listing with a CTA, a sender-labeled text message, a budget ledger, and a recipient-specific send control with a completion state.",
+  "charts_to_true_scale": "pass: The housing bar fills about 31% for $2,800 and about 42% for $3,800 against $9,000 take-home. The 27-of-36-month strip is about three-quarters filled at 42.5 s.",
+  "one_word_one_meaning": "fail: 'Can I still pay what I already owe?' can read as debt only, while the narration counts everything Nina already pays. 'Short every month' also needs to specify that the shortfall is against her savings target, not her bills.",
+  "no_emoji": "pass: The house and Nina are illustrations; no emoji appear.",
+  "one_card_style": "pass: The main panels consistently use rounded white cards with restrained shadows. The dark limit panel is an inset summary.",
+  "one_grid": "pass: The listing, checklist, ledger, and share row reuse the same main content column; headlines and the character are centered.",
+  "every_money_change_visible": "pass: The sampled sequence shows the loan cost, add-on costs, all-in cost, obligations, savings target, leftover, monthly gap, running three-year gap, and revised limits.",
+  "text_fits_no_overflow": "pass: No clipped or overflowing text is visible in the supplied frames. The final question is dense but fits.",
+  "no_empty_beats": "pass: The sampled transitions retain story content, and the closing hold keeps the complete checklist available to screenshot.",
+  "no_white_on_white_pills": "pass: The light pills are outlined against the cream background; pills inside white cards use contrasting fills.",
+  "no_green": "pass: The visible palette uses cream, white, black, gray, and orange, with no green.",
+  "no_equations_on_screen": "pass: The visuals use ledger rows, signed amounts, and labeled totals rather than written equations.",
+  "safe_zones": "pass: No text crosses the specified boundaries in the sampled frames. At 540×960, headlines begin below y=127.5, lower text ends above y=830, and lower text stays left of x=452.5.",
+  "designed_cover_hook_and_result": "pass: The cover shows the refinance hook, the $2,800 payment, and the lower $2,500 loan-payment cap. The hook and result text sit within y=300–1600.",
+  "share_sheet_named_recipient_and_tap": "pass: 'Share to Sam · house hunting' includes a relevant note. The orange Send control at 49 s shows press feedback and changes to Sent by 50.5 s.",
+  "never_tell_viewers_to_pay_minimums": "pass: No minimum-payment advice is given.",
+  "no_guarantee_refund_subscription_talk": "fail: There is no refund or subscription talk, but 'the fourth keeps you from getting trapped' presents a budgeting check as guaranteed protection.",
+  "no_competitor_names": "pass: No competitor is named.",
+  "claims_carry_their_own_sample": "pass: The numerical claims are tied to Nina's labeled example, and the running savings gap is labeled with its month count. No outside study or population statistic is cited.",
+  "examples_labeled_illustrative": "pass: The cover says 'illustrative,' and the video labels both the scenario and the final checklist 'ILLUSTRATIVE EXAMPLE.'",
+  "no_download_dependency": "pass: The four questions and worked example are available on screen without a download.",
+  "no_product_pitch": "pass: The listing button belongs to Nina's scene. The viewer-facing CTA is to save the Reel, not buy a product."
+ },
+ "numbers": "The three-bedroom listing is an illustrative detail. Monthly inputs: $9,000 take-home, $2,800 loan payment, $1,000 for taxes, insurance, and upkeep, $3,500 in existing outgoings, and a $2,000 savings target. $2,800 + $1,000 = $3,800 all-in. $9,000 − $3,800 = $5,200, so the $3,500 in existing outgoings is covered and $1,700 remains. $2,000 − $1,700 = $300 short of the savings target, not short on bills. Three years is 36 months: 0 × $300 = $0, 27 × $300 = $8,100, and 36 × $300 = $10,800 if the gap stays constant. The all-in monthly cap is $9,000 − $3,500 − $2,000 = $3,500; subtracting the assumed $1,000 in other housing costs leaves a $2,500 monthly loan-payment cap, $300 below the listing payment. The chart shares are $2,800/$9,000 = 31.1%, $3,800/$9,000 = 42.2%, and 27/36 = 75%. All four numbered questions appear. The cap is a monthly budget result under these assumptions, not a purchase price, lending limit, or verification that Nina can cover upfront costs.",
+ "score_v2": {
+  "hook": 13,
+  "promise": 10,
+  "open_loop": 8,
+  "progressive": 9,
+  "final_reveal": 14,
+  "payoff_artifact": 17,
+  "shareability": 9,
+  "credibility": 8,
+  "total": 88
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: Around 9.4–11.8 s, the narration explicitly promises 'four questions to tell if you can genuinely afford something.'",
+  "final_step_new": "pass: Refinancing is foreshadowed, but step 4 adds the rule not to rely on a raise, bonus, or refinance and applies it over 36 months. That tests a dependency the first three questions do not.",
+  "payoff_delivers": "pass: All four promised questions are shown and applied to Nina. The payoff gives both a decision on this house and a revised monthly loan-payment cap. It delivers a budgeting screen, not a complete homebuying assessment.",
+  "standalone_screenshot": "pass: The final frame has a title, an illustrative label, four reusable questions, Nina's answers, and a labeled split between the all-in cap and the loan-payment cap. The missing $9,000 income line makes the example harder to audit from the screenshot, but the checklist is usable without audio.",
+  "claims_verified": "fail: The arithmetic checks out under the example's assumptions. The categorical claim that question four 'keeps you from getting trapped' is not established by the example; the check reveals reliance on favorable future changes, but cannot guarantee protection."
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I'd screenshot this and send it to someone house hunting. S10 has a simpler single action for couples, but this card gives the recipient four questions to use on a specific purchase and shows why the $2,800 loan payment misses Nina's budget even though she can still cover her bills.",
+ "must_fix": [
+  "Replace 'keeps you from getting trapped' with a specific, supportable tease: 'The fourth shows whether the purchase only works if things go your way.'",
+  "Label the $300 as 'short of her savings goal' wherever it appears, use 'existing bills and obligations' consistently, and label the $2,500 as a monthly loan-payment cap under Nina's assumed costs.",
+  "Bring the contrast, promise, and open loop forward. Trim the setup and repeated beats so the complete card and CTA land closer to 40–43 s.",
+  "Verify the visual cadence in the full export, especially the Sent hold. If the 1 s limit is strict, change a secondary element without moving or obscuring the screenshot card."
+ ],
+ "nice_to_have": [
+  "Put '$9,000/month take-home' on the final card so the recipient can audit the cap without replaying the Reel.",
+  "Add a brief homebuying qualifier: the example tests monthly cash flow; down payment, closing costs, and cash reserves are separate checks."
+ ],
+ "verdict": "FAIL"
+}

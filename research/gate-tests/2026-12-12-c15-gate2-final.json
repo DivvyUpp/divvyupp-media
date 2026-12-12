@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "a friend who's house hunting",
+    "message": "That ‘what if you can’t refinance for three years’ check is actually pretty useful for the places you’re looking at."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "This made me think of those estimated payments on listings. The $2,800 turning into $3,800 is the part I'd want to check."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "a friend who's house hunting",
+   "message": "That ‘what if you can’t refinance for three years’ check is actually pretty useful for the places you’re looking at."
+  },
+  {
+   "to": "My friend who's house hunting",
+   "message": "This made me think of those estimated payments on listings. The $2,800 turning into $3,800 is the part I'd want to check."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 3.0
+}

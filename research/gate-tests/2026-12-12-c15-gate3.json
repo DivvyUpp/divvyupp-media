@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "This made me think of the places you’re looking at. Would the monthly payment still work if rates never dropped?"
+   },
+   "visual_hook": 1
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "This made me think of that listing you sent me. The $2,800 turning into $3,800 with taxes, insurance and upkeep is the part I’d want to double-check."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 1.5,
+ "combined": 50.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's house hunting",
+   "message": "This made me think of the places you’re looking at. Would the monthly payment still work if rates never dropped?"
+  },
+  {
+   "to": "My friend who's house hunting",
+   "message": "This made me think of that listing you sent me. The $2,800 turning into $3,800 with taxes, insurance and upkeep is the part I’d want to double-check."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

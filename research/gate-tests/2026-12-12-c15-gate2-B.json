@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "The 'could you afford it if you never refi?' question is good. But am I missing a bill? Her numbers leave $2,300, not a $300 shortfall."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who's house hunting",
+    "message": "The 'what if you can't refinance for three years?' question is worth asking before you make an offer."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's house hunting",
+   "message": "The 'could you afford it if you never refi?' question is good. But am I missing a bill? Her numbers leave $2,300, not a $300 shortfall."
+  },
+  {
+   "to": "My friend who's house hunting",
+   "message": "The 'what if you can't refinance for three years?' question is worth asking before you make an offer."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 3.0
+}

@@ -1,0 +1,147 @@
+{
+ "couple": {
+  "at_2s": "Nina is about to make an offer on a house with an estimated $2,800 monthly payment, and she's counting on a refinance to make it work. I'd pause because I want to know what happens if she can't refinance.",
+  "by_5s": "The $9,000 take-home pill and Jo's '4 questions first' bubble have appeared, but I haven't seen what the house really costs yet.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s — Nina says, 'Once I refinance, it's fine,' over the Make an offer button; she hasn't actually made the offer.",
+   "tension": "7s — the fourth question is flagged as the one that 'keeps you from getting trapped,' so I'm waiting to see what the first three miss.",
+   "reveal": "Approximately 37s — the 36-month strip turns the $300 monthly gap into $10,800, but that's a shortfall against her savings goal, not a withdrawal.",
+   "mirror": "Missing — 'Save this before your next major purchase' tells me what to do, and the Sam share sheet models sending it, but neither makes me recognize a conversation I've had with my partner."
+  },
+  "unexplained": "Why is Nina counting on a refinance: what does she expect to change, and why does Jo choose three years to test it? The math leaves Nina $1,700 a month to save, so the Reel never explains why it calls the $10,800 missed savings 'out of her savings.' We get a $2,500 payment ceiling, but we never learn whether Nina walks away, lowers her offer, or buys anyway.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild discomfort, not sadness. When the share sheet taps Send, I picture my partner reading it as 'I think you're the one being unrealistic about money'; sending it would mostly expose our own argument rather than make me look helpful.",
+  "screenshot": false,
+  "scorecard": {
+   "audience_relevance": 5,
+   "scroll_stopping": 4,
+   "retention": 3,
+   "payoff": 2,
+   "saveability": 2,
+   "shareability": 1,
+   "originality": 3,
+   "visual": 4
+  },
+  "score": 58,
+  "notes": "Audience relevance: The Q3 side-by-side of 'Savings plan $2,000' and 'Left $1,700' captures how a payment we can cover can still crowd out something we agreed mattered. Scroll-stopping power: At 0s, 'Once I refinance, it's fine' beside the Make an offer button makes me want to know what happens if the refinance never comes. Retention incentive: At 7s, 'keeps you from getting trapped' buys my attention, but Q3 already shows the $300 monthly gap that Q4 mostly stretches across 36 months. Payoff: 'So my real limit is $2,500' gives me a usable number, but 'Ten thousand eight hundred out of her savings' misstates the shortfall and Nina never makes a decision on screen. Saveability: The held four-question card could be a checklist, but I wouldn't screenshot it with a missed savings goal presented as a cash loss. Shareability: The final 'Sam · house hunting' share sheet names a recipient for me, but I don't have a natural send that wouldn't feel like a warning or a dig. Originality: 'Freeze your pay and your rate for three years' is a sharper test than the familiar advice to add taxes and upkeep. Visual experience: The Q1 cost bar shows the real housing cost against take-home pay at a glance, though the Q4 orange counter makes the wrong interpretation of the gap feel definitive.",
+  "one_change": "Replace the ending with Nina making the decision on screen: she backs out of the offer and says, 'I can pay $2,800, but I'd save $10,800 less than planned over three years. If I want to keep saving $2,000 a month without counting on a refinance, my payment limit is $2,500.'"
+ },
+ "high_earner": {
+  "at_2s": "Nina is about to make an offer on a house with an estimated $2,800 monthly payment. She’s telling herself it’ll be fine once she refinances. I stop because I want to know what happens if she can’t.",
+  "by_5s": "Her $9,000 monthly take-home appears, and Jo’s “4 questions first” bubble turns the offer into an affordability check.",
+  "scroll_at": 29,
+  "spine": {
+   "commit": "0 s — the offer button and “Once I refinance, it’s fine” establish the decision and the bet.",
+   "tension": "7 s — the fourth slot promises to show how Nina could get trapped.",
+   "reveal": "About 38 s — the counter lands at $10,800, reframing the $300 monthly savings shortfall as a three-year cost.",
+   "mirror": "Missing — “Save this before your next major purchase” tells me what to do with the Reel, but doesn’t make me recognize my own version of Nina’s excuse."
+  },
+  "unexplained": "We never learn why Nina expects a refinance to lower her payment or when she thinks it could happen. More importantly, the budget leaves her $1,700 to save each month, so $10,800 is foregone saving over three years, not money withdrawn from existing savings. The $2,500 limit is for the payment before the $1,000 in extras, but the ending doesn’t say so. Nina names a limit; we never see whether she makes the offer, lowers it, or walks away.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mildly deflated, not sad. The ending never shows what Nina actually does, and the scripted send to Sam feels like a nudge to share. If I sent it, it would mostly expose my own anxiety about how little I’ve saved on a good income.",
+  "screenshot": false,
+  "scorecard": {
+   "audience_relevance": 4,
+   "scroll_stopping": 4,
+   "retention": 3,
+   "payoff": 2,
+   "saveability": 2,
+   "shareability": 1,
+   "originality": 2,
+   "visual": 4
+  },
+  "score": 54,
+  "notes": "Audience relevance: “Only seventeen hundred is left” hits the uncomfortable gap between earning $9,000 a month and still missing a savings goal. Scroll-stopping power: At 0 s, “Once I refinance, it’s fine” sitting right above “Make an offer” makes the gamble instantly legible. Retention incentive: At 7 s, “keeps you from getting trapped” buys my attention, but by 29 s the $300 gap and Nina’s repeated line make the direction of the reveal obvious. Payoff: “Ten thousand eight hundred out of her savings” misstates the consequence, and “my real limit is twenty-five hundred” gives Nina a number without showing her decision. Saveability: The held card has a reusable checklist, but I wouldn’t screenshot a worked example that confuses saving less with drawing down savings. Shareability: “Sam · house hunting” is the video’s contact, not mine, and I don’t have a natural DM that wouldn’t mostly sound like a confession. Originality: “Freeze your pay and your rate for three years” is a concrete twist, but the fourth question mostly extends the gap question three already found. Visual experience: The Q2 ledger makes the $1,700 remainder easy to verify, and the 36-month strip makes the shortfall accumulate in a way I can see.",
+  "one_change": "Replace the final beat with Nina’s decision: “I passed on this house. My limit is $2,500 before taxes, insurance, and upkeep. At $2,800, I’d still save money—just $10,800 less than I planned over three years if nothing changed.”"
+ },
+ "single_income": {
+  "at_2s": "Nina is about to make an offer with an estimated $2,800 monthly payment, and she's counting on refinancing to make it work. I'd pause because I know the temptation to make today's budget work with tomorrow's numbers.",
+  "by_5s": "The listing gains a $9,000 monthly take-home figure and Jo's '4 questions first' message. Now I know what Nina earns, but not why she expects a refinance to bail her out.",
+  "scroll_at": "8s",
+  "spine": {
+   "commit": "0s — Nina's 'Once I refinance, it's fine' sits next to the Make an offer button.",
+   "tension": "7s — the fourth question is withheld and tagged 'keeps you from getting trapped.'",
+   "reveal": "About 39s — Nina says her real payment limit is $2,500, not $2,800.",
+   "mirror": "Missing — the save prompt and staged send tell me what to do with the Reel, but neither gives me a moment to recognize my own version of Nina's bargain."
+  },
+  "unexplained": "What makes Nina expect a refinance to lower her payment, and when? We also never see whether she backs out, offers less, or buys anyway. The claimed cost is wrong: saving $1,700 instead of $2,000 leaves her $10,800 below her three-year savings goal; it doesn't take $10,800 out of existing savings.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "A little sad, then put off by the staged send. The feeling that a good salary still leaves less room than you'd hoped hits close to home. Sending this would mostly tell someone how tight our own budget feels, not give them a tip I'd stand behind.",
+  "screenshot": false,
+  "scorecard": {
+   "audience_relevance": 4,
+   "scroll_stopping": 3,
+   "retention": 2,
+   "payoff": 2,
+   "saveability": 2,
+   "shareability": 1,
+   "originality": 2,
+   "visual": 3
+  },
+  "score": 47,
+  "notes": "Audience relevance: 'Only seventeen hundred is left' gets at my real worry on one salary: I can cover the bills and still fall short of what I need to save.\nScroll-stopping power: At 0s, 'Once I refinance, it's fine' next to the $2,800 listing makes me pause, but I don't yet know what she's risking.\nRetention incentive: At 7s, four empty slots and 'keeps you from getting trapped' feel like a list I have to sit through, not a question I need answered.\nPayoff: Weak—the $2,500 limit is useful if the other costs stay fixed, but 'ten thousand eight hundred out of her savings' misstates the cost and we never see what Nina does.\nSaveability: The final card holds still, but I'm not saving a test that confuses missing a savings goal with drawing down savings.\nShareability: 'Sam · house hunting' names the Reel's pretend recipient, not anyone I'd actually message with this.\nOriginality: 'Freeze your pay and your rate for three years' is a more concrete test than 'buy what you can afford,' but the three-year total adds scale, not a new insight.\nVisual experience: Putting $1,700 left beside the $2,000 savings goal lets me spot the gap myself, but the orange 36-month counter makes the wrong conclusion look definitive.",
+  "one_change": "Replace the countdown and staged send with Nina making a decision: 'If nothing changes, we'd still save $1,700 a month, but we'd miss our three-year goal by $10,800. I'm passing on this house and looking for a payment of $2,500 or less, assuming the same taxes, insurance and upkeep.'"
+ },
+ "parent": {
+  "at_2s": "Nina is about to make an offer on a house listed at $2,800 a month, and she’s counting on refinancing to make the payment work. I want to know whether she can afford it if that never happens.",
+  "by_5s": "The screen adds $9,000 in monthly take-home pay and Jo’s “4 questions first” bubble. Now I know we’re checking her budget, not just reacting to the price.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s — the offer button and “Once I refinance, it’s fine” put Nina’s decision on the table; she hasn’t actually made the offer.",
+   "tension": "7s — the fourth slot promises to show what could trap her.",
+   "reveal": "About 37s — the counter turns the $300 monthly gap into $10,800 over three years, but mislabels it as money taken out of savings.",
+   "mirror": "Missing — “Save this before your next major purchase” tells me what to do, and the Sam share sheet models a send, but neither makes me recognize a decision I’m making."
+  },
+  "unexplained": "Why is Nina counting on a refinance in the first place, and what makes three years the relevant window? More importantly, nothing explains why saving $300 less per month would require drawing down existing savings: she still has $1,700 left after expenses. The story ends at her new limit without showing whether she walks away, offers less, or changes her savings goal.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild irritation, not sadness: the last three seconds show me how to send the Reel when I’m still questioning the math. Sending it to a friend who’s buying could come across as a judgment about what they can afford; sending it to my partner would mostly disclose that I’m worried about our own budget.",
+  "screenshot": false,
+  "scorecard": {
+   "audience_relevance": 4,
+   "scroll_stopping": 4,
+   "retention": 3,
+   "payoff": 2,
+   "saveability": 3,
+   "shareability": 1,
+   "originality": 2,
+   "visual": 4
+  },
+  "score": 56,
+  "notes": "Audience relevance: “Does she keep saving two thousand a month?” gets at a real household problem: covering the bills isn’t the same as keeping your savings plan intact. Scroll-stopping power: At 0s, the $2,800 listing, offer button, and “Once I refinance, it’s fine” make me want to see if the purchase works at today’s rate. Retention incentive: At 7s, “keeps you from getting trapped” earns more time, but Q3 already exposes the $300 gap, so Q4 mostly stretches it across 36 months. Payoff: “So my real limit is twenty-five hundred” gives Nina a usable payment ceiling, but “Ten thousand eight hundred out of her savings” mistakes missed contributions for withdrawals. Saveability: The held “Real Affordability Test” card gives me a checklist I could reuse, but I wouldn’t screenshot a test that blurs the difference between missing a savings target and spending savings. Shareability: The final “Sam · house hunting” share sheet names a plausible recipient, but I wouldn’t send that person an affordability warning I’d have to correct in the DM. Originality: “Freeze your pay and your rate for three years” is a concrete way to test a familiar idea: don’t buy based on a break you haven’t gotten yet. Visual experience: Q1’s to-scale bars and Q2’s ledger let me see how $2,800 becomes $3,800 and why $1,700 is left, though the orange counter then reinforces the wrong interpretation.",
+  "one_change": "Replace the $10,800 loss ending with Nina’s decision: “I can pay the bills, but I’d save $300 less every month. I’m not making this offer. My limit is a $2,500 payment, plus $1,000 for taxes, insurance and upkeep.”"
+ },
+ "early_career": {
+  "at_2s": "Nina is about to make an offer on a house with an estimated $2,800 monthly payment, and she's counting on a future refinance to make it work. I'd stop to see whether she can afford it at today's rate.",
+  "by_5s": "The $9,000 monthly take-home figure and Jo's “4 questions first” message appear, turning Nina's reassurance into a test I can follow.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "2 s — roughly when the narrator says Nina is about to make an offer on the assumption that she can refinance.",
+   "tension": "7 s — the fourth question is flagged as the one that keeps her from getting trapped.",
+   "reveal": "39 s (estimated) — the 36-month counter lands on $10,800, just before Nina names her $2,500 limit.",
+   "mirror": "Missing — “Save this before your next major purchase” tells me what to do, and the staged send to Sam tells me whom to send it to, but neither makes me recognize a decision I'm making."
+  },
+  "unexplained": "Why does Nina expect to refinance on better terms, and what change is she counting on? The three-year horizon is also unexplained. More importantly, the ledger leaves her $1,700 a month to save, so $10,800 is how much less she'd save over three years than planned, not money shown coming out of existing savings. Her $2,500 limit is a base payment, assuming the other $1,000 in housing costs stays fixed, but the ending doesn't say that or tell me whether she makes the offer.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild irritation, not sadness: the staged tap on Send feels like a nudge after a payoff I don't fully trust. If I sent it, it would mostly signal that I'm worried I'm stretching my own housing budget, not that I'd found a particularly helpful tool.",
+  "screenshot": false,
+  "scorecard": {
+   "audience_relevance": 5,
+   "scroll_stopping": 4,
+   "retention": 3,
+   "payoff": 2,
+   "saveability": 3,
+   "shareability": 1,
+   "originality": 2,
+   "visual": 4
+  },
+  "score": 59,
+  "notes": "Audience relevance: At 4 s, the $9,000 take-home figure makes the $2,800 listing a recognizable decision for a high earner who can cover the payment but still has savings goals.\nScroll-stopping power: At 0 s, “Once I refinance, it's fine” beside the “Make an offer” button puts a future assumption next to a decision she can make today.\nRetention incentive: At 7 s, “keeps you from getting trapped” makes me wait for question four, but Q3 has already shown the $300 monthly gap before that question arrives.\nPayoff: The late “$10,800 out of her savings” reveal is weak because the ledger shows Nina saving $1,700 a month, and “my real limit is twenty-five hundred” gives her a number without resolving the offer.\nSaveability: The final four-question card is screenshot-friendly, but I wouldn't keep a budgeting reference that labels saving less as a withdrawal from savings.\nShareability: The closing “Sam · house hunting” share sheet supplies a recipient for Nina's scenario, not a natural reason for me to message anyone I know.\nOriginality: “Freeze your pay and your rate for three years” is a concrete stress test, but it mostly restates the familiar advice to buy based on what you can afford now.\nVisual experience: The Q2 ledger lets me see how $9,000 becomes $1,700, but the Q4 counter then makes that savings shortfall look like a falling savings balance.",
+  "one_change": "Replace the ending with Nina's decision: “Nina passes. At today's rate, she'd save $300 less than planned each month. To keep saving $2,000, she caps the mortgage payment at $2,500, plus $1,000 for taxes, insurance and upkeep.”"
+ }
+}

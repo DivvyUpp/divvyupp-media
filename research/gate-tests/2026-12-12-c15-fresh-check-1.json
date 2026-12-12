@@ -1,0 +1,64 @@
+{
+ "house_rules": {
+  "build_as_written": "fail: The Nina story preserves the four-step sequence and save CTA, but the opening quote substitutes for the payment-versus-purchase hook rather than making that contrast in the first beat. The emergency-fund check is shown on the card but not spoken or demonstrated in Nina’s budget.",
+  "timing_guide": "fail: The 26.9–29.0 s rehook lands on time, but the promise starts at 7.2 s, the open loop at 10.1 s, and step 1 at 12.6 s. The decision and limit run past 43 s, the save CTA starts at 44.4 s, and the Reel ends at 48.1 s.",
+  "one_person_opening": "pass: The opening follows Nina and her pending offer. Jo enters later as the friend who sends the questions.",
+  "visual_change_every_0_5_to_1_s": "fail: The samples cannot verify the full cadence, and the 46.3–47.8 s ending shows the same headline, card and Sent state, with only the tap ripple disappearing.",
+  "first_screen_never_empty": "pass: At 0 s the quote, listing, $2,800 estimate and Nina are already visible.",
+  "word_timed_top_headline": "fail: Later samples show words sharpening and boxed highlights tracking the delivery, but the entire opening quote is already sharp at 0 s, before the first spoken word at 0.1 s.",
+  "real_ui_not_boxes": "pass: The listing has an offer button, Jo’s message has a sender and bubble, and the share sheet has a recipient, preview and Send-to-Sent interaction.",
+  "charts_to_true_scale": "pass: The housing-cost bar matches roughly 31% for $2,800 and 42% for $3,800 on a $9,000 scale. The 36-month display moves from zero to 11 filled months to all 36.",
+  "one_word_one_meaning": "fail: “Nina passes” and “This offer: passed” can mean she passed the test rather than declined the offer. “Limit” also leaves the viewer to infer whether $2,500 means the loan payment or the all-in housing cost.",
+  "no_emoji": "pass: The house and Nina are custom illustrations; no emoji are visible.",
+  "one_card_style": "pass: The checklist, budget ledger and supporting UI use the same rounded white surfaces, typography and orange/black accents.",
+  "one_grid": "pass: The primary video cards share the same left and right edges; inset rows, speech bubbles and buttons align within that layout.",
+  "every_money_change_visible": "pass: The payment, added ownership costs, obligations, savings target, monthly shortfall, cumulative shortfall and revised limit all appear on screen. The revised limit is visible even though its derivation is not.",
+  "text_fits_no_overflow": "pass: The cost rows, long fourth question, result banner and recipient row fit in the supplied frames.",
+  "no_empty_beats": "pass: The 31 s ledger is briefly unfilled, but the fourth question is already readable. The closing hold leaves the completed artifact available to read.",
+  "no_white_on_white_pills": "fail: The take-home, “36 months” and “New limit” chips use white fills against near-white backgrounds, leaving weak separation at the pill edges.",
+  "no_green": "pass: No green appears in the supplied cover or frames.",
+  "no_equations_on_screen": "pass: The ledger uses signed line items, not displayed equations.",
+  "safe_zones": "pass: In the supplied frames the headline stays below y 255, the lowest share text stays above y 1660, and lower-screen text stays out of the right rail. The tightest headline starts at about x 56 in the full-size frame, just inside the 55 px margin.",
+  "designed_cover_hook_and_result": "pass: The designed cover gives the refinance hook, contrasts the quoted payment with the lower limit, and includes the worked result within y 300–1600.",
+  "share_sheet_named_recipient_and_tap": "pass: The sheet names Sam, says why Sam is relevant, and shows Send changing to Sent with a visible tap ripple.",
+  "never_tell_viewers_to_pay_minimums": "pass: No minimum-payment advice is given.",
+  "no_guarantee_refund_subscription_talk": "pass: There is no commercial guarantee, refund or subscription language. The separate claim that step four “keeps you from getting trapped” still overstates what the check can do.",
+  "no_competitor_names": "pass: No competitor is named in the Reel or cover.",
+  "claims_carry_their_own_sample": "pass: The financial figures are presented as Nina’s illustrative case, not as findings about a population. The unsupported conclusions within that case are a verification issue.",
+  "examples_labeled_illustrative": "pass: “ILLUSTRATIVE EXAMPLE” appears in the video, and the cover also labels the example illustrative.",
+  "no_download_dependency": "pass: All four questions are available in the Reel; no download is needed.",
+  "no_product_pitch": "pass: The offer button belongs to the story’s fictional listing. The viewer CTA is to save the Reel, not buy a product."
+ },
+ "numbers": "The four numbered questions are all present; “3 bed” is a fictional listing detail, not a derived figure. Monthly inputs are $9,000 take-home, a $2,800 loan payment, $1,000 for taxes, insurance and upkeep, $3,500 in continuing obligations, and a $2,000 savings target. $2,800 + $1,000 = $3,800 all-in monthly housing cost. $3,800 + $3,500 = $7,300, so the obligations are covered and $1,700 remains before savings. $2,000 − $1,700 = $300 short of the savings target, not $300 short on bills. Three years is 36 months; at a constant $300 shortfall, 0 months is $0, 11 months is $3,300, and 36 months is $10,800 behind the plan. That projection also assumes costs, obligations and the savings target stay fixed, not just pay and rate. $9,000 − $3,500 − $2,000 = $3,500 maximum all-in monthly housing cost under this budget. Subtracting the assumed $1,000 in other housing costs gives a $2,500 loan-payment cap, not a $2,500 all-in cap. No refinance terms or fees are shown, so a refinance is neither established as the only solution nor shown to close the gap. The example also does not establish whether Nina’s emergency fund stays intact.",
+ "score_v2": {
+  "hook": 11,
+  "promise": 10,
+  "open_loop": 8,
+  "progressive": 9,
+  "final_reveal": 13,
+  "payoff_artifact": 14,
+  "shareability": 8,
+  "credibility": 6,
+  "total": 79
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: At 7.2–9.4 s the narration explicitly promises “four questions to tell if you can genuinely afford something.”",
+  "final_step_new": "pass: Step four turns Nina’s refinance assumption into a concrete test: does the purchase still work without a raise, bonus or refinance? The opener foreshadows the dependency but does not give the test.",
+  "payoff_delivers": "pass: The Reel delivers all four promised questions and applies the no-future-help test to Nina’s decision. The problems are with the precision and support of some example answers, not a missing question.",
+  "standalone_screenshot": "fail: The four questions are readable without audio, but the worked result does not stand on its own. A recipient cannot tell that $2,500 is the loan-payment cap, what expenses it excludes, or what budget inputs produce it. The card also presents an unverified refinance condition as Nina’s answer.",
+  "claims_verified": "fail: The core arithmetic checks out under fixed inputs, but “Only if she refinances” is not established, the emergency-fund outcome is not shown, and the $2,500 result is presented without naming the type of payment or stating the cost assumption."
+ },
+ "payoff_pick": "S10",
+ "payoff_why": "I’d send S10 as supplied: “Try one shared account, just for shared bills” is a clear action a partner can discuss immediately. This Reel has the more reusable checklist, but I would not forward the current screenshot to someone making an offer: they could read $2,500 as the entire housing budget when it is only the loan-payment cap.",
+ "must_fix": [
+  "Make the final card self-contained: label $2,500/month as Nina’s loan-payment cap, show the $3,500/month all-in cap and the assumed $1,000/month in taxes, insurance and upkeep, and retain enough of the budget inputs to explain both figures.",
+  "Replace “Only if she refinances” with what the example proves: “At today’s costs, she’s $300/month short of her savings goal.” Separately show whether the emergency fund is protected or say it has not been checked. Phrase step four as a way to spot reliance on future changes, not as protection from getting trapped.",
+  "Change “Nina passes” and “This offer: passed” to “Nina skips this offer.” Make the payment-versus-purchase contrast explicit in the opening and tighten the setup so the promise, loop and payoff land closer to the guide.",
+  "Time the opening headline to the spoken quote, give the pale pills a visibly distinct fill or outline, and check the 0.5–1 s visual cadence in the full export without moving the text viewers need to screenshot."
+ ],
+ "nice_to_have": [
+  "Use “$0 behind” instead of “−$0 behind” at the start of the month counter.",
+  "Give Sam’s share message a concrete prompt: “Would this still work if we never refinance?”"
+ ],
+ "verdict": "FAIL"
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.1,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, did we actually include upkeep in our budget for that house?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we run these numbers on that house we saved? I don’t want our budget to depend on refinancing."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, did we actually include upkeep in our budget for that house?"
+  },
+  {
+   "to": "my partner",
+   "message": "Can we run these numbers on that house we saved? I don’t want our budget to depend on refinancing."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 3.0
+}

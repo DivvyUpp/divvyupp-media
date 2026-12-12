@@ -1,0 +1,9 @@
+2026-12-12-c15-payment-test guess tests (information only under the Artifact format, PLAYBOOK Artifact item 3). Fresh grader-model calls; each saw only the opening line (and frame 0 at Gate 3) plus "illustrative story, ends with a practical check".
+Planned reveal: question 4 (no raise, no bonus, no refinance) leaves $1,700 for a $2,000 savings plan: $300 short a month, $10,800 behind her plan in three years; she skips the house; payment limit about $2,500 ($3,500 all-in).
+
+1. Final opening before the voice: "'Once rates drop, I'll refinance.' Nina's about to make an offer on that." (+ listing "Est. payment $2,800/mo")
+   Guess (medium): Nina finds out the $2,800 listing estimate isn’t her actual all-in payment, and a cheaper refinance isn’t guaranteed. Before making an offer, get a lender’s estimate that includes taxes, insurance, and any mortgage insurance or HOA dues. Then ask: Can I comfortably afford this payment if rates never drop?
+   Verdict: partly right (full cost beyond the listing estimate; "if rates never drop"); misses the savings shortfall, the $10,800 and the $2,500 limit.
+2. Gate 3, opening + frame 0 (fix-round render): "'Once rates drop, I'll refinance.' Nina can afford the payment. Can she afford the house?"
+   Guess (medium): Nina can make the estimated $2,800 payment, but once she budgets for taxes, insurance, maintenance, and surprise repairs, there’s little breathing room. The practical check: add up the full monthly cost at today’s rate and ask whether you can still cover your other bills and save if you never get to refinance. A lower rate should be a bonus, not what makes the house affordable.
+   Verdict: right on direction (never count on the refinance; check savings without it); misses the numbers and the limit.
