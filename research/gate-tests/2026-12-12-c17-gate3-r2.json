@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 41.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me realize we left out health insurance and the 401(k) match when we did our daycare math. Want to run it again?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Wait, did we count health insurance and the 401(k) match when we did our daycare math?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 49.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This made me realize we left out health insurance and the 401(k) match when we did our daycare math. Want to run it again?"
+  },
+  {
+   "to": "My partner",
+   "message": "Wait, did we count health insurance and the 401(k) match when we did our daycare math?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

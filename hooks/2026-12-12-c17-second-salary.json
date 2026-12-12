@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-12-c17-second-salary",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 17, 'What is your second salary worth?' (calc; illustrative numbers), Artifact format. The Second Income Calculator: 1 take-home $4,300 a month; 2 childcare -$2,000; 3 work costs -$600: cash $1,700 a month ($20,400 a year); 4 what the cash misses: the family health plan is on his job (moving the family to Priya's plan +$500 a month, $6,000 a year), a 5% match ($3,500 a year, if he puts in 5%); 20,400 + 6,000 + 3,500 = $29,900 a year; full-time daycare ends at kindergarten (daughter is 2, three years); future earnings and fulfillment weighed, not priced. Scene: Marcus (the second salary) says 'So I'll quit'; Priya: 'That's not the real number.' Hooks: both personas stopped on #2, #5, #7 (#7's number opening built). Gate 2: A 40.0, B 38.5 borderline, A2 54.3, B2 58.5, C 54.2 (cold-review fixes: 'after daycare and work costs', the real number delivered, health plan priced, match conditional). Fix round after fresh check 1 (82/100, failed standalone screenshot and claims verified; preferred this payoff to S10's): question-led opening as written ('How much does his family keep?'), 'that's only the cash', 'cash plus benefits', 'replacing it costs five hundred more a month', kindergarten line specific to their daughter, 'His career doesn't' moved to the card.",
+ "scenes": [
+  {
+   "text": "[casual, fast] Marcus makes seventy thousand. [curious, fast] How much does his family keep? Seventeen hundred a month, after daycare and work costs."
+  },
+  {
+   "text": "[frustrated] \"So I'll quit.\" [calm, fast] Priya says that's only the cash."
+  },
+  {
+   "text": "[curious, fast] Four steps to what a second salary is worth with childcare. Don't stop at step three."
+  },
+  {
+   "text": "[upbeat, fast] One: take-home, forty-three hundred. Two: daycare, two thousand. Three: work costs, six hundred."
+  },
+  {
+   "text": "[smug] \"Told you,\" Marcus says."
+  },
+  {
+   "text": "[serious, fast] Four: what the cash misses. His job carries the family health plan; replacing it costs five hundred more a month. Plus a thirty-five hundred match."
+  },
+  {
+   "text": "[surprised] Cash plus benefits: almost thirty thousand a year, not twenty."
+  },
+  {
+   "text": "[warm, fast] And their daughter starts kindergarten in three years."
+  },
+  {
+   "text": "[thoughtful] \"Okay. Not quitting yet.\""
+  },
+  {
+   "text": "[warm, fast] Start with this calculation before debating whether a parent should stay home."
+  }
+ ]
+}

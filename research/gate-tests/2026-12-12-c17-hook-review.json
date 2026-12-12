@@ -1,0 +1,163 @@
+{
+ "hooks": [
+  "1. Your partner makes $70,000. How much does your family actually keep?",
+  "2. \"I'm basically working to pay daycare.\" Marcus makes $70,000. Is he right?",
+  "3. Marcus makes $70,000. Daycare is $2,000 a month. His dad says he's working for free.",
+  "4. Marcus and Priya are deciding if he stays home with the baby. The math everyone does first leaves something out.",
+  "5. A $70,000 salary. $2,000 a month of daycare. What does the second paycheck actually keep?",
+  "6. Before Marcus quits his $70,000 job to stay home, they run four numbers.",
+  "7. Marcus's $70,000 job keeps $1,700 a month after daycare. Priya says that's not the real number.",
+  "8. Daycare costs $2,000 a month. Should the lower earner just stay home?"
+ ],
+ "personas": {
+  "parent": "36, two kids (a toddler and a baby), both parents work, household about $165,000, the infant-room daycare bill just went up; one of them keeps saying 'I'm basically working to pay daycare'",
+  "expecting": "31, expecting a first baby in spring, both work, she earns $115,000 and her husband $68,000; toured two daycares; he has floated staying home"
+ },
+ "method": "two fresh grader-model calls (gpt-6.2-sol), each sees only the 8 lines",
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Keep after taxes, or after what?",
+    "about_at_2s": "A take-home pay explainer.",
+    "by_5s": "Put a daycare invoice next to the pay stub. Otherwise I assume it's just tax brackets.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Wait, is he actually right? We said that exact thing when the new infant rate came through.",
+    "about_at_2s": "Checking whether Marcus's paycheck really disappears into daycare.",
+    "by_5s": "Show one month of take-home pay, subtract the daycare bill, and put what's left in big type.",
+    "send_to": "My spouse, in the text thread where we got the new daycare rates."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Is his dad doing the math on the gross salary or on what actually hits their account?",
+    "about_at_2s": "Fact-checking the dad's claim with a real daycare bill.",
+    "by_5s": "Swap the annual salary for a monthly deposit and put it right beside the $2,000 bill.",
+    "send_to": "My dad, who also has opinions about what daycare should cost."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What's the thing they left out? Is this going to make me wait for it?",
+    "about_at_2s": "A couple deciding whether one of them should quit, but I don't know what the financial issue is yet.",
+    "by_5s": "Show their first calculation and add the missing item by name. Don't just flash a question mark.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Okay, but how much of that $70,000 actually lands in checking each month?",
+    "about_at_2s": "A quick monthly breakdown of what the second income adds after daycare.",
+    "by_5s": "Convert the salary to monthly take-home, label the tax assumption, and subtract $2,000 on screen.",
+    "send_to": "My coworker who's trying to figure out if going back after parental leave is worth it."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Four numbers like what? Is this homework?",
+    "about_at_2s": "A checklist to work through before quitting.",
+    "by_5s": "Show a side-by-side monthly budget for 'keep working' and 'stay home,' with at least one actual number filled in.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Wait, is the real number higher or lower than $1,700?",
+    "about_at_2s": "Why the amount left over after daycare might not be the whole story.",
+    "by_5s": "Keep $1,700 on screen and add one labeled adjustment with a plus or minus sign so I can see which way it moves.",
+    "send_to": "My spouse, because $1,700 a month is not what I'd call working for free."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Does that mean the whole daycare bill goes away? We'd still need to decide what to do about our toddler's spot.",
+    "about_at_2s": "Whether quitting actually saves this family enough on childcare to make sense.",
+    "by_5s": "Cross out only the childcare costs that actually go away, then compare that savings with the paycheck they'd lose.",
+    "send_to": "My friend from toddler pickup who just got a quote for the infant room."
+   }
+  ],
+  "top2": [
+   2,
+   7
+  ],
+  "why_top": "2 sounds like something one of us said in the kitchen last night, and 'Is he right?' makes me want the answer. 7 gives me a number right away, then makes me wonder which way it'll move. I'd stop for both, but I'd send 2 before the Reel even finished."
+ },
+ "expecting": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Keep after taxes, or after what?",
+    "about_at_2s": "A generic take-home pay breakdown.",
+    "by_5s": "Put a daycare bill next to the paycheck so I know why this matters to me.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Wait, is that actually true? My husband makes almost exactly that.",
+    "about_at_2s": "Checking whether Marcus really brings home anything after daycare.",
+    "by_5s": "Show his monthly take-home pay and subtract the daycare bill. I want to see how close it actually gets to zero.",
+    "send_to": "my husband"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Why am I hearing his dad's opinion before seeing his paycheck?",
+    "about_at_2s": "A family argument about daycare with some math coming eventually.",
+    "by_5s": "Cut from the dad's quote to the actual paycheck minus $2,000. Show me whether he's even close.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What's the thing we're leaving out? We've literally had this conversation.",
+    "about_at_2s": "A couple making the same stay-home decision we're making.",
+    "by_5s": "Show the paycheck-minus-daycare math, then add one missing line with a dollar amount. Don't make me wait for the reveal.",
+    "send_to": "my husband"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "How much would we actually be giving up every month if he stayed home?",
+    "about_at_2s": "A calculator for what his paycheck adds after childcare.",
+    "by_5s": "Turn the $70,000 into monthly take-home, subtract $2,000, and put what's left in big type.",
+    "send_to": "my husband"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What are the four numbers? I only have his take-home and the daycare quotes.",
+    "about_at_2s": "A checklist we could use before either of us makes a decision.",
+    "by_5s": "Put all four labels on screen so I can screenshot them, then start filling them in.",
+    "send_to": "my husband"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Is the real number higher or lower than $1,700? What did they miss?",
+    "about_at_2s": "Why the obvious monthly answer might be wrong even after you've subtracted daycare.",
+    "by_5s": "Keep $1,700 on screen and show the first adjustment moving it up or down, with a label that tells me why.",
+    "send_to": "my husband"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Are you really going to answer that from the daycare bill alone?",
+    "about_at_2s": "A stay-at-home parenting debate, not necessarily a video that helps me decide.",
+    "by_5s": "Replace the yes-or-no question with two monthly household budgets: both working and one parent staying home.",
+    "send_to": "no one"
+   }
+  ],
+  "top2": [
+   7,
+   4
+  ],
+  "why_top": "7 gives me a number I can immediately picture in our budget, then makes me want to know why I shouldn't trust it. 4 sounds the most like the conversation we're already having, but it loses to 7 because I still have to wait to see any math."
+ }
+}

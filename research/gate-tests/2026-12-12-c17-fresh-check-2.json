@@ -1,0 +1,60 @@
+{
+ "house_rules": {
+  "build_as_written": "fail: The Reel keeps the four-step calculator, the original cash inputs and the prescribed closing line. But it gives away the cash answer before the promise and replaces an explicit future-earnings check with a generic career label. The health and match examples make step four more concrete, but they do not replace that check.",
+  "timing_guide": "fail: 49.9 s is 6.9 s beyond the upper end of the 40–43 s guide. The hook is immediate, but the promise starts at 11.3 s rather than 3–7 s, the explicit loop starts at 14.0 s, and the calculator starts filling at 16.5 s. The rehook lands on time at 26.1 s. The completed card is visible by 43 s and held through the 49.5 s sample, but the send line starts late at 45.0 s. Keep the screenshot hold; recover time from the setup.",
+  "two_person_opening_fits_pillar": "pass: A couple deciding how to handle childcare and paid work fits the family pillar.",
+  "visual_change_every_0_5_to_1_s": "not verified: The samples show meaningful changes, but they are too widely spaced to certify the required cadence. The opening card and characters look nearly unchanged across the first three samples apart from headline progression and the salary reveal. Check the first 3 s in motion.",
+  "first_screen_never_empty": "pass: The opening frame already has the daycare card, an unresolved question and both characters.",
+  "word_timed_top_headline": "fail: Most sampled headlines show the intended progressive sharpening and orange highlights, but at 0 s the entire opening line is already sharp before the first word at 0.4 s. The $2,000 daycare amount is also on the opening card well before it is spoken at 20.1 s. Component use and exact reveal timing require playback or source review.",
+  "real_ui_not_boxes": "pass: The daycare form, dialogue bubbles, paycheck ledger and named share sheet function as recognizable UI. The calculator card is the artifact itself.",
+  "charts_to_true_scale": "pass: The paycheck bar reads at roughly 46.5% daycare, 14.0% work costs and 39.5% cash kept, consistent with the inputs. The 10-year timeline has three highlighted full-time-care cells. Motion cannot be verified from stills.",
+  "one_word_one_meaning": "fail: The opening calls $1,700 what the family 'keeps'; later it is correctly narrowed to cash kept, distinct from cash plus benefits. Standardize on 'monthly cash contribution' for $1,700 and use 'childcare' consistently instead of alternating it with 'daycare.' The final card's 'Health plan $6,000' also loses the distinction between plan cost and avoided extra cost.",
+  "no_emoji": "pass: No emoji are visible. Characters and UI marks are drawn.",
+  "one_card_style": "fail: The main cards are white and mostly consistent, but the payoff uses a large near-black result card and orange for positive take-home and benefit figures. Use the white-card treatment and reserve orange for costs or problems; dark chat bubbles can remain recognizable as chat UI.",
+  "one_grid": "pass on sampled frames: The main cards, ledger and share sheet align to the same left edge, and lower content respects the narrower right edge.",
+  "every_money_change_visible": "fail: Separate deduction rows and the $4,300 to $2,300 to $1,700 balances are visible, but the ledger omits dates or period markers on the rows and puts minus signs on the labels rather than next to the amounts. The stills do not establish the required balance tick-down.",
+  "text_fits_no_overflow": "pass: No visible overflow, including on the share sheet and cover. The final benefit note is small but fits.",
+  "no_empty_beats": "pass on sampled frames: Cards arrive with a label and a first row or placeholder. The full transitions still need a motion check.",
+  "no_white_on_white_pills": "pass: No white-on-white pill is visible. The share sheet is briefly low-contrast during its entrance, but the settled state is legible.",
+  "safe_zones": "pass on sampled frames: The Reel content stays within the stated bounds, with lower UI ending at about x 905 or earlier. The designed cover contains both hook and result and keeps its content in the profile crop zone.",
+  "illustrative_label": "pass: 'Illustrative example' is visible throughout the sampled Reel, including the completed calculator. The cover is also marked illustrative.",
+  "topic_care_and_gender": "pass: Marcus is the parent considering leaving work, and the Reel takes his career seriously without assigning caregiving by gender. 'Not quitting yet' is this family's provisional choice, not a rule for the viewer."
+ },
+ "numbers": "Calculation-backed; no arithmetic error in the worked example. $70,000 is assumed annual gross pay. $4,300/month is assumed take-home ($51,600/year), not a tax or payroll result established by the salary. The illustrative $2,000/month childcare and $600/month work costs leave $2,300 and then $1,700/month; $1,700 × 12 = $20,400/year. The $500/month extra cost on Priya's health plan annualizes to $6,000. A 401(k) match of 5% of $70,000 is $3,500 if all pay is eligible and Marcus contributes the required 5% under the stated plan terms. $6,000 + $3,500 = $9,500; $20,400 + $9,500 = $29,900. 'Almost $30,000' is accurate; 'not $20,000' rounds the $20,400 cash baseline. Steps 1–4 are present. An age-2 child starting kindergarten in three years is consistent with starting around age 5; the 10-year grid is an illustrative horizon, not proof that care costs end at kindergarten. The unsupported part is not the addition but the household comparison: the Reel does not say whether all $2,000 of care would go away, what premiums or employee retirement contributions are already in take-home, or whether $500 is the net change in household health costs on that same basis. Until those assumptions are explicit, $29,900 is a conditional cash-plus-benefits estimate, not a verified household gain or spendable cash. S10's two-year research claim is comparison copy, not evidence for this Reel; no primary source was supplied to verify it.",
+ "score_v2": {
+  "hook": 13,
+  "promise": 9,
+  "open_loop": 8,
+  "progressive": 8,
+  "final_reveal": 14,
+  "payoff_artifact": 14,
+  "shareability": 9,
+  "credibility": 7,
+  "total": 82
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: At 11.3 s the narration explicitly promises four steps to find what a second salary is worth with childcare. The issue is lateness, not absence.",
+  "final_step_new": "pass: The avoided health-plan cost, employer match and kindergarten timing add information the cash ledger does not contain.",
+  "payoff_delivers": "fail: The Reel completes a worked example, but it does not fully establish the promised keep-working versus stay-home comparison. It never says to subtract only costs that change between those choices or reconciles the benefit additions with the take-home baseline.",
+  "standalone_screenshot": "fail: The final frame is legible and shows all four steps, but 'Health plan $6,000' does not tell a recipient to enter the extra cost of replacement coverage, and the $3,500 match loses its eligibility condition. It works as a recap, not yet as a reliable calculator someone can reuse without the Reel.",
+  "claims_verified": "fail: The arithmetic checks and the scenario is labeled illustrative. The $29,900 comparison still depends on unstated childcare and payroll assumptions, so the claimed household value is not fully supported as presented."
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I'd send this Reel to a partner comparing daycare and work options. S10 offers one easy action; this gives both people a shared calculation and a reason to check actual costs and benefits before deciding. I'd send it with a note to use our own numbers, not treat Marcus's $29,900 as a target.",
+ "send_dm": {
+  "to": "My partner, before we compare daycare quotes",
+  "message": "Can we run these four steps with our numbers? Let's check which childcare costs would actually go away, what switching health plans would cost us, and what match we'd lose before we decide."
+ },
+ "must_fix": [
+  "Define the calculator as a comparison between keeping the job and leaving it. Subtract only childcare and work costs that would actually change. State what is already deducted from take-home, compare coverage costs on the same basis, and count only employer match the worker would actually keep. Label the result cash plus benefits, not cash kept.",
+  "Put the comparison instructions on the final screenshot itself: 'extra health cost if you leave,' 'employer match you'd lose,' and a prompt to weigh future earnings and fulfillment. Make clear that kindergarten is a point to recalculate care costs, not a promise that they drop to zero.",
+  "Move the spoken promise and the step-four loop earlier. Cut setup or reaction time rather than cutting the completed-card hold.",
+  "Fix the opening headline preset so unspoken words start faint, and synchronize card amounts with the spoken numbers. Review playback to verify the first-three-second visual cadence, character mood bounce, balance ticks and cursor ripple on 'home.' The stills confirm a named recipient and a Sent state, not the tap timing.",
+  "Bring the ledger and result card into house style: signed deduction amounts with date or period markers, ink for kept money, and a white result card. Replace the on-screen '$1,700 × 12' expression with an 'Annual cash kept' label. Add a subtle DivvyUpp brand mark if absent in the render."
+ ],
+ "nice_to_have": [
+  "Make the spoken send line name the recipient and purpose as clearly as the share sheet does: send it to the partner comparing daycare costs so you can run both scenarios together.",
+  "Blind guess, informational only and not a gate: after the opening, I'd guess step four adds health coverage and retirement benefits. I would not guess the kindergarten timing."
+ ],
+ "verdict": "FAIL"
+}

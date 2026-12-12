@@ -1,0 +1,1191 @@
+{
+ "note": "model whisper-1, word timestamps. take1 = render 1 ([casual] first tag, file 48.2 s, cuts near sound []). final = fix-round take ([casual, fast] first tag, file 49.9 s, cuts near sound []); 5 other fix-round takes rejected (4 with a lead-in cut near sound, 1 at 50.6 s).",
+ "take1": {
+  "note": "final take (render 1): [casual] first tag, file 48.2 s, cuts near sound: []; model whisper-1, word timestamps. Rejected takes: first take 45.9 s (cut near sound at 0.0; whisper missed the unvoiced labels \"Priya:\" and \"Marcus:\", so the labels were rephrased as \"Priya says\" / \"Marcus says\"), then 6 takes each with a lead-in cut near sound.",
+  "script": "Marcus's seventy-thousand-dollar job keeps seventeen hundred a month after daycare and work costs. \"So I'll quit.\" Priya says that's not the real number. Four steps to what a second salary is worth with childcare. Don't stop at step three. One: take-home, forty-three hundred. Two: daycare, two thousand. Three: work costs, six hundred. Seventeen hundred. \"Told you,\" Marcus says. Four: what the cash misses. The family health plan is on his job; replacing it costs five hundred a month. Plus a thirty-five hundred match. Almost thirty thousand a year, not twenty. And daycare ends at kindergarten. His career doesn't. \"Okay. Not quitting yet.\" Start with this calculation before debating whether a parent should stay home.",
+  "whisper_text": "Marcus's $70,000 job keeps $1,700 a month after daycare and work costs. So I'll quit. Priya says, that's not the real number. Four steps to what a second salary is worth with childcare. Don't stop at step three. One, take home, $4,300. Two, daycare, $2,000. Three, work costs, $600. $1,700. Told you, Marcus says. Four, what the cash misses. The family health plan is on his job. Replacing it costs $500 a month. Plus a $3,500 match. Almost $30,000 a year, not $20,000. And daycare ends at kindergarten. His career doesn't. OK, not quitting yet. Start with this calculation before debating whether a parent should stay home.",
+  "words": [
+   {
+    "word": "Marcus's",
+    "start": 0.0,
+    "end": 0.6000000238418579
+   },
+   {
+    "word": "70",
+    "start": 0.6000000238418579,
+    "end": 1.159999966621399
+   },
+   {
+    "word": "000",
+    "start": 1.159999966621399,
+    "end": 1.3200000524520874
+   },
+   {
+    "word": "job",
+    "start": 1.3200000524520874,
+    "end": 1.940000057220459
+   },
+   {
+    "word": "keeps",
+    "start": 1.940000057220459,
+    "end": 2.4000000953674316
+   },
+   {
+    "word": "1",
+    "start": 2.4000000953674316,
+    "end": 2.940000057220459
+   },
+   {
+    "word": "700",
+    "start": 2.940000057220459,
+    "end": 3.0199999809265137
+   },
+   {
+    "word": "a",
+    "start": 3.0199999809265137,
+    "end": 3.559999942779541
+   },
+   {
+    "word": "month",
+    "start": 3.559999942779541,
+    "end": 3.5999999046325684
+   },
+   {
+    "word": "after",
+    "start": 3.5999999046325684,
+    "end": 4.019999980926514
+   },
+   {
+    "word": "daycare",
+    "start": 4.019999980926514,
+    "end": 4.360000133514404
+   },
+   {
+    "word": "and",
+    "start": 4.360000133514404,
+    "end": 4.639999866485596
+   },
+   {
+    "word": "work",
+    "start": 4.639999866485596,
+    "end": 4.860000133514404
+   },
+   {
+    "word": "costs",
+    "start": 4.860000133514404,
+    "end": 5.239999771118164
+   },
+   {
+    "word": "So",
+    "start": 6.099999904632568,
+    "end": 6.199999809265137
+   },
+   {
+    "word": "I'll",
+    "start": 6.199999809265137,
+    "end": 6.420000076293945
+   },
+   {
+    "word": "quit",
+    "start": 6.420000076293945,
+    "end": 6.579999923706055
+   },
+   {
+    "word": "Priya",
+    "start": 7.059999942779541,
+    "end": 7.059999942779541
+   },
+   {
+    "word": "says",
+    "start": 7.059999942779541,
+    "end": 7.380000114440918
+   },
+   {
+    "word": "that's",
+    "start": 7.659999847412109,
+    "end": 7.800000190734863
+   },
+   {
+    "word": "not",
+    "start": 7.800000190734863,
+    "end": 7.900000095367432
+   },
+   {
+    "word": "the",
+    "start": 7.900000095367432,
+    "end": 8.0600004196167
+   },
+   {
+    "word": "real",
+    "start": 8.0600004196167,
+    "end": 8.319999694824219
+   },
+   {
+    "word": "number",
+    "start": 8.319999694824219,
+    "end": 8.680000305175781
+   },
+   {
+    "word": "Four",
+    "start": 9.5600004196167,
+    "end": 9.760000228881836
+   },
+   {
+    "word": "steps",
+    "start": 9.760000228881836,
+    "end": 10.0
+   },
+   {
+    "word": "to",
+    "start": 10.0,
+    "end": 10.140000343322754
+   },
+   {
+    "word": "what",
+    "start": 10.140000343322754,
+    "end": 10.239999771118164
+   },
+   {
+    "word": "a",
+    "start": 10.239999771118164,
+    "end": 10.34000015258789
+   },
+   {
+    "word": "second",
+    "start": 10.34000015258789,
+    "end": 10.619999885559082
+   },
+   {
+    "word": "salary",
+    "start": 10.619999885559082,
+    "end": 10.960000038146973
+   },
+   {
+    "word": "is",
+    "start": 10.960000038146973,
+    "end": 11.199999809265137
+   },
+   {
+    "word": "worth",
+    "start": 11.199999809265137,
+    "end": 11.319999694824219
+   },
+   {
+    "word": "with",
+    "start": 11.319999694824219,
+    "end": 11.539999961853027
+   },
+   {
+    "word": "childcare",
+    "start": 11.539999961853027,
+    "end": 12.020000457763672
+   },
+   {
+    "word": "Don't",
+    "start": 12.720000267028809,
+    "end": 12.819999694824219
+   },
+   {
+    "word": "stop",
+    "start": 12.819999694824219,
+    "end": 13.079999923706055
+   },
+   {
+    "word": "at",
+    "start": 13.079999923706055,
+    "end": 13.260000228881836
+   },
+   {
+    "word": "step",
+    "start": 13.260000228881836,
+    "end": 13.399999618530273
+   },
+   {
+    "word": "three",
+    "start": 13.399999618530273,
+    "end": 14.039999961853027
+   },
+   {
+    "word": "One",
+    "start": 14.279999732971191,
+    "end": 14.300000190734863
+   },
+   {
+    "word": "take",
+    "start": 14.819999694824219,
+    "end": 15.0
+   },
+   {
+    "word": "home",
+    "start": 15.0,
+    "end": 15.220000267028809
+   },
+   {
+    "word": "4",
+    "start": 15.520000457763672,
+    "end": 15.720000267028809
+   },
+   {
+    "word": "300",
+    "start": 15.720000267028809,
+    "end": 15.979999542236328
+   },
+   {
+    "word": "Two",
+    "start": 16.68000030517578,
+    "end": 16.860000610351562
+   },
+   {
+    "word": "daycare",
+    "start": 17.31999969482422,
+    "end": 17.600000381469727
+   },
+   {
+    "word": "2",
+    "start": 17.84000015258789,
+    "end": 18.459999084472656
+   },
+   {
+    "word": "000",
+    "start": 18.459999084472656,
+    "end": 18.459999084472656
+   },
+   {
+    "word": "Three",
+    "start": 18.959999084472656,
+    "end": 19.15999984741211
+   },
+   {
+    "word": "work",
+    "start": 19.579999923706055,
+    "end": 19.84000015258789
+   },
+   {
+    "word": "costs",
+    "start": 19.84000015258789,
+    "end": 20.18000030517578
+   },
+   {
+    "word": "600",
+    "start": 20.299999237060547,
+    "end": 20.959999084472656
+   },
+   {
+    "word": "1",
+    "start": 21.31999969482422,
+    "end": 21.639999389648438
+   },
+   {
+    "word": "700",
+    "start": 21.639999389648438,
+    "end": 21.8799991607666
+   },
+   {
+    "word": "Told",
+    "start": 22.520000457763672,
+    "end": 22.639999389648438
+   },
+   {
+    "word": "you",
+    "start": 22.639999389648438,
+    "end": 22.920000076293945
+   },
+   {
+    "word": "Marcus",
+    "start": 23.239999771118164,
+    "end": 23.440000534057617
+   },
+   {
+    "word": "says",
+    "start": 23.440000534057617,
+    "end": 23.760000228881836
+   },
+   {
+    "word": "Four",
+    "start": 24.420000076293945,
+    "end": 24.65999984741211
+   },
+   {
+    "word": "what",
+    "start": 24.899999618530273,
+    "end": 25.280000686645508
+   },
+   {
+    "word": "the",
+    "start": 25.280000686645508,
+    "end": 25.440000534057617
+   },
+   {
+    "word": "cash",
+    "start": 25.440000534057617,
+    "end": 25.860000610351562
+   },
+   {
+    "word": "misses",
+    "start": 25.860000610351562,
+    "end": 26.360000610351562
+   },
+   {
+    "word": "The",
+    "start": 27.020000457763672,
+    "end": 27.579999923706055
+   },
+   {
+    "word": "family",
+    "start": 27.579999923706055,
+    "end": 27.860000610351562
+   },
+   {
+    "word": "health",
+    "start": 27.860000610351562,
+    "end": 28.1200008392334
+   },
+   {
+    "word": "plan",
+    "start": 28.1200008392334,
+    "end": 28.360000610351562
+   },
+   {
+    "word": "is",
+    "start": 28.360000610351562,
+    "end": 28.5
+   },
+   {
+    "word": "on",
+    "start": 28.5,
+    "end": 28.6200008392334
+   },
+   {
+    "word": "his",
+    "start": 28.6200008392334,
+    "end": 28.799999237060547
+   },
+   {
+    "word": "job",
+    "start": 28.799999237060547,
+    "end": 29.079999923706055
+   },
+   {
+    "word": "Replacing",
+    "start": 29.079999923706055,
+    "end": 29.899999618530273
+   },
+   {
+    "word": "it",
+    "start": 29.899999618530273,
+    "end": 30.15999984741211
+   },
+   {
+    "word": "costs",
+    "start": 30.15999984741211,
+    "end": 30.459999084472656
+   },
+   {
+    "word": "500",
+    "start": 30.459999084472656,
+    "end": 30.920000076293945
+   },
+   {
+    "word": "a",
+    "start": 30.920000076293945,
+    "end": 31.31999969482422
+   },
+   {
+    "word": "month",
+    "start": 31.31999969482422,
+    "end": 31.31999969482422
+   },
+   {
+    "word": "Plus",
+    "start": 32.040000915527344,
+    "end": 32.2599983215332
+   },
+   {
+    "word": "a",
+    "start": 32.2599983215332,
+    "end": 32.459999084472656
+   },
+   {
+    "word": "3",
+    "start": 32.459999084472656,
+    "end": 32.68000030517578
+   },
+   {
+    "word": "500",
+    "start": 32.68000030517578,
+    "end": 32.900001525878906
+   },
+   {
+    "word": "match",
+    "start": 32.900001525878906,
+    "end": 33.47999954223633
+   },
+   {
+    "word": "Almost",
+    "start": 34.060001373291016,
+    "end": 34.29999923706055
+   },
+   {
+    "word": "30",
+    "start": 34.29999923706055,
+    "end": 34.939998626708984
+   },
+   {
+    "word": "000",
+    "start": 34.939998626708984,
+    "end": 34.959999084472656
+   },
+   {
+    "word": "a",
+    "start": 34.959999084472656,
+    "end": 35.52000045776367
+   },
+   {
+    "word": "year",
+    "start": 35.52000045776367,
+    "end": 35.52000045776367
+   },
+   {
+    "word": "not",
+    "start": 36.02000045776367,
+    "end": 36.2599983215332
+   },
+   {
+    "word": "20",
+    "start": 36.2599983215332,
+    "end": 36.65999984741211
+   },
+   {
+    "word": "000",
+    "start": 36.65999984741211,
+    "end": 37.08000183105469
+   },
+   {
+    "word": "And",
+    "start": 37.619998931884766,
+    "end": 38.02000045776367
+   },
+   {
+    "word": "daycare",
+    "start": 38.02000045776367,
+    "end": 38.2400016784668
+   },
+   {
+    "word": "ends",
+    "start": 38.2400016784668,
+    "end": 38.47999954223633
+   },
+   {
+    "word": "at",
+    "start": 38.47999954223633,
+    "end": 38.70000076293945
+   },
+   {
+    "word": "kindergarten",
+    "start": 38.70000076293945,
+    "end": 39.099998474121094
+   },
+   {
+    "word": "His",
+    "start": 39.720001220703125,
+    "end": 39.900001525878906
+   },
+   {
+    "word": "career",
+    "start": 39.900001525878906,
+    "end": 40.2400016784668
+   },
+   {
+    "word": "doesn't",
+    "start": 40.2400016784668,
+    "end": 40.70000076293945
+   },
+   {
+    "word": "OK",
+    "start": 41.18000030517578,
+    "end": 41.779998779296875
+   },
+   {
+    "word": "not",
+    "start": 41.779998779296875,
+    "end": 42.380001068115234
+   },
+   {
+    "word": "quitting",
+    "start": 42.380001068115234,
+    "end": 42.63999938964844
+   },
+   {
+    "word": "yet",
+    "start": 42.63999938964844,
+    "end": 42.959999084472656
+   },
+   {
+    "word": "Start",
+    "start": 43.2599983215332,
+    "end": 43.380001068115234
+   },
+   {
+    "word": "with",
+    "start": 43.380001068115234,
+    "end": 43.540000915527344
+   },
+   {
+    "word": "this",
+    "start": 43.540000915527344,
+    "end": 43.81999969482422
+   },
+   {
+    "word": "calculation",
+    "start": 43.81999969482422,
+    "end": 44.220001220703125
+   },
+   {
+    "word": "before",
+    "start": 44.220001220703125,
+    "end": 44.70000076293945
+   },
+   {
+    "word": "debating",
+    "start": 44.70000076293945,
+    "end": 45.08000183105469
+   },
+   {
+    "word": "whether",
+    "start": 45.08000183105469,
+    "end": 45.31999969482422
+   },
+   {
+    "word": "a",
+    "start": 45.31999969482422,
+    "end": 45.7599983215332
+   },
+   {
+    "word": "parent",
+    "start": 45.7599983215332,
+    "end": 45.7599983215332
+   },
+   {
+    "word": "should",
+    "start": 45.7599983215332,
+    "end": 45.97999954223633
+   },
+   {
+    "word": "stay",
+    "start": 45.97999954223633,
+    "end": 46.220001220703125
+   },
+   {
+    "word": "home",
+    "start": 46.220001220703125,
+    "end": 46.47999954223633
+   }
+  ]
+ },
+ "final": {
+  "script": "Marcus's seventy-thousand-dollar job keeps seventeen hundred a month after daycare and work costs. \"So I'll quit.\" Priya says that's not the real number. Four steps to what a second salary is worth with childcare. Don't stop at step three. One: take-home, forty-three hundred. Two: daycare, two thousand. Three: work costs, six hundred. Seventeen hundred. \"Told you,\" Marcus says. Four: what the cash misses. The family health plan is on his job; replacing it costs five hundred a month. Plus a thirty-five hundred match. Almost thirty thousand a year, not twenty. And daycare ends at kindergarten. His career doesn't. \"Okay. Not quitting yet.\" Start with this calculation before debating whether a parent should stay home.",
+  "whisper_text": "Marcus makes $70,000. How much does his family keep? $1,700 a month, after daycare and work costs. So I'll quit. Priya says, that's only the cash. Four steps to what a second salary is worth with childcare. Don't stop at step three. One, take home, $4,300. Two, daycare, $2,000. Three, work costs, $600. Told you, Marcus says. Four, what the cash misses. His job carries the family health plan. Replacing it costs $500 more a month, plus a $3,500 match, cash plus benefits. Almost $30,000 a year, not $20,000. And their daughter starts kindergarten in three years. OK, not quitting yet. Start with this calculation before debating whether a parent should stay home.",
+  "words": [
+   {
+    "word": "Marcus",
+    "start": 0.0,
+    "end": 0.4399999976158142
+   },
+   {
+    "word": "makes",
+    "start": 0.4399999976158142,
+    "end": 0.800000011920929
+   },
+   {
+    "word": "70",
+    "start": 0.800000011920929,
+    "end": 1.7799999713897705
+   },
+   {
+    "word": "000",
+    "start": 1.7799999713897705,
+    "end": 1.8200000524520874
+   },
+   {
+    "word": "How",
+    "start": 2.319999933242798,
+    "end": 2.5799999237060547
+   },
+   {
+    "word": "much",
+    "start": 2.5799999237060547,
+    "end": 2.740000009536743
+   },
+   {
+    "word": "does",
+    "start": 2.740000009536743,
+    "end": 2.9200000762939453
+   },
+   {
+    "word": "his",
+    "start": 2.9200000762939453,
+    "end": 3.0999999046325684
+   },
+   {
+    "word": "family",
+    "start": 3.0999999046325684,
+    "end": 3.259999990463257
+   },
+   {
+    "word": "keep",
+    "start": 3.259999990463257,
+    "end": 3.5999999046325684
+   },
+   {
+    "word": "1",
+    "start": 4.460000038146973,
+    "end": 4.980000019073486
+   },
+   {
+    "word": "700",
+    "start": 4.980000019073486,
+    "end": 5.139999866485596
+   },
+   {
+    "word": "a",
+    "start": 5.139999866485596,
+    "end": 5.699999809265137
+   },
+   {
+    "word": "month",
+    "start": 5.699999809265137,
+    "end": 5.78000020980835
+   },
+   {
+    "word": "after",
+    "start": 6.139999866485596,
+    "end": 6.420000076293945
+   },
+   {
+    "word": "daycare",
+    "start": 6.420000076293945,
+    "end": 6.760000228881836
+   },
+   {
+    "word": "and",
+    "start": 6.760000228881836,
+    "end": 7.019999980926514
+   },
+   {
+    "word": "work",
+    "start": 7.019999980926514,
+    "end": 7.21999979019165
+   },
+   {
+    "word": "costs",
+    "start": 7.21999979019165,
+    "end": 7.619999885559082
+   },
+   {
+    "word": "So",
+    "start": 8.140000343322754,
+    "end": 8.279999732971191
+   },
+   {
+    "word": "I'll",
+    "start": 8.279999732971191,
+    "end": 8.520000457763672
+   },
+   {
+    "word": "quit",
+    "start": 8.520000457763672,
+    "end": 8.680000305175781
+   },
+   {
+    "word": "Priya",
+    "start": 9.15999984741211,
+    "end": 9.180000305175781
+   },
+   {
+    "word": "says",
+    "start": 9.180000305175781,
+    "end": 9.539999961853027
+   },
+   {
+    "word": "that's",
+    "start": 9.819999694824219,
+    "end": 9.899999618530273
+   },
+   {
+    "word": "only",
+    "start": 9.899999618530273,
+    "end": 10.100000381469727
+   },
+   {
+    "word": "the",
+    "start": 10.100000381469727,
+    "end": 10.640000343322754
+   },
+   {
+    "word": "cash",
+    "start": 10.640000343322754,
+    "end": 10.640000343322754
+   },
+   {
+    "word": "Four",
+    "start": 11.239999771118164,
+    "end": 11.4399995803833
+   },
+   {
+    "word": "steps",
+    "start": 11.4399995803833,
+    "end": 11.65999984741211
+   },
+   {
+    "word": "to",
+    "start": 11.65999984741211,
+    "end": 11.880000114440918
+   },
+   {
+    "word": "what",
+    "start": 11.880000114440918,
+    "end": 11.979999542236328
+   },
+   {
+    "word": "a",
+    "start": 11.979999542236328,
+    "end": 12.100000381469727
+   },
+   {
+    "word": "second",
+    "start": 12.100000381469727,
+    "end": 12.319999694824219
+   },
+   {
+    "word": "salary",
+    "start": 12.319999694824219,
+    "end": 12.600000381469727
+   },
+   {
+    "word": "is",
+    "start": 12.600000381469727,
+    "end": 12.899999618530273
+   },
+   {
+    "word": "worth",
+    "start": 12.899999618530273,
+    "end": 12.9399995803833
+   },
+   {
+    "word": "with",
+    "start": 12.9399995803833,
+    "end": 13.140000343322754
+   },
+   {
+    "word": "childcare",
+    "start": 13.140000343322754,
+    "end": 13.600000381469727
+   },
+   {
+    "word": "Don't",
+    "start": 14.319999694824219,
+    "end": 14.4399995803833
+   },
+   {
+    "word": "stop",
+    "start": 14.4399995803833,
+    "end": 14.720000267028809
+   },
+   {
+    "word": "at",
+    "start": 14.720000267028809,
+    "end": 15.0
+   },
+   {
+    "word": "step",
+    "start": 15.0,
+    "end": 15.180000305175781
+   },
+   {
+    "word": "three",
+    "start": 15.180000305175781,
+    "end": 15.600000381469727
+   },
+   {
+    "word": "One",
+    "start": 16.3799991607666,
+    "end": 16.5
+   },
+   {
+    "word": "take",
+    "start": 17.0,
+    "end": 17.200000762939453
+   },
+   {
+    "word": "home",
+    "start": 17.200000762939453,
+    "end": 17.420000076293945
+   },
+   {
+    "word": "4",
+    "start": 17.65999984741211,
+    "end": 17.899999618530273
+   },
+   {
+    "word": "300",
+    "start": 17.899999618530273,
+    "end": 18.239999771118164
+   },
+   {
+    "word": "Two",
+    "start": 19.059999465942383,
+    "end": 19.260000228881836
+   },
+   {
+    "word": "daycare",
+    "start": 19.65999984741211,
+    "end": 20.0
+   },
+   {
+    "word": "2",
+    "start": 20.299999237060547,
+    "end": 20.940000534057617
+   },
+   {
+    "word": "000",
+    "start": 20.940000534057617,
+    "end": 20.940000534057617
+   },
+   {
+    "word": "Three",
+    "start": 21.65999984741211,
+    "end": 21.8799991607666
+   },
+   {
+    "word": "work",
+    "start": 22.280000686645508,
+    "end": 22.559999465942383
+   },
+   {
+    "word": "costs",
+    "start": 22.559999465942383,
+    "end": 22.8799991607666
+   },
+   {
+    "word": "600",
+    "start": 23.100000381469727,
+    "end": 23.899999618530273
+   },
+   {
+    "word": "Told",
+    "start": 24.18000030517578,
+    "end": 24.31999969482422
+   },
+   {
+    "word": "you",
+    "start": 24.31999969482422,
+    "end": 24.579999923706055
+   },
+   {
+    "word": "Marcus",
+    "start": 24.899999618530273,
+    "end": 25.040000915527344
+   },
+   {
+    "word": "says",
+    "start": 25.040000915527344,
+    "end": 25.360000610351562
+   },
+   {
+    "word": "Four",
+    "start": 25.940000534057617,
+    "end": 26.200000762939453
+   },
+   {
+    "word": "what",
+    "start": 26.360000610351562,
+    "end": 26.739999771118164
+   },
+   {
+    "word": "the",
+    "start": 26.739999771118164,
+    "end": 26.940000534057617
+   },
+   {
+    "word": "cash",
+    "start": 26.940000534057617,
+    "end": 27.239999771118164
+   },
+   {
+    "word": "misses",
+    "start": 27.239999771118164,
+    "end": 27.760000228881836
+   },
+   {
+    "word": "His",
+    "start": 28.219999313354492,
+    "end": 28.5
+   },
+   {
+    "word": "job",
+    "start": 28.5,
+    "end": 28.799999237060547
+   },
+   {
+    "word": "carries",
+    "start": 28.799999237060547,
+    "end": 29.079999923706055
+   },
+   {
+    "word": "the",
+    "start": 29.079999923706055,
+    "end": 29.280000686645508
+   },
+   {
+    "word": "family",
+    "start": 29.280000686645508,
+    "end": 29.5
+   },
+   {
+    "word": "health",
+    "start": 29.5,
+    "end": 29.760000228881836
+   },
+   {
+    "word": "plan",
+    "start": 29.760000228881836,
+    "end": 30.040000915527344
+   },
+   {
+    "word": "Replacing",
+    "start": 30.739999771118164,
+    "end": 30.799999237060547
+   },
+   {
+    "word": "it",
+    "start": 30.799999237060547,
+    "end": 31.059999465942383
+   },
+   {
+    "word": "costs",
+    "start": 31.059999465942383,
+    "end": 31.34000015258789
+   },
+   {
+    "word": "500",
+    "start": 31.34000015258789,
+    "end": 31.81999969482422
+   },
+   {
+    "word": "more",
+    "start": 31.81999969482422,
+    "end": 32.279998779296875
+   },
+   {
+    "word": "a",
+    "start": 32.279998779296875,
+    "end": 32.7400016784668
+   },
+   {
+    "word": "month",
+    "start": 32.7400016784668,
+    "end": 32.7400016784668
+   },
+   {
+    "word": "plus",
+    "start": 33.380001068115234,
+    "end": 33.63999938964844
+   },
+   {
+    "word": "a",
+    "start": 33.63999938964844,
+    "end": 33.880001068115234
+   },
+   {
+    "word": "3",
+    "start": 33.880001068115234,
+    "end": 34.13999938964844
+   },
+   {
+    "word": "500",
+    "start": 34.13999938964844,
+    "end": 34.380001068115234
+   },
+   {
+    "word": "match",
+    "start": 34.380001068115234,
+    "end": 34.939998626708984
+   },
+   {
+    "word": "cash",
+    "start": 35.119998931884766,
+    "end": 35.439998626708984
+   },
+   {
+    "word": "plus",
+    "start": 35.439998626708984,
+    "end": 35.7400016784668
+   },
+   {
+    "word": "benefits",
+    "start": 35.7400016784668,
+    "end": 36.18000030517578
+   },
+   {
+    "word": "Almost",
+    "start": 36.81999969482422,
+    "end": 37.20000076293945
+   },
+   {
+    "word": "30",
+    "start": 37.20000076293945,
+    "end": 37.880001068115234
+   },
+   {
+    "word": "000",
+    "start": 37.880001068115234,
+    "end": 37.880001068115234
+   },
+   {
+    "word": "a",
+    "start": 37.880001068115234,
+    "end": 38.439998626708984
+   },
+   {
+    "word": "year",
+    "start": 38.439998626708984,
+    "end": 38.439998626708984
+   },
+   {
+    "word": "not",
+    "start": 38.880001068115234,
+    "end": 39.2400016784668
+   },
+   {
+    "word": "20",
+    "start": 39.2400016784668,
+    "end": 39.65999984741211
+   },
+   {
+    "word": "000",
+    "start": 39.65999984741211,
+    "end": 39.7400016784668
+   },
+   {
+    "word": "And",
+    "start": 40.119998931884766,
+    "end": 40.380001068115234
+   },
+   {
+    "word": "their",
+    "start": 40.380001068115234,
+    "end": 40.560001373291016
+   },
+   {
+    "word": "daughter",
+    "start": 40.560001373291016,
+    "end": 40.7400016784668
+   },
+   {
+    "word": "starts",
+    "start": 40.7400016784668,
+    "end": 41.08000183105469
+   },
+   {
+    "word": "kindergarten",
+    "start": 41.08000183105469,
+    "end": 41.540000915527344
+   },
+   {
+    "word": "in",
+    "start": 41.540000915527344,
+    "end": 41.779998779296875
+   },
+   {
+    "word": "three",
+    "start": 41.779998779296875,
+    "end": 41.939998626708984
+   },
+   {
+    "word": "years",
+    "start": 41.939998626708984,
+    "end": 42.2599983215332
+   },
+   {
+    "word": "OK",
+    "start": 42.959999084472656,
+    "end": 43.52000045776367
+   },
+   {
+    "word": "not",
+    "start": 43.52000045776367,
+    "end": 44.08000183105469
+   },
+   {
+    "word": "quitting",
+    "start": 44.08000183105469,
+    "end": 44.34000015258789
+   },
+   {
+    "word": "yet",
+    "start": 44.34000015258789,
+    "end": 44.63999938964844
+   },
+   {
+    "word": "Start",
+    "start": 44.959999084472656,
+    "end": 45.099998474121094
+   },
+   {
+    "word": "with",
+    "start": 45.099998474121094,
+    "end": 45.2400016784668
+   },
+   {
+    "word": "this",
+    "start": 45.2400016784668,
+    "end": 45.5
+   },
+   {
+    "word": "calculation",
+    "start": 45.5,
+    "end": 45.880001068115234
+   },
+   {
+    "word": "before",
+    "start": 45.880001068115234,
+    "end": 46.31999969482422
+   },
+   {
+    "word": "debating",
+    "start": 46.31999969482422,
+    "end": 46.68000030517578
+   },
+   {
+    "word": "whether",
+    "start": 46.68000030517578,
+    "end": 46.91999816894531
+   },
+   {
+    "word": "a",
+    "start": 46.91999816894531,
+    "end": 47.34000015258789
+   },
+   {
+    "word": "parent",
+    "start": 47.34000015258789,
+    "end": 47.34000015258789
+   },
+   {
+    "word": "should",
+    "start": 47.34000015258789,
+    "end": 47.560001373291016
+   },
+   {
+    "word": "stay",
+    "start": 47.560001373291016,
+    "end": 47.779998779296875
+   },
+   {
+    "word": "home",
+    "start": 47.779998779296875,
+    "end": 48.040000915527344
+   }
+  ]
+ }
+}

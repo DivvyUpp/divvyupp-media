@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Can we run this with our numbers? I hadn't thought to count the 401(k) match."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 3,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Worth doing this with our numbers? I hadn't thought about the 401(k) match or health insurance."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can we run this with our numbers? I hadn't thought to count the 401(k) match."
+  },
+  {
+   "to": "my partner",
+   "message": "Worth doing this with our numbers? I hadn't thought about the 401(k) match or health insurance."
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "conflict"
+ ],
+ "instruction": 3.0
+}

@@ -1,0 +1,289 @@
+{
+ "method": "five audience judges (VIEWER-FIRST), separate fresh grader-model calls (gpt-6.2-sol), each saw only words-B2 + the visual plan + the reviewer sections",
+ "visual_plan": "VISUAL PLAN (vertical 1080x1920, flat illustrated characters, warm off-white page, word-timed headline at the top: each spoken word sharpens as it is said, key words in an orange highlight box). \"ILLUSTRATIVE EXAMPLE\" label under the headline throughout.\n0 s: Marcus and Priya (illustrated) at a kitchen table; a daycare contract card: \"Infant room · $2,000 a month · Sign here\"; a pill \"Marcus: $70,000 a year\".\n2 s: Marcus's bubble \"So I'll quit.\" Priya's bubble: \"That's not the real number.\"\n5 s: an empty card \"The Second Income Calculator\" with 4 grey step rows; step 4 marked \"what the simple math misses\".\n8-20 s: each step fills as spoken, with a true-scale bar: take-home $4,300 a month; daycare -$2,000 eats part of the bar; work costs -$600 (chips: commute, lunches, work clothes); left: $1,700 a month, $20,400 a year.\n20 s: Marcus's bubble \"Told you. I'm working to pay daycare.\" Priya's text \"Step four.\"\n23-33 s: step 4 builds item by item: \"+$3,500 a year 401(k) match (5%)\"; \"Family health plan: on his job\"; a 10-year strip where the $2,000 daycare blocks stop after year 3 (kindergarten) while his salary blocks continue; \"Future earnings\" and \"Does he want this work?\" rows.\n33 s: Marcus: \"Okay. Not quitting yet.\" The finished card is held still for a screenshot; under it a share row \"Share to Alex · touring daycares\" with the message \"Step 4 before we decide?\", Send tapped.\n",
+ "couple": {
+  "at_2s": "I see a $70,000 salary next to a $2,000-a-month daycare contract, and Marcus is already saying, “So I’ll quit.” I’d stop because that’s a decision my partner and I could argue about at our own kitchen table. I haven’t seen the $1,700 bottom line yet.",
+  "by_5s": "The kitchen-table argument turns into a four-row calculator, with row four labeled “what the simple math misses.” Priya has just told Marcus he has the wrong number, so I’m waiting to see what he left out and whether it’s enough to change his mind.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0–2 s: the salary pill and daycare contract make the stakes concrete, then Marcus says he’ll quit.",
+   "tension": "5 s: the calculator flags a missing fourth step; at 20 s Marcus treats the $1,700 result as proof he should quit.",
+   "reveal": "23–33 s: the match and health plan widen the calculation, then the timeline shows daycare costs ending in this example while his salary continues.",
+   "mirror": "33 s onward: “Not quitting yet” closes Marcus’s decision for now, and the share prompt asks the viewer to use step four before making their own."
+  },
+  "unexplained": "Priya says $1,700 is “not the real number,” but the Reel never shows an updated number or what the family would pay for health coverage if Marcus quit. I understand why he pauses, but not what would make quitting the better choice. The story ends with a believable provisional decision, not a finished comparison.",
+  "send_to": "My spouse, before we sit down with the daycare quotes and decide what we can afford.",
+  "dm": "Before we rule out daycare, can we price what we’d pay for health insurance if one of us quit? We only compared take-home and tuition.",
+  "ending_emotion": "Relief, with a little skepticism: they don’t have to make a permanent decision off one monthly number, but they still have homework.",
+  "sender_look": "Practical rather than confessional: I’m bringing one concrete thing we can check, not sending a Reel to prove I won the argument.",
+  "screenshot_card": "Yes. I’d pull it up when we run our own numbers, but as a checklist, not as a calculator that gives us a final answer.",
+  "scores": {
+   "relevance": [
+    5,
+    "At 0–2 s, a $70,000 salary, a $2,000-a-month daycare contract and “So I’ll quit” turn a household expense into a decision my partner and I might actually face."
+   ],
+   "scroll_stop": [
+    4,
+    "At 2 s, “So I’ll quit” next to the $70,000 salary pill makes me want to know how a daycare quote led straight to quitting."
+   ],
+   "retention": [
+    4,
+    "At 5 s, the blank fourth row labeled “what the simple math misses” gives me a specific reason to stay: I want to see what could overturn Marcus’s conclusion."
+   ],
+   "payoff": [
+    3,
+    "At 23–33 s, the match, health plan and daycare timeline earn “Not quitting yet,” but they never deliver the revised number promised by “That’s not the real number.”"
+   ],
+   "saveability": [
+    4,
+    "At 33 s, the held calculator card gives me a reusable checklist for comparing take-home, childcare, work costs and benefits with my spouse."
+   ],
+   "shareability": [
+    4,
+    "At 23–33 s, “Family health plan: on his job” gives me a specific, useful question to send my spouse before we decide whether daycare is worth it."
+   ],
+   "originality": [
+    3,
+    "At 23–33 s, seeing daycare blocks stop while salary blocks continue is a useful shift from the monthly-budget framing, even if counting benefits isn’t new."
+   ],
+   "visual": [
+    4,
+    "At 23–33 s, the timeline makes the mismatch visible: the daycare blocks stop after year three while the salary blocks keep going."
+   ]
+  },
+  "total": 78,
+  "fixes": [
+   "Pay off the promise: either show a revised stay-vs.-quit comparison with explicit assumptions, including replacement health coverage, or change Priya’s line to “That’s the cash left this month. It’s not the whole decision.”",
+   "Put “$1,700/month left” on screen by 2 s next to the $70,000 salary and daycare bill so I can grasp the tension without waiting for the word-timed headline.",
+   "Make the screenshot a fill-in card with separate rows for monthly cash, benefits gained or lost, and when childcare costs change; hold it without tapping Send for me."
+  ]
+ },
+ "high_earner": {
+  "at_2s": "I see a $70,000 salary next to a $2,000-a-month daycare contract. I get that this is about whether working still pays after childcare, but I haven't seen the $1,700 figure yet. I'd pause if I were looking at daycare quotes myself.",
+  "by_5s": "Marcus wants to quit, Priya says he's using the wrong number, and a four-row calculator appears. Now I want to know what belongs in step four and whether it actually changes the decision.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "2 s: Marcus says, “So I'll quit.”",
+   "tension": "5 s: The calculator marks step four as “what the simple math misses”; at 20 s, Marcus thinks the $1,700 settles it.",
+   "reveal": "23–33 s: The match and health plan appear, then the daycare blocks stop while the salary blocks continue.",
+   "mirror": "33 s onward: The finished card turns Marcus's decision into a conversation I could have with my partner; the spoken instruction tells me to run the calculation before deciding who stays home."
+  },
+  "unexplained": "The story resolves what Marcus decides: he won't quit yet. But “that's not the real number” sets up a revised number I never get. The health plan isn't priced, the match is presented as $3,500 without saying what Marcus must contribute to receive it, and the daycare subtraction assumes quitting eliminates that bill. The opening “Infant room” card also makes me wonder why kindergarten is only three years away.",
+  "send_to": "My partner, if we'd just toured daycares and were comparing the quote against one paycheck.",
+  "dm": "Before we compare the daycare quote to your paycheck, can we check what it'd cost to replace your health plan if you left? We left that out.",
+  "ending_emotion": "Mild relief: there’s another way to look at the decision, even if I still need to run the numbers. The on-screen Send tap feels like a prompt, not part of the resolution.",
+  "sender_look": "I'd look like a partner who caught a missing cost and wants to work it out together, not someone announcing that we can't afford daycare.",
+  "screenshot_card": "No. I'd remember to check insurance and the match, but the finished card shows Marcus's numbers without telling me how to plug in my own for step four.",
+  "scores": {
+   "relevance": [
+    4,
+    "At 0 s, the $70,000 salary beside a $2,000 monthly daycare contract makes it clear how a good household income can still feel squeezed by childcare."
+   ],
+   "scroll_stop": [
+    3,
+    "At 0–2 s, the salary pill and daycare contract are relevant, but the screen doesn't yet show the surprising part: only $1,700 is left before benefits."
+   ],
+   "retention": [
+    4,
+    "At 5 s, the empty fourth row marked “what the simple math misses” gives me a specific reason to sit through the first three steps."
+   ],
+   "payoff": [
+    3,
+    "At 23–33 s, the match, health plan and daycare timeline explain Marcus's reversal, but they never deliver the revised number Priya's “that's not the real number” set me up to expect."
+   ],
+   "saveability": [
+    3,
+    "The card held from 33 s gives me a useful checklist, but unlike the first three rows, step four doesn't show me how to calculate anything with my own numbers."
+   ],
+   "shareability": [
+    4,
+    "The “Family health plan: on his job” reveal at 23–33 s gives me a concrete reason to send this to the partner I just toured daycares with: we can price a cost we left out."
+   ],
+   "originality": [
+    3,
+    "At 23–33 s, the daycare blocks ending while the salary blocks continue is a sharper angle than the usual reminder to count job benefits."
+   ],
+   "visual": [
+    4,
+    "The shrinking bar at 8–20 s shows where the cash goes, and the timeline at 23–33 s makes the difference between a temporary bill and an ongoing salary visible."
+   ]
+  },
+  "total": 70,
+  "fixes": [
+   "Put “$70K salary → $1,700/mo after daycare + work costs” on screen at 0 s, then use “So I'll quit” to turn the number into a decision.",
+   "Make step four match the promise: show $1,700/month in cash separately from the conditional employer match, then show how to price replacement coverage; keep future earnings on the timeline rather than folding them into today's take-home.",
+   "End on a card I can actually use: blank rows for my numbers, a prompt to check whether quitting eliminates daycare, and a date to revisit the decision; drop the staged Send tap."
+  ]
+ },
+ "single_income": {
+  "at_2s": "I see a $70k salary, a $2,000-a-month daycare contract, and Marcus saying, “So I’ll quit.” I pause because that’s the math my partner and I would do before adding a second income: would we actually have more left to save?",
+  "by_5s": "The kitchen-table argument becomes a four-row calculator. The fourth row says “what the simple math misses,” so now I’m waiting to see whether it changes the decision or just adds a footnote.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "2 s — “So I’ll quit.” Marcus makes a decision based on what he thinks the job is worth.",
+   "tension": "5 s — the calculator shows four steps but withholds what’s in step four; at 20 s, Marcus takes the $1,700 remainder as proof he should quit.",
+   "reveal": "23–33 s — the match, health coverage and daycare end date appear; the timeline is the clearest reveal because the daycare cost stops but the salary continues.",
+   "mirror": "33 s — the finished card and “Step 4 before we decide?” share prompt put the same decision in my household’s hands, though the scripted send feels forced."
+  },
+  "unexplained": "The opening calls $1,700 what’s left “after daycare,” but daycare alone leaves $2,300; work costs bring it to $1,700. Step four also never says what replacement health coverage would cost, whether Marcus gets the full match, or which of those factors actually changes his mind. He decides not to quit yet, so the immediate story ends, but I don’t get the comparison Priya’s “that’s not the real number” made me expect.",
+  "send_to": "My partner, before we decide whether a second paycheck would leave us enough to save after daycare.",
+  "dm": "Before we use daycare to rule out a second paycheck, can we run this twice—once with daycare and once when it ends?",
+  "ending_emotion": "A little relief: the daycare bill doesn’t last forever. The staged Send tap makes the last moment feel more like an instruction than a satisfying ending.",
+  "sender_look": "I’d look practical: I’m bringing my partner a better way to compare our options, not just sending a Reel that says we’re stretched.",
+  "screenshot_card": "No. I’d use the two-period idea, but I wouldn’t keep a card full of Marcus’s numbers that doesn’t show me where to plug in ours.",
+  "scores": {
+   "relevance": [
+    4,
+    "At 8–20 s, the $4,300 take-home shrinks to $1,700 after daycare and work costs, which is the calculation I need before assuming a second salary would fix our thin savings."
+   ],
+   "scroll_stop": [
+    3,
+    "At 0–2 s, the $70,000 salary beside the $2,000 daycare contract and “So I’ll quit” catches my eye, but the first spoken line blurs daycare costs and total work costs."
+   ],
+   "retention": [
+    4,
+    "At 5 s, the withheld fourth row labeled “what the simple math misses” gives me a specific reason to stay: I want to know what could overturn the quit decision."
+   ],
+   "payoff": [
+    3,
+    "At 23–33 s, the timeline makes the temporary daycare cost click, but “Okay, not quitting yet” arrives without a revised comparison or a clear reason that one factor tipped the decision."
+   ],
+   "saveability": [
+    3,
+    "At 33 s, the held calculator is readable enough to screenshot, but it’s a filled example rather than something I can reuse with our numbers."
+   ],
+   "shareability": [
+    4,
+    "At 23–33 s, seeing the daycare blocks stop while salary continues gives me a specific, useful reason to DM my partner: let’s compare the daycare years with the years after."
+   ],
+   "originality": [
+    3,
+    "At 23–33 s, “daycare ends at kindergarten … his career doesn’t” gives familiar childcare math a useful time-horizon angle."
+   ],
+   "visual": [
+    4,
+    "The shrinking bar at 8–20 s lets me see where the paycheck goes, and the timeline at 23–33 s shows exactly where the daycare and salary paths diverge."
+   ]
+  },
+  "total": 70,
+  "fixes": [
+   "Make the first two seconds both accurate and consequential: show “$70k salary → $1,700/mo after daycare + work costs,” then ask, “Would you quit?”",
+   "Deliver the comparison Priya promises: show what the job contributes now versus after daycare, label the match and health assumptions, and let Marcus say which fact changed his decision.",
+   "Replace the staged Send tap with a screenshot-ready two-column worksheet labeled “With daycare” and “After daycare,” with blanks for take-home, childcare, work costs, and any change in health costs or employer match."
+  ]
+ },
+ "parent": {
+  "at_2s": "I see a $70,000 salary next to a $2,000-a-month daycare contract, and Marcus says, “So I’ll quit.” I’d stop because I want to know whether quitting would actually leave this family better off.",
+  "by_5s": "The kitchen-table argument has turned into a four-row calculator. Priya says the first number isn’t the real one, and the gray fourth row promises to show what the obvious math leaves out.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "2 s — “So I’ll quit” makes this a decision, not just a budget example.",
+   "tension": "20 s — Marcus treats the $1,700 left over as proof he should quit, and Priya points to step four.",
+   "reveal": "23–33 s — The match, health plan, and childcare timeline show why this month’s leftover cash isn’t the whole comparison.",
+   "mirror": "33 s — The “touring daycares” share prompt and the closing advice point the calculation back at my own household."
+  },
+  "unexplained": "I know why Marcus considers quitting and that he decides not to quit yet. But the opening says “infant room” and the reveal puts kindergarten just three years away, with no explanation. I also never see what replacing his health coverage would cost or whether kindergarten eliminates paid care or just changes the bill. Step four gives Marcus reasons to pause, but it doesn’t deliver the “real number” Priya led me to expect.",
+  "send_to": "My sister, who’s touring daycares and comparing the quotes with what she takes home from work.",
+  "dm": "Before you compare the daycare quote to your paycheck, check what it’d cost to replace your work health plan. That’s the line I would’ve missed.",
+  "ending_emotion": "Mild relief: Marcus doesn’t have to make a big decision off one month’s math. I’m still not sure what he’ll do once they price the alternatives.",
+  "sender_look": "I’d look like I caught a line item that could help my sister make a decision, not like I was venting about my own bills.",
+  "screenshot_card": "No. I’d remember to check benefits, but I wouldn’t pull up a card of Marcus’s numbers later; I’d save a version with blanks for mine.",
+  "scores": {
+   "relevance": [
+    5,
+    "At 0–2 s, the $2,000-a-month daycare contract beside Marcus’s $70,000 salary makes a stay-or-quit decision feel like a real household budget problem."
+   ],
+   "scroll_stop": [
+    4,
+    "At 2 s, “So I’ll quit” turns two ordinary budget figures into a decision I want to see challenged."
+   ],
+   "retention": [
+    4,
+    "At 5 s, the gray fourth row labeled “what the simple math misses” gives me a specific answer to wait for after I’ve seen the subtraction."
+   ],
+   "payoff": [
+    3,
+    "At 23–33 s, the match and health plan earn “Not quitting yet,” but the unexplained infant-room-to-kindergarten timeline and the missing coverage comparison keep step four from delivering the promised real number."
+   ],
+   "saveability": [
+    3,
+    "At 33 s, the held card is a useful reminder of which costs and benefits to check, but it shows Marcus’s numbers rather than fields I can fill in."
+   ],
+   "shareability": [
+    4,
+    "At 23–33 s, “The family health plan is on his job” gives me one concrete thing to flag for my sister before she decides what daycare would cost her household."
+   ],
+   "originality": [
+    3,
+    "At 23–33 s, showing the daycare blocks stop while the salary blocks continue is a sharper angle than simply telling me not to forget benefits."
+   ],
+   "visual": [
+    4,
+    "At 8–20 s, the true-scale bar lets me see the $1,700 remainder emerge as daycare and work costs come out, instead of making me track the subtraction by ear."
+   ]
+  },
+  "total": 76,
+  "fixes": [
+   "Make the childcare timeline add up: name an age that puts kindergarten three years away, and distinguish full-time daycare ending from any after-school or summer care they’ll still need.",
+   "Make step four earn the ending: separate the $1,700 in monthly cash from the conditional employer match, show the cost of replacement coverage in this example, and say what Marcus and Priya will check before deciding.",
+   "Use the final hold for a fill-in card with my take-home pay, childcare, work costs, replacement coverage, and employer match; drop the staged Send tap."
+  ]
+ },
+ "early_career": {
+  "at_2s": "I see a $70,000 salary, a $2,000-a-month daycare contract, and Marcus saying, “So I’ll quit.” I stop because I want to know how a $70K job starts to look not worth keeping. I haven’t heard the full calculation yet.",
+  "by_5s": "The kitchen-table argument turns into a four-row calculator. The last row says “what the simple math misses,” so now I’m waiting to see what Priya knows that Marcus hasn’t counted.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "2 s — “So I’ll quit” turns the daycare bill into a decision with stakes.",
+   "tension": "5 s — The fourth row promises a missing factor; at 20 s, Marcus treats the $1,700 subtotal as the final answer.",
+   "reveal": "23–33 s — The match, family health plan, and timeline show what the monthly subtotal leaves out.",
+   "mirror": "33 s — The share prompt names someone touring daycares, and the closing line asks me to run the calculation before debating whether a parent should stay home."
+  },
+  "unexplained": "I know how the conversation ends: Marcus decides not to quit yet. I don’t know what replacing the family health plan would cost, whether he contributes enough to receive the full match, or whether kindergarten eliminates paid care or just replaces the infant-room bill with a smaller one. Priya shows why $1,700 is incomplete but never shows what the family would actually gain or lose if he quit.",
+  "send_to": "My friend Maya, who’s touring daycares with her husband and comparing the quotes against his take-home pay.",
+  "dm": "Before you two compare the daycare quotes with his paycheck, price out what it’d cost to replace his health plan. That’s the line I would’ve missed.",
+  "ending_emotion": "Mild relief: “Not quitting yet” feels like permission to pause before making a big decision, not proof that staying is the right call.",
+  "sender_look": "I’d look like a friend who spotted a concrete cost they can check, not someone telling them which parent should stay home.",
+  "screenshot_card": "No. I’d remember to check benefits, but the final card is mostly Marcus’s numbers; I’d screenshot a blank keep-working versus stay-home comparison I could fill in with my own.",
+  "scores": {
+   "relevance": [
+    5,
+    "At 0–2 s, a $70,000 salary, a $2,000 monthly daycare quote, and “So I’ll quit” make the decision concrete for a household weighing whether to keep both incomes."
+   ],
+   "scroll_stop": [
+    4,
+    "At 2 s, “So I’ll quit” turns a familiar daycare bill into a consequential decision before I know whether the math backs it up."
+   ],
+   "retention": [
+    4,
+    "At 5 s, the fourth row labeled “what the simple math misses” gives me a specific reason to sit through the subtraction I can already do myself."
+   ],
+   "payoff": [
+    3,
+    "At 23–33 s, the reveal identifies the match, health plan, and daycare timeline, but “Not quitting yet” closes the conversation without showing the financial comparison the calculator promised."
+   ],
+   "saveability": [
+    3,
+    "At 33 s, the held card is a useful checklist, but its worked example doesn’t show me where to enter replacement insurance or care costs in my own comparison."
+   ],
+   "shareability": [
+    4,
+    "At 23–33 s, “The family health plan is on his job” gives me a specific, helpful question to send a friend comparing daycare quotes."
+   ],
+   "originality": [
+    3,
+    "At 23–33 s, “And daycare ends at kindergarten, in three years. His career doesn’t” is a sharper angle than the familiar reminder to count benefits."
+   ],
+   "visual": [
+    4,
+    "At 8–20 s, the deductions visibly shrink the paycheck bar, and at 23–33 s the daycare blocks end while the salary blocks continue, making the two time horizons easy to see."
+   ]
+  },
+  "total": 76,
+  "fixes": [
+   "Make step four change the decision on screen: show keep working versus quit, put any replacement health premium in the cash comparison, and keep the employer match separate as retirement value contingent on earning it.",
+   "Replace most of the 8–20 s subtraction with one bar animation, then get to the real question sooner: “What would they lose if Marcus quit?”",
+   "End on a fill-in card with two columns, “Keep working” and “Stay home,” plus a row for how care costs change at kindergarten; don’t assume they drop to zero."
+  ]
+ }
+}

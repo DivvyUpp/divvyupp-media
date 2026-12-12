@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This is basically our daycare conversation. We counted the commute, but did we factor in the match and health insurance?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "This made me think of our daycare conversation. Did we factor in health insurance and the 401(k) match when we ran the numbers?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "This is basically our daycare conversation. We counted the commute, but did we factor in the match and health insurance?"
+  },
+  {
+   "to": "my partner",
+   "message": "This made me think of our daycare conversation. Did we factor in health insurance and the 401(k) match when we ran the numbers?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "story",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

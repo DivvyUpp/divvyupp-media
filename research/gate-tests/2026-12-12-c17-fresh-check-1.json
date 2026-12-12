@@ -1,0 +1,60 @@
+{
+ "house_rules": {
+  "build_as_written": "fail: The four steps, base inputs and decision prompt are intact, but the opening replaces the concept's direct question with the $1,700 answer. Step four still weighs career and fulfillment, but the closing card promotes a new benefits-adjusted subtotal to a definitive statement of what the job is worth.",
+  "timing_guide": "Miss: 48.2 s is 5.2 s beyond the upper end of the 40–43 s guide. The promise starts at 9.6 s, the explicit step-three loop at 12.4 s and the first calculation step at 14.1 s. The rehook at 24.6 s is on target, but the completed card does not appear until about 41 s and the send line begins at 43.3 s.",
+  "two_person_opening_fits_pillar": "pass: A couple discussing childcare and whether one parent should stay home fits the family pillar.",
+  "visual_change_every_0_5_to_1_s": "not verified: The sampled frames show highlights, number reveals, chat bubbles and mood changes, but even the opening samples are 1.5 s apart. They cannot establish the required cadence or confirm springs, bounces or camera motion.",
+  "first_screen_never_empty": "pass: The opening frame already has the headline, daycare form, salary card and both characters.",
+  "word_timed_top_headline": "fail: Later lines visibly sharpen word by word and use orange highlights, but the opening line is already fully sharp at 0 s, before narration starts. At 3 s, 'a month' is sharp before those words are spoken. The salary card is populated before the salary is spoken, and the $500 plan detail is visible at 29.5 s before 'five' at 30.5 s. Use of the actual Headline component cannot be established from stills.",
+  "real_ui_not_boxes": "pass: The daycare form, chat bubbles, paycheck ledger and named Send/Sent sheet read as recognizable interfaces. The frames show the Sent state, but not whether a cursor ripple lands on the last word.",
+  "charts_to_true_scale": "pass: The visible paycheck bar is approximately 46.5% daycare, 14.0% work costs and 39.5% cash kept, matching the inputs. The timeline shows three daycare blocks and ten career blocks, consistent with the example's stated horizon.",
+  "one_word_one_meaning": "fail: 'Not the real number' and 'his job is worth $29,900' blur three different things: cash kept, estimated annual cash plus benefits, and the broader value of working. The $20,400 cash figure remains correct after step four.",
+  "no_emoji": "pass: No emoji visible in the supplied frames.",
+  "one_card_style": "fail: The main calculator uses a consistent white card, but the opening salary tile is tinted and the payoff puts cash kept in orange inside a dark summary panel, departing from the specified card and money-color conventions.",
+  "one_grid": "partial: The main cards share a consistent left edge and align with one another, but most of the Reel uses a single narrow stack rather than the specified two-column grid and upper right edge.",
+  "every_money_change_visible": "fail: Both deductions are itemized and the bar changes, but the visible ledger does not show the $2,300 intermediate balance or a running post-deduction balance next to each change. The $1,700 balance appears only at the end of the sequence.",
+  "text_fits_no_overflow": "pass: No visible text overflow, including on the final calculator and share sheet.",
+  "no_empty_beats": "fail: At 14.5 s, the paycheck card is on screen with a heading but no transaction row or balance.",
+  "no_white_on_white_pills": "pass: The visible light pills have dark text; dark pills have light text.",
+  "safe_zones": "partial: The sampled Reel content appears inside the video safe zones. The designed cover contains the hook and result, but the character art extends below the cover's y=1600 crop-safe limit. The cover hook also drops 'a month' from the $1,700 figure.",
+  "illustrative_label": "pass: 'ILLUSTRATIVE EXAMPLE' is visible throughout the sampled Reel and the cover is marked illustrative.",
+  "topic_care_and_gender": "pass: Marcus considers staying home, and the Reel treats his career and preferences as legitimate factors. 'Not quitting yet' is his decision in the example, not a prescription for viewers."
+ },
+ "numbers": "Calculation-backed illustrative example; the arithmetic checks out, but the comparison needs clearer assumptions. $70,000 is assumed annual gross pay. $4,300 monthly take-home implies $51,600 annually; it cannot be derived from gross salary alone without taxes, withholding and payroll deductions. The $2,000 monthly daycare and $600 monthly work costs are illustrative inputs and should be the amounts that actually change if Marcus stops working. $4,300 − $2,000 = $2,300; $2,300 − $600 = $1,700 monthly cash kept; $1,700 × 12 = $20,400 annually. $500 × 12 = $6,000 if replacing coverage costs the household $500 more per month than its current coverage, not merely $500 in total. The employer's 401(k) match is $3,500 if the plan matches dollar for dollar up to 5% of the full $70,000, Marcus contributes enough to earn it and the counted match is vested. The example should say whether the $4,300 take-home already reflects his own contribution. $6,000 + $3,500 = $9,500; $20,400 + $9,500 = $29,900 in estimated annual cash plus counted benefits under those assumptions, not $29,900 in spendable cash or a complete valuation of his job. 'Almost $30,000, not $20,000' is fair rounding of $29,900 and $20,400, though both should be named for what they measure. The four steps shown are correctly counted. Age 2 to assumed kindergarten entry at age 5 gives three years in the simplified example; the ten-year career row is an illustrative horizon, not a forecast. 'Daycare ends at kindergarten' is unsupported as a general claim: this family's current daycare bill may end or change, and school-age care may still cost money.",
+ "score_v2": {
+  "hook": 12,
+  "promise": 10,
+  "open_loop": 9,
+  "progressive": 9,
+  "final_reveal": 13,
+  "payoff_artifact": 15,
+  "shareability": 8,
+  "credibility": 6,
+  "total": 82
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: The narration explicitly promises four steps for evaluating a second salary with childcare.",
+  "final_step_new": "pass: Replacement health coverage, employer retirement match, the childcare timeline and career considerations are genuinely new after the cash subtotal.",
+  "payoff_delivers": "pass: The Reel works through all four promised steps and distinguishes the budget calculation from the career decision in the story, even though the final dollar label overstates the subtotal.",
+  "standalone_screenshot": "fail: The completed card preserves the four-step structure and needs no app, but it drops the assumptions that make step four reusable. 'Health plan $6,000' does not say to enter the extra cost of replacement coverage, and '401(k) match $3,500' drops the condition for earning the match. The screenshot then presents the resulting estimate as what the job is worth.",
+  "claims_verified": "fail: The sums are correct. The take-home figure is an assumption, the benefits subtotal is conditional, and the spoken kindergarten line makes an unqualified claim the example does not establish."
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I'd rather send the calculator to someone weighing childcare against a second income. S10 gives a simpler action, but this gives two people a way to compare their own numbers and discuss benefits and career before making a decision. That's the stronger reason to send it, even though this cut is not ready to ship.",
+ "send_dm": {
+  "to": "A friend touring daycares with their partner",
+  "message": "Before either of you decides whether to stay home, try this with your own numbers. Put the monthly cash difference on one line and the benefits you'd lose on another, then talk about what each of you wants from work."
+ },
+ "must_fix": [
+  "Restore the concept's question-led opening and make the house headline and card values reveal on the spoken words from the first frame. Verify timing and visual cadence in the actual render.",
+  "Make the final screenshot usable with household inputs: costs that change, extra cost of replacement coverage, and employer match actually earned. Keep cash kept separate from estimated cash plus benefits, and state the take-home and match assumptions.",
+  "Make the kindergarten line specific to this family and allow for school-age care costs. Keep career, future earnings and fulfillment as considerations rather than implying the annual subtotal settles the decision.",
+  "Move the promise and calculator earlier and trim toward 40–43 s without sacrificing the completed-card hold. Confirm the Send ripple on the last spoken word.",
+  "Populate the paycheck card on entry and show the running balance after each deduction. Replace the on-screen multiplication and addition expressions with labeled rows, bring the cards and money colors onto the house system, and keep all cover art in the crop-safe area. Put 'per month' in the cover hook."
+ ],
+ "nice_to_have": [
+  "Blind guess, informational only: benefits and career are guessable once Priya challenges the cash number; the $9,500 difference and childcare timeline are less predictable.",
+  "Use the share note to name the action: 'Let's plug in our own numbers before we decide.'"
+ ],
+ "verdict": "FAIL"
+}

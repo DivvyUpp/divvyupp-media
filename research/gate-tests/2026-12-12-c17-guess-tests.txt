@@ -1,0 +1,12 @@
+2026-12-12-c17-second-salary guess tests (information only under the Artifact format, PLAYBOOK Artifact item 3). Fresh grader-model calls (gpt-6.2-sol); each saw only the opening line (and frame 0 at Gate 3) plus "illustrative story, ends with a practical check".
+Planned reveal: step 4 prices what the cash misses: replacing the family health plan on his job costs $500 more a month ($6,000 a year) and a 5% match is $3,500 a year, so cash plus benefits is $29,900 a year, not $20,400; their daughter starts kindergarten in three years; Marcus: "Okay. Not quitting yet."
+
+1. Final opening before the voice: "Marcus's $70,000 job keeps $1,700 a month after daycare and work costs. 'So I'll quit.'"
+   Guess (medium): The twist is that quitting saves on daycare and work costs, but the household still loses the $1,700 Marcus brings home each month, plus any benefits he’d give up. The practical check: compare the household’s full budget with and without his job, then try living on the one-income budget before he quits.
+   Verdict: partly right (benefits he'd give up); misses the health plan price, the $29,900 and the kindergarten timeline.
+2. Gate 3, render 1, opening + frame 0: "Marcus's $70,000 job keeps $1,700 a month after daycare and work costs."
+   Guess (medium): The twist is that the $1,700 is what Marcus’s job adds to the household budget during the expensive toddler-care years, not what his career is worth long term. The practical check is to compare the household budget if he keeps working versus if he quits, then run both scenarios again for when daycare gets cheaper or ends. Include any benefits or retirement match he’d lose.
+   Verdict: right on direction (benefits/match, recheck when daycare ends); misses the numbers.
+3. Gate 3, fix-round render, opening + frame 0: "Marcus makes $70,000. How much does his family keep?"
+   Guess (medium): The twist is that Marcus’s $70,000 salary isn’t what his job adds to the family budget: daycare alone costs $24,000 a year, and taxes and other work expenses shrink what’s left. The practical check is to compare the household budget with and without his job, using actual take-home pay and counting the childcare costs that would change.
+   Verdict: wrong on the twist (guesses the cash shrink, which is the setup at 4 s, not the reveal); misses benefits, $29,900 and kindergarten.

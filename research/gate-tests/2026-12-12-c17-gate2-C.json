@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.2,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my friend who's weighing whether to stay home with their kid",
+    "message": "This made me think of your daycare math. Did you count what it would cost to replace health insurance and what you'd lose in the 401(k) match?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "I hadn’t thought about counting health insurance and the 401(k) match. Can we run our numbers both ways?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my friend who's weighing whether to stay home with their kid",
+   "message": "This made me think of your daycare math. Did you count what it would cost to replace health insurance and what you'd lose in the 401(k) match?"
+  },
+  {
+   "to": "My partner",
+   "message": "I hadn’t thought about counting health insurance and the 401(k) match. Can we run our numbers both ways?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 3.5
+}
