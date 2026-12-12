@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who gets an annual bonus",
+    "message": "Okay the $500 a month turning into $6k got me. I always think of the bonus as a reset button lol."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "Lol this is me every time I say ‘I’ll cover it with the bonus.’ The $500 a month part got me."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 60.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who gets an annual bonus",
+   "message": "Okay the $500 a month turning into $6k got me. I always think of the bonus as a reset button lol."
+  },
+  {
+   "to": "My partner",
+   "message": "Lol this is me every time I say ‘I’ll cover it with the bonus.’ The $500 a month part got me."
+  }
+ ],
+ "weakest": [
+  "tell_someone",
+  "story",
+  "turn"
+ ],
+ "instruction": 4.0
+}

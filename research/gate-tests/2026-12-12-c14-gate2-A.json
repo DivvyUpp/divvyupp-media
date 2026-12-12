@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 27.1,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "A friend who just told me their bonus hits Friday",
+    "message": "The ‘spending your bonus twice’ line got me lol. Sending this before either of us opens a shopping app."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "a coworker I've joked with about spending our bonuses early",
+    "message": "Lol, the 'spending your bonus twice' line is us."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A friend who just told me their bonus hits Friday",
+   "message": "The ‘spending your bonus twice’ line got me lol. Sending this before either of us opens a shopping app."
+  },
+  {
+   "to": "a coworker I've joked with about spending our bonuses early",
+   "message": "Lol, the 'spending your bonus twice' line is us."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 4.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 50.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my coworker who’s also waiting for bonus day",
+    "message": "Lol ‘I don’t spend it twice.’ Meanwhile I’ve already planned three lives for mine."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my coworker who jokes about spending our bonuses before payday",
+    "message": "‘I don’t spend it twice’ lol. Meanwhile we’ve had ours mentally spent since October."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my coworker who’s also waiting for bonus day",
+   "message": "Lol ‘I don’t spend it twice.’ Meanwhile I’ve already planned three lives for mine."
+  },
+  {
+   "to": "my coworker who jokes about spending our bonuses before payday",
+   "message": "‘I don’t spend it twice’ lol. Meanwhile we’ve had ours mentally spent since October."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 3.0
+}

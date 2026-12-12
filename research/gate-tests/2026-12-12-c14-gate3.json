@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sister",
+    "message": "‘So you’re spending it twice’ is exactly what you’d say to me 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 3,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My sister",
+    "message": "This is me every time I say ‘I’ll pay it off with the bonus.’ You’re the sister in this one 😂"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 74.9,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My sister",
+   "message": "‘So you’re spending it twice’ is exactly what you’d say to me 😂"
+  },
+  {
+   "to": "My sister",
+   "message": "This is me every time I say ‘I’ll pay it off with the bonus.’ You’re the sister in this one 😂"
+  }
+ ],
+ "weakest": [
+  "story",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 3.0
+}

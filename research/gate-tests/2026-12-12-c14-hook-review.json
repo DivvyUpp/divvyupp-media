@@ -1,0 +1,156 @@
+{
+ "hooks": [
+  "1. If your bonus pays last year's credit cards, you're not really getting a bonus.",
+  "2. Maya's $20,000 bonus lands Friday. It's already spent.",
+  "3. \"I'll pay it off with the bonus.\" Maya said that in March. And May. And August.",
+  "4. Your bonus isn't a bonus if it's already on your credit card.",
+  "5. Maya spends her bonus twice: once on her cards all year, and once to pay them off.",
+  "6. Maya's bonus hits Friday. $6,000 of it is already gone, to cards she ran up waiting for it.",
+  "7. Stop spending your bonus twice.",
+  "8. \"Bonus comes Friday!\" her friend texts. Maya does the math: $6,000 of it is already spent."
+ ],
+ "high_earner": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Okay, that's me. How do I get out of that cycle without counting on another bonus?",
+    "about_at_2s": "Why my bonus never feels like extra money.",
+    "by_5s": "Replace the headline with a bonus deposit and a card payment side by side. If it's just someone telling me debt is bad, I'm gone.",
+    "send_to": "My spouse, if it gets to a practical fix and doesn't turn into a lecture."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "How do you spend $20,000 before it even lands?",
+    "about_at_2s": "A story about someone whose whole bonus is spoken for. I don't know if it's debt, childcare, or a vacation.",
+    "by_5s": "Show what already has a claim on the $20,000. I don't need three more seconds of suspense.",
+    "send_to": "No one yet."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, how many times have I said that about the same bonus?",
+    "about_at_2s": "The little purchases I keep telling myself I'll cover later, not one giant splurge.",
+    "by_5s": "Flash March, May, and August with a believable expense under each, then show the card balance climbing.",
+    "send_to": "My spouse, with 'we've both said this.'"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Does 'on your credit card' mean I already spent it or I'm using it to pay off old debt?",
+    "about_at_2s": "A clever way of saying my bonus doesn't count if I have a card balance.",
+    "by_5s": "I'd already be gone. To pull me back, show the charges coming first and the bonus wiping them out later.",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Is paying off the card supposed to count as spending the money a second time?",
+    "about_at_2s": "A lesson about counting future income as money I have now, but I'm stuck on the wording.",
+    "by_5s": "Show the same bonus dollars promised to purchases during the year and then used to pay the bill. Don't make me untangle it myself.",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What did that $6,000 go to? Is it the same stuff that piles up on our cards?",
+    "about_at_2s": "A real-looking example of a bonus shrinking before payday because the card bill is already there.",
+    "by_5s": "Show a few ordinary charges that make up the $6,000 and subtract it from the bonus.",
+    "send_to": "My spouse if the charges look like ours and there's a useful next step."
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "What does 'twice' mean?",
+    "about_at_2s": "Generic money-coach advice. I'm being told to stop doing something before I know what it is.",
+    "by_5s": "I'd need a concrete example immediately: a charge in March labeled 'the bonus will cover it,' then the same bill waiting on bonus day.",
+    "send_to": "No one."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "What's the $6,000 for, and why am I reading a setup about her friend's text?",
+    "about_at_2s": "A scripted money skit. I still don't know if the money went to cards or something she planned for.",
+    "by_5s": "Lose the text thread and cut straight to the card balance next to the Friday deposit.",
+    "send_to": "No one."
+   }
+  ],
+  "top_two": [
+   3,
+   1
+  ]
+ },
+ "early_career": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Isn't paying off my cards a pretty good use of a bonus?",
+    "about_at_2s": "A lecture about carrying credit card debt.",
+    "by_5s": "Put the expected deposit next to the card balance and show what's actually left, without judging the payoff.",
+    "send_to": "No one."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "How did she spend twenty grand before it even hit?",
+    "about_at_2s": "A story about someone who already promised her bonus to a bunch of different things.",
+    "by_5s": "Replace 'already spent' with the first two or three purchases and their prices so I can see how it happened.",
+    "send_to": "My friend who already has a vacation picked out for bonus week."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, how many times have I put something on my card and told myself that?",
+    "about_at_2s": "Maya keeps counting on the same future bonus every time she buys something.",
+    "by_5s": "Turn March, May, and August into three actual charges, then add them up under 'Owed before payday.'",
+    "send_to": "My coworker who jokes that our bonuses are paying for everything this year."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What does it mean for a bonus to be on my credit card?",
+    "about_at_2s": "Probably a warning about spending ahead of payday, but I had to reread it.",
+    "by_5s": "Show one recognizable purchase on a card statement, then subtract it from the upcoming deposit.",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Is paying off the card really spending the money a second time?",
+    "about_at_2s": "An explainer trying to make a clever phrase out of paying off debt.",
+    "by_5s": "Show the same bonus earmarked for old purchases and a new splurge. That's the double count I'd recognize.",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What's left after the six grand, and did she already make plans for that too?",
+    "about_at_2s": "A bonus-day reality check: part of the deposit is spoken for before it lands.",
+    "by_5s": "Show her take-home deposit, subtract the $6,000, then put what's left next to her bonus shopping list.",
+    "send_to": "My friend who's already shopping for a new couch with their bonus."
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Twice how?",
+    "about_at_2s": "Generic money advice telling me to stop doing something before showing me what it is.",
+    "by_5s": "Show two lists side by side: 'What I already put on the card' and 'What I'm buying Friday,' both drawing from the same bonus.",
+    "send_to": "No one."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Is that six grand from stuff she already bought or stuff she's planning to buy?",
+    "about_at_2s": "Two friends are excited about bonus day, then one checks what she actually has to spend.",
+    "by_5s": "Cut from the text thread to the card statement and show the $6,000 coming out of Friday's deposit.",
+    "send_to": "The friend I'd actually text 'Bonus comes Friday!' to."
+   }
+  ],
+  "top_two": [
+   3,
+   2
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 28.6,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "A coworker I talk about bonuses with",
+    "message": "The part about not counting the bonus in your monthly budget got me. I already have plans for mine lol."
+   }
+  },
+  {
+   "story": 1,
+   "turn": 2,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "A coworker I talk about bonuses with",
+   "message": "The part about not counting the bonus in your monthly budget got me. I already have plans for mine lol."
+  },
+  {
+   "to": "nobody",
+   "message": ""
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

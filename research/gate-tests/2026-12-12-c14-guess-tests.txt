@@ -1,0 +1,10 @@
+2026-12-12-c14-bonus-twice guess tests (information only under the Artifact format, PLAYBOOK Artifact item 3). Fresh grader-model calls; each saw only the opening line (and frame 0 at Gate 3) plus "illustrative story, ends with a practical plan".
+Planned reveal: a 50/30/20 split decided before the bonus lands, automated on payday, and step 3: monthly spending fits base pay ($500 a month over = the $6,000 on the cards).
+
+1. Final opening before the voice: "'I'll pay it off with the bonus.' Maya said that in March. And May. And August."
+   Guess (medium): Maya stops counting on the bonus and sets up an automatic debt payment every payday. If the bonus comes, it speeds up the payoff instead of being the whole plan.
+   Verdict: partly right (stops relying on the bonus / pays from regular income = step 3's direction); misses the split.
+2. Gate 3, opening + frame 0 (render 1): (medium) Maya realizes she’s counting on a bonus that isn’t guaranteed while her debt keeps accruing interest. She sets up an automatic payment from each regular paycheck and uses the bonus, if it comes, to pay the balance down faster.
+   Verdict: partly right on step 3's direction, as above.
+3. Gate 3, opening + frame 0 (render 2, final): (medium) Maya stops counting on a bonus that hasn’t landed. She sets up an extra debt payment every payday based on her regular income, and if the bonus comes through, she uses it to pay the balance down faster.
+   Verdict: partly right on step 3's direction, as above.

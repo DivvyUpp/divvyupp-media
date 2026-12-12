@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-12-c14-bonus-twice",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 14, 'Stop spending your bonus twice' (calc; illustrative), Artifact format. The Bonus Protection Plan: 1 split before it lands ($20,000 after tax: 50% goals $10,000, 30% debt $6,000, 20% enjoy $4,000); 2 the split moves automatically on payday; 3 monthly spending fits base pay (bonus never in the budget). Scene: Maya's months ran $500 over base pay, 12 x 500 = $6,000 on the cards, which step 1's 30% clears. Hook review: both personas stopped on the 'I'll pay it off with the bonus' opening. Gate 2: A 27.1 / B 28.6 fail; rewrites A2 54.3 / B2 50.0 pass; final 54.2. Cold review: make step 3 one concrete month ($500 over), make the send line a self-own. Fix round after fresh check 1 (75/100, lost to S10): promise spoken ('three steps to turn the next bonus into progress'), March/May/August in one sentence, step 2 'when it lands', send line as written in the playbook.",
+ "scenes": [
+  {
+   "text": "[wry, fast] \"I'll pay it off with the bonus.\" Maya said that in March, May and August."
+  },
+  {
+   "text": "[fast] Her twenty-thousand-dollar bonus lands Friday. Six thousand is already gone, to the cards."
+  },
+  {
+   "text": "[teasing, fast] Her sister texts: \"So you're spending it twice.\" Maya: \"It's MY bonus!\""
+  },
+  {
+   "text": "[fast] Her sister sends three steps to turn the next bonus into progress. The third starts months before the bonus."
+  },
+  {
+   "text": "[fast] One: split it before it lands. Ten thousand to goals. Six thousand to debt, that clears the cards. Four thousand to enjoy."
+  },
+  {
+   "text": "[fast] Two: when it lands, the split moves on its own."
+  },
+  {
+   "text": "[playful, fast] Maya: \"Easy.\" Her sister: \"Not yet. Your months run five hundred over base pay. Over a year, that's the six thousand.\""
+  },
+  {
+   "text": "[confident, fast] Three: monthly spending fits base pay. The bonus never enters the budget."
+  },
+  {
+   "text": "[warm, fast] Send this to whoever's already spent their next bonus."
+  }
+ ]
+}

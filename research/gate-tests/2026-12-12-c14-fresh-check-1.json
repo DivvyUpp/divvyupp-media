@@ -1,0 +1,65 @@
+{
+ "house_rules": {
+  "build_as_written": "fail: The three steps are present, but the opening delays the credit-card consequence until 9.6–11.5 s, the card is titled “The Bonus Plan” rather than “The Bonus Protection Plan,” and the reusable split omits reserves as an alternative to debt. The 48.0 s CTA also changes who the viewer is supposed to send it to.",
+  "40–43 s timing guide": "fail: At 51.4 s, the cut is 8.4 s over the upper end of the guide. The March/May/August setup runs through 6.2 s, and the plan does not appear until 18.6 s.",
+  "one-person opening": "pass: The 0–6.2 s setup follows Maya alone. Her sister enters later, at 13.6 s.",
+  "word-timed top headline": "fail: Word sharpening and key-word boxes are visible at 1.5, 3.0 and 22.5 s, but the full opener is already sharp at 0.0 s, before the line is spoken. At 6.2 s, “Friday, her $20,000” is already sharp even though those words start at 6.9, 7.3 and 7.5 s.",
+  "new on screen every 0.5–1 s": "fail: The samples do not establish this cadence. At 0.0, 1.5 and 3.0 s the March card and Maya pose are unchanged; only the headline visibly progresses. Give the opening a visual story beat beyond caption updates.",
+  "first screen never empty": "pass: The opening quote, March card, illustrative label and Maya are visible at 0.0 s.",
+  "no empty beats": "fail: The repeated May and August lines at 4.6 and 6.2 s add dates but no new stakes. Compress the repetition rather than waiting until 9.6 s to show what the debt costs.",
+  "real UI, not boxes": "fail: The 31.6 s frame says “Automatic transfers, set up now” but shows no transfer setup or confirmation. The 48.0 s share panel reads as a custom card rather than a recognizable share sheet.",
+  "charts to true scale": "pass: The orange debt segment is about 30% at 9.6–16.4 s and on the cover. The completed allocation bar at 29.6 s is visually 50/30/20, and the 41.6 s graphic shows 12 equal month blocks.",
+  "one word, one meaning": "fail: “Payday” at 31.6 s could mean regular payday; use “when the bonus lands.” At 46.3 s, “the budget” should be “the recurring monthly budget,” since Step 1 does budget the bonus.",
+  "no emoji": "pass: No emoji glyphs are visible. The sweat drop at 9.6 s is part of the character illustration.",
+  "one card style": "pass: The primary cards use the same white rounded shell from the timeline at 0.0 s to the plan at 46.3 s. The dialogue bubbles are visually distinct from the information cards.",
+  "everything on one grid": "pass: The main cards, illustrative label and closing share panel use consistent outer rails; the dialogue bubbles align to the left or right rail.",
+  "every money change visible": "fail: The $6,000 claim on the bonus, the split and the modeled $0 outcomes are visible, but 31.6 s shows no actual movement of the three allocations. At 28.3 s, the card payoff already reads “$0” before the payday step, blurring planned and completed states.",
+  "text fits cards": "pass: No visible overflow in the sampled frames. The 46.3 s payoff and 48.0 s share copy fit their cards, though the supporting text is small.",
+  "no white-on-white pills": "pass: The amount and transfer pills use contrasting fills; the white dialogue bubbles sit on an off-white background.",
+  "no green": "pass: No green is visible in the samples or cover.",
+  "no equations on screen": "pass: The year calculation is conveyed with month blocks and prose labels at 41.6 s, not an equation.",
+  "safe zones": "fail: Top, bottom and side padding look compliant, but the lower payoff and share card shells at 44.5–50.5 s reach roughly x=453–454 in the half-size samples, or x=906–908 at full size, just beyond the x=905 cutoff below y=1150. Verify in the source and inset the right rail.",
+  "designed cover with hook and result": "fail: The hook and example sit inside y=300–1600, but “Step 3 starts months before” is a teaser, not a viewer result. State what the plan lets the viewer do with the next bonus.",
+  "named recipient and Send tap": "pass: Jordan is named beside “Send” at 48.0 s; at 50.5 s the button reads “Sent” with a visible tap ripple.",
+  "claims carry their own sample": "fail: The 39.0–41.6 s deficit has a clear sample, but “$0 new on the cards” at 44.5–50.5 s is broader than the sample supports. The example establishes $0 in new debt from that recurring shortfall if it is eliminated, not zero new card charges or debt from every cause.",
+  "illustrative label": "pass: “ILLUSTRATIVE EXAMPLE” stays visible on the Reel, including the final plan, and the cover labels the amount “after tax · illustrative.”",
+  "no download dependency": "pass: The plan at 46.3 s can be used without downloading anything.",
+  "no in-video product pitch": "pass: DivvyUpp appears as a watermark, with no spoken or visual sales CTA.",
+  "no minimum-payment instruction": "pass: No instruction to pay minimums.",
+  "no guarantee, refund or subscription talk": "pass: None appears. The separate modeled $0 claim still needs narrower wording.",
+  "no competitor names": "pass: None appears."
+ },
+ "numbers": "The March, May and August story beats match the 3.0, 4.6 and 6.2 s frames. Spoken $20,000 at 7.5 s matches the 7.6 s card; “after tax” is visual, not spoken. Spoken $6,000 at 9.0–11.2 s matches the 9.6–16.4 s card balance. It is 30% of $20,000, leaving $14,000 not owed to the cards; the cover depicts the same ratio but “already owed” is clearer than “already spent.” The 18.6 s preview shows three steps and percentages of 50%, 30% and 20%; these total 100%. Spoken $10,000 at 25.0 s, $6,000 at 26.3 s and $4,000 at 28.9 s match the staged figures at 26.6 and 29.6 s and sum to $20,000. At 28.3 s the shown $0 card balance follows if $6,000 is the full payoff balance when paid. The $500 monthly gap at 39.0 s across 12 equal month blocks at 41.6 s correctly totals $6,000, matching the spoken year and amount at 40.0–41.5 s. That is the same $6,000 as the opening card debt and the debt allocation, not an additional $6,000. The separate $0 at 44.5–50.5 s is valid only for new debt attributable to the eliminated $500 recurring gap. No arithmetic errors found.",
+ "score_v2": {
+  "hook": 10,
+  "promise": 5,
+  "open_loop": 8,
+  "progressive": 8,
+  "final_reveal": 14,
+  "payoff_artifact": 16,
+  "shareability": 7,
+  "credibility": 7,
+  "total": 75
+ },
+ "mandatory_gates": {
+  "promise_spoken": "fail: “Her sister sends three steps to make it count” at 18.1–19.7 s names the format but leaves the viewer benefit implicit. Speak the promise directly: “Here are three steps to turn your next bonus into progress instead of paying for last year again.”",
+  "final_step_new": "pass: The 39.0–41.6 s deficit example and 42.4–46.0 s base-pay rule explain how the debt keeps coming back. That is new information, not a restatement of allocating before payday.",
+  "payoff_delivers": "pass: The cut delivers the three actions it tees up: allocate before the bonus arrives, automate on receipt, and keep recurring spending within base pay so the same shortfall does not eat the next bonus.",
+  "standalone_screenshot": "pass: At 46.3 s, the completed card contains all three steps, the illustrative after-tax amount and split, and the before/after example. It is usable without audio, the share panel or an app.",
+  "claims_verified": "fail: The arithmetic checks out, but the 44.5–50.5 s assertion “$0 new on the cards” is not established as worded. Narrow it to “$0 in new debt from the monthly shortfall” and make the earlier $0 payoff conditional on $6,000 being the full balance due."
+ },
+ "payoff_pick": "S10",
+ "payoff_why": "S10 gives me a specific person and a low-friction action to propose: try one shared account just for shared bills. This Reel gives me a stronger reference card than message to forward. The 48.0 s CTA sends it to someone who has heard me say the line, while Jordan’s note assumes a shared situation. Neither is as direct as sending the plan to someone who has already mentally spent their next bonus.",
+ "must_fix": [
+  "Cut to roughly 40–43 s. Put the $6,000 card-debt consequence in the first 3 s, compress the month montage, and speak the viewer-facing three-step promise before opening the Step 3 loop.",
+  "Sync the first headline and the early $20,000 reveal to speech. Add meaningful visual changes in the first 3 s and verify the cadence against the full cut.",
+  "Use “The Bonus Protection Plan,” retain the illustrative 50/30/20 split, and label the 30% bucket “debt or reserves” while showing Maya’s $6,000 going to cards. Show the allocation actually moving in Step 2 when the bonus lands.",
+  "Distinguish the two $0 outcomes: “$0 remaining after the full card payoff” and “$0 new debt from the recurring shortfall once spending fits base pay.” Keep those qualifications on the screenshot.",
+  "Give the cover a concrete benefit, use the playbook’s mentally-spent-next-bonus CTA, and show a recognizable share sheet while retaining Jordan and the Send tap. Inset the lower right card rail to the safe-zone limit."
+ ],
+ "nice_to_have": [
+  "Keep a clean hold on the finished plan before the share sheet enters. Enlarge the supporting text by reducing the decorative space around Maya.",
+  "Give the recipient one first move to try: compare this month’s recurring spending with take-home base pay before assigning the bonus."
+ ],
+ "verdict": "FAIL"
+}

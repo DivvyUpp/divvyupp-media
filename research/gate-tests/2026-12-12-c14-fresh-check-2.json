@@ -1,0 +1,66 @@
+{
+ "house_rules": {
+  "build_as_written": "fail: The three-step plan is present, but the opening spends 0–4.2 s on Maya's repeated line instead of telling the viewer what happens when a bonus pays for past spending. The $6,000 card obligation is visible at 7.6 s; the spoken 'spending it twice' diagnosis arrives at 11.7–12.8 s.",
+  "timing_guide": "fail: 52.8 s is 9.8 s over the upper end of the 40–43 s guide. The promise starts at 16.5 s and step three starts at 43.7 s, after the target runtime.",
+  "one_person_opening": "pass: The first 0–3 s center on Maya. Her sister enters later as a foil, not as a second lead.",
+  "visual_change_every_0_5_to_1_s": "fail: The March quote card and Maya illustration are unchanged across 0, 1.5 and 3 s; only the headline progresses in those samples. The sampled frames cannot verify every subsecond interval, but they show no distinct early story beats beyond the headline.",
+  "first_screen_never_empty": "pass: At 0 s, the March quote is readable even though the top headline is still blurred.",
+  "word_timed_top_headline": "pass: The sampled frames show words sharpening with the narration and key words boxed, including 'March' at 3 s, '$20,000' at 5.6 s and 'split' at 33.0 s.",
+  "real_ui_not_boxes": "fail: At 11.5–15.4 s, the texts are floating quote bubbles rather than a recognizable message interface. At 33.0 s, labeled amount chips indicate destinations but don't show an actual transfer or automation setup.",
+  "charts_to_true_scale": "pass: The settled debt segment at 9.6 s and on the cover is about 30% of the bonus bar. The completed split at 30.4 s is proportioned 50/30/20, and the 42.8 s monthly strip has 12 equal marks.",
+  "one_word_one_meaning": "fail: At 47.0 s, 'the bonus never enters the budget' sounds like a ban on budgeting the bonus, even though step one budgets it. Say 'Keep the bonus out of your monthly spending budget.'",
+  "no_emoji": "pass: No emoji glyphs are visible; Maya's expressions and sweat drop are part of the illustration.",
+  "one_card_style": "pass: The primary example, bonus and plan cards use the same rounded white shell. The chat bubbles and chips serve distinct UI roles.",
+  "one_grid": "pass: The main panels and share row use consistent horizontal insets; no material grid break is evident in the sampled frames.",
+  "every_money_change_visible": "fail: The allocations and the $500-to-$0 overage comparison are visible, but 'that clears the cards' at 28.3 s is only a note. The 33.0–34.8 s transfer chips never show the $6,000 card balance falling to $0.",
+  "text_fits_no_overflow": "fail: At 49.5 and 52.0 s, the share row clips the bottom of the right-hand after panel, cutting through 'pay' in '$0 a month over base pay.'",
+  "no_empty_beats": "fail: The 'It's MY bonus!' exchange at 13.4–16.5 s and 'Easy' reaction at 35.0–36.5 s hold information the viewer already has. Cut or compress them before cutting the debt reveal.",
+  "no_white_on_white_pills": "pass: Visible pills have contrasting fills or text; the light opening quote chip is distinguishable from its white card.",
+  "no_green": "pass: No green is visible in the sampled frames or cover.",
+  "no_equations_on_screen": "pass: The 40.6–42.8 s sequence shows the monthly amount, 12 marks and the annual result without displaying an equation.",
+  "safe_zones": "pass: Visible text and controls appear within the safe zones at the supplied scale. The final clipping is inside the layout, not at the platform boundary.",
+  "designed_cover_hook_and_result": "pass: A distinct cover puts the hook and result inside y=300–1600. Its 'cards stay clear' wording is a separate credibility problem.",
+  "share_sheet_named_recipient_and_tap": "fail: Jordan is named and the button changes from 'Send' at 49.5 s to 'Sent' at 52.0 s. A tap or press state is not visible in the supplied samples, so the required tap is not verified.",
+  "never_tell_viewers_to_pay_minimums": "pass: No minimum-payment advice appears.",
+  "no_guarantee_refund_subscription_talk": "fail: The cover's 'cards stay clear' reads as an assured future outcome. The example only supports clearing the stated balance and closing the modeled monthly shortfall if the plan is followed. No refund or subscription talk appears.",
+  "no_competitor_names": "pass: No competitor names appear.",
+  "claims_carry_their_own_sample": "fail: The $6,000 payoff and annual shortfall have a worked example, but the cover's future claim that cards 'stay clear' goes beyond it.",
+  "examples_labeled_illustrative": "pass: 'Illustrative Example' is present throughout the sampled Reel, and the cover labels the bonus 'after tax · illustrative.'",
+  "no_download_dependency": "pass: All three steps can be used without downloading DivvyUpp.",
+  "no_product_pitch": "pass: The DivvyUpp mark is branding only; there is no spoken or on-screen product pitch."
+ },
+ "numbers": "The MAR/MAY/AUG rows at 4.2 s match the narration. At 5.6 s the card labels the $20,000 Friday bonus as after tax; the spoken line gives the correct amount but omits 'after tax.' At 7.6–9.6 s, $6,000 is already owed on the cards, not already paid; 'already gone' is shorthand for money committed before payday. That is 30% of $20,000. At 24.9, 26.6 and 30.4 s, the allocations are $10,000 to goals (50%), $6,000 to debt or reserves (30%, used for Maya's cards), and $4,000 to enjoyment (20%). They total $20,000 and 100%, and the same dollar amounts recur in the step-two chips at 33.0 s and the final card at 52.0 s. The $6,000 allocation clears the stated $6,000 balance in this example. At 40.6–42.8 s, $500 over base pay for 12 months totals $6,000; the 12 marks match the period. At 44.6–52.0 s, $0 refers to monthly spending over base pay, not the card balance; it is correct if spending is brought within base pay. The cover's $20,000, $6,000, $10,000 and $4,000 and its three-step count are consistent. No arithmetic error found; the unsupported claim is that the cards will stay clear.",
+ "score_v2": {
+  "hook": 9,
+  "promise": 10,
+  "open_loop": 8,
+  "progressive": 8,
+  "final_reveal": 14,
+  "payoff_artifact": 13,
+  "shareability": 6,
+  "credibility": 7,
+  "total": 75
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: At 16.5–19.1 s, the narration explicitly promises 'three steps to turn the next bonus into progress.'",
+  "final_step_new": "pass: At 43.7–48.3 s, the plan switches from managing the bonus to keeping recurring spending within base pay. The $500 monthly shortfall at 40.6 s and $6,000 annual reveal at 42.8 s show why that is a separate step.",
+  "payoff_delivers": "pass: The Reel gives all three promised steps: allocate before payday, automate the split on payday, and live on base pay so the bonus isn't needed to cover recurring spending. Step two would be more actionable if it explicitly told viewers to set up the transfers.",
+  "standalone_screenshot": "fail: The 47.0 s card is close, but the final 49.5–52.0 s composition clips the $0 outcome and competes with the share sheet. Step two also reads like an automatic outcome rather than an instruction someone can follow without the narration.",
+  "claims_verified": "fail: The arithmetic checks out. The cover's 'cards stay clear' does not follow from a one-time payoff and a modeled $0 monthly overage; it needs to be limited to the illustrated result."
+ },
+ "payoff_pick": "S10",
+ "payoff_why": "I'd send S10. 'Try one shared account, just for shared bills' gives a specific recipient one low-friction thing to try. This Reel has a useful insight—$500 a month can consume $6,000 of the next bonus—but buries it in the final card, then makes the share feel like a callout with 'Jordan · bonus already spent.'",
+ "must_fix": [
+  "Put the card-debt hook in the first 3 s: 'If your bonus pays last year's cards, that money was already spent.' Show the $20,000 after-tax example and its $6,000 committed slice early; use Maya's repeated line as quick supporting evidence.",
+  "Cut toward 40–43 s. Compress the repeated-month setup and remove or shorten 'It's MY bonus' and 'Easy.' Bring the promise and months-before tease forward, and give the first 3 s meaningful visual changes beyond the headline.",
+  "Show step two as an action: 'Set up the transfers for bonus payday.' Use a recognizable transfer UI and show the example card balance move from $6,000 to $0. Distinguish that payoff from step three's $0 monthly overage.",
+  "Hold a clean, unclipped screenshot before opening the share sheet. Use 'Keep monthly spending within take-home base pay,' preserve the illustrative label and allocations, and make the $500 monthly shortfall and $6,000 annual result easy to read.",
+  "Replace 'cards stay clear' on the cover with 'pays off the $6,000 card balance in this example.' Keep the future benefit conditional on closing the monthly shortfall.",
+  "Make the share an invitation rather than a diagnosis. Keep Jordan as the named recipient, drop 'bonus already spent' from the recipient label, and show a visible tap on Send followed by Sent."
+ ],
+ "nice_to_have": [
+  "Say 'after tax' on first mention so audio-only viewers know what the $20,000 represents.",
+  "Explain the security bucket in a short line: 'Cards already clear? Put that share toward reserves.' Keep Maya's example at $6,000 to debt."
+ ],
+ "verdict": "FAIL"
+}

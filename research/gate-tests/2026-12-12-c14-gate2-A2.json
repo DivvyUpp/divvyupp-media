@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who's already counting on their year-end bonus",
+    "message": "The “it's MY bonus” part got me 😂 I do this too."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 4,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s already talking about what they’ll buy with their bonus",
+    "message": "The $4k guilt-free part got me lol. I’d actually try this."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who's already counting on their year-end bonus",
+   "message": "The “it's MY bonus” part got me 😂 I do this too."
+  },
+  {
+   "to": "My friend who’s already talking about what they’ll buy with their bonus",
+   "message": "The $4k guilt-free part got me lol. I’d actually try this."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "story",
+  "reaction"
+ ],
+ "instruction": 4.0
+}
