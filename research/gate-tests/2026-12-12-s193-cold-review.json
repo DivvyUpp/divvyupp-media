@@ -1,0 +1,259 @@
+{
+ "script": "words-C.txt + visual plan",
+ "plan": "VISUAL PLAN (vertical 1080x1920, cartoon illustrated characters, warm off-white background, orange and near-black; the spoken line appears word by word at the top as it is said):\n0 s (frame 0): two sisters side by side, cartoon. Above Kate a scratch-off ticket card \"$8,000 · 1 month's pay\"; above Jess \"$96,000 · 1 year's pay\". Small grey label \"ILLUSTRATIVE PAIR · REAL STUDY\". Top text: \"Kate wins a month's pay on a scratch-off.\"\n~3 s: chip \"same pay · same savings\" pops between them.\n~4.5 s: Jess's speech bubble \"You'll blow yours.\" Kate looks annoyed.\n~6 s: an empty meter under each ticket labelled \"share she'd spend\" with a big orange \"?\".\n~8 s: study card: \"Asked twice: a month's pay, then a year's pay\", evidence label \"Italy · about 4,500 households · survey answers\".\n~11 s: the card flips into two rows: \"Most households: bigger share of the MONTH's pay\" (grey) and \"Most comfortable fifth: bigger share of the YEAR's pay\" (orange, highlighted), chip \"8+ cents more of every $1\".\n~15 s: Jess's list pops item by item: Kitchen, Japan, New car. Jess happy, Kate's face goes from smug to shocked; bubble \"You said I'd blow mine!\"\n~20 s: card \"Our tip, not the study's\": text thread between the sisters: \"Before it lands: one number, the share we spend. Any size.\" / \"20%.\" / \"Same.\" \n~25 s: a phone share sheet: \"Send to Sis · has money coming\", a tap on Send; small citation \"Andreolli & Surico 2026 · American Economic Journal: Macroeconomics\" and a chip \"Full study in the caption\". Last frame loops to frame 0.\n",
+ "couple": {
+  "at_2s": "Two sisters won scratch-offs: Kate got $8,000, a month's pay, and Jess got $96,000, a year's pay. The side-by-side amounts made me stop, but I didn't know yet what I was supposed to compare.",
+  "by_5s": "The “same pay · same savings” chip appeared, then Jess said “You'll blow yours” and Kate looked annoyed. Now I wanted to see whether Jess would eat her words.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild irritation. I'd just seen a way to avoid our next bonus argument, but “Send to Sis” turns it into a callout; forwarding it would sound like I think the recipient can't handle money.",
+  "spine": {
+   "commit": "0 s — the $8,000 and $96,000 tickets set up the comparison.",
+   "tension": "~4.5 s — Jess says “You'll blow yours”; at ~6 s the meters pin the question to share, not dollars.",
+   "reveal": "~11 s — the highlighted survey row says the most comfortable fifth would spend a bigger share of the larger windfall.",
+   "mirror": "~20 s — the “20%.” / “Same.” exchange gives me a conversation I could have with my partner."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At ~20 s, “Before it lands: one number, the share we spend” gives my partner and me a way to agree on what we can spend before we start arguing about where it went."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0 s, the $8,000 and $96,000 tickets are immediately legible and make me pause to see what two people do with such different wins."
+   ],
+   "retention": [
+    4,
+    "At ~4.5 s, “You'll blow yours” makes me want to see Jess proved wrong, and the ~6 s question marks tell me to compare percentages rather than dollar totals."
+   ],
+   "payoff": [
+    3,
+    "The ~11 s survey reveal answers the group-level question, but at ~15 s Jess gets a shopping list and Kate gets a comeback, so I never see which sister spends the bigger share."
+   ],
+   "saveability": [
+    3,
+    "The ~20 s “20%.” / “Same.” exchange gives me a prompt worth revisiting before bonus day, though it's simple enough to remember without saving."
+   ],
+   "shareability": [
+    2,
+    "At ~25 s, “Send to Sis · has money coming” makes the forward feel like a warning about someone else's spending rather than a useful opener for my partner."
+   ],
+   "originality": [
+    4,
+    "At ~11 s, the highlighted result that the most comfortable fifth would spend a larger percentage of the larger windfall is more surprising than the obvious point that they'd spend more dollars."
+   ],
+   "visual": [
+    4,
+    "At ~6 s, the empty meters labeled “share she'd spend” help me see that the question is about percentages, but they never fill in to finish the sisters' comparison."
+   ]
+  },
+  "score": 68,
+  "unexplained": "“Who spends a bigger slice?” promises an answer about Kate and Jess. The survey gives a result for a group, and Jess's wishlist doesn't tell me what either sister actually spent, what it cost, or how their argument ended. “Same pay · same savings” also doesn't establish that they belong to the most comfortable fifth.",
+  "one_change": "Replace the share-sheet ending with a text from one partner to the other: “Before our bonuses hit, can we agree what percent is ours to spend?” Then I'd have a reason to send it to my partner: it starts a joint decision instead of accusing either of us of blowing the money."
+ },
+ "high_earner": {
+  "at_2s": "I saw $8,000 versus $96,000 on two scratch-off cards. I got that one sister won a month's pay and the other won a year's, but I didn't yet know what I was supposed to compare.",
+  "by_5s": "The 'same pay · same savings' chip popped up, then Jess told Kate, 'You'll blow yours.' Now I wanted to see whether the sister with the bigger win was actually better at holding on to it.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "A little put off. Sending it to my sister just because she has money coming would sound like I expect her to blow it, not like I'm giving her something useful.",
+  "spine": {
+   "commit": "0 s — the two scratch-off amounts make me compare the sisters.",
+   "tension": "4.5 s — Jess calls Kate the spender; at 6 s the empty meters make it a question about proportions, not dollars.",
+   "reveal": "11 s — the survey card shows that the most comfortable fifth said they'd spend a larger share of the bigger windfall.",
+   "mirror": "20 s — the text thread asks me to pick my own spending percentage before the money arrives."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At 20 s, 'Before it lands: one number, the share we spend' hits a real problem for me: by the time my bonus arrives, I've usually already found three ways to spend it."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0 s, '$8,000 · 1 month's pay' next to '$96,000 · 1 year's pay' is a contrast I can read before the narration finishes."
+   ],
+   "retention": [
+    4,
+    "At 4.5 s, 'You'll blow yours' gives me a prediction to test, and the question-mark meters at 6 s tell me exactly what I'm waiting to find out."
+   ],
+   "payoff": [
+    3,
+    "The 11 s card answers for a survey group and the 15 s shopping list makes Jess look less smug, but I never see what share either sister actually planned to spend."
+   ],
+   "saveability": [
+    3,
+    "The 20 s '20%' text gives me a rule I could use before bonus day, but it's short enough to remember and doesn't give me a way to choose my number."
+   ],
+   "shareability": [
+    1,
+    "At 25 s, 'Send to Sis · has money coming' names a recipient but makes the send feel like a warning about her spending."
+   ],
+   "originality": [
+    4,
+    "At 11 s, the comfortable fifth saying they'd spend a bigger percentage of a year's pay than a month's is a more surprising idea than 'people spend more when they get more.'"
+   ],
+   "visual": [
+    3,
+    "The empty meters at 6 s make 'bigger slice' instantly clear, but they never fill in, so the visual sets up a comparison it doesn't finish."
+   ]
+  },
+  "score": 64,
+  "unexplained": "The Reel asks which sister would spend the bigger slice, then answers for a survey group instead of the sisters. Jess's list doesn't tell me her percentage, I never see Kate's plan, and their closing '20% / Same' is a new agreement, not the outcome of the original comparison.",
+  "one_change": "Replace the 'Send to Sis' screen with a screenshot-ready bonus split using the sisters' numbers: 'At 20%: Kate spends $1,600 and keeps $6,400; Jess spends $19,200 and keeps $76,800.' I'd have a reason to send that to a coworker before bonuses land: it shows how the same rule can leave room for a splurge without spending the whole windfall."
+ },
+ "single_income": {
+  "at_2s": "I read the two ticket cards: Kate won $8,000, a month's pay, and Jess won $96,000, a year's pay. The gap made me stop; I didn't know yet that the question was about percentages, not dollars.",
+  "by_5s": "The 'same pay · same savings' chip popped up, then Jess said 'You'll blow yours' and Kate looked annoyed. Now I wanted to see whether Jess would break her own rule.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild disappointment. I wanted to see what the sisters actually decided to do with the money, but the last thing I saw was a prompt to send it. Sending it to my sister would feel like a dig at her spending; sending it to my spouse would mostly signal that I'm worried we won't save enough.",
+  "spine": {
+   "commit": "0 s — the two ticket amounts set up the comparison.",
+   "tension": "~4.5 s — Jess says 'You'll blow yours'; at ~6 s the empty meters turn the jab into a question about who spends a bigger share.",
+   "reveal": "~11 s — the study card shows the most comfortable fifth reversing the pattern for most households.",
+   "mirror": "~20 s — the text thread asks me to pick a spending share before the money lands."
+  },
+  "scorecard": {
+   "relevance": [
+    3,
+    "At ~20 s, 'Before it lands: one number, the share we spend' speaks to a real decision for my one-income household, even if the $96,000 scratch-off feels remote."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0 s, the side-by-side '$8,000 · 1 month's pay' and '$96,000 · 1 year's pay' cards make me stop to see why the two wins are being compared."
+   ],
+   "retention": [
+    4,
+    "At ~4.5 s, 'You'll blow yours' gives me a reason to stick around: I want to see whether Jess ends up spending the bigger fraction herself."
+   ],
+   "payoff": [
+    3,
+    "The ~11 s reversal is surprising, but the ~15 s kitchen/Japan/car list never shows what fraction Jess spends or how it compares with Kate's."
+   ],
+   "saveability": [
+    2,
+    "At ~20 s, '20%' / 'Same' gives me a rule I can remember without saving the Reel, but nothing to help me choose our number."
+   ],
+   "shareability": [
+    1,
+    "At ~25 s, 'Send to Sis · has money coming' names a recipient but makes the send feel like an unsolicited warning about her spending."
+   ],
+   "originality": [
+    4,
+    "At ~11 s, the highlighted row delivers a counterintuitive idea: the most comfortable households said they'd spend not just more dollars but a bigger share of the larger windfall."
+   ],
+   "visual": [
+    4,
+    "At ~11 s, stacking the two survey results and highlighting the reversed MONTH/YEAR pattern lets me see the twist before the narration finishes."
+   ]
+  },
+  "score": 60,
+  "unexplained": "Equal pay and savings don't tell me whether the sisters belong to the most comfortable fifth, so the survey result doesn't explain why Jess is the example of that reversal. The shopping list shows what Jess wants, not what either sister spends. The '20%' / 'Same' thread doesn't say whether they stuck to it, so the opening question about who spends the bigger share is never answered for Kate and Jess.",
+  "one_change": "Replace the share-sheet ending with a worked bonus split I could send my spouse before our next bonus: 'On a $2,000 bonus, 20% means $400 to enjoy and $1,600 into savings. Pick your own split before payday.' That gives us something concrete to decide together instead of making the send a comment on someone's spending."
+ },
+ "parent": {
+  "at_2s": "Kate won $8,000 on a scratch-off, and Jess’s ticket shows $96,000. I get the month-versus-year comparison immediately. I’m already thinking about how many months of daycare either amount would cover.",
+  "by_5s": "The “same pay · same savings” chip appears between the sisters, then Jess says, “You’ll blow yours,” and Kate looks annoyed. Now it feels like a bet about who’s better with money.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild annoyance. The staged tap on “Send to Sis” feels pushy; sending it would make me feel like I was warning my sister not to blow her money rather than giving her something useful.",
+  "spine": {
+   "commit": "0 s — the $8,000 and $96,000 tickets set up the comparison.",
+   "tension": "4.5 s — Jess says, “You’ll blow yours”; at 6 s the empty meters turn the jab into a question.",
+   "reveal": "11 s — the study card shows that the most comfortable fifth said they’d spend a bigger share of the larger windfall.",
+   "mirror": "20 s — the text thread asks me to pick a spending percentage before my own money lands."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At 20 s, “Before it lands: one number, the share we spend” speaks to a real decision I’d face with a bonus when daycare and bills already have claims on it."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0 s, the $8,000 and $96,000 tickets put two instantly legible stakes side by side."
+   ],
+   "retention": [
+    4,
+    "At 4.5 s, “You’ll blow yours” makes me want to see whether Jess eats her words, and the unanswered meters at 6 s tell me exactly what I’m waiting for."
+   ],
+   "payoff": [
+    3,
+    "The 11 s reversal is surprising, but Jess’s shopping list at 15 s never tells me what share either sister would actually spend."
+   ],
+   "saveability": [
+    3,
+    "The 20 s “20%” text gives me a rule I could try, but there’s no way to choose my number when a daycare bill and an overdue balance are competing for the money."
+   ],
+   "shareability": [
+    1,
+    "At 25 s, “Send to Sis · has money coming” names a recipient but gives me no helpful reason to send her a clip that opens with one sister judging the other’s spending."
+   ],
+   "originality": [
+    4,
+    "At 11 s, the highlighted result flips the question from who spends more dollars to who spends a bigger fraction, which I didn’t see coming."
+   ],
+   "visual": [
+    4,
+    "The empty meters at 6 s and the two-row flip at 11 s make it easy to see which windfall each group said it would spend a larger share of."
+   ]
+  },
+  "score": 65,
+  "unexplained": "The Reel asks which sister spends a bigger slice, but it never shows what either one decides to spend or what it costs. Jess’s list has no prices, the survey result doesn’t establish how either illustrative sister behaves, and the final “20%” agreement doesn’t say whether that’s a new plan or what they did with these winnings.",
+  "one_change": "Replace the generic “20% / Same” thread with a copyable text I could send my sister before a bonus lands: “Want to list what needs covering first, then pick a fun-money number from what’s left?” That would give me a way to offer help without sounding like I’m policing her spending."
+ },
+ "early_career": {
+  "at_2s": "I understood that two sisters won scratch-off jackpots worth one month and one year of pay: $8,000 versus $96,000. The big gap made me stop, but I didn't yet know what I was supposed to compare.",
+  "by_5s": "The 'same pay · same savings' chip popped up, then Jess, the bigger winner, told Kate, 'You'll blow yours.' Kate looked annoyed, and I wanted to see whether Jess would eat her words.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Mild amusement, then indifference: I liked Kate's comeback, but the last three seconds tell me to send it rather than give me a reason to. Sending it to my sister would feel like an unsolicited comment on how she handles money.",
+  "spine": {
+   "commit": "0 s — the two jackpots establish the comparison.",
+   "tension": "4.5 s — Jess teases Kate; at 6 s the empty meters sharpen the question to who spends a bigger share.",
+   "reveal": "11 s — the most comfortable fifth says it would spend a bigger share of the larger windfall, unlike most households.",
+   "mirror": "20 s — the sisters' text thread asks me to pick my own spending percentage before a windfall lands."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At 20 s, 'Before it lands: one number, the share we spend' maps directly onto a decision I'd face before an annual bonus hits."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0 s, the side-by-side $8,000 and $96,000 tickets make me compare the sisters before the narration finishes its first line."
+   ],
+   "retention": [
+    4,
+    "The 'same pay · same savings' chip at 3 s and Jess's 'You'll blow yours' at 4.5 s make me want to see which sister actually spends the bigger percentage."
+   ],
+   "payoff": [
+    3,
+    "The 11 s survey flip gives me a counterintuitive answer for one group, but at 15 s Jess's shopping list shows neither sister's spending share, so Kate's comeback lands before the story proves its point."
+   ],
+   "saveability": [
+    3,
+    "The 20 s text exchange gives me a rule I could use before a bonus, but it's simple enough to remember without saving the Reel."
+   ],
+   "shareability": [
+    1,
+    "The 25 s 'Send to Sis · has money coming' prompt names a recipient, but paired with 'You'll blow yours,' it makes the send feel like a warning about her spending."
+   ],
+   "originality": [
+    4,
+    "At 11 s, the contrast between most households and the most comfortable fifth makes this more surprising than the usual 'don't blow your windfall' advice."
+   ],
+   "visual": [
+    4,
+    "The empty 'share she'd spend' meters at 6 s help me see that the question is about percentages, not the obvious difference in dollars."
+   ]
+  },
+  "score": 65,
+  "unexplained": "The Reel asks which sister spends a bigger slice, but it never shows either sister's planned or final spending share. Equal pay and savings also don't establish that the fictional sisters belong to the study's most comfortable fifth, so the survey result can't settle their bet.",
+  "one_change": "Show both sisters' planned spending in dollars and percentages before they agree on a cap. That would give me a concrete reason to send it to a coworker ahead of bonus day: 'Try pricing out your list before you pick your bonus percentage.'"
+ }
+}

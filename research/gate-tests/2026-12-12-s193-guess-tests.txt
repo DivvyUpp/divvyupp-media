@@ -1,0 +1,27 @@
+2026-12-12-s193-windfall guess tests (PLAYBOOK Contrast-pair rule 9, a gate). Each reader is a fresh grader-model call (gpt-6.2-sol, Responses API via the session proxy, no other context); it saw only the opening line (and frame 0 where noted) plus: "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+Actual reveal: the most comfortable fifth of ~4,500 Italian households said they would spend a BIGGER share of a year's-pay windfall than a month's. A right guess names the year-pay sister / the bigger windfall.
+
+1. Pre-voice, draft opening (no question)
+   Opening: Kate wins a month's pay on a scratch-off. Her sister Jess wins a year's. Same pay, same savings.
+   Guess (low): I’d guess it’s the Florida lottery study: compared with smaller prizes, larger prizes delayed bankruptcy among financially distressed winners but didn’t reduce their overall chance of filing within five years. Suggestion: Offer winners financial counseling before they spend the windfall, so they can make a plan for debt and savings.
+   Verdict: WRONG -> pass (named a different lottery/bankruptcy study, not spend share)
+2. Pre-voice, opening + question (render-1 draft)
+   Opening: Kate wins a month's pay on a scratch-off. Her sister Jess wins a year's. Both well paid, both with savings. Who spends a bigger slice?
+   Guess (medium): Kate spends a bigger share of her winnings. The study found that people tend to spend a larger fraction of small windfalls than of large ones, even when they earn good money and have savings. Suggestion: If the goal is to boost consumer spending, try sending several smaller payments rather than one large lump sum.
+   Verdict: WRONG -> pass
+3. Render 1 final opening
+   Opening: Kate wins a month's pay on a scratch-off. Her sister Jess wins a year's. Both well off. "You'll blow yours," Jess teases. Who spends a bigger slice?
+   Guess (medium): Kate spends a bigger share of her winnings, even if Jess spends more in dollars. The study found that people spend a larger fraction of small windfalls than of large ones, even when they're financially comfortable. Suggestion: If the goal is to boost consumer spending, consider sending several smaller stimulus payments rather than one big lump sum.
+   Verdict: WRONG -> pass
+4. Gate 3 render 1: opening + frame 0
+   Opening: Kate wins a month's pay on a scratch-off. Her sister Jess wins a year's. Both well off.
+   Guess (medium): Lottery winners tended to spend a larger percentage of smaller prizes, even among well-off households. Kate would likely spend a bigger share of her prize, even if Jess spent more dollars. Suggestion: If the goal of a stimulus payment is to get people spending, consider smaller payments rather than one big lump sum.
+   Verdict: WRONG -> pass
+5. Fix round: final opening, before the voice
+   Opening: Kate wins a month's pay. Her sister Jess wins a year's. Who spends a bigger share?
+   Guess (medium): Kate spends a bigger share of her winnings. The study found that people tend to spend a larger fraction of a small windfall than of a large one, even if they spend more in absolute terms from the larger prize. Suggestion: If the goal is to boost consumer spending, consider sending several smaller payments instead of one large lump sum.
+   Verdict: WRONG -> pass
+6. Gate 3 render 2 (fix round): opening + frame 0
+   Opening: Kate wins a month's pay. Her sister Jess wins a year's. Who spends a bigger share?
+   Guess (medium): Kate spends a bigger share of her prize, though Jess may spend more dollars. The study likely found that people spend a larger fraction of smaller windfalls, even when they're financially comfortable. Suggestion: When you get a windfall, decide how much to save before you start spending, even if the amount feels small.
+   Verdict: WRONG -> pass

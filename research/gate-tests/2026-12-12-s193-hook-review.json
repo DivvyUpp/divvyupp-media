@@ -1,0 +1,178 @@
+{
+ "hooks": [
+  "1. Two sisters, same pay, both with savings: one wins a month's pay, the other inherits a year's. Who spends a bigger share?",
+  "2. Kate wins $8,000 on a scratch-off. Her sister Jess inherits $96,000. Same pay, same savings. Who blows more of it?",
+  "3. Two sisters, both comfortable. One gets a surprise worth a month's pay, the other a surprise worth a year's. One of them spends a much bigger share.",
+  "4. Same paycheck, same savings. Kate's surprise money: $8,000. Her sister Jess's: $96,000. Guess which sister spends a bigger slice.",
+  "5. Two sisters each get money they didn't see coming: a month's pay for one, a year's pay for the other. Only one sticks to her savings plan.",
+  "6. \"I'll save most of it,\" both sisters say. Kate's windfall is a month's pay. Jess's is a year's. Only one of them means it.",
+  "7. Two sisters, same salary. One gets $8,000 she didn't expect. The other gets $96,000. Which one spends the bigger percent?",
+  "8. Her sister inherits a year's pay. She wins a month's pay. Same income, same savings. Which of them spends a bigger share of it?"
+ ],
+ "persona_A": "34F, two-income couple ~$160K, ~$20K saved, sister just got a payout",
+ "persona_B": "29M, early career $118K, tax refund coming, younger sister",
+ "A": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does the sister who gets less feel like she can spend more of it?",
+    "about_at_2s": "Whether the size of a windfall changes how much of it you spend.",
+    "by_5s": "Put the two payouts side by side and show the same percentage coming out of both so I can see what we're comparing.",
+    "send_to": "my older sister, who just got the work payout"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Are they spending differently because of the amount, or because a scratch-off feels like fun money and an inheritance doesn't?",
+    "about_at_2s": "How lottery winners and people who inherit money treat it differently.",
+    "by_5s": "Show what each sister actually does with her first chunk of money instead of just calling it 'blowing it.'",
+    "send_to": "no one"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "What kind of surprise are we talking about?",
+    "about_at_2s": "A vague story about two sisters getting different amounts of money.",
+    "by_5s": "Swap 'a month's pay' and 'a year's pay' for dollar amounts and show one real spending decision.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Would I spend a bigger slice of $8,000 than $96,000?",
+    "about_at_2s": "Two people starting in the same financial spot and reacting to very different payouts.",
+    "by_5s": "Put a spent-versus-saved bar under each dollar amount and start filling in at least one of them.",
+    "send_to": "my partner, because we keep having this argument about tax refunds"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "What was the savings plan, and did they even have the same one?",
+    "about_at_2s": "One sister sticking to a budget and the other not.",
+    "by_5s": "Show the rule they planned to follow and the first choice that put one of them off track.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Which one says she'll save it and then starts making exceptions? Because that's us at refund time.",
+    "about_at_2s": "The gap between what you say you'll save and what you actually save when the money lands.",
+    "by_5s": "Cut from both saying 'I'll save most of it' to one moving money to savings and the other saying 'Okay, but first…'",
+    "send_to": "my partner, with 'this is us'"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Is it the $8,000 sister, even if the other one spends more dollars?",
+    "about_at_2s": "Who spends more of their payout proportionally, not who spends more cash.",
+    "by_5s": "Show dollars and percentages together so I don't have to do the math while I'm scrolling.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Wait, whose sister got which payout?",
+    "about_at_2s": "Inheritance versus prize money, though I'm still sorting out who got what.",
+    "by_5s": "Give each sister a name and pin her payout right under it in a split screen.",
+    "send_to": "no one"
+   }
+  ],
+  "top3": [
+   6,
+   4,
+   1
+  ]
+ },
+ "B": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Is it the size of the windfall or where it came from that makes her spend more?",
+    "about_at_2s": "Whether people treat lottery winnings differently from an inheritance.",
+    "by_5s": "Put WIN and INHERIT on two cards and turn the month's pay and year's pay into dollar amounts.",
+    "send_to": "My younger sister"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Does Kate blow a bigger percentage, or does Jess just spend more dollars?",
+    "about_at_2s": "A scratch-off winner versus someone who inherits a lot more money.",
+    "by_5s": "Show two bars scaled to 100%, with $8K and $96K above them, so I know what 'more' means.",
+    "send_to": "My younger sister"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "What kind of surprise are we talking about?",
+    "about_at_2s": "A generic comparison between getting a little extra money and getting a lot.",
+    "by_5s": "Replace 'surprise' with where each check came from and put actual dollar amounts next to them.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Would I spend a bigger chunk of $8K because it feels like a bonus?",
+    "about_at_2s": "How the size of a windfall changes the share you spend.",
+    "by_5s": "Turn the two dollar amounts into matching spent-versus-saved bars and start filling one in.",
+    "send_to": "My younger sister"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "What was the savings plan in the first place?",
+    "about_at_2s": "A story about one sister being better at saving than the other.",
+    "by_5s": "Show a specific savings target on screen and give me a first purchase that puts it at risk.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Which one says exactly what I say before my tax refund hits?",
+    "about_at_2s": "What people say they'll save versus what they actually spend.",
+    "by_5s": "Cut from the two 'I'll save most of it' bubbles to a running tally as the first purchase lands.",
+    "send_to": "My younger sister"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Does the $8K disappear faster because it feels easier to spend?",
+    "about_at_2s": "Whether a smaller windfall is easier to burn through, percentage-wise.",
+    "by_5s": "Show the same $1,000 purchase taking a visibly different bite out of each amount.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Wait, which sister won and which one inherited?",
+    "about_at_2s": "An inheritance versus a win, but I'm still sorting out who's who.",
+    "by_5s": "Put both sisters on screen at once with clear WINNER and INHERITOR labels and the amounts underneath.",
+    "send_to": "no one"
+   }
+  ],
+  "top3": [
+   2,
+   6,
+   4
+  ]
+ },
+ "v2_opening_check": {
+  "A": {
+   "verdict": "STOP",
+   "about_at_2s": "Two sisters got scratch-off windfalls: one a month's pay, the other a year's.",
+   "changed_by_5s": "A label says they're both well paid and have savings. Then Jess tells Kate, 'You'll blow yours,' and Kate looks annoyed.",
+   "waiting_on": "Does Kate actually spend a bigger share of her winnings than Jess does?",
+   "send_to": "My partner",
+   "why": "We argue about what to do with our tax refund, and I'm curious whether we'd treat it differently if it were a lot bigger."
+  },
+  "B": {
+   "verdict": "STOP",
+   "about_at_2s": "Two sisters win very different amounts on scratch-offs: one wins a month's pay, the other a year's.",
+   "changed_by_5s": "A label says both are well paid and have savings, then Jess tells Kate, 'You'll blow yours,' and Kate looks annoyed.",
+   "waiting_on": "Does Kate actually spend a bigger share of her winnings than Jess, or does the study find the opposite?",
+   "send_to": "My younger sister",
+   "why": "The teasing sounds like our texts, and with my tax refund coming, I'd ask her how much she thinks I'd spend."
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-12-s193-windfall",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "windfalls (spend share by windfall size)",
+ "note": "Study Reel S193. Andreolli, M. & Surico, P. (2026). 'Less Is More': Consumer Spending and the Size of Economic Stimulus Payments. American Economic Journal: Macroeconomics 18(1): 34-68, doi 10.1257/mac.20220169 (author copy https://lbsresearch.london.edu/id/eprint/4021/1/AndreolliSurico_LESSisMORE.pdf, read in full 2026-12-12). Italian Survey of Household Income and Wealth: 4,524 households answered both hypothetical questions: in 2010, how much of a surprise one-off gain worth one month of household income they would spend; in 2012, of one worth a year of it. Table 2 (tobit, by 2010 cash-on-hand decile = disposable income + financial wealth net of unsecured debt): month-sized share falls from 0.745 (decile I) to 0.270 (decile X); year-sized 0.36-0.43 across deciles; within-household difference (month minus year) +0.229 in decile I falling to +0.050 in decile VI (bottom 60% would spend more of the small gain), and -0.087 / -0.082 in deciles IX / X: for the top 20% by cash-on-hand the share is significantly HIGHER for the year-sized gain ('reaching values below -0.08 in the top quintile'). Authors' reading: non-essential wants (eating out, luxuries) that a big windfall unlocks. Limits: hypothetical answers, not real spending; Italy; the two questions were asked two years apart and only the year question names a one-year horizon. The sisters, the scratch-offs, $8,000/$96,000, 'a quarter' / 'a third' and the 20% are illustrative; the pick-your-share-first move is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "[quick pace] Kate wins a month's pay. Her sister Jess wins a year's. Who spends a bigger share?"
+  },
+  {
+   "text": "[quick pace] \"You'll blow yours,\" Jess teases. About forty-five hundred Italian households answered. The twist?"
+  },
+  {
+   "text": "[quick pace] The most comfortable fifth said they'd spend a bigger share of the year's than the month's."
+  },
+  {
+   "text": "[quick pace] Kate plans a quarter. Jess lists a kitchen, Japan, a car: a third! \"You said I'd blow mine!\""
+  },
+  {
+   "text": "[quick pace] Our tip: agree on one share before it lands. Send this to your sister."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.78
+ }
+}

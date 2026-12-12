@@ -1,0 +1,150 @@
+{
+ "house_rules": [
+  {
+   "rule": "Nonempty first frame and readable opening",
+   "verdict": "PASS",
+   "evidence": "At 0 s both sisters, both scratch-off cards, the windfall sizes and both unknown spending shares are already visible. The intentionally sharp first headline is not a static-title violation."
+  },
+  {
+   "rule": "Something new every 0.5–1 s, especially in the first 3 s",
+   "verdict": "FAIL",
+   "evidence": "The 0, 1, 2 and 3 s samples show headline progression and a card glint, but essentially the same card and character staging. The opening does not demonstrate the required visual beat cadence beyond the headline. The stills cannot establish what happens between samples."
+  },
+  {
+   "rule": "Word-timed headline and clean transitions",
+   "verdict": "PASS",
+   "evidence": "The 1–4.6, 6, 8.4, 12.5–16.5, 18–19.5, 22.8, 26.4 and 27.6 s samples show words sharpening or receiving orange highlights. At 18 s the incoming headline is mostly blurred, but the populated plans card remains readable. The visuals are consistent with the required Headline treatment; component use and exact per-word sync cannot be verified from stills."
+  },
+  {
+   "rule": "Safe zones, text fit and populated scene changes",
+   "verdict": "PASS",
+   "evidence": "No obvious clipping, text overflow, unsafe placement or empty body card in the supplied stills. The opening cards at 0–6 s, survey card at 8.4–16.5 s, plans at 18–22.8 s, tip at 24.6–26.4 s and share sheet at 27.6–29.6 s all carry content. The share copy wraps inside its card."
+  },
+  {
+   "rule": "Real UI and visible, itemized money changes",
+   "verdict": "FAIL",
+   "evidence": "The scratch-off cards and share sheet read as recognizable UI, but the 19.5–21.6 s plans use item pills and a single aggregate 'keeps' balance. They do not show each deduction as its own ledger line with a minus amount and the balance left after that item."
+  },
+  {
+   "rule": "True-scale bars and consistent color meaning",
+   "verdict": "FAIL",
+   "evidence": "The sampled bar lengths match the stated shares, including the equal 20% bars at 26.4 s. But Kate's near-black fill represents spending while Jess's orange fill represents the same thing. Near-black is reserved for kept or safe money."
+  },
+  {
+   "rule": "Character moods, illustration labels and visual polish",
+   "verdict": "PASS",
+   "evidence": "Expressions follow the tease, reversal and resolution. The fictional pair and plans are labeled, the pills and bubbles are legible, and no obvious emoji, green, equations or product pitch appear. Mood-change bounces cannot be verified from stills."
+  },
+  {
+   "rule": "Designed cover with hook and result inside the crop",
+   "verdict": "PASS",
+   "evidence": "The cover is a separate composition with both sisters, the question and the study direction within the y 300–1600 crop. Its abbreviated study wording needs the qualification noted below."
+  },
+  {
+   "rule": "Share-sheet ending, last-word tap and bottom citation",
+   "verdict": "FAIL",
+   "evidence": "The share sheet names 'Sis,' and the 28.8 s ripple aligns with 'sister' starting at 28.7 s. At 29.6 s the sheet says 'Sent' and includes the citation and caption chip, but those sit above the characters in the middle of the frame rather than at the bottom."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "About 4,500 Italian households answered",
+   "verdict": "OK",
+   "evidence": "4,524 households answered both hypothetical questions. The rounded count describes the paired survey sample, not the number of households in the top fifth. Keep the full-sample label distinct from the subgroup result, especially on the cover."
+  },
+  {
+   "claim": "The bottom 60% favored the month-sized gain; the top fifth favored the year-sized gain",
+   "verdict": "OK",
+   "evidence": "Both directions match the study row. These are groups ranked by cash on hand, defined as disposable income plus financial assets. The card should make clear that the same ranking applies to both rows; 'most comfortable' alone does not define it."
+  },
+  {
+   "claim": "Top fifth: 8+ cents more of each $1 for the year-sized gain",
+   "verdict": "OK",
+   "evidence": "The month-minus-year within-household gaps are −0.087 in decile IX and −0.082 in decile X, so both top deciles clear eight cents per dollar in the stated direction. This is not a claimed exact pooled estimate, and no single-decile spending share is shown as the whole group's."
+  },
+  {
+   "claim": "The study measured intended spending, not actual spending",
+   "verdict": "OK",
+   "evidence": "The narration says 'said they'd spend'; the survey card asks 'How much would you spend?' The cover uses only a survey label and result shorthand, and the share preview omits the month-sized comparator. Make both standalone surfaces explicit that respondents said they would spend a bigger share of the year-sized gain than of the month-sized gain."
+  },
+  {
+   "claim": "Illustrative wins of $8,000 for a month's pay and $96,000 for a year's pay",
+   "verdict": "OK",
+   "evidence": "$96,000 is 12 times $8,000. Both amounts are fictional stakes, not study figures."
+  },
+  {
+   "claim": "Kate plans to spend $2,000, a quarter, and keep $6,000",
+   "verdict": "OK",
+   "evidence": "$2,000 is 25% of $8,000 and leaves $6,000."
+  },
+  {
+   "claim": "Jess's kitchen, Japan trip and car total $32,000, a third of her win",
+   "verdict": "OK",
+   "evidence": "$18,000 + $9,000 + $5,000 = $32,000, exactly one third of $96,000. The kitchen alone leaves $78,000; the full list leaves $64,000."
+  },
+  {
+   "claim": "At the example 20% share, Kate spends $1,600 and keeps $6,400; Jess spends $19,200 and keeps $76,800",
+   "verdict": "OK",
+   "evidence": "Both calculations are correct. The card identifies 20% as an example and labels the recommendation 'Our tip, not the study's.'"
+  },
+  {
+   "claim": "Andreolli & Surico, 2026, AEJ: Macroeconomics",
+   "verdict": "OK",
+   "evidence": "The abbreviated end citation matches the supplied study row."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "Two-person opening with muted stakes and no revealed winner",
+   "verdict": "PASS",
+   "evidence": "Frame 0 shows Kate and Jess, paycheck-sized dollar stakes, the shared well-paid-with-savings premise and a question mark for each spending share. It does not reveal who spends the larger share."
+  },
+  {
+   "rule": "One spoken opening sentence names the pair and poses the contrast",
+   "verdict": "FAIL",
+   "evidence": "The spoken hook is split into two statements and a question. It lands the intended contrast by 4.6 s but does not meet the binding one-sentence opening rule."
+  },
+  {
+   "rule": "Recognizable pair, adult money cues and no series label",
+   "verdict": "PASS",
+   "evidence": "The pair are sisters, the opening uses pay and dollar amounts, and there is no named series or 'He vs She' label."
+  },
+  {
+   "rule": "Early rehook and middle rehook pay off",
+   "verdict": "PASS",
+   "evidence": "Jess's tease starts at 5.3 s and puts a prediction on the hook. 'The twist?' at 11.0–11.5 s renews it, with the bottom-60% row setting up the reversal. The study answers the question around 15–16 s; Jess's one-third versus Kate's one-quarter and Kate's callback pay off the tease."
+  },
+  {
+   "rule": "Study payoff with the evidence beside the result",
+   "verdict": "PASS",
+   "evidence": "The late survey card shows both subgroup directions alongside the Italy survey label, and the narration states the comparison as what respondents said they would spend. The sister figures are shown separately as illustrative."
+  },
+  {
+   "rule": "Concrete shared move and useful, non-insulting send",
+   "verdict": "PASS",
+   "evidence": "Agree on one spending share before the money lands. The example makes the move concrete without prescribing 20%, and the share sheet turns it into a suggestion to a sister who has money coming."
+  },
+  {
+   "rule": "25–30 s runtime and last-frame loop",
+   "verdict": "FAIL",
+   "evidence": "The stated 30.0 s runtime passes. The last supplied still at 29.6 s is a 'Sent' share sheet with citation and a different headline from frame 0. No loop transition is demonstrated in the supplied frames."
+  },
+  {
+   "rule": "Recorded blind guess tests at Gates 1, 2 and 3",
+   "verdict": "FAIL",
+   "evidence": "The row records a wrong Gate 1 guess at medium confidence, which passes that gate. It does not supply the final-line Create test or the Gate 3 opening-plus-frame-0 test. This review cannot substitute for either blind test because the result and study were provided."
+  }
+ ],
+ "payoff_comparison": {
+  "prefer": "OTHER",
+  "why": "Trying one shared account for shared bills gives a partner an immediate, low-commitment experiment for an expense they already handle together. Picking a windfall spending share is concrete too, but it is most useful when a windfall is imminent, and two sisters with separate money may have less reason to agree on the same percentage."
+ },
+ "must_fix": [
+  "Give the first three seconds a visible beat every 0.5–1 s beyond headline changes, without starting empty or telegraphing the winner.",
+  "Put the two sisters, their contrasting windfalls and the spending-share question in one spoken opening sentence. Obtain the required blind final-line and opening-plus-frame-0 tests before queueing; a correct guess fails the gate.",
+  "Clarify that both study groups are ranked by cash on hand (disposable income plus financial assets), and distinguish the approximately 4,500 paired respondents from the top-fifth subgroup. Make the hypothetical year-versus-month comparison explicit on the cover and share preview.",
+  "Show Jess's planned deductions one at a time with minus amounts and running balances, and use orange consistently for spending on both sisters' bars.",
+  "Move the post-tap citation and caption chip to the bottom safe area. Verify the actual last-frame-to-first-frame loop in the render and revise the transition if needed."
+ ],
+ "verdict": "FAIL"
+}

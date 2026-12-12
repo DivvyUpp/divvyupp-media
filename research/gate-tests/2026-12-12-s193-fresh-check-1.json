@@ -1,0 +1,127 @@
+{
+ "house_rules": [
+  {
+   "rule": "Designed cover and profile-grid crop",
+   "verdict": "FAIL",
+   "evidence": "The cover is a separate design with both the hook and the result, as required. But the character name pills and parts of the illustrations extend to roughly y=1635, below the cover's y=1600 limit."
+  },
+  {
+   "rule": "Opening cadence and no empty beats",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 is populated, and the sampled scene changes have content. But the cards and characters show no visible change across the 0, 1.5 and 3 s stills; only the headline changes. The opening does not demonstrate the required 0.5–1 s visual cadence. Sparse stills cannot rule out motion between samples."
+  },
+  {
+   "rule": "Word-timed Headline",
+   "verdict": "FAIL",
+   "evidence": "At 0 s the whole first sentence is already sharp, before the first spoken word at 0.2 s; at 1.5 s the highlight has changed, but the sentence was readable from the start. Later samples, including 3, 4.6, 6, 8.4, 10.5, 13, 22.8 and 27.2 s, show the intended progressive blur. The stills cannot verify which component was used."
+  },
+  {
+   "rule": "Safe zones, fit and phone readability",
+   "verdict": "FAIL",
+   "evidence": "No clear Reel safe-zone intrusion, clipped label or share-card overflow is visible in the supplied stills. The smaller study qualifiers at 10.5–15.6 s, illustration tags at 17.3–22.8 s, and citation and caption chip at 27.2–28.4 s are at or below roughly 15 px in the half-size stills. Enlarge them, especially the qualifiers needed to interpret the claim."
+  },
+  {
+   "rule": "UI, grid and card style",
+   "verdict": "FAIL",
+   "evidence": "The scratch-off cards, dialogue bubbles and share sheet look like distinct UI elements. The centered comfort pill at 4.6 s and the offset solid-orange study callout at 15.6 s do not follow the left-aligned chip treatment; the latter also puts a solid orange fill outside the headline. Move the result into the white evidence card and use orange text for emphasis."
+  },
+  {
+   "rule": "Money changes, true-scale bars and no equations",
+   "verdict": "FAIL",
+   "evidence": "The 17.3–22.8 s example shows the item costs and growing planned spend, but not each line's effect on the amount left. The settled quarter and third bars at 21.5–22.8 s and the equal 20% bars at 26 s appear correctly scaled. Jess's partial fill at 19.2 s is shorter than $18,000 out of $96,000; check that this is an in-progress animation, not its resting width. At 24.6 and 26 s the tip uses prohibited on-screen equations."
+  },
+  {
+   "rule": "Characters, illustration labels and prohibited elements",
+   "verdict": "PASS",
+   "evidence": "Both sisters remain visible, with expressions changing at the tease, reveal, comeback and resolution. The fictional setup is labelled and the example card repeats that distinction. No identifiable emoji, green treatment, named series or product pitch appears. Mood bounces cannot be verified from stills."
+  },
+  {
+   "rule": "Evidence at payoff and send sequence",
+   "verdict": "FAIL",
+   "evidence": "The evidence label remains beside the result at 15.6 s, but survey setup takes over at 10.5 s before the reveal. The 27.2 s share sheet names Sis and fits its contents; it reads Send at 27.2 s and Sent at 28.4 s. The stills do not establish a cursor ripple on the last word, and the citation and caption chip already appear at 27.2 s, before the tap."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "$8,000 for a month's pay and $96,000 for a year's pay",
+   "verdict": "OK",
+   "evidence": "The cover and opening cards present these as fictional stakes. $96,000 is 12 times $8,000; neither amount is presented as a measured payout."
+  },
+  {
+   "claim": "About 4,500 Italian households were asked; the same households answered both windfall questions",
+   "verdict": "OK",
+   "evidence": "4,524 households answered both questions. The rounded count is valid for the paired survey sample, not for either subgroup. The caption should preserve the two-year separation and different question horizons; the caption was not supplied."
+  },
+  {
+   "claim": "The top fifth said they would spend a bigger share of the year-sized gain; the bottom 60% favored the month-sized gain",
+   "verdict": "OK",
+   "evidence": "Both directions match the supplied study row, and the spoken top-fifth claim uses hypothetical wording. The result card names both subgroups, but the cover and payoff should distinguish the overall survey count from the subgroup behind each result. The share preview should retain 'top fifth' rather than broaden it to 'comfortable households.' No exact subgroup count is supplied."
+  },
+  {
+   "claim": "The study groups are ranked by 'income + savings'",
+   "verdict": "WRONG",
+   "evidence": "The ranking is by cash on hand: disposable income plus financial assets. 'Income + savings' is not the stated measure, and 'most comfortable' alone does not define it."
+  },
+  {
+   "claim": "The top fifth said they'd spend 8+ cents more of every $1",
+   "verdict": "OK",
+   "evidence": "Table 2 gives month-minus-year gaps of −0.087 and −0.082 in deciles IX and X. Both imply a year-sized spending share more than 8 percentage points higher. The rounded magnitude is supported by both deciles, not borrowed from one. Label it as an average difference in stated shares for the year-sized versus month-sized gain, not a claim about every household."
+  },
+  {
+   "claim": "Kate plans $2,000, a quarter; Jess lists $18,000, $9,000 and $5,000, totaling $32,000, a third",
+   "verdict": "OK",
+   "evidence": "$2,000 is one quarter of $8,000. The three items sum to $32,000, one third of $96,000. These figures are marked illustrative; no single-decile percentage is shown as the top-fifth result."
+  },
+  {
+   "claim": "The tip's 20% illustrations are $1,600 and $19,200; the citation year is 2026",
+   "verdict": "OK",
+   "evidence": "Both percentages calculate correctly, and the tip is explicitly not attributed to the study. Andreolli & Surico, 2026, and AEJ: Macroeconomics match the supplied citation."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "Two-person opening, stakes visible, ending hidden",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 shows both sisters, both dollar stakes and two unanswered shares, with adult pay cues. But the spoken opening starts with Kate alone, introduces Jess in a separate sentence, and does not ask the comparison until 7.9 s. The silent opening also withholds the shared well-off condition until 4.6 s."
+  },
+  {
+   "rule": "Early and middle rehooks paid off by the ending",
+   "verdict": "FAIL",
+   "evidence": "There is no spoken open question by about 5 s. Jess's tease starts at 5.5 s and the explicit question starts at 7.9 s. The middle moves from survey setup straight into the answer, rather than renewing the question. The top-fifth result and Kate's comeback do pay off the tease, but they do not replace the two required rehooks."
+  },
+  {
+   "rule": "Plain contrast and consistent terms",
+   "verdict": "FAIL",
+   "evidence": "The results card makes the month-versus-year reversal legible, and the final example compares a quarter with a third. But the hook asks about a 'slice' and the reveal and tip switch to 'share.' Use 'share' throughout and say explicitly that the top fifth chose a bigger share of the year's gain than of the month's gain."
+  },
+  {
+   "rule": "Recognizable pair and useful send",
+   "verdict": "PASS",
+   "evidence": "Sisters are a recognizable pair, the spoken send names the viewer's sister, and the share sheet asks 'Pick our share before the money lands?' It invites a joint decision rather than directing the tease at the recipient."
+  },
+  {
+   "rule": "Concrete move, duration and loop",
+   "verdict": "PASS",
+   "evidence": "Pick a spending share before the money lands and use the same share regardless of payout size. The move is labelled 'our tip, not the study's' and illustrated with 20%. The Reel is 29.4 s, and the last still returns to the opening setup."
+  },
+  {
+   "rule": "Blind guess-test gate",
+   "verdict": "FAIL",
+   "evidence": "The supplied row records a valid Gate 1 wrong-direction guess. It does not document the final-opening Create rerun or a Gate 3 test using only the final opening and frame 0. This checker has seen the result and cannot supply either blind verdict."
+  }
+ ],
+ "payoff_comparison": {
+  "prefer": "OTHER",
+  "why": "A shared account just for shared bills gives partners a specific decision to make together, and the tested intervention directly supports the suggestion. The windfall Reel has a surprising reversal and a useful prompt for a sister with money coming, but the survey did not test the proposed same-percentage rule."
+ },
+ "must_fix": [
+  "Rewrite the first spoken beat as one two-sister comparison that asks who spends a bigger share by about 5 s. Show the shared financial condition at frame 0 without revealing the answer. Add a distinct middle rehook before the result, and use 'share' throughout.",
+  "Restore progressive word timing on the opening headline and add visible changes to the opening UI or characters every 0.5–1 s. Verify motion and timing on the full render.",
+  "Reveal the reversal before the survey setup. At the result, separate the roughly 4,500 paired respondents from the top-fifth and bottom-60% findings, define cash on hand accurately, clarify the 8+ cents comparison, and retain the top-fifth qualifier in the share preview. Verify the caption includes the hypothetical design, two-year gap and differing horizons.",
+  "Move the cover's lower content inside y=1600, enlarge undersized qualifiers and end credits, and align the comfort and evidence callouts to the card grid.",
+  "Replace the tip's equals-sign equations with labelled example values. Show each planned allocation and what's left, and verify the settled fills and line-item dwell times in motion.",
+  "Show the cursor ripple on Send on the last spoken word, then bring in the citation and readable caption chip before the loop.",
+  "Record blind tests for the final spoken opening and for the opening plus frame 0, using fresh reviewers who have not seen the reveal. A correct direction at any confidence fails the gate."
+ ],
+ "verdict": "FAIL"
+}

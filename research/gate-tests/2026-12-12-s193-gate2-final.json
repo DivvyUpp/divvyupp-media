@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "This is us lol. You’d tell me not to blow it and then start pricing flights to Japan."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "This is us. You’d say I’d blow it and then start pricing flights to Japan 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "This is us lol. You’d tell me not to blow it and then start pricing flights to Japan."
+  },
+  {
+   "to": "my sister",
+   "message": "This is us. You’d say I’d blow it and then start pricing flights to Japan 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

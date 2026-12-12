@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "This is us. You’d tell me not to blow it and then start pricing flights to Japan 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "This is us lol. We'd be calling each other irresponsible while looking up flights to Japan."
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 63.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "This is us. You’d tell me not to blow it and then start pricing flights to Japan 😂"
+  },
+  {
+   "to": "my sister",
+   "message": "This is us lol. We'd be calling each other irresponsible while looking up flights to Japan."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "reaction",
+  "tell_someone"
+ ],
+ "instruction": 1.0
+}
