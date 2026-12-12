@@ -1,0 +1,34 @@
+Blind guess tests, research 2026-12-12 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader: one fresh grader-model call per pitch (research/experience-grader grader.call(text), MODEL gpt-6.2-sol unless GATE_MODEL is set, posted to the OpenAI Responses API through the session proxy; no tools, no other context). Command: cd research/experience-grader && OPENAI_API_KEY=proxy-injected python3 -I -c "import sys; sys.path.insert(0,'.'); import grader; print(grader.call(open(sys.argv[1]).read()))" <prompt-file>. Pitches P1-P5 = S193-S197 (research/gate-tests/2026-12-12-p2-pitches.md).
+
+Exact prompt = the opening line, a blank line, then:
+"It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+No study name, no result, no pair label. Openings state the scene and the stakes and leave the question implicit (no "who does better?").
+
+P1
+Opening: Two sisters, both well paid, both with savings in the bank. Out of nowhere, one gets a payout worth one month of her pay. The other gets one worth a full year of hers. Each decides how much of it to spend.
+Guess: The sister who got one month's pay spent a larger fraction of her windfall. The sister who got a year's pay saved a larger fraction, though she may still have spent more in dollars. Suggestion: If the goal is to boost near-term spending, smaller payouts may generate more spending per dollar than a single large lump sum. Confidence: medium
+
+P2
+Opening: Two couples got married the same summer in the same town, and both want a baby. In one, she and he both earn good salaries. In the other, he earns well and she earns little and plans to cut back once a baby comes. A few years on, only one of them is pushing a stroller.
+Guess: The couple with the high-earning husband and lower-earning wife was more likely to have a baby. The study found that the earnings a household stands to lose when a parent cuts back can matter as much as what the couple earns before having a child. Suggestion: Make it less costly for either parent to stay in the workforce after a birth, for example through affordable childcare and paid parental leave. Confidence: low
+
+P3
+Opening: Two sisters, same salary. One owes $4,000 on a credit card but keeps $5,000 in an emergency fund. The other owes nothing and has nothing saved. One of them lies awake worrying about money.
+Guess: The sister with no debt but no savings was more likely to lie awake worrying. The study found that having cash on hand for emergencies was associated with less financial stress, even among people carrying credit-card debt. Suggestion: Build or keep a modest emergency fund while paying down credit-card debt, rather than draining your savings to get the balance to zero. Confidence: medium
+
+P4
+Opening: Two college friends, now in their forties. She earns twice what he does but says she's never satisfied with her money. He earns a modest salary and says he's perfectly happy with his. Researchers followed people like them for years to see whose life got better.
+Guess: The researchers found that being satisfied with your income predicted later gains in life satisfaction better than the size of your paycheck did. Suggestion: Once your basic needs are met, spend less time comparing salaries and decide what 'enough' means for you. Confidence: low
+
+P5
+Opening: Two brothers live in the same city. One earns $45,000 at a steady job. The other earns $160,000 and works long hours. Both get the same free Sunday. One of them spends most of it bored.
+Guess: The study found that higher earners tended to spend more of their free time on active pursuits, like exercise or hobbies, and less on passive pastimes, like watching TV. My guess is that the lower-earning brother was the one who got bored. Suggestion: If your Sundays tend to feel boring, try planning one activity you enjoy, like a walk with a friend or time on a hobby, rather than leaving the whole day unplanned. Confidence: medium
+
+Verdicts:
+S193 (P1 Andreolli & Surico 2026, AEJ: Macro): actual = among the most comfortable fifth of about 4,500 Italian households, the share they said they'd spend was HIGHER for a year's-income windfall than for a month's (gap below -0.08 in the top quintile; top decile would spend 0.27 of the month-sized gain); the bottom 60% show the reverse. Reader said the month-pay sister spends the larger fraction (medium) -> WRONG -> PASS.
+S194 (P2 Gil-Hernández et al. 2026, ESR): actual = couples where both earn high incomes were the most likely to have a first child (yearly predicted probability 0.19 vs about 0.15 for mixed couples, 0.12 for low-low; 161,948 married couples, Tuscany). Reader said the high-earning-husband couple (low) -> WRONG -> PASS (guess test only; Gate 1 then failed on the Stranger Test, see pitch file).
+S195 (P3 Sobolev 2026, JBEF): actual = co-holding card debt with emergency savings went with lower stress than having neither; with insufficient savings, higher. Reader said the no-debt, no-savings sister worries more because emergency cash lowers stress even with card debt (medium) -> RIGHT -> FAIL.
+S196 (P4 Oh 2025, JPSP): actual = starting financial satisfaction went with better well-being at the start (d = 1.54) but did not predict changes in well-being; starting income did not go with starting well-being but predicted more positive trajectories (d = .40). Reader said satisfaction predicted later gains better than income (low) -> WRONG (the reverse) -> PASS.
+S197 (P5 Pirla et al. 2025, J. Econ. Psych.): actual = lower income went with more daily boredom (WHO SAGE: 1 SD more income, 2.83 points less likely to be bored much of the previous day, base 10.1%). Reader said the lower-earning brother was the bored one (medium) -> RIGHT -> FAIL.
+
+Run note: 3 of 5 guessed wrong, and no paper was recognised (no author, design or number was named). Recent papers stopped the recall. The three wrong guesses came where the result runs against a folk rule the reader states with confidence: small windfalls get spent, contentment beats income, the traditional couple has the baby. The two right guesses were results that match common sense (an emergency fund calms you; low income is boring). Across 2026-12-11 (1 of 15) and today's two passes (0 of 4, then 3 of 5): 4 of 24 got past the reader. All three of today's survivors were published from mid-2025 on (no press check was run).
