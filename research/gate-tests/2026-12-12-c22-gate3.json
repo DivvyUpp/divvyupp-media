@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 38.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who asked how I budget for dinners out",
+    "message": "This is what I meant the other day—one pricey dinner doesn’t have to blow the budget. You just recalc what’s left per day."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who asked how I budget for dinners out",
+    "message": "This is what I meant—one pricey dinner took her from $30 to about $27 a day, not straight to ‘guess I’m staying home.’"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 46.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend who asked how I budget for dinners out",
+   "message": "This is what I meant the other day—one pricey dinner doesn’t have to blow the budget. You just recalc what’s left per day."
+  },
+  {
+   "to": "My friend who asked how I budget for dinners out",
+   "message": "This is what I meant—one pricey dinner took her from $30 to about $27 a day, not straight to ‘guess I’m staying home.’"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 4.0
+}

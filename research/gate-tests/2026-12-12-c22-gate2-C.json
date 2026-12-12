@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s on the fence about dinner Saturday",
+    "message": "The $30 to $27 part surprised me. Still down for Saturday, or should we pick somewhere cheaper?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who's on the fence about Saturday dinner",
+    "message": "The $30 to $27 bit surprised me. We could also just pick somewhere cheaper Saturday?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who’s on the fence about dinner Saturday",
+   "message": "The $30 to $27 part surprised me. Still down for Saturday, or should we pick somewhere cheaper?"
+  },
+  {
+   "to": "a friend who's on the fence about Saturday dinner",
+   "message": "The $30 to $27 bit surprised me. We could also just pick somewhere cheaper Saturday?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "tell_someone",
+  "reaction"
+ ],
+ "instruction": 4.0
+}

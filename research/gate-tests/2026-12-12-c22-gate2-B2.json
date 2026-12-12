@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 45.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s on the fence about Saturday dinner",
+    "message": "The $90 dinner dropping her daily budget by only $3 surprised me. Also, we can just pick somewhere cheaper Saturday."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "a friend who's on the fence about Saturday dinner because of money",
+    "message": "The $3-a-day part got me. Still $90, but I never thought to look at it that way."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who’s on the fence about Saturday dinner",
+   "message": "The $90 dinner dropping her daily budget by only $3 surprised me. Also, we can just pick somewhere cheaper Saturday."
+  },
+  {
+   "to": "a friend who's on the fence about Saturday dinner because of money",
+   "message": "The $3-a-day part got me. Still $90, but I never thought to look at it that way."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "tell_someone"
+ ],
+ "instruction": 4.0
+}

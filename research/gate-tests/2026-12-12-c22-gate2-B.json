@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 35.7,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who also gets surprised by how little money is left halfway through the month",
+    "message": "The $90 dinner turning into $3 less per day actually made this click for me."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who's on the fence about Saturday dinner",
+    "message": "The $90 dinner dropping her daily budget by $3 was not what I expected. Kinda useful for Saturday?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "A friend who also gets surprised by how little money is left halfway through the month",
+   "message": "The $90 dinner turning into $3 less per day actually made this click for me."
+  },
+  {
+   "to": "A friend who's on the fence about Saturday dinner",
+   "message": "The $90 dinner dropping her daily budget by $3 was not what I expected. Kinda useful for Saturday?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "tell_someone"
+ ],
+ "instruction": 4.0
+}

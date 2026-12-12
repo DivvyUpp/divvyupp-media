@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-12-c22-rolling-budget",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.25,
+ "note": "Content-playbook concept 22, 'Why your monthly budget fails' (calc; illustrative numbers), Artifact format. The Rolling Spending Calculator: 1 the month's spending budget $2,000; 2 minus what's spent ($1,400 by day 10 of a 30-day month) = $600 left; 3 divide by the days left (20) = $30 a day, redo it after every spend. Rehook: the old $67 a day ($2,000 / 30) runs the $600 out on the 19th (days 11-18 = $536, $64 left on day 19). Redo after a spend: a $90 birthday dinner, if that is all she spends Saturday, leaves $510 for the other 19 days = $26.84, about $27. Scene: Lena about to skip Jo's birthday dinner. Hooks: both personas stopped on #1, #2, #5, #7. Gate 2: A 30.0 fail, B 35.7 borderline, B2 45.8 pass (rewrite at conflict/reaction), C 44.3 pass (cold-review fixes: 'spending budget', the $30 -> $27 trade-off instead of 'costs $3 a day'). Fix round after fresh check 1 (71/100, preferred S10): Jo names the fixed $67 a day as the problem; 'what a fixed daily number skips'; below-zero rule; the playbook's share line; send line to whoever shares your budget.",
+ "scenes": [
+  {
+   "text": "[concerned] Lena's about to skip Jo's birthday dinner. \"I can't. It's the tenth, and I've blown fourteen hundred of my two-thousand spending budget.\""
+  },
+  {
+   "text": "[playful, fast] Jo texts back: \"Your sixty-seven a day is the problem. Do this.\""
+  },
+  {
+   "text": "[curious, fast] Three steps that redo your budget every time you spend. Step three is what a fixed daily number skips."
+  },
+  {
+   "text": "[upbeat, fast] One: the month, two thousand. Two: minus what's spent. Six hundred left."
+  },
+  {
+   "text": "[serious, fast] Sixty-seven a day? It's gone on the nineteenth."
+  },
+  {
+   "text": "[upbeat, fast] Three: divide by the days left. Twenty days, thirty a day. Redo it after every spend. Below zero? Stop and redo it."
+  },
+  {
+   "text": "[fast] Dinner's ninety. So the other nineteen days drop from thirty to about twenty-seven."
+  },
+  {
+   "text": "[happy, surprised] \"Thirty to twenty-seven? I'm in.\""
+  },
+  {
+   "text": "[warm, fast] You don't need a perfect month. You need a budget that adjusts. Send this to whoever shares your budget."
+  }
+ ]
+}

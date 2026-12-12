@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 30.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 1,
+   "sender_look": 2,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 4,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who’s on the fence about Saturday dinner",
+    "message": "This made me think of Saturday. I like the idea, but wait—wouldn’t the $90 dinner take her from $30 to $25.50 a day, not $27?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "nobody",
+   "message": ""
+  },
+  {
+   "to": "My friend who’s on the fence about Saturday dinner",
+   "message": "This made me think of Saturday. I like the idea, but wait—wouldn’t the $90 dinner take her from $30 to $25.50 a day, not $27?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "tell_someone"
+ ],
+ "instruction": 4.0
+}

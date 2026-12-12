@@ -1,0 +1,53 @@
+{
+ "house_rules": {
+  "playbook_fidelity": "fail: The dinner story replaces the direct $2,000 monthly-budget hook, the original daily allowance arrives late instead of setting up the overspend, the negative-balance branch is missing, and the prescribed share takeaway is replaced by a Saturday-specific CTA.",
+  "timing": "fail: 47.5 seconds is 4.5 seconds over the upper end of the 40\u201343 second guide.",
+  "opening_and_visual_cadence": "fail: The opening is populated, but at 0 and 1.5 seconds the sampled body composition is essentially unchanged. The required 0.5\u20131 second cadence is not demonstrated by the supplied samples.",
+  "word_timed_headline": "fail: Later frames show the intended blur-to-sharp progression and orange highlights, but the entire first sentence is already sharp at 0 seconds, before the first word at 0.3 seconds. The render alone cannot verify which component was used.",
+  "card_number_sync": "fail: The calculator shows $2,000 at 19 seconds before the amount starts at 19.1 seconds; the \u2212$1,400 row is visible at 21 seconds before the spoken subtraction instruction has finished. The step badges also appear together as placeholders before the numbered steps are spoken.",
+  "real_ui_and_chart_scale": "pass: The text thread, calendar, balance bar, ledger and share sheet look like UI. The completed budget bar shows the correct 70/30 split; the partially drawn bar at 21 seconds is an animation state, not the final scale.",
+  "plain_contrast_and_terminology": "fail: The old $67 and new $30 are visible, but the narration does not plainly contrast a fixed daily allowance with a rolling one. Saying a daily budget skips step three is broader than the example supports.",
+  "characters_and_opening_fit": "pass: Lena is the single focal character; Jo appears through a text thread rather than a two-character introduction. Lena's expressions follow the story. The sampled frames cannot verify the bounce timing.",
+  "card_style_and_polish": "fail: The final dinner inset is dark rather than the prescribed white card, and several remaining or safe amounts are orange rather than ink. No green, emoji or visible text overflow in the sampled frames.",
+  "grid_and_safe_zones": "pass: Sampled video content stays inside the vertical safe area and the lower right limit at half scale. Main cards are consistently left-aligned.",
+  "visible_money_changes": "fail: The dinner has a visible \u2212$90 row and a $510 result, but the fixed-allowance countdown changes balances without showing the individual deductions. At 38.5 seconds the ledger also labels $30 as the amount for each of the other 19 days after showing $510 left.",
+  "no_empty_beats": "fail: At 13 and 15 seconds the calculator enters with three placeholders but no populated first row.",
+  "designed_cover": "pass: The separate cover communicates the dinner dilemma and the revised daily amount, with key content inside the profile crop. The cover should still label $27 as approximate and restore the concept's monthly-budget angle.",
+  "send_ending": "fail: The named Sam share sheet fits and changes from Send at 45.5 seconds to Sent at 47.2 seconds, but the sampled frames do not show the required cursor tap on the last word. No study citation is needed for illustrative arithmetic.",
+  "illustration_and_content_restrictions": "pass: The example is labeled illustrative, the calculator works without an app, and there are no on-screen equations, product pitches, minimum-payment advice, guarantees, refund or subscription claims, or competitor names."
+ },
+ "numbers": "Three steps are present. In the illustrative 30-day month, $2,000 divided by 30 is $66.666\u2026, so the starting allowance is about $67, not exactly $67. By the end of day 10, $2,000 less $1,400 leaves $600, with 20 days left (days 11\u201330). The completed budget bar correctly shows 70% spent and 30% left. At a fixed $67, four deductions leave $332 at the start of day 15 and eight leave $64 at the start of day 19. The money runs out on day 19: $0 is valid as an available-spending floor after using the last $64; taking a full ninth $67 would put the budget $3 over. Days 20\u201330 are the 11 subsequent days with no allowance. The rolling amount is exactly $30 per day before dinner. Booking $90 as the entire spend for one of the 20 days leaves $510 for the other 19, or $26.842105\u2026 per day: $26.84 to cents, about $27 in narration. WRONG at 38.5 seconds: the ledger simultaneously shows $510 for the other 19 days and '$30' for each of those days. $30 is the prior rate, not the revised one. The 40.5-second frame corrects it, but does not erase the wrong frame. The cover and closing quote should retain 'about' before $27; spending exactly $27 on each of 19 days would use $513.",
+ "score_v2": {
+  "hook": 9,
+  "explicit_promise": 9,
+  "open_loop": 8,
+  "progressive_value": 7,
+  "final_reveal": 12,
+  "payoff_artifact": 14,
+  "shareability": 6,
+  "credibility": 6,
+  "total": 71
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: At 12.5 seconds the narration explicitly promises three steps that redo your budget every time you spend.",
+  "final_step_new_info": "pass: Dividing the remaining money by the remaining days turns the balance into a new daily allowance; the dinner example demonstrates another recalculation.",
+  "payoff_delivers_promise": "fail: The positive-balance walkthrough works, but the every-spend method omits the required case where a purchase exhausts or exceeds the budget.",
+  "standalone_screenshot": "pass: The final calculator card names the tool, lists the three operations and inputs, says when to recalculate, and shows the dinner result without requiring narration or an app. It is usable on its own for the positive-balance case shown.",
+  "claims_verified": "fail: The 38.5-second ledger has a contradictory daily amount, and the claim that a daily budget skips step three is supported only for the fixed daily budget illustrated here."
+ },
+ "payoff_pick": "S10",
+ "payoff_why": "I'd save this Reel's calculator, but I'd send S10. A shared account just for shared bills gives the recipient one clear proposal to discuss. 'Run this before you bail?' can read as pressure to attend rather than help with a spending decision. This is a preference about the payoff and CTA, not independent verification of S10's study claims.",
+ "must_fix": [
+  "Restore the concept as written: lead with the $2,000 monthly-budget risk, introduce about $67 a day before the day-10 overspend, and say plainly why the fixed number needs to change. Use the prescribed share takeaway: 'You don't need a perfect month. You need a budget that adjusts.'",
+  "Add the required zero/negative-balance instruction to the spoken payoff and screenshot: show $0 of discretionary allowance and report any overspend separately.",
+  "Remove the false intermediate ledger state. Keep $30 explicitly labeled as the prior allowance, then show $26.84 as the new allowance for the other 19 days. Preserve 'about' wherever $27 is used and identify Saturday as one of the 20 days being allocated.",
+  "Show the dated deductions and balances in the fixed-rate countdown. Make clear that day 19 has only $64 available, not another full $67.",
+  "Bring the cut to 40\u201343 seconds, fix the opening headline and number cues, give the calculator a populated first row on entry, use the prescribed white-card styling, and verify the first-three-second visual cadence and last-word Send tap in the full render.",
+  "Retest the revised payoff and share copy against S10; the current cut loses the required send comparison."
+ ],
+ "nice_to_have": [
+  "Blind guess, informational only: before the reveal, I'd expect a lower daily cap; I would not yet know the method uses the remaining days and repeats after each purchase.",
+  "Give the completed calculator a clean hold before the share sheet appears so viewers can screenshot just the tool."
+ ],
+ "verdict": "FAIL"
+}

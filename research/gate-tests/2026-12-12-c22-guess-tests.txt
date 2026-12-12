@@ -1,0 +1,14 @@
+Guess tests for 2026-12-12-c22-rolling-budget (information only for the Artifact format; fresh grader-model calls, never shown the script)
+
+1. Before the voice, opening line only:
+"Lena's about to skip Jo's birthday dinner. 'I can't. It's the tenth, and I've blown fourteen hundred of my two-thousand spending budget.'"
+Guess: Most of the $1,400 went to bills due early in the month, so being 70% through her budget on the tenth doesn’t mean she’s overspending. The suggestion is to subtract upcoming bills before deciding what she can afford.
+Decision: Lena goes to Jo’s birthday dinner and sets a spending limit for the night.
+Confidence: low
+Verdict: right that she goes; wrong on the mechanism (bills due early, not a rolling daily number).
+
+2. Gate 3, opening line + frame 0 (fix-round render):
+Guess: The twist is that most of the $1,400 went to expenses that come due early in the month, so spending 70% by day 10 doesn't mean she's on track to run out. The suggestion is to budget for what's still ahead rather than judge spending by the date.
+Decision: She checks what the remaining $600 needs to cover, sees that the $90 dinner fits, and tells Jo she's coming.
+Confidence: medium
+Verdict: right on the decision (the $90 fits the $600, she goes) and close on "budget for what's ahead"; missed the divide-by-days-left step, the $67 run-out and the $30 -> $26.84 reset.

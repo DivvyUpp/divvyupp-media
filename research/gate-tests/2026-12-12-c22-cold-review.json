@@ -1,0 +1,197 @@
+{
+ "couple": {
+  "at_2s": "I see a $90 birthday invite, an immediate \u201cI can\u2019t,\u201d and $1,400 already spent by the 10th. I\u2019d stop because I want to know whether Lena actually can\u2019t afford dinner or just panicked at the balance.",
+  "by_5s": "A three-step calculator drops in with the rows still blank. Step 3 is flagged as \u201cthe one daily budgets skip,\u201d so I\u2019m waiting to see what it changes about the dinner decision.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s: Lena\u2019s \u201cI can\u2019t\u201d makes the $90 dinner the decision I\u2019m watching for.",
+   "tension": "5s: The blank third step hints at a way to rethink dinner; at 15s, her old $67-a-day plan runs out on the 19th.",
+   "reveal": "20s: $600 over 20 days gives her a new $30 daily allowance; at 25s, the dinner calculation shows what she\u2019d have left.",
+   "mirror": "30s: Lena asks whether saying yes means giving up about $3 a day, then texts \u201cI\u2019m in.\u201d That\u2019s the trade-off I\u2019d want my partner and me to talk about."
+  },
+  "unexplained": "The story ends with Lena accepting, but the calculation never explains that $90 is being treated as all of Saturday\u2019s spending. The roughly $3 is the drop in her allowance on each of the other 19 days, not the cost of dinner. And $27 is rounded up from $510 \u00f7 19, so it doesn\u2019t quite work as a daily cap.",
+  "would_save": "Yes. I\u2019d screenshot the finished three-step card at 33s so we can recalculate our daily allowance after a big expense, though I wouldn\u2019t copy the rounded $27 as a hard cap.",
+  "send_to": "My partner, while we\u2019re deciding whether to keep our Saturday dinner reservation.",
+  "dm": "Before we cancel Saturday, let\u2019s plug in the bill and see what we\u2019d have per day afterward.",
+  "ending_emotion": "Relieved that Lena gets to go, then a little skeptical when the final card repeats $27 as if it were exact.",
+  "sender_look": "Practical and collaborative: I\u2019m proposing a way to make the decision together, not asking my partner to defend what we already spent.",
+  "scores": {
+   "relevance": 5,
+   "scroll_stop": 4,
+   "retention": 4,
+   "payoff": 3,
+   "saveability": 3,
+   "shareability": 3,
+   "originality": 3,
+   "visual": 4
+  },
+  "evidence": {
+   "relevance": "At 0s, \u201cSpent so far: $1,400 of $2,000 \u00b7 day 10\u201d puts a familiar problem on screen: we set a monthly budget and still don\u2019t know whether we can say yes to Saturday.",
+   "scroll_stop": "At 0s, the $90 invite and Lena\u2019s \u201cI can\u2019t\u201d are both visible, so there\u2019s a decision to care about before the narration explains the budget.",
+   "retention": "At 5s, the blank third row labeled \u201cthe one daily budgets skip\u201d gives me a specific reason to wait: I want to see whether that step changes Lena\u2019s answer.",
+   "payoff": "At 30s, \u201cI\u2019m in\u201d resolves the RSVP, but \u201cSaturday costs me $3 a day?\u201d muddles the difference between the $90 bill and the roughly $3 reduction in her other days\u2019 allowance.",
+   "saveability": "At 33s, the held card is easy to screenshot and reuse, but its headline example rounds $510 over 19 days up to $27, which would overspend the remaining budget.",
+   "shareability": "At 33s, \u201cRun this before you bail?\u201d gives me a reason to send it to my partner before we cancel our reservation, though the misleading $3 line leaves me with a caveat to explain.",
+   "originality": "At 25s, converting a dinner bill into a change in the remaining daily allowance is a fresher angle than just showing a budget balance.",
+   "visual": "At 15s, the day tiles fill through the 19th and leave 11 empty, making the consequence of sticking with $67 a day visible without another explanation."
+  },
+  "total": 73,
+  "fix": "Replace the \u201cSaturday costs me $3 a day?\u201d punchline with the actual trade-off, spoken and on the final card: \u201cIf dinner is all I spend Saturday, I\u2019ll have $26.84 a day for the other 19 days instead of $30. I\u2019m in.\u201d"
+ },
+ "high_earner": {
+  "at_2s": "Lena is about to turn down a $90 birthday dinner. It's only day 10 and she's already spent $1,400 of her $2,000 budget. I want to know whether she actually has to bail.",
+  "by_5s": "The text exchange gives way to a three-step calculator, with step three flagged as the one daily budgets skip. Now I'm waiting to see whether that step changes her RSVP.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s: Lena replies 'I can't' to Jo's $90 birthday dinner invite.",
+   "tension": "15s: The old $67-a-day pace runs her out of money on day 19.",
+   "reveal": "20s: Dividing by the days left gives her $30 a day; at 25s, the dinner example shows what saying yes would leave her.",
+   "mirror": "33s: 'Share to Sam \u00b7 bailing on Saturday' makes me think of the friend who just said they might skip our dinner."
+  },
+  "unexplained": "The RSVP story ends at 30s with 'I'm in.' The math leaves one condition unstated: the $510 covers 19 days only if Saturday's $90 is her entire budgeted spend for that day, not just the dinner bill. Also, $27 is a rounded figure; spending $27 on each of the 19 days would put her $3 over.",
+  "would_save": "Yes. I'd screenshot the 33s card so I can redo the calculation after a big expense instead of guessing what I can spend for the rest of the month.",
+  "send_to": "Alex, my coworker who said he might skip Maya's birthday dinner because he'd already overspent this month.",
+  "dm": "Before you decide about Maya's dinner, jump to 25s. This shows how to check what saying yes would leave you per day.",
+  "ending_emotion": "Relief, with a little satisfaction: she gets to say yes, and I can see the trade-off rather than just hoping it'll work out.",
+  "sender_look": "Helpful, not confessional: I'm giving Alex a way to make his own call, not telling him he can afford dinner.",
+  "scores": {
+   "relevance": 4,
+   "scroll_stop": 4,
+   "retention": 4,
+   "payoff": 3,
+   "saveability": 4,
+   "shareability": 4,
+   "originality": 3,
+   "visual": 4
+  },
+  "evidence": {
+   "relevance": "At 0s, 'Spent so far: $1,400 of $2,000 \u00b7 day 10' puts a familiar problem on screen: I've already spent most of my budget and still have plans I care about.",
+   "scroll_stop": "At 0s, 'Birthday dinner Saturday? About $90' and the instant 'I can't' give me a decision I want to check against the numbers.",
+   "retention": "At 5s, 'the one daily budgets skip' gives me a specific reason to wait: I want to see what the missing step does to that RSVP.",
+   "payoff": "At 25\u201330s, '$27 a day' earns Lena's 'I'm in,' but the ledger never says that the $90 has to cover all of Saturday's budgeted spending for the 19-day math to work.",
+   "saveability": "At 33s, the held three-step card is a screenshot I could use with my own balance and days left.",
+   "shareability": "At 25s, the dinner ledger shows the exact trade-off Alex is trying to work out, so I can send it without making the conversation about my own finances.",
+   "originality": "At 30s, 'Saturday costs me $3 a day?' makes familiar division feel fresh by reframing the bill as a change to the rest of the month's spending.",
+   "visual": "At 15s, watching the balance hit $0 on day 19 while 11 tiles stay empty shows why the old daily number fails before the calculator gives me a new one."
+  },
+  "total": 75,
+  "fix": "Rewrite the 25s ledger as a complete spending plan: '$90 total Saturday \u2192 $510 for the other 19 days \u2192 $26.84/day.' I'd be more comfortable sending it if Alex couldn't mistake the dinner bill for the only number he needs to count."
+ },
+ "single_income": {
+  "at_2s": "Lena is about to turn down a $90 birthday dinner. It's only day 10 and she's already spent $1,400 of her $2,000 budget. I want to know whether she actually has to bail.",
+  "by_5s": "A three-step calculator drops in where I was looking at the texts and the calendar. Step three is flagged as the one my usual daily budget might be missing.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s: The $90 invite and Lena's immediate 'I can't' make me want to see whether the numbers back her up.",
+   "tension": "15s: Her old $67-a-day plan runs out on day 19, with 11 days still on the calendar.",
+   "reveal": "20s: Recalculate from the money and days actually left; at 25s I see what that does to the dinner decision.",
+   "mirror": "33s: The finished card and 'Run this before you bail?' prompt make me think of a friend who's weighing an actual Saturday plan."
+  },
+  "unexplained": "I know why Lena wants to skip and how the RSVP ends: she texts 'I'm in' at 30s. But the Reel never establishes why $27 a day is enough for her, or what happened to the twentieth day when the dinner is on Saturday. Comparing $600 over 20 days with $510 over 19 shows two different daily caps; it doesn't establish that dinner itself costs her $3 a day.",
+  "would_save": "Yes. I'd screenshot the final card so I can divide what's left by the days left after an unplanned spend, instead of sticking to the daily number I set at the start of the month.",
+  "send_to": "My friend Sam, who texted that she might skip our Saturday dinner because this month is tight.",
+  "dm": "Before you RSVP, this shows how to check what dinner would leave you for the rest of the month. If it's too tight, let's pick somewhere cheaper.",
+  "ending_emotion": "Relief when Lena texts 'I'm in,' tempered by wondering whether $27 a day actually works for her.",
+  "sender_look": "I'd look like a friend offering a way to check the numbers and an easy out, not someone telling Sam she can afford dinner.",
+  "scores": {
+   "relevance": 4,
+   "scroll_stop": 4,
+   "retention": 4,
+   "payoff": 3,
+   "saveability": 4,
+   "shareability": 4,
+   "originality": 3,
+   "visual": 4
+  },
+  "evidence": {
+   "relevance": "At 0s, '$1,400 of $2,000 \u00b7 day 10' next to a $90 birthday invite nails a choice I recognize: there's money left, but it has to last.",
+   "scroll_stop": "At 0s, 'Birthday dinner Saturday? About $90' and 'I can't' give me a decision to care about before the budget lesson starts.",
+   "retention": "At 5s, the empty third row labeled 'the one daily budgets skip' gives me a specific answer to wait for while Lena's RSVP is still open.",
+   "payoff": "At 25\u201330s, '$27 a day' and 'I'm in' resolve the RSVP, but 'Saturday costs me $3 a day?' treats two caps calculated over different numbers of days as the cost of dinner.",
+   "saveability": "At 33s, the held calculator card gives me a screenshot I can reuse with my own balance and days remaining.",
+   "shareability": "At 33s, 'Run this before you bail?' gives me a reason to send it to Sam while she is still deciding, not just because we both find money stressful.",
+   "originality": "At 20s, 'Redo it after every spend' turns familiar division into a useful habit, though the math itself isn't new.",
+   "visual": "At 15s, the tiles filling as the $600 ticks down to zero let me see exactly why the old $67 cap fails."
+  },
+  "total": 75,
+  "fix": "Replace the $3-a-day punchline with a same-window affordability check: once Saturday spending is settled, show what Lena needs for the same 19 remaining days and whether the $510 left covers it, so her 'I'm in' feels earned."
+ },
+ "parent": {
+  "at_2s": "Jo's birthday dinner is about $90. Lena is already saying no because she's spent $1,400 of her $2,000 by the tenth. I'd stop to see whether she really has to bail.",
+  "by_5s": "The dinner text gives way to a three-step calculator. Step three is flagged as the one daily budgets skip, but it's still blank. I want to see whether it gets Lena to dinner.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s \u2014 Lena's \u2018I can't\u2019 makes me want to know if the $90 dinner is really off the table.",
+   "tension": "15s \u2014 The old $67-a-day budget hits zero with 11 days still on the calendar.",
+   "reveal": "25s \u2014 The ledger shows $510 left after dinner and about $27 a day for the other 19 days.",
+   "mirror": "33s \u2014 \u2018Run this before you bail?\u2019 makes me think of a friend who's about to back out of our Saturday plans."
+  },
+  "unexplained": "I never learn whether the $600 is actually free to spend or still has to cover bills or childcare. The ledger also drops from 20 days to 19 without saying that the $90 has to be all of Saturday's spending for that comparison to hold. Lena does RSVP, so the dinner decision itself isn't left hanging.",
+  "would_save": "Yes \u2014 I'd screenshot the three-step card to redo my daily amount after a big expense, using only the money left after bills are set aside.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Brief relief when Lena says she's in, then hesitation: \u2018$3 a day\u2019 sounds like the dinner got cheaper, when what got smaller was her budget for the other days.",
+  "sender_look": "I'd worry I looked like I was nudging a friend to spend $90 instead of taking their money concerns seriously.",
+  "scores": {
+   "relevance": 4,
+   "scroll_stop": 4,
+   "retention": 4,
+   "payoff": 3,
+   "saveability": 4,
+   "shareability": 2,
+   "originality": 3,
+   "visual": 5
+  },
+  "evidence": {
+   "relevance": "At 0s, \u2018$1,400 of $2,000 \u00b7 day 10\u2019 puts a real midmonth spending squeeze next to a specific $90 invitation.",
+   "scroll_stop": "The first frame puts \u2018About $90\u2019 directly above \u2018I can't,\u2019 so I get the conflict before the narration catches up.",
+   "retention": "At 5s, the empty third row marked \u2018the one daily budgets skip\u2019 gives me a specific answer to wait for while the dinner is still undecided.",
+   "payoff": "The 25s ledger and 30s \u2018I'm in\u2019 resolve the RSVP, but \u2018Saturday costs me $3 a day?\u2019 blurs the difference between the $90 price and the roughly $3 reduction in her daily allowance.",
+   "saveability": "At 33s, the finished card stays up long enough to screenshot the steps and rerun them with my own numbers.",
+   "shareability": "At 33s, \u2018Run this before you bail?\u2019 gives me a recipient but makes the share sound like pressure to come rather than help deciding.",
+   "originality": "At 20s, \u2018Redo it after every spend\u2019 gives the familiar daily-budget idea a useful twist: the number changes when your spending does.",
+   "visual": "At 15s, I can watch the money tick to zero while 11 empty calendar tiles remain, so the animation shows exactly why the old number fails."
+  },
+  "total": 70,
+  "fix": "Replace \u2018Saturday costs me $3 a day?\u2019 with an honest decision: \u2018If my bills are covered and dinner is all I spend Saturday, can I live on about $27 a day for the other 19 days? Yes. I'm in.\u2019"
+ },
+ "early_career": {
+  "at_2s": "Jo\u2019s birthday dinner is $90, and Lena is about to say no because she\u2019s already spent $1,400 of her $2,000 budget by the 10th. I want to know if she actually has to bail.",
+  "by_5s": "A three-step calculator drops in with blank rows and a hint that step three is the one daily budgets skip. I\u2019m waiting to see whether it makes the $90 dinner fit.",
+  "scroll_at": "watched to the end",
+  "spine": {
+   "commit": "0s: The $90 invite and Lena\u2019s \u201cI can\u2019t\u201d give me a decision I want to see her make.",
+   "tension": "15s: Her old $67-a-day pace leaves her with 11 days and $0.",
+   "reveal": "20s: Dividing by the days left gives her $30 a day; at 25s, the dinner brings the other days down to about $27.",
+   "mirror": "33s: The share prompt asks me to think of the friend who\u2019s about to bail on Saturday."
+  },
+  "unexplained": "Lena\u2019s decision is resolved at 30s when she texts \u201cI\u2019m in.\u201d What\u2019s left unexplained is the trade-off: dinner still costs $90, and the roughly $3 drop applies to each of the other 19 days because dinner takes the place of one day\u2019s usual $30 allowance.",
+  "would_save": "yes \u2014 I\u2019d screenshot the finished card to recalculate my daily spending after a big purchase, not to remember the $3 dinner line.",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Relief when she says \u201cI\u2019m in,\u201d then skepticism about the $3 wording.",
+  "sender_look": "I\u2019d want to look like the friend offering a quick gut-check, but sending this cut could look like I\u2019m minimizing a real $90 expense to get someone to come.",
+  "scores": {
+   "relevance": 4,
+   "scroll_stop": 4,
+   "retention": 4,
+   "payoff": 3,
+   "saveability": 4,
+   "shareability": 2,
+   "originality": 3,
+   "visual": 4
+  },
+  "evidence": {
+   "relevance": "At 0s, the $90 invite next to \u201cSpent so far: $1,400 of $2,000 \u00b7 day 10\u201d puts a concrete question in front of me: can I still say yes after an expensive start to the month?",
+   "scroll_stop": "At 0s, the full $90 birthday text and Lena\u2019s \u201cI can\u2019t\u201d make the conflict readable before the narration catches up.",
+   "retention": "At 5s, the blank third row labeled \u201cthe one daily budgets skip\u201d makes me wait to see what can change Lena\u2019s answer.",
+   "payoff": "The 25s ledger shows how $510 becomes about $27 a day, but the 30s line \u201cSaturday costs me $3 a day?\u201d confuses the drop in her daily allowance with the price of dinner.",
+   "saveability": "From 33s to the end, the held card gives me a screenshot of the three steps I can reuse after a purchase.",
+   "shareability": "At 33s, \u201cRun this before you bail?\u201d gives me a specific person to think of, but paired with the $3 line it sounds like I\u2019m trying to talk them out of a valid budget call.",
+   "originality": "At 25s, showing a $90 decision as a change to the budget for the other 19 days is a fresher angle than the division itself.",
+   "visual": "At 15s, the tiles stop filling on day 19 and leave 11 empty days, making the failure of the old pace visible without more explanation."
+  },
+  "total": 69,
+  "fix": "Replace \u201cSaturday costs me three dollars a day?\u201d with \u201cDinner\u2019s $90. If that\u2019s all I spend Saturday, I get about $27 a day instead of $30 on the other 19 days. I can do that.\u201d"
+ }
+}

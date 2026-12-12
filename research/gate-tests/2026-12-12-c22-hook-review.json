@@ -1,0 +1,162 @@
+{
+ "hooks": [
+  "1. Your $2,000 monthly budget might be why you run out halfway through the month.",
+  "2. Day ten. Lena has spent $1,400 of her $2,000 month. Her budget still says $67 a day.",
+  "3. \"Birthday dinner Saturday? About $90.\" Lena has $600 left for 20 days.",
+  "4. Lena budgets $67 a day. By the 10th she's spent $1,400. At $67 a day she's out of money on the 19th.",
+  "5. Lena's about to skip her friend's birthday dinner because she blew her budget. She doesn't have to.",
+  "6. Jo texts: \"Birthday dinner Saturday? About $90.\" It's the 10th, and Lena has spent $1,400 of her $2,000 month.",
+  "7. $600 left, 20 days to go. Lena's budget still says $67 a day. One of those numbers is lying.",
+  "8. Lena blew $1,400 in ten days. Her budget says $67 a day. The fix isn't spending less."
+ ],
+ "personas": {
+  "fun_money_single": "29, single, about $105,000 a year, a $2,000-a-month spending budget for food, going out and shopping that is usually gone by the 20th",
+  "parent_household": "37, married, two kids, one good income, a household spending budget for groceries, eating out and kids' stuff that blows up in the first two weeks every month"
+ },
+ "fun_money_single": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, how is the budget the problem? Isn't it supposed to stop me from doing exactly that?",
+    "about_at_2s": "Why my $2,000 looks fine on the first and is gone by the 20th.",
+    "by_5s": "Show $2,000 on the 1st and $0 on the 20th, then highlight what the monthly number didn't tell me.",
+    "send_to": "My friend Sam, who always wants to move dinner plans to after payday."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Why does it still say she can spend $67 a day?",
+    "about_at_2s": "A daily spending number that hasn't caught up with what Lena actually spent.",
+    "by_5s": "Cross out $67 and flip it to $30, with '$600 \u00f7 20 days' underneath.",
+    "send_to": "My friend Alex, who uses the same daily spending target all month."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Is $90 for dinner really the problem if she has $600 left?",
+    "about_at_2s": "Someone deciding whether she can afford a birthday dinner.",
+    "by_5s": "Subtract the $90 and show what the remaining $510 still has to cover.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to follow all those numbers while scrolling?",
+    "about_at_2s": "A day-by-day walkthrough of someone overspending.",
+    "by_5s": "Swap the text for a calendar that lands on '$0' on the 19th.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Okay, what does she move around so she can still go?",
+    "about_at_2s": "How to keep a plan I care about after overspending.",
+    "by_5s": "Set aside the $90 for dinner on screen and show one specific thing she'd postpone to make it work.",
+    "send_to": "My friend Priya, who canceled brunch last month because she'd already hit her spending limit."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Is this about splitting the check or about Lena running out of money?",
+    "about_at_2s": "A text about an expensive dinner, followed by a lot of budget setup.",
+    "by_5s": "Keep Jo's text up and put the decision right beside it: '$600 left \u2192 $510 if she goes.'",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Where did $67 come from if she only has $600 left?",
+    "about_at_2s": "The difference between what the budget said on day one and what she can spend now.",
+    "by_5s": "Put '$2,000 \u00f7 30 = $67 then' next to '$600 \u00f7 20 = $30 now.'",
+    "send_to": "My friend Alex, who still divides his monthly budget by 30 even after a big weekend."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "How do I not spend less if most of the money is already gone?",
+    "about_at_2s": "Changing when I spend, rather than lowering my $2,000 budget.",
+    "by_5s": "Keep the $2,000 total on screen and show how she'd set aside money for later in the month before spending it early.",
+    "send_to": "My friend Sam, who always has a packed first weekend and a quiet last one."
+   }
+  ],
+  "top2": [
+   7,
+   5
+  ],
+  "why_top": "7 gives me a mismatch I can spot mid-scroll and makes me want to see the numbers update. 5 makes me care about what happens next: I'd keep watching to see how she makes the birthday dinner work."
+ },
+ "parent_household": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, is budgeting for the whole month why we're always scrambling by the 15th?",
+    "about_at_2s": "Why one monthly number isn't helping us pace groceries, takeout, and kid stuff.",
+    "by_5s": "Show the same $2,000 on two calendars: one where we burn through it early and one where it lasts.",
+    "send_to": "My spouse"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Why is it still telling her she can spend $67 a day?",
+    "about_at_2s": "A daily spending number that doesn't update when you overspend.",
+    "by_5s": "Cross out $67 and put $30 a day in its place, with $600 and 20 days right there.",
+    "send_to": "My spouse"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Can she say yes and still afford groceries next week?",
+    "about_at_2s": "How to decide if a dinner out fits when the rest of the month is already tight.",
+    "by_5s": "Take $90 out of the $600 on screen, then show what the remaining $510 has to cover.",
+    "send_to": "My spouse, the next time we're deciding whether to eat out"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to follow all this math while I'm scrolling?",
+    "about_at_2s": "A budgeting word problem.",
+    "by_5s": "Ditch the wall of numbers. Show the balance hitting zero on the 19th, then show the daily number that gets her to month-end.",
+    "send_to": "No one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Okay, how does she go without just sticking it on a credit card?",
+    "about_at_2s": "Making room for one night out after overspending.",
+    "by_5s": "Put the dinner and the must-pay expenses side by side and show what actually moves to make it fit.",
+    "send_to": "My spouse"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Who are Jo and Lena, and am I watching a skit?",
+    "about_at_2s": "A story about a dinner invite that might turn into a money tip.",
+    "by_5s": "Shrink the text bubble and make the decision obvious: $90 dinner, $600 left, 20 days to go.",
+    "send_to": "No one"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Is $67 the number I've been using even after the big grocery run?",
+    "about_at_2s": "The difference between what I planned to spend per day and what I can actually spend now.",
+    "by_5s": "Flip $67 to $30, then show what one $90 dinner does to that number.",
+    "send_to": "My spouse"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "How is she supposed to make $600 last without spending less?",
+    "about_at_2s": "A budgeting hack that's promising an easy out.",
+    "by_5s": "Show actual dollars moving between weeks or categories so I can tell whether it's a real fix.",
+    "send_to": "No one"
+   }
+  ],
+  "top2": [
+   7,
+   3
+  ],
+  "why_top": "7 makes me recognize our problem before I have to follow Lena's story: the daily number hasn't caught up with what we already spent. 3 feels like a decision my spouse and I make all the time, and I want to see whether the answer can be yes."
+ }
+}

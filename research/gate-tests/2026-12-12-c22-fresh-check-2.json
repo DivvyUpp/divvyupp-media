@@ -1,0 +1,54 @@
+{
+ "house_rules": {
+  "build_concept_as_written": "fail: The opening leads with a birthday dilemma, not the viewer-facing risk of keeping the original daily allowance after overspending. The $2,000 appears around 7.5 s, and the spoken promise starts at 14.4 s. Jo's line blames '$67 a day' rather than keeping that number after spending ahead of plan.",
+  "timing": "fail: 53.8 s is 10.8 s over the top of the 40\u201343 s guide. The first worked daily allowance arrives around 32 s and the dinner result around 42 s.",
+  "opening_pillar_fit": "fail: The opening is a two-person text exchange for a personal-budgeting concept. A shared-budget send prompt does not make the opening a couples or family story.",
+  "opening_activity_and_cadence": "fail: The first frame is populated, but the sampled opening shows essentially the same chat, calendar and character at 0 and 1.5 s, with a headline highlight as the main change. The samples do not establish the required 0.5\u20131 s visual cadence.",
+  "word_timed_headline": "fail: Later samples show word-by-word sharpening and orange highlights, but the entire opening sentence is already sharp at 0 s, before the first spoken word at 0.3 s. Exact component use cannot be verified from frames.",
+  "card_number_timing": "fail: All three numbered calculator rows are visible at 15 s, before the numbered walkthrough begins at 20 s. The calculator row also already shows '$30 a day' at 31.5 s, before 'thirty' starts at 31.6 s.",
+  "real_ui_and_chart_scale": "pass: The chat, calendar, balance display and share sheet are recognizable UI. The sampled balance bar is approximately 70% spent and 30% left, and the calendar uses equal-sized day cells. The stills do not verify the full animation.",
+  "plain_contrast_and_consistent_terms": "fail: The old and updated amounts are visible, but the script alternates between 'budget' and 'daily number' rather than consistently naming the daily allowance. The key contrast is keeping the original allowance versus recalculating it after spending.",
+  "character_and_mood": "pass: Lena's Style C character visibly shifts from worried to attentive to happy. The sampled frames cannot establish whether each mood change has the required bounce.",
+  "card_style_and_polish": "fail: The final calculator includes a black inset result card instead of the single white stat-card treatment. The step-three promo chip also adds an orange callout outside the headline. No green, emoji, visible equation or text overflow is apparent.",
+  "grid_and_safe_zones": "fail: The cover's lower-right calculator card extends to roughly x=1010 below y=1150, with text also extending past x=905. In the video, lower cards sit at about the x=905 limit; confirm exact clearance on the full-resolution export.",
+  "money_changes_and_ledger": "fail: The dinner ledger shows the charge and resulting $510, but it does not date the deduction relative to day 10. The initial $1,400 is shown as cumulative spending rather than a dated ledger deduction, and the old-rate countdown pairs a day-13 label with a balance that is only correct before that day's charge.",
+  "no_empty_beats_and_text_fit": "pass: In the supplied samples, cards appear with content, an upper content card remains through scene changes, and the calculator and share copy fit without obvious clipping.",
+  "designed_cover": "pass: The distinct cover gives the dilemma and the daily result, with the main content inside y=300\u20131600. Its separate horizontal safe-zone violation and rounding issue still need correction.",
+  "send_ending": "fail: The named recipient, Sam, and the Send-to-Sent state change are visible, but no cursor or tap ripple is shown in the supplied frames, and the tap on 'budget' at 51.7 s cannot be verified. There is no study claim requiring a citation.",
+  "illustrative_and_app_independent": "pass: The cover and video label the scenario illustrative. The calculator works without an app, and there is no product pitch, competitor mention, minimum-payment advice, guarantee, refund or subscription talk."
+ },
+ "numbers": "Three steps are present. In the illustrative 30-day month, $2,000 divided by 30 is $66.666\u2026 per day, so $67 is a rounded starting allowance; label it 'about $67' when deriving it, then state that the countdown models spending exactly $67 per day. By the end of day 10, $1,400 spent leaves $600, with 20 days left (days 11\u201330). The 70% spent / 30% left bar is correct. At exactly $67 per day, $466 is correct at the start of day 13 after two deductions, not after the day-13 deduction, when $399 would remain. After eight deductions on days 11\u201318, $64 is available on day 19; spending it leaves $0, with 11 full days left (days 20\u201330). The reset is exactly $30 per day. The assumed $90 dinner leaves $510. Allocating dinner to one of the 20 remaining days, with no other spending that day, leaves 19 other days at $26.842105\u2026 each, or $26.84 to the cent and about $27 to the dollar. Saturday is not tied to a numbered day, so 'the other 19 days' works as an allocation across the remaining period, but not necessarily as 19 days chronologically after dinner. The cover's unqualified '$27 a day' is not an exact allowance: $27 for 19 days totals $513, $3 over budget. 'Below $0' correctly identifies a negative balance, but recalculating alone does not correct a shortfall.",
+ "score_v2": {
+  "hook": 10,
+  "explicit_promise": 10,
+  "open_loop": 3,
+  "progressive_value": 8,
+  "final_reveal": 14,
+  "payoff_artifact": 18,
+  "shareability": 9,
+  "credibility": 8,
+  "total": 80
+ },
+ "mandatory_gates": {
+  "promise_spoken": "pass: At 14.4 s, the narrator explicitly promises three steps that redo the budget every time you spend.",
+  "final_step_new_info": "pass: Dividing the remaining balance by the days left is a genuinely new operation beyond subtracting spending. Showing the operation at 15 s weakens the open loop, but the later $30 calculation and dinner reset still add information.",
+  "payoff_delivers_promise": "pass: The Reel gives the three-step method and demonstrates what changes after a purchase, from $30 to $26.84 per day. The negative-balance instruction is too vague but does not erase the worked reset.",
+  "standalone_screenshot": "pass: The completed calculator around 44\u201348 s shows all three steps, the recalc trigger, the illustrative inputs and the worked dinner reset. It is legible and usable without hearing the Reel or downloading an app.",
+  "claims_verified": "fail: The core calculations check out, but the cover presents rounded $27 as an unqualified daily allowance, and the day-13 frame does not say that $466 is the opening balance before the day's charge."
+ },
+ "payoff_pick": "this",
+ "payoff_why": "I would send the calculator. The joint-account payoff has a stronger immediate conversation starter for couples, but this screenshot gives the recipient a reusable method and a worked purchase decision without asking them to change how they hold their money.",
+ "must_fix": [
+  "Rebuild the opening around the risk of sticking to the original daily allowance after overspending. Speak the three-step promise sooner, use the dinner as the worked example, and cut to 40\u201343 s.",
+  "Fix the opening headline so upcoming words are faint until spoken. Add visible opening changes at the required cadence, time the card numbers to speech, and withhold the step-three instruction until the reveal.",
+  "Mark $67 as approximate at setup, make the countdown's exact $67 assumption explicit, and label $466 as the start-of-day-13 balance or show $399 after the charge. Use 'about $27' on the cover or show $26.84.",
+  "Date the dinner deduction and make clear whether the 19 days are the other days in the allocation or the days after dinner. Show each deduction and resulting balance legibly.",
+  "Replace 'Below $0? Stop, redo.' with a concrete instruction: pause discretionary spending and revise the plan to cover the shortfall. Recalculating the same negative balance does not fix it.",
+  "Move lower-right cover content inside x<905, use the house white card treatment for the final result, and verify full-resolution safe zones and a visible Send tap on the final spoken word."
+ ],
+ "nice_to_have": [
+  "Keep the dinner decision and the 'budget that adjusts' close; they give the arithmetic a human payoff.",
+  "Hold the completed calculator steady long enough to screenshot before adding the share sheet."
+ ],
+ "verdict": "FAIL"
+}
