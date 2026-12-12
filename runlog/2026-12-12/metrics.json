@@ -1,0 +1,31 @@
+{
+ "run": "metrics",
+ "date": "2026-12-12",
+ "attempts": [
+  {
+   "started_at": "2026-12-12T05:54:53-05:00",
+   "finished_at": "2026-12-12T05:56:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Read 11 Reels from the last 8 days via Windsor (the reply was marked as coming from Windsor's cache; force refresh isn't on this plan). Followers: 10 (unchanged). Non-follower views yesterday: 110. No Reels posted 2026-12-11, so no read_d1; read_72h written for 2026-12-09-c08-49-a-day (0.0/1283/36.0/17.1/0/3/10, identical to yesterday's numbers, which may mean the cache hasn't refreshed). Only change since yesterday: c07-flights 1,841 views. No media_id filled: still no Windsor row for 2026-12-04-c06-she-earns-more (Dgh3hDXOcj2); c01-fair-split and a35-pay-order (2026-12-01) are outside the window. TikTok/YouTube are added by the 06:05 run.",
+   "outputs": [
+    {
+     "label": "Instagram numbers",
+     "path": "metrics/2026-12-12.json"
+    },
+    {
+     "label": "Experiment log",
+     "path": "experiment-log.csv"
+    },
+    {
+     "label": "Followers",
+     "path": "followers.csv"
+    },
+    {
+     "label": "Run log",
+     "path": "runlog/2026-12-12/metrics.json"
+    }
+   ]
+  }
+ ]
+}
