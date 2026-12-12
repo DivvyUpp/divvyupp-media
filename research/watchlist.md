@@ -144,3 +144,10 @@ Dollar Scholar still have no matching active YouTube channel; Money with Katie a
 90 days and under 50K subs. Frozen Pennies' handle no longer resolves.
 2026-12-06 discovery: 40 topic searches plus ~50 handle look-ups of near misses, 292 new search results vetted
 (10 channels returned 404); current accounts re-checked by handle (1 quota unit each).
+
+### Checked and left out (research 2026-12-12)
+
+| Account | Why not |
+|---|---|
+| [Karlton Dennis](https://www.youtube.com/@karltondennis) | 1.14M subs, US, 45 Shorts in 90 days (median 4,432), but most Shorts are tax write-offs and business-owner money (entry bar 1: business-only). Counted as an outside account for the proof bar ("Red Flag or Green Flag: Marriage Money Rules", 3.8x, 2026-11-05), not added to the niche list. |
+| Wealth Blueprint, Andy Shock, Bawsify (found by a "money red flag" Shorts search) | Median Shorts views 3-55: multiples are noise, and all are under 50K subs |
