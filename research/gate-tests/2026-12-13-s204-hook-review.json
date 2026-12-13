@@ -1,0 +1,177 @@
+{
+ "hooks": [
+  "1. Two brothers, same salary: this year Ben spends six weeks on sick leave, so does money matter more to him now, or less?",
+  "2. Same paycheck, same rent, but this year one brother is out six weeks on sick leave: does each extra dollar mean more to him, or to his healthy brother?",
+  "3. Ben's off work six weeks with a bad back while his brother Max, on the same pay, never misses a day, and Max says money's the last thing Ben should worry about.",
+  "4. Two brothers earn the same, one spends six weeks of this year on sick leave, and only one of them is right about what money's worth when you're sick.",
+  "5. \"Money can't fix being sick,\" Max tells his brother Ben, six weeks into Ben's sick leave, on the same salary.",
+  "6. Same job, same pay: one brother is home sick for six weeks this year, the other never misses a day, so whose happiness moves more with each extra dollar?",
+  "7. Ben is six weeks into sick leave, his brother Max is healthy on the same salary, and they're arguing about whether money still matters.",
+  "8. Two brothers, same salary, same rent: one is out sick six weeks this year, so is this the year money matters most to how he feels, or least?"
+ ],
+ "persona_A": "37, main earner in a two-income household (~$150K), two kids, mortgage, younger brother",
+ "persona_B": "31, self-employed designer ~$95K, no employer benefits, older brother",
+ "A": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Wait, is he still getting paid?",
+    "about_at_2s": "Maybe sick pay, maybe a lesson about money not buying health. I can't tell yet.",
+    "by_5s": "Put both take-home deposits on screen so I know whether Ben actually lost income.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "If their bills are the same, what can an extra $100 do for one brother that it can't do for the other?",
+    "about_at_2s": "A head-to-head test of what the same extra cash buys when one guy is stuck at home sick.",
+    "by_5s": "Put $100 on each side of a split screen, then show what each brother would actually spend it on.",
+    "send_to": "my younger brother"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Easy for Max to say. Who's paying the mortgage if Ben can't work?",
+    "about_at_2s": "A brother giving well-meaning advice without knowing what six weeks off does to the household budget.",
+    "by_5s": "Cut from Max talking to Ben looking at a mortgage payment and a pay stub. Show whether the check still covers it.",
+    "send_to": "my partner"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What did either of them actually say?",
+    "about_at_2s": "A debate with a winner teased before I know what they're arguing about.",
+    "by_5s": "Replace the setup text with one short, opposing quote from each brother.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Okay, it can't cure him. Does Max think it can't help at all?",
+    "about_at_2s": "A familiar 'health is what really matters' speech.",
+    "by_5s": "Cut to one thing Ben could pay for that would make tomorrow easier, like someone picking up the kids.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What does 'happiness moves' actually mean here?",
+    "about_at_2s": "An economics explainer that's about to put a graph on screen.",
+    "by_5s": "Show both brothers getting the same extra $100 and making an actual choice with it before any graph appears.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "What happened that made them argue about this?",
+    "about_at_2s": "A family argument about money, but I don't know what either brother wants.",
+    "by_5s": "Show the bill or purchase that started the fight and let me hear one brother's reaction.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Would more money take the pressure off, or would I barely care about it if I felt awful for six weeks?",
+    "about_at_2s": "Whether being sick changes how much more money can improve your day, even if your paycheck stays the same.",
+    "by_5s": "Show Ben at home with one problem money could solve today and one it can't.",
+    "send_to": "my partner"
+   }
+  ],
+  "top3": [
+   2,
+   3,
+   8
+  ]
+ },
+ "B": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Is Ben still getting paid for those six weeks?",
+    "about_at_2s": "A thought experiment about whether being sick changes how much you care about money.",
+    "by_5s": "Replace the setup text with Ben's normal deposit and what actually hit his account during leave.",
+    "send_to": "no one"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "If their rent and pay are the same, what can an extra dollar do for the sick brother that it can't do for the other one?",
+    "about_at_2s": "A side-by-side comparison of what extra cash buys when one person is stuck at home sick.",
+    "by_5s": "Put the same $100 on both sides and show one concrete thing each brother would spend it on.",
+    "send_to": "My older brother, to see which side he'd pick."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Easy for Max to say. Is Ben missing pay, or just missing work?",
+    "about_at_2s": "A brother giving well-meaning advice without knowing what six weeks off actually costs.",
+    "by_5s": "Cut to Ben looking at his next rent payment next to the amount he's getting paid while he's out.",
+    "send_to": "My freelance photographer friend who doesn't get paid sick days either."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What did either of them actually say?",
+    "about_at_2s": "A staged debate with a winner reveal, but I don't know what the two sides are yet.",
+    "by_5s": "Swap the teaser for two short speech bubbles so I can see the disagreement and pick a side.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "It can't fix his back, but could it make the next week easier?",
+    "about_at_2s": "The difference between paying to get better and paying to make being sick less miserable.",
+    "by_5s": "Show Ben trying to do one ordinary thing that hurts, then put a price on getting help with it.",
+    "send_to": "My older brother. That's exactly the kind of thing he'd say to me."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "How are they measuring how much someone's happiness moves?",
+    "about_at_2s": "An economics explainer about money and happiness dressed up as a story about brothers.",
+    "by_5s": "Drop the abstract wording and show what the same extra $100 changes about each brother's Friday.",
+    "send_to": "no one"
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "What are they actually fighting over—a bill, going back to work, something else?",
+    "about_at_2s": "A sibling argument about whether money matters when you're sick. I don't know what's at stake yet.",
+    "by_5s": "Cut to the thing that started the argument, like Ben's phone lighting up with a client asking when he'll be back.",
+    "send_to": "no one"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Does 'how he feels' mean his symptoms or how stressed he is about rent?",
+    "about_at_2s": "A money-versus-health debate. I can't tell whether it's about getting better or getting by.",
+    "by_5s": "Show one expense Ben can cover with extra cash, then show one thing about his day that the money doesn't change.",
+    "send_to": "no one"
+   }
+  ],
+  "top3": [
+   5,
+   2,
+   3
+  ]
+ },
+ "v2_opening_check": {
+  "opening": "Same pay, even while Ben's out six weeks sick: does each extra dollar mean more to him, or his sister Maya?",
+  "A": {
+   "verdict": "STOP",
+   "about_at_2s": "Ben and Maya get the same paycheck, but Ben has six weeks of paid sick leave. It’s asking which of them would get more out of an extra dollar.",
+   "by_5s": "All six weeks on Ben’s calendar are shaded orange, and his speech bubble pops up: “Money can’t fix this.”",
+   "waiting_on": "Does the extra dollar matter less to Ben because it can’t fix what he’s going through, or more because being sick brings costs the paycheck doesn’t show?",
+   "send_to": "no one"
+  },
+  "B": {
+   "verdict": "STOP",
+   "about_at_2s": "Ben and Maya both make $6,500 a month, but Ben gets paid through six weeks of illness. I'm wondering which of them would value an extra dollar more.",
+   "by_5s": "All six weeks on Ben's calendar have filled in orange, and his speech bubble pops up: “Money can't fix this.”",
+   "waiting_on": "If their pay is the same and money can't make Ben less sick, why would the extra dollar be worth more to either one?",
+   "send_to": "My older brother"
+  }
+ }
+}

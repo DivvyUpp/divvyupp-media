@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Wait, do you know how much sick leave you actually get at work? I have no idea what mine is."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Wait, do you know how much sick pay you get if you’re out for more than a week?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my brother",
+   "message": "Wait, do you know how much sick leave you actually get at work? I have no idea what mine is."
+  },
+  {
+   "to": "my brother",
+   "message": "Wait, do you know how much sick pay you get if you’re out for more than a week?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "story"
+ ],
+ "instruction": 1.0
+}

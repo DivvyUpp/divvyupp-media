@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-13-s204-sick-year",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "income and well-being in sickness (sick pay)",
+ "note": "Study Reel S204. Kanninen, O., Böckerman, P. & Suoniemi, I. (2026). Income-Well-Being Gradient in Sickness and Health. Health Economics 35(3): 409-422, doi 10.1002/hec.70063 (published open-access version, SSOAR document 110557, read in full 2026-12-13). German SOEP, survey years 1993-2018, working-age (19-64, 1,000+ hours) 'switchers' with both a sick year (more than 6 weeks of sickness absence) and a healthy year: 6,994 people, 67,229 person-years (56,268 healthy, 10,961 sick). Table 1: life satisfaction 6.97 healthy vs 6.65 sick (0-10); net income 47,427 vs 45,656 EUR (about 4% lower in sick years). Main result: life satisfaction rose more steeply with income in sick years ('the marginal utility in the sick state is higher'; 'a steeper association between life satisfaction and income ... in the sickness absence state'), modelled as a fixed cost of sickness of about 4.86 thousand EUR a year (Table 2 col 1, model estimate in well-being terms, not lost pay). Limits: correlational; main nonlinear model has no individual fixed effects (a log-linear fixed-effects model gives a non-significant estimate); sickness measured per year; Germany's sick pay; 1992-2004 subsample not significant; disability (not sick leave) shows the opposite. Ben and his wife Maya, $6,500/mo, Ben's paid six weeks, Maya's five paid sick days and her short-term disability are illustrative; the check-your-sick-pay move is our tip, not the study's. Fix round (2026-12-13): pair changed from siblings to a couple after fresh check 1 (payoff lost to S10: two individual errands); the move is now a joint check.",
+ "scenes": [
+  {
+   "text": "[quick pace] Same pay, even while Ben's out six weeks sick: does each extra dollar mean more in his year, or his wife Maya's?"
+  },
+  {
+   "text": "[sighs] \"Money can't fix this,\" Ben sighs."
+  },
+  {
+   "text": "[quick pace] Nearly seven thousand Germans, sick years versus healthy: in sick years, life satisfaction rose more steeply with income."
+  },
+  {
+   "text": "[quick pace] So Maya checks one number: her own sick pay. [surprised] \"Five days, then nothing?!\" She adds short-term disability."
+  },
+  {
+   "text": "[quick pace] Our tip: check both your sick pay tonight, together. Send this to your partner."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.75,
+  "style": 0.0
+ }
+}

@@ -1,0 +1,35 @@
+2026-12-13-s204-sick-year guess tests (PLAYBOOK Contrast-pair rule 9, a gate). Each reader is a fresh grader-model call (gpt-6.2-sol, Responses API via the session proxy, no other context); it saw only the opening line (and frame 0 where noted) plus: "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+Actual reveal: in the same people's sick years (over 6 weeks of sick leave), life satisfaction rose MORE steeply with income than in their healthy years. A right guess names the sick person / sick year as the one where an extra dollar means more.
+
+1. Pre-voice candidate 1
+   Opening: Same pay, but Ben spends six weeks of this year on paid sick leave and his sister Maya doesn't: whose happiness tracks their paycheck more?
+   Guess (low): Maya’s happiness tracks her paycheck more closely. The study found that income was more strongly associated with happiness among people who didn’t take extended sick leave. Suggestion: If the goal is greater happiness, don’t focus on pay alone. Protecting health may matter more than earning extra money.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+2. Pre-voice candidate 2
+   Opening: Ben and his sister Maya earn the same, and Ben's job keeps paying him through six weeks of sick leave: in whose year does each extra dollar mean more?
+   Guess (medium): Maya’s, assuming she stayed healthy. The study found that an extra dollar tends to add less to well-being when someone is in poor health, even at the same income. Suggestion: If you can afford it, don’t put off all your discretionary spending until later in life. Spend some of it while you’re healthy enough to enjoy it.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+3. Pre-voice candidate 3
+   Opening: Same pay, even while Ben's out six weeks sick: does each extra dollar do more for his happiness this year, or for his sister Maya's?
+   Guess (medium): Maya’s, assuming she’s healthy. The study likely found that an extra dollar brings less additional happiness when someone is in poor health, even at the same income. Suggestion: If you can choose when to spend on things you enjoy, do more of it while you’re healthy enough to enjoy them.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+4. Pre-voice candidate 4 (script D opening)
+   Opening: Same pay, but Ben's out six weeks sick and his sister Maya isn't: who does each extra dollar mean more to?
+   Guess (medium): Maya. My guess is that the study found that, at the same income, an extra dollar did less for someone's well-being when they were sick than when they were healthy. Suggestion: When deciding how much income insurance should replace during illness, account for how the value of an extra dollar changes with health, while still covering the extra costs of being sick.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+5. Render 1: final opening, before the voice
+   Opening: Same pay, even while Ben's out six weeks sick: does each extra dollar mean more to him, or his sister Maya?
+   Guess (medium): The study found that an extra dollar tends to bring less additional satisfaction when someone is in poor health. So if Maya is healthy and earns the same as Ben, the extra dollar likely means more to her. Suggestion: When planning savings or designing insurance, distinguish between covering the extra costs of illness and providing extra spending money: an extra dollar may not be equally valuable in good and poor health.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+6. Gate 3 render 1: opening + frame 0
+   Opening: Same pay, even while Ben's out six weeks sick: does each extra dollar mean more to him, or his sister Maya?
+   Guess (medium): Maya. The study found that an extra dollar added more to well-being when people were healthy than when they were sick, even at the same income. Suggestion: Don’t put off all the spending you’d enjoy until later. Keep a cushion for illness, but use some of your money while you’re healthy enough to enjoy it.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+7. Fix round: final opening, before the voice
+   Opening: Same pay, even while Ben's out six weeks sick: does each extra dollar mean more in his year, or his wife Maya's?
+   Guess (medium): The extra dollar likely does more for Maya in her healthy year than for Ben in the year he spends six weeks sick. The study found that poor health reduces the extra well-being people get from additional income or spending. Suggestion: When planning savings and insurance, account for the possibility that an extra dollar for ordinary spending may do more for you while you're healthy. That's separate from making sure medical bills are covered.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)
+8. Gate 3 render 2 (fix round): opening + frame 0
+   Opening: Same pay, even while Ben's out six weeks sick: does each extra dollar mean more in his year, or his wife Maya's?
+   Guess (medium): Maya’s. The study likely found that an extra dollar did more for well-being in a healthy year than in a year with a spell of illness, even when sick leave didn’t reduce pay. Suggestion: Keep a financial cushion, but don’t put off all the spending you’d enjoy until retirement. Use some of your money for things you value while you’re healthy enough to enjoy them.
+   Verdict: WRONG -> pass (named the healthy person / healthy year)

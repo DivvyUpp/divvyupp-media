@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Wait, how much sick pay do you actually get at work? I have no idea what mine is."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Do you know how much sick pay you get? I honestly have no idea what mine covers."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my brother",
+   "message": "Wait, how much sick pay do you actually get at work? I have no idea what mine is."
+  },
+  {
+   "to": "my brother",
+   "message": "Do you know how much sick pay you get? I honestly have no idea what mine covers."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "tell_someone",
+  "story"
+ ],
+ "instruction": 2.0
+}

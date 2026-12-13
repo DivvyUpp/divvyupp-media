@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 57.1,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do you know how much sick pay we each get? I have no idea what mine is."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do either of us know how much sick pay we get? Can we check tonight?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, do you know how much sick pay we each get? I have no idea what mine is."
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, do either of us know how much sick pay we get? Can we check tonight?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

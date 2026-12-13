@@ -1,0 +1,259 @@
+{
+ "script": "Same pay, but Ben's out six weeks sick and his sister Maya isn't: who does each extra dollar mean more to? \"Not me,\" Ben sighs. \"Money can't fix this.\" Nearly seven thousand Germans, sick years versus healthy: in sick years, life satisfaction rose more steeply with income. Money mattered more. So Maya checks what her job pays if she's out six weeks. \"Five days, then nothing?!\" Our tip: check yours tonight. Send this to your brother.\n",
+ "plan": "VISUAL PLAN (about 28 s, vertical 1080x1920, warm off-white background, flat illustrated characters: Ben (a man) and his sister Maya (a woman), head and shoulders, side by side in the lower half; faces change mood with the story). A word-timed headline at the top shows the spoken line, each word sharpening as it is said, key words in an orange highlight box. A small grey label \"ILLUSTRATIVE PAIR · REAL STUDY\" sits under the headline throughout.\n0 s (frame 0, readable muted): Ben and Maya side by side. Over each, a white card. Ben's: \"PAYCHECK $6,500/mo\" and a calendar strip with 6 weeks shaded orange, \"6 weeks sick leave\". Maya's: \"PAYCHECK $6,500/mo\" and the same strip with no weeks shaded, \"0 sick days\". Between them an orange \"+$1\" coin and the line \"means more to ... ?\" with a \"?\" under each person. Ben looks worried, Maya neutral. The coin bobs, the shaded weeks fill in one by one during the first 2 s, the \"?\" pulse.\n~5.5 s: speech bubble from Ben: \"Not me. Money can't fix this.\" Ben sad; Maya nods (neutral).\n~8 s: one white study card replaces the paychecks: \"THE SAME PEOPLE, SICK YEARS VS HEALTHY YEARS\", evidence label \"Germany · 6,994 people · 25+ years of surveys\" and \"correlation, not an experiment\". Two rows fill in as they are said: \"Healthy years: life satisfaction rose with income\" and \"Sick years (6+ weeks off): rose MORE steeply with income\" (orange). Ben's \"?\" flips to \"more\", Maya's to \"less\". Ben surprised, then happy.\n~15 s: Maya's phone: her employer benefits page. Rows appear one at a time like a ledger: \"Paid sick days: 5\", \"Short-term disability: not enrolled\", \"Week 1: paid\", \"Weeks 2-6: $0\" with her balance line ticking. Label \"illustrative\". Maya shocked; bubble \"Five days, then nothing?!\"\n~21 s: a white card \"OUR TIP, NOT THE STUDY'S\": \"Tonight, look up what your job pays if you're out 6 weeks: sick days + short-term disability.\"\n~24 s: a phone share sheet: thumbnail, title \"Do you know what your job pays if you're out 6 weeks?\", contact \"Ben · brother\", the Send button is tapped on the last word. Then small at the bottom: \"Kanninen, Böckerman & Suoniemi 2026 · Health Economics\" and a chip \"Full study in the caption\". The last frame cuts back to frame 0.\n",
+ "couple": {
+  "at_2s": "Both people make $6,500 a month, but one is out sick for six weeks. I get that I'm supposed to guess who needs the extra dollar more, but I don't know whether the sick person's paycheck keeps coming.",
+  "by_5s": "Ben's calendar has filled in orange while Maya's stays clear. The coin bobs and the question marks pulse, but I haven't learned anything new about either paycheck.",
+  "scroll_at": "8 s",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Watching through for the review, I feel a little sad for Maya and uneasy about our own bills. Sending it would mostly say, 'I'm not sure we could cover six weeks on one paycheck,' and I'd rather ask my spouse what our jobs actually cover.",
+  "unexplained": "The opening shows Ben's $6,500 monthly paycheck next to six weeks of sick leave but never tells me whether he actually gets paid while he's out or what the illness costs him. The German study shows a steeper association between income and life satisfaction in sick years; it doesn't establish that an extra dollar means more to Ben than to Maya. Maya's five paid days and lack of disability enrollment explain her gap, but the story ends before she decides what to do about it, and we never see how Ben gets through his leave.",
+  "spine": {
+   "commit": "0 s — The equal paycheck cards and the +$1 coin ask me to pick Ben or Maya.",
+   "tension": "5.5 s — Ben says, 'Not me. Money can't fix this,' giving me a prediction to test.",
+   "reveal": "8 s — The study card starts revealing the sick-year versus healthy-year comparison, and the question marks flip to 'more' and 'less.'",
+   "mirror": "21 s — 'Tonight, look up what your job pays if you're out 6 weeks' turns Maya's discovery into a question about my household."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At 15 s, 'Weeks 2-6: $0' makes me wonder whether one paycheck could cover the bills we normally pay with two."
+   ],
+   "scroll_stop": [
+    3,
+    "At 0 s, the matching '$6,500/mo' cards and the orange six-week strip earn a glance, but 'means more to ... ?' is less urgent than knowing whether either paycheck is about to shrink."
+   ],
+   "retention": [
+    2,
+    "At 5.5 s, 'Money can't fix this' gives me a guess to test, but at 8 s the siblings' paychecks give way to a survey card before I find out what happened to Ben's pay."
+   ],
+   "payoff": [
+    3,
+    "At 15 s, 'Five days, then nothing?!' is a concrete surprise, but it answers what Maya's job would pay, not what happened to Ben or what an extra dollar would mean to him."
+   ],
+   "saveability": [
+    3,
+    "At 21 s, 'sick days + short-term disability' gives me two useful things to look up, but I can remember those without saving the Reel."
+   ],
+   "shareability": [
+    1,
+    "At 24 s, the scripted share to 'Ben · brother' doesn't bring a specific person to mind, and sending it to my spouse would mostly announce my own money worry."
+   ],
+   "originality": [
+    3,
+    "At 8 s, 'life satisfaction rose MORE steeply with income' in sick years is a comparison I didn't expect, even if it doesn't settle the siblings' question."
+   ],
+   "visual": [
+    3,
+    "At 15 s, the ledger makes the drop from one paid week to five unpaid weeks easy to see, but at 8 s the 'more' and 'less' labels make the study look like it measured the siblings directly."
+   ]
+  },
+  "total": 54,
+  "one_fix": "Open on Maya's actual question: 'I make $6,500 a month. What would hit my account if I missed six weeks?' Then use the benefits ledger to show the missing take-home pay and end on the specific change she makes to her budget after seeing it."
+ },
+ "high_earner": {
+  "at_2s": "Ben and Maya both make $6,500 a month, but Ben is out sick for six weeks. I stop because I want to know why the same extra dollar might matter more to one of them.",
+  "by_5s": "Ben's six weeks have filled in orange while Maya's calendar stays clear. The +$1 coin is still between them, and neither question mark has flipped.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Uneasy, and a little sad for Ben. When the share sheet taps Send at 27s, I’m still thinking about what I’d live on after week one. Sending it would mostly tell my brother I’m worried my income looks better than my cushion.",
+  "unexplained": "The study compares the same people in sick and healthy years, but the graphic treats that association as an answer about which of two specific siblings values an extra dollar more. We never learn what Ben was paid while out, what six weeks cost him, or how he got through it. Maya finds a gap in her own coverage, but we never see what she does about it.",
+  "spine": {
+   "commit": "0s — same paycheck, different sick leave, one extra dollar.",
+   "tension": "5.5s — Ben says, 'Not me. Money can't fix this.'",
+   "reveal": "8s — the study card shows a steeper income–life satisfaction relationship in sick years.",
+   "mirror": "21s — 'Tonight, look up what your job pays if you're out 6 weeks' makes me think about my own paycheck."
+  },
+  "scorecard": {
+   "relevance": [
+    5,
+    "At 15s, Maya's 'Weeks 2–6: $0' makes the gap between a good salary and money I can actually count on feel real."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0s, the matching $6,500 cards, six shaded weeks on only one calendar, and the +$1 question give me a puzzle I can read on mute."
+   ],
+   "retention": [
+    3,
+    "At 5.5s, Ben's 'Money can't fix this' keeps me around to see if he's wrong, but once the labels flip around 8s, there's no unresolved question about Ben pulling me forward."
+   ],
+   "payoff": [
+    3,
+    "At 15s, 'Five days, then nothing?!' gives me a concrete risk to check, but it pays off Maya's benefits surprise rather than telling me what happened to Ben."
+   ],
+   "saveability": [
+    3,
+    "At 21s, 'sick days + short-term disability' gives me two things to look up tonight, but I don't need to save the Reel to remember them."
+   ],
+   "shareability": [
+    1,
+    "At 24s, the preselected 'Ben · brother' contact gives me a recipient, not a reason to message my actual brother beyond admitting that the five unpaid weeks scared me."
+   ],
+   "originality": [
+    3,
+    "At 8s, the finding that income tracked life satisfaction more strongly in sick years is a counterintuitive turn after 'Money can't fix this.'"
+   ],
+   "visual": [
+    4,
+    "At 15s, the benefits ledger turns five paid days into five visibly unpaid weeks, making the shortfall easier to grasp than the dialogue alone."
+   ]
+  },
+  "total": 64,
+  "one_fix": "Make the six-week paycheck the question and answer it for Ben: open with 'Ben makes $6,500 a month. What hits his account after week one?' then show what his illustrative policy paid and how he covered the gap, using the study as context rather than as the answer about him."
+ },
+ "single_income": {
+  "at_2s": "They both make $6,500 a month, but Ben is out sick for six weeks and Maya isn't. I'm being asked which of them gets more out of an extra dollar.",
+  "by_5s": "Ben's six weeks have filled in orange, Maya's calendar is still blank, and the coin is still between them. I see the contrast, but I still don't know whether Ben gets paid while he's out.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "In the last three seconds I feel uneasy, not sad. The staged send to Ben makes me think about our one paycheck; sending it myself would mostly tell someone I'm worried about how little we have saved.",
+  "unexplained": "The opening says 'same pay' but never explains whether that's their usual salary or what Ben actually receives while sick. I know he's sick, but not why he's out for six weeks, what the absence costs him, or how he gets through it. Maya finds a five-week gap, but we never see what she does about it. The reveal also jumps from a group-level association to a verdict about Ben and Maya without explaining why it applies to either of them.",
+  "spine": {
+   "commit": "0s — The matching paychecks and +$1 coin ask me to pick Ben or Maya.",
+   "tension": "5.5s — Ben says, 'Not me. Money can't fix this,' pushing back on my first guess.",
+   "reveal": "~8s — The study card says life satisfaction rose more steeply with income in sick years, and the question marks flip to 'more' and 'less.'",
+   "mirror": "~21s — 'Check yours tonight' turns Maya's five paid days into a question about my own household."
+  },
+  "scorecard": {
+   "relevance": [
+    5,
+    "At ~15s, 'Weeks 2–6: $0' turns sick leave into a concrete problem for a household living on one paycheck."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0s, the matching $6,500 cards and the +$1 question make a comparison I can understand on mute before I swipe."
+   ],
+   "retention": [
+    3,
+    "At 3s, I'm still waiting to find out who gets more out of the dollar, but nothing on screen yet tells me this is about whether a paycheck keeps coming."
+   ],
+   "payoff": [
+    3,
+    "The ~8s 'more' reveal answers the quiz on average and the ~15s '$0' lands, but I never learn what Ben actually gets paid or how he makes it through."
+   ],
+   "saveability": [
+    3,
+    "At ~21s, 'sick days + short-term disability' gives me two things to look up, but I can remember both without saving the Reel."
+   ],
+   "shareability": [
+    2,
+    "At ~24s, the share sheet picks 'Ben · brother' for me, but forwarding the clip would feel more like admitting I'm worried about our finances than giving someone useful information they don't already have."
+   ],
+   "originality": [
+    3,
+    "At ~8s, comparing the same people's sick and healthy years is fresher than the familiar 'check your benefits' tip at ~21s."
+   ],
+   "visual": [
+    4,
+    "At ~15s, the benefits rows resolve into one paid week and five unpaid weeks, so I can see the consequence rather than just hear Maya react."
+   ]
+  },
+  "total": 67,
+  "one_fix": "Make Ben's six-week paycheck the story: label $6,500 as his usual monthly pay, then use the time spent on the staged share to show what he actually receives, what he's short, and how he covers it in the illustrative example."
+ },
+ "parent": {
+  "at_2s": "Ben and Maya both make $6,500 a month. He's out sick for six weeks and she's still working. I'm being asked who needs the extra dollar more, but I don't know whether Ben is still getting that paycheck.",
+  "by_5s": "Ben's six weeks fill in orange and the question marks pulse. The two paychecks still match, and nobody's answered the question yet.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "In the last three seconds I feel uneasy about covering bills if I get sick, then a little annoyed when the video taps Send for me. Sending it would mostly tell someone I'm worried we couldn't cover a missed paycheck.",
+  "unexplained": "The opening shows Ben's regular paycheck but never says what he's actually paid while he's out or what the six weeks cost him. The study card reports a group-level correlation, but the labels jump to saying the dollar means more to Ben personally. Maya finds five paid days and no disability coverage, but we never see what she does about it.",
+  "spine": {
+   "commit": "0s — Two identical paychecks, one six-week absence, and one dollar to assign.",
+   "tension": "5.5s — Ben says, 'Not me. Money can't fix this,' giving me an answer to test.",
+   "reveal": "~12s — The study card highlights the steeper income–life satisfaction link in sick years, and Ben's question mark flips to 'more.'",
+   "mirror": "21s — 'Look up what your job pays if you're out 6 weeks' puts the question on my own paycheck."
+  },
+  "scorecard": {
+   "relevance": [
+    5,
+    "At 15s, 'Weeks 2–6: $0' makes me think about how I'd pay for daycare and rent after the first week."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0s, the matching $6,500 paychecks, six orange weeks on only one calendar, and the '+$1' question give me a puzzle I can read on mute."
+   ],
+   "retention": [
+    3,
+    "At 5.5s, 'Money can't fix this' gives me a reason to wait for the answer, but I'm still more curious about whether Ben gets paid."
+   ],
+   "payoff": [
+    3,
+    "The 15s benefits screen makes the risk concrete, but by the 24s share prompt I still don't know what Ben lost or what Maya did."
+   ],
+   "saveability": [
+    2,
+    "At 21s, 'sick days + short-term disability' tells me what to look up tonight, but I'd open my benefits portal rather than bookmark the Reel."
+   ],
+   "shareability": [
+    1,
+    "At 24s, the preselected 'Ben · brother' contact feels like an instruction, not a reason to send it to anyone I know."
+   ],
+   "originality": [
+    3,
+    "Around 12s, 'rose MORE steeply with income' runs against Ben's 'Money can't fix this,' but the flip to 'more' makes the finding sound simpler than it is."
+   ],
+   "visual": [
+    4,
+    "At 15s, the ledger switches from 'Week 1: paid' to 'Weeks 2–6: $0,' so I see the income drop before Maya reacts."
+   ]
+  },
+  "total": 62,
+  "one_fix": "Replace the staged share with the missing ending: show what Ben was actually paid across those six weeks in the illustrative story, the dollar shortfall, and the concrete step Maya takes after seeing it."
+ },
+ "early_career": {
+  "at_2s": "Ben and Maya both make $6,500 a month, but Ben is out sick for six weeks. The +$1 coin asks who needs the extra money more. My first thought is Ben, but I can't tell whether he's still getting paid.",
+  "by_5s": "Ben's six weeks have filled in orange while Maya's strip stays blank. The coin bobs and the question marks pulse, but I haven't learned anything new yet; Ben's speech bubble doesn't appear until about 5.5 seconds.",
+  "scroll_at": "watched to the end",
+  "send_to": "nobody",
+  "dm": "nobody",
+  "ending_emotion": "Uneasy, not sad. Maya's five paid days make me wonder what my own employer covers, but the last three seconds are a staged send. Forwarding it would mostly tell someone I'm worried I couldn't afford six weeks off.",
+  "unexplained": "The opening never says whether $6,500 is Ben's normal pay or what he actually gets while he's out, or what being sick for six weeks cost him. The study card reports a group-level association; it doesn't establish that an extra dollar means more to Ben than to Maya. Maya discovers a coverage gap, but we never see what she does about it or how Ben's leave ends.",
+  "spine": {
+   "commit": "0s — Same paycheck, six weeks sick versus zero, and a +$1 question.",
+   "tension": "~5.5s — Ben says, 'Not me. Money can't fix this,' pushing back on my first guess.",
+   "reveal": "~8s — The study card shows that life satisfaction rose more steeply with income in sick years.",
+   "mirror": "~21s — 'Tonight, look up what your job pays if you're out 6 weeks' turns Maya's discovery into a question about my own paycheck."
+  },
+  "scorecard": {
+   "relevance": [
+    4,
+    "At ~15s, Maya's benefits page shows 'Week 1: paid' and 'Weeks 2–6: $0,' a gap I'd want to know about even on a six-figure salary."
+   ],
+   "scroll_stop": [
+    3,
+    "At 0s, the matching paychecks and six orange weeks make the comparison readable on mute, but Ben already feels like the obvious answer."
+   ],
+   "retention": [
+    3,
+    "The frame-0 question is still open at 3s, and Ben's 'Not me' at ~5.5s gives me a reason to hear the answer, though not much reason to expect a bigger turn."
+   ],
+   "payoff": [
+    3,
+    "At ~8s the study qualifies the answer with 'correlation, not an experiment,' but Ben's label still flips to 'more' and the Reel never shows what his leave actually cost him."
+   ],
+   "saveability": [
+    2,
+    "The ~21s card names two things to check—sick days and short-term disability—but I can remember both without saving the Reel."
+   ],
+   "shareability": [
+    1,
+    "At ~24s the share sheet tells me to send it to 'Ben · brother,' but the clip hasn't made me think of anyone I could help by forwarding it."
+   ],
+   "originality": [
+    4,
+    "The ~8s comparison of the same people's sick and healthy years gives 'money can't fix this' a less obvious answer than the usual emergency-fund advice."
+   ],
+   "visual": [
+    4,
+    "At ~15s the ledger makes the answer visible one row at a time: five paid days look like a benefit until 'Weeks 2–6: $0' lands."
+   ]
+  },
+  "total": 57,
+  "one_fix": "Make Maya's paycheck the story: open with 'I get five paid sick days. What pays me in week two?' and end with her showing where she found the answer and what she did once she knew."
+ }
+}

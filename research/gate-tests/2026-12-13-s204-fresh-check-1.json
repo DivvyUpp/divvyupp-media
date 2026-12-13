@@ -1,0 +1,196 @@
+{
+ "house_rules": [
+  {
+   "rule": "Nonempty frame 0 and a new visual beat every 0.5–1 s",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 is fully populated, and Ben’s paid-week tiles change at 1 and 2 s. At 3 and 5 s the sampled body layout is effectively unchanged; the headline advances, but the required visual cadence beyond it is not demonstrated. Stills cannot establish the intervals between changes."
+  },
+  {
+   "rule": "Word-timed Headline in the top band",
+   "verdict": "FAIL",
+   "evidence": "Later stills show selective sharpening and orange highlights in the right area. At 0 s, however, the entire first clause is sharp before the first word starts at 0.2 s. The stills also cannot verify that reelkit.tsx’s Headline component was used."
+  },
+  {
+   "rule": "Real UI and true-scale charts",
+   "verdict": "FAIL",
+   "evidence": "The paycheck cards, weekly tiles, chat bubbles and share sheet read as UI. Maya’s benefits check is a generic summary card rather than a benefits screen or paycheck ledger. No chart is used, so there is no chart-scale issue."
+  },
+  {
+   "rule": "Plain contrast in speech and on screen; consistent terms",
+   "verdict": "FAIL",
+   "evidence": "The study card clearly contrasts the two income–life satisfaction relationships. But the hook asks who values an extra dollar more, the evidence compares years among the same survey participants, and the ending switches to sick-pay coverage. Labelling Ben and Maya as the two study states blurs that distinction."
+  },
+  {
+   "rule": "Style C characters, story-led moods and bounce on mood changes",
+   "verdict": "FAIL",
+   "evidence": "Ben and Maya are consistently drawn and visibly change expression. The supplied stills do not establish the required bounce; confirm it in motion before sign-off."
+  },
+  {
+   "rule": "Clean callouts, brand colours, readable pills, no emoji or equations, and a fiction label",
+   "verdict": "PASS",
+   "evidence": "The stills show readable pills and chat bubbles, no visible emoji, green, stamps or equations, and a persistent illustrative-pair label. Maya’s benefits card is also marked illustrative."
+  },
+  {
+   "rule": "One card style and a consistent grid",
+   "verdict": "FAIL",
+   "evidence": "The opening and later cards generally share the x≈70 left edge, but the two-column layout ends around x≈955 rather than x=1010 above the rail. The opening cards use white caps on dark header bars instead of the prescribed grey caps on white."
+  },
+  {
+   "rule": "Show each money change as a readable ledger entry",
+   "verdict": "FAIL",
+   "evidence": "Weeks 2–6 are grouped. The missed-pay line shows −$6,000 at 18.6 s and −$7,500 at 19.8 s, without individual week entries, a −$1,500 change beside each entry, or a running amount. The first figure reads as a total, not a labelled subtotal."
+  },
+  {
+   "rule": "Text fits, including in the share card",
+   "verdict": "FAIL",
+   "evidence": "The share copy wraps inside its card, but at 19.8 s the end of “short-term” extends past its headline highlight outline."
+  },
+  {
+   "rule": "No empty beats or empty first rows",
+   "verdict": "PASS",
+   "evidence": "The sampled scene changes already have populated cards. Question-mark rows have labels and function as placeholders rather than blank first rows."
+  },
+  {
+   "rule": "Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "No clear violation is visible in the supplied stills, and the reported automated check passed on 51 frames."
+  },
+  {
+   "rule": "Designed cover with hook and result inside the crop",
+   "verdict": "PASS",
+   "evidence": "The cover is a separate design and includes both the hook and result within y=300–1600. Its result wording still needs the same accuracy fix as the Reel."
+  },
+  {
+   "rule": "Share sheet, named recipient, Send tap on the last word, then citation",
+   "verdict": "FAIL",
+   "evidence": "At 23.9 s the share sheet shows Bro/brother, “Sent,” a citation and the caption chip. There is no supplied frame showing the cursor or ripple on “Send” at “brother” (23.4 s), or establishing that the citation follows the tap."
+  },
+  {
+   "rule": "Study evidence label and end credit; no product pitch",
+   "verdict": "PASS",
+   "evidence": "The result card gives the German sample and labels the finding a correlation. The ending credits Kanninen et al. (2026) and Health Economics, includes “Full study in the caption,” and contains no product pitch."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "Ben and Maya each earn $6,500/month; Ben is paid through six weeks out sick",
+   "verdict": "OK",
+   "evidence": "These are supplied fictional inputs, not study findings. Exactly six weeks in the example must not be equated with the study’s sick-year cutoff."
+  },
+  {
+   "claim": "Maya had 0 sick days and was at work all year",
+   "verdict": "WRONG",
+   "evidence": "This exact zero is not among the supplied illustrative inputs, and a study-defined healthy year does not imply zero sickness absence."
+  },
+  {
+   "claim": "An extra $1 means more to Ben or Maya",
+   "verdict": "WRONG",
+   "evidence": "The dollar is a valid hook prop, but the study does not identify which individual values it more or estimate what giving either person a dollar would do. It reports a difference in associations across states."
+  },
+  {
+   "claim": "6,994 people, or nearly 7,000",
+   "verdict": "OK",
+   "evidence": "This is the working-age switcher sample behind the finding. “Nearly 7,000 people in a German panel” is more precise than “nearly 7,000 Germans”; the row establishes the survey country, not every participant’s nationality."
+  },
+  {
+   "claim": "25+ years of surveys",
+   "verdict": "OK",
+   "evidence": "The restricted 1993–2018 survey window spans 26 calendar years inclusive. This describes the survey window, not the observation period for every participant."
+  },
+  {
+   "claim": "Healthy years: under 6 weeks off; sick years: 6+ weeks off",
+   "verdict": "WRONG",
+   "evidence": "The study row specifies more than six weeks of sickness absence in the year for the sick category. “6+” puts exactly six weeks on the wrong side of the cutoff, and “off” is broader than sickness absence."
+  },
+  {
+   "claim": "Pay was about 4% lower in sick years",
+   "verdict": "WRONG",
+   "evidence": "The percentage is correct: €45,656 versus €47,427 is about 3.7% lower. The measured quantity is net income, not paycheck pay."
+  },
+  {
+   "claim": "Maya has five paid sick days, $1,500 paid in week 1, and $0 paid in weeks 2–6",
+   "verdict": "OK",
+   "evidence": "These match the illustration. At $6,500/month, the weekly equivalent is $1,500."
+  },
+  {
+   "claim": "Maya would miss $6,000 at 18.6 s",
+   "verdict": "WRONG",
+   "evidence": "The card already shows all five weeks, 2–6, as unpaid. $6,000 would cover only four missed weeks and is not labelled as an interim subtotal."
+  },
+  {
+   "claim": "Maya would miss $7,500 at 19.8 s",
+   "verdict": "OK",
+   "evidence": "Five unpaid weeks at $1,500 each yield $7,500 in missed pay. This later correct figure does not fix the earlier misleading state."
+  },
+  {
+   "claim": "Use six weeks as the scenario for tonight’s benefits check",
+   "verdict": "OK",
+   "evidence": "The card explicitly says “Our tip, not the study’s.” Six weeks is a planning scenario, not an empirical recommendation or insurance threshold."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "1. Two-person, same-money opening with no explicit winner",
+   "verdict": "PASS",
+   "evidence": "The spoken opening names Ben and Maya, and frame 0 shows both beside equal paychecks, contrasting sick status and two question marks. It works with sound off and does not explicitly name a winner. Surprise and answerability are separate gates below."
+  },
+  {
+   "rule": "2. Familiar pair and matching recipient",
+   "verdict": "PASS",
+   "evidence": "Ben and Maya are siblings. The send line names a brother and the share sheet matches it."
+  },
+  {
+   "rule": "3. Two spoken rehooks with an ending that pays them off",
+   "verdict": "FAIL",
+   "evidence": "By 5 s there is only the opening question. “Money can’t fix this” starts at 5.3 s and does not open an ending-only question. “Money mattered more” at 13.8 s restates the answer instead of renewing suspense. Maya’s coverage check answers a different question."
+  },
+  {
+   "rule": "4. 25–30 s, result-led pacing and loop",
+   "verdict": "PASS",
+   "evidence": "The Reel runs 25.3 s, starts with the stakes rather than study setup, and the 25.1 s still returns to the opening composition."
+  },
+  {
+   "rule": "5. Adult US money cue in frame 0 with few numbers",
+   "verdict": "PASS",
+   "evidence": "Dollar-denominated monthly paychecks and paid sickness absence establish the money context immediately. The two salaries repeat a single figure; the week tiles add some density."
+  },
+  {
+   "rule": "6. No named series or He vs She label",
+   "verdict": "PASS",
+   "evidence": "Neither is visible or spoken."
+  },
+  {
+   "rule": "7. Surprising, useful payoff both people can act on together",
+   "verdict": "FAIL",
+   "evidence": "The share is useful and nonjudgmental, and $7,500 is a meaningful hypothetical loss. But the study direction points toward the visibly sick sibling, while the late financial stake belongs to Maya alone. Ben and Maya do not make a joint decision, and the study does not establish that buying coverage is the move."
+  },
+  {
+   "rule": "8. Concrete move tonight, clearly separate from the study",
+   "verdict": "PASS",
+   "evidence": "The on-screen tip asks viewers to find what their job would pay during a six-week absence, including when disability coverage starts and what percentage it pays. It is explicitly the Reel’s tip. The supplied materials do not establish that the full paper was read before production."
+  },
+  {
+   "rule": "9. Recorded independent blind Gate 3 guess",
+   "verdict": "FAIL",
+   "evidence": "No Gate 3 record was supplied. This checker has seen the result and cannot be the blind guesser. Earlier tests reported elsewhere do not substitute for a fresh guess using only the final opening line and frame 0. Any correct-direction guess, at any confidence, fails."
+  },
+  {
+   "rule": "10. Claim-specific sample and a hook the paper can answer",
+   "verdict": "FAIL",
+   "evidence": "The 6,994 is the correct sample for the association. The hook nevertheless asks for an individual verdict between two equal-pay siblings. The correlational analysis of German switchers’ sick and healthy years, with no individual fixed effects in the main model, does not establish that verdict."
+  }
+ ],
+ "payoff_comparison": {
+  "prefer": "OTHER",
+  "why": "I’d rather send the couples Reel to my partner: it gives us a specific decision we can make together, and a randomized study backs the shared-account idea. I might send the sick-pay Reel as a reminder, but checking separate employer policies feels more like two individual errands than a conversation we need to have together."
+ },
+ "must_fix": [
+  "Hold release. Run and log a fresh Gate 3 blind guess on the final opening line and frame 0 only. If the guess gets the reveal’s direction right, drop the Reel or study; do not try to hide a guessable result by rewording the hook.",
+  "Make the hook answerable by the study. Keep Ben and Maya visibly fictional and separate from the survey comparison. Use the steeper association wording on the cover, in the Reel and in the share preview without turning it into an individual or causal claim.",
+  "Fix the evidence labels: more than six weeks of sickness absence for a sick year, net income rather than pay for the 4% gap, and people in a German panel rather than an asserted nationality. Remove the unsupported zero-sick-days detail.",
+  "Fix the missed-pay sequence. Show five separate, readable $1,500 missed-pay entries for weeks 2–6, with a running total and a final $7,500; do not show $6,000 as the total for all five weeks.",
+  "Add a spoken rehook by 5 s and a second near the middle that both point to a payoff the ending actually delivers. Make the send start one concrete thing both siblings can do together, clearly labelled as the Reel’s tip.",
+  "Verify the full render and component use: correct the fully sharp opening headline, clip-free highlights, first-three-second visual cadence, card grid and styles, character bounces, and the Send tap on “brother” followed by the citation."
+ ],
+ "verdict": "FAIL"
+}

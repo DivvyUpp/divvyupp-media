@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do either of us know how long we'd still get paid if we got sick? Can we check tonight?"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, do you know how long either of us would still get paid if we got sick? I have no idea what my work covers."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 56.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, do either of us know how long we'd still get paid if we got sick? Can we check tonight?"
+  },
+  {
+   "to": "my partner",
+   "message": "Wait, do you know how long either of us would still get paid if we got sick? I have no idea what my work covers."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

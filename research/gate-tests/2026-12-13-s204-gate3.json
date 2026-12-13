@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 44.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Wait, do you know how long your job keeps paying you if you’re out sick? I don’t think I’ve ever checked mine."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 4,
+   "dm": {
+    "to": "my brother",
+    "message": "Do you know how long your job keeps paying you if you're out sick? I honestly have no idea what mine does."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 52.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my brother",
+   "message": "Wait, do you know how long your job keeps paying you if you’re out sick? I don’t think I’ve ever checked mine."
+  },
+  {
+   "to": "my brother",
+   "message": "Do you know how long your job keeps paying you if you're out sick? I honestly have no idea what mine does."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "tell_someone"
+ ],
+ "instruction": 2.0
+}
