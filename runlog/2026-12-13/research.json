@@ -1,40 +1,70 @@
 {
- "run": "research",
- "date": "2026-12-13",
- "attempts": [
-  {
-   "started_at": "2026-12-13T05:57:20-05:00",
-   "finished_at": "2026-12-13T06:17:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "pass": 1,
-   "summary": "Seasonal question: year-turn to-do lists broke out last season (Humphrey Yang, Tyler Gardner, Mike the Credit Guy at 3x+; supported) and were added as backlog #27 'Before January 1st' for Dec 29-Jan 2; no-spend challenges and spending recaps didn't. Gift-obligation verdicts (E25) now reach the 12-month bar. Study bank: S203 and S204 pass Gate 1, both with open full text.",
-   "outputs": [
+  "run": "research",
+  "date": "2026-12-13",
+  "attempts": [
     {
-     "label": "Research brief",
-     "path": "research/2026-12-13.md"
+      "started_at": "2026-12-13T05:57:20-05:00",
+      "finished_at": "2026-12-13T06:17:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "pass": 1,
+      "summary": "Seasonal question: year-turn to-do lists broke out last season (Humphrey Yang, Tyler Gardner, Mike the Credit Guy at 3x+; supported) and were added as backlog #27 'Before January 1st' for Dec 29-Jan 2; no-spend challenges and spending recaps didn't. Gift-obligation verdicts (E25) now reach the 12-month bar. Study bank: S203 and S204 pass Gate 1, both with open full text.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-13.md"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-13.csv"
+        },
+        {
+          "label": "Last season's Shorts",
+          "path": "research/shorts-season-2025-26.csv"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-13/preflight-research-p1.json"
+        }
+      ]
     },
     {
-     "label": "Backlog",
-     "path": "backlog.md"
-    },
-    {
-     "label": "Study bank",
-     "path": "research/study-bank.md"
-    },
-    {
-     "label": "Shorts pull",
-     "path": "research/shorts-2026-12-13.csv"
-    },
-    {
-     "label": "Last season's Shorts",
-     "path": "research/shorts-season-2025-26.csv"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-13/preflight-research-p1.json"
+      "pass": 2,
+      "started_at": "2026-12-13T11:27:45-05:00",
+      "finished_at": "2026-12-13T11:50:17-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Question: is 'a pair who act together' what gets our Reels sent? Own data: couple hooks median 2.4 sends/1k vs 0 for other pairs (n=38, p=0.11). Five couple/family study pitches, full texts read; S210 (who gets the final say on a big purchase, Pepin & Scarborough) passes Gate 1, four were guessed. Gump search out of Super Searches until Dec 28.",
+      "outputs": [
+        {
+          "label": "Research brief p2",
+          "path": "research/2026-12-13-p2.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-13-p2-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-13-p2-guess-tests.txt"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-13/preflight-research-p2.json"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

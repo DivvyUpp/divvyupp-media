@@ -1,0 +1,33 @@
+Blind guess tests, research 2026-12-13 pass 2 (PLAYBOOK Contrast-pair rule 9). Each reader: one fresh grader-model call per pitch (research/experience-grader grader.call(text), no tools, no other context), same command and method as research/gate-tests/2026-12-13-guess-tests.txt. Pitches P1-P5 = S207-S211 (research/gate-tests/2026-12-13-p2-pitches.md).
+
+Exact prompt = the opening line, a blank line, then:
+"It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+
+P1
+Opening: A dad sends his 28-year-old daughter $1,000: 'for this month.' He's picturing her finally replacing the laptop that crashes every week. On her side, the same $1,000 lands in her account with no other words attached. Researchers asked people on both sides of transfers like this how much of it should get spent.
+Guess: Givers thought more of the money should be spent right away than recipients did; recipients more inclined to save some. Suggestion: say what the money is for. (medium)
+
+P2
+Opening: Two retired couples live next door to each other. One puts both pensions into one account and pays everything from it. The other pays the bills from a shared account and keeps the rest in his and hers, so nobody has to ask permission. Researchers asked couples like them how often money had caused disagreements in the past year.
+Guess: Couples who pooled all their money reported fewer disagreements than couples who kept some money separate. Suggestion: pool everything. (medium)
+
+P3
+Opening: Two engaged couples are writing their wedding registry the same weekend. One asks guests for cash toward their first apartment. The other says they have everything they need and asks guests to give to a children's charity instead. Same kind of friends, same kind of wedding; researchers looked at what thousands of real guests actually gave.
+Guess: Guests gave less when the registry asked for a children's charity than for cash toward the apartment. Suggestion: ask for cash and donate it yourselves. (medium)
+
+P4
+Opening: Two married couples, same paychecks: he brings home $2,800 a month, she brings home $1,200. Both couples are stuck between two apartments, and both care equally. In one, he finally signs the lease he prefers; in the other, she does. Thousands of Americans were asked whether that was fair.
+Guess: Respondents were MORE likely to call it fair when the higher-earning husband got his apartment than when the wife got hers. Suggestion: equal say, not the bigger paycheck. (low)
+
+P5
+Opening: Two married women each manage to put away 20,000 euros over a few years. One keeps it in an account in her own name, her safety net if anything ever goes wrong. The other puts it in an account in both her and her husband's names. Researchers followed thousands of German couples like them for fifteen years.
+Guess: Couples were more likely to split up when the wife held savings in her own name than jointly. Suggestion: put some savings in a joint account, keep an emergency fund of your own. (low)
+
+Verdicts:
+S207 (P1 Pang 2026, PolyU PhD thesis): actual = adult children said they would spend 47.9% of a $1,000 family gift vs 57.7% the giving parent wanted (1,017 US Prolific adults; children-to-parents gap 48.2% vs 74.6%). Reader named the direction (recipient spends less) -> RIGHT -> FAIL.
+S208 (P2 Kridahl & Duvander 2023, J Family and Economic Issues): actual = partial pooling had 1.96x the odds of money disagreements vs full pooling; fully separate 1.48x (1,764 Swedes aged 60-80). Reader said full pooling fewer disagreements -> RIGHT -> FAIL.
+S209 (P3 Daniels, Samper, Chan & Hamilton 2026 working paper): actual = guests gave $108.78 to cash requests vs $92.08 to charity requests (9,548 real registry gifts). Reader said less to charity -> RIGHT -> FAIL.
+S210 (P4 Pepin & Scarborough 2025, American Journal of Sociology; OSF preprint read): actual = when he earned more, his final say was rated no fairer than hers; when she earned more, respondents were about 18 points more likely to call it fair when she decided (3,978 US adults, randomised vignettes, 2016). Reader said the higher-earning husband deciding would be rated MORE fair (low) -> WRONG (earnings did not legitimise his say) -> PASS.
+S211 (P5 Kapelle et al. 2022, European J of Population): actual = only rises in wealth held in both names went with higher life satisfaction; own-name wealth showed nothing; the effect is tiny (~+0.01 points on 0-10 per doubling; 5,866 German couples, SOEP). Reader put joint savings ahead of own-name savings (low) -> RIGHT on direction -> FAIL (also: effect too small to carry a Reel).
+
+Run note: 1 of 5 got past the reader. Four of the five were 'the folk rule holds' results (joint is better, cash beats charity, receivers save gifts). The one that passed overturns the 'whoever earns more decides' intuition, a reversal, the seam that passes (2026-12-01).
