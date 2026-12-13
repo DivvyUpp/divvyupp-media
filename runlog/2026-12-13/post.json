@@ -1,0 +1,13 @@
+{
+  "run": "post",
+  "date": "2026-12-13",
+  "attempts": [
+    {
+      "started_at": "2026-12-13T08:58:04-05:00",
+      "finished_at": "2026-12-13T08:58:04-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "9am slot: nothing approved to post (queue has no entries with status approved)."
+    }
+  ]
+}
