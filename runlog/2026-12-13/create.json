@@ -28,6 +28,32 @@
         }
       ],
       "reels": []
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-13T11:50:23-05:00",
+      "finished_at": "2026-12-13T12:23:51-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Built 1 Study Reel from research p2's only gate1-pass row; dropped. S210 'who gets the final say' (couple, same paychecks, apartment lease) passed Gates 2-3 (62.9 / 59.5) and all 12 guess tests but lost the payoff comparison to S10 in both fresh checks. Seventh Study Reel in a row to lose it, the first told as a couple. Nothing queued.",
+      "outputs": [
+        {
+          "label": "Hypotheses (pass 2)",
+          "path": "hypotheses/2026-12-13.md"
+        },
+        {
+          "label": "S210 card",
+          "path": "hypotheses/2026-12-13-s210.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-13/preflight-create-p2.json"
+        },
+        {
+          "label": "Zone sheet",
+          "path": "runlog/2026-12-13/2026-12-13-s210-final-say-zones.png"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-13-s210-final-say",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "who decides (final say in couples)",
+ "note": "Study Reel S210. Pepin, J. R. & Scarborough, W. J. (2025). What Makes a Decision Fair? Relative Earnings, Gender, and Justifications for Couples' Decision-Making. American Journal of Sociology, doi 10.1086/735618 (read in full as the OSF preprint, https://osf.io/download/n4bf3/, PDF dated 2024-09-27; the published AJS version was not opened, so numbers are preprint numbers). TESS survey experiment fielded by GfK, July-August 2016, nationally representative US adults: 4,020 recruited, 3,978 analysed (7,956 person-decisions). Vignette: Michelle and Anthony, 31, both ~40 h/week; randomised: he earns $2,800/month and she $1,200, or the reverse, or $2,000 each; they 'care equally' and can't agree on a high-stakes purchase (which house or apartment, which mattress, or where to vacation, randomised); randomly he or she 'ultimately decides'. Fair = very/somewhat fair. Table 02 (all respondents, high stakes): man higher earner, effect of woman deciding 0.020 (n.s.); woman higher earner 0.177*** ('nearly 18 percentage points'). Figure 2 (predicted % fair, men/women respondents): man higher earner: he decided 55%/55%, she decided 58%/56%; woman higher earner: he decided 43%/43%, she decided 62%/60%; equal earners: he 52%/46%, she 61%/54%. Most called it unfair only when he decided while she earned more (43% fair). Per-condition Ns are not given (earnings conditions randomised, about a third each). The couple, the pen, 'I earn more', the lease and the coin flip are illustrative. 'Shortlist together, then take turns; flip a coin for who goes first' is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "[quick pace] He makes twenty-eight hundred, she makes twelve hundred. Who gets the final say on the apartment?"
+  },
+  {
+   "text": "[quick pace] He grabs the pen: \"I earn more.\" She grabs it back."
+  },
+  {
+   "text": "[quick pace] Americans rated both calls about equally fair. But flip the paychecks, and nearly eighteen points more people called her call fair."
+  },
+  {
+   "text": "[quick pace] \"So who decides?\""
+  },
+  {
+   "text": "[quick pace] Our tip: shortlist together, then take turns. Tonight, flip a coin for who goes first. Send this to your partner."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.8
+ }
+}

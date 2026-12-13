@@ -1,0 +1,341 @@
+{
+ "script": "D (+ visual plan)",
+ "plan": "SCRIPT (spoken, Jessica voice, ~28 s; the same words appear word by word in a headline at the top):\nSame paychecks: twenty-eight hundred him, twelve hundred her. Same apartment fight. One couple: he signs. The other: she does. Which is fair? He grabs the pen: \"I earn more.\" Americans said: no fairer than her. Flip the paychecks? Her call: eighteen points fairer. His? Most said unfair. He drops the pen. \"So who signs?\" Our tip: take turns. Tonight, pick whose turn the lease is. Send this to your partner.\n\nVISUAL PLAN (cartoon couple, him left, her right, warm off-white background, white cards):\n0 s: two lease cards side by side, \"COUPLE 1 · he signs\" and \"COUPLE 2 · she signs\", each with \"$2,800 him · $1,200 her\", a pen and an empty signature line with \"Fair?\". Small grey label \"ILLUSTRATIVE COUPLES · REAL STUDY\". Couple at the bottom, both looking stubborn.\n5 s: he grabs the pen, speech bubble \"I earn more.\"\n7 s: a study card: \"US survey experiment · 3,978 adults · 2016 · each judged one couple\"; bars \"% who called the final call fair\" for his paycheck bigger: he decided 55%, she decided 56-58% (drawn to scale), stamp-free label \"about the same\".\n11 s: the paycheck tags swap ($1,200 him, $2,800 her); new bars: she decided 60-62%, he decided 43% (\"most said unfair\"), \"+18 points\" for her call.\n17 s: he puts the pen down, bubble \"So who signs?\"; she shrugs.\n19 s: tip card \"Our tip, not the study's\": \"Take turns.\" then \"Next big one: whose turn?\" with two checkboxes \"him / her\" and a tick.\n24 s: share sheet \"Send to: your partner\", tap on Send; then small citation \"Pepin & Scarborough · American Journal of Sociology 2025\" and \"Full study in the caption\". Loops to the opening frame.\n",
+ "judges": [
+  {
+   "understood_at_2s": "Both couples have the same pay split: $2,800 for him and $1,200 for her. He signs one lease and she signs the other. I get that I'm supposed to pick what's fair, but I don't yet know what they're disagreeing about.",
+   "changed_by_5s": "He grabs the pen and says, \"I earn more.\" Now I know why he thinks he gets to sign, but not what she wants or whether signing means getting the final say.",
+   "scroll_away_at": "21 seconds, once I realize \"Take turns\" is the whole answer.",
+   "waiting_on": "Does earning more get you the final say, and do people apply that rule the same way when she earns more? I also wanted to see what the couple actually did about the lease.",
+   "payoff_answered": "Partly. At 11 seconds the paycheck swap gives me a real surprise: the higher earner doesn't get the same bump in perceived fairness when it's him. But the survey tells me what people judged fair, not what my partner and I should do, and at 19 seconds \"Take turns\" arrives without showing how it resolves this fight. Overall, 2/5.",
+   "unexplained_premises": [
+    "The \"same apartment fight\" is never specified: are they fighting over which apartment to rent, what they can afford, or who gets to sign?",
+    "The opener shows who signs the lease, but the survey bars show who made the final call; the Reel never establishes that those are the same thing.",
+    "The story never shows who decides, what the choice costs them, or whether they agree in the end; he puts down the pen and she shrugs.",
+    "The 43% who called his decision fair doesn't by itself establish that most called it unfair unless those were the only two response options, which the card doesn't show."
+   ],
+   "spine": {
+    "commit": "0s: The two lease cards ask me to pick which outcome is fair.",
+    "tension": "5s: He grabs the pen and says, \"I earn more.\"",
+    "reveal": "7s: It's about even when he earns more; 11s: the paycheck swap reveals the asymmetry.",
+    "mirror": "19s: \"Next big one: whose turn?\" asks me to apply the tip to my own relationship."
+   },
+   "scores": {
+    "relevance": [
+     3,
+     "At 5s, \"I earn more\" is a believable line in a two-income argument, but the lease setup never shows a spending choice or what it would cost us."
+    ],
+    "scroll_stop": [
+     3,
+     "At 0s, identical pay splits and opposite signers give me a quick puzzle, but I have to read both cards before I know why I should care."
+    ],
+    "retention": [
+     4,
+     "The opening \"Fair?\" makes me want to see how strangers voted, and the 5s pen grab gives me a specific claim to test."
+    ],
+    "payoff": [
+     2,
+     "The 11s reversal makes me rethink the income argument, but at 19s \"Take turns\" replaces the ending instead of resolving the lease fight."
+    ],
+    "saveability": [
+     1,
+     "At 19s, the two checkboxes tell me to pick a person but give me no rule for what to do if that person's choice stretches our joint budget."
+    ],
+    "shareability": [
+     1,
+     "At 24s, \"Send to: your partner\" makes my partner the obvious recipient, but without a useful next step the send would land more like a complaint than a helpful suggestion."
+    ],
+    "originality": [
+     4,
+     "At 11s, swapping who earns $2,800 exposes a less obvious point than \"money causes fights\": people don't apply the higher-earner argument the same way to him and her."
+    ],
+    "visual": [
+     3,
+     "At 11s, the swapped paycheck tags and new bars help me see the reversal, but the opening signature lines cue me to look for a different answer than the bars provide."
+    ]
+   },
+   "total": 50,
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "I wouldn't reach the last three seconds on my feed; seeing that ending here, I'd feel mildly irritated that it asks me to send the Reel before giving me a good reason to.",
+   "sender_look": "It would look like I'm using a Reel to tell my partner they pull rank with their paycheck instead of bringing up the decision myself.",
+   "gender_dig": "A little at men: he's the only one shown grabbing the pen, and the reversal ends on \"His? Most said unfair.\" I don't hear a dig at women; she mostly stands there and shrugs.",
+   "changes": [
+    "Open with the actual decision: show two apartments with different rents and say who wants which one, so \"who gets the final say?\" means something immediately.",
+    "Use \"who decides\" throughout instead of \"who signs,\" and report the reversal as the share who rated each decision fair rather than saying one choice was \"eighteen points fairer.\"",
+    "Finish the lease story and give me one line I can use: \"Agree on the rent ceiling together; take turns choosing only among places you'd both say yes to,\" then show which place they pick and what it costs."
+   ],
+   "_model": "gpt-6.2-sol",
+   "judge": 1
+  },
+  {
+   "understood_at_2s": "I see two couples with the same pay gap and two different names going on the lease. I get that I'm being asked which is fair, but I don't yet know if signing means choosing the apartment or being on the hook for rent.",
+   "changed_by_5s": "He grabs the pen and says, “I earn more.” Now I read it as a fight over who gets the final say, even though the picture still looks like a fight over whose name goes on the lease.",
+   "scroll_away_at": "19 s",
+   "waiting_on": "Does earning more give him the deciding vote, and do people apply the same rule when she earns more?",
+   "payoff_answered": "The results at 7–11 s answer what survey respondents thought, and the paycheck flip is a real surprise. But at 19 s, “Take turns” doesn't answer who signs this lease or why taking turns would make this decision fair. Good reveal, weak ending.",
+   "unexplained_premises": [
+    "What are they actually fighting about: which apartment to rent, who gets the final say, or who takes on the lease obligation?",
+    "At 17 s he puts down the pen, but neither partner makes a decision, so I never see how either couple settles the fight."
+   ],
+   "spine": {
+    "commit": "0 s — The side-by-side lease cards ask me to pick which outcome is fair.",
+    "tension": "5 s — He grabs the pen and claims the final say because he earns more.",
+    "reveal": "7 s — Respondents rate the two decision-makers about the same when he earns more; 11 s — that changes when she earns more.",
+    "mirror": "19 s — “Next big one: whose turn?” asks me to apply the tip to my own relationship, but it doesn't help me work through an actual disagreement."
+   },
+   "scores": {
+    "relevance": [
+     3,
+     "At 5 s, “I earn more” hits a real nerve in a household with unequal incomes, but the Reel never connects the fight to whether we can afford the apartment or still save."
+    ],
+    "scroll_stop": [
+     3,
+     "At 0 s, the identical paycheck figures under opposite signers give me a quick comparison, but “Fair?” is vague when I don't know what the signature changes."
+    ],
+    "retention": [
+     4,
+     "At 5 s, “I earn more” gives me a rule to test, and after the near-tie at 7 s I want to see whether people apply that rule when she earns more."
+    ],
+    "payoff": [
+     3,
+     "The 11 s paycheck flip rewards my curiosity, but “Take turns” at 19 s leaves the lease fight unresolved and gives me no reason to use that rule."
+    ],
+    "saveability": [
+     1,
+     "At 19 s, the “him / her” checkboxes give me nothing to revisit when we're weighing rent, savings, or who would owe what."
+    ],
+    "shareability": [
+     2,
+     "At 24 s, “Send to: your partner” names the obvious recipient, but after “I earn more” the send would feel like a subtweet about our own argument."
+    ],
+    "originality": [
+     4,
+     "At 11 s, the paycheck swap reveals an unexpected asymmetry: respondents distinguish much more between who decides when she earns more."
+    ],
+    "visual": [
+     3,
+     "The paycheck tags swapping at 11 s make the comparison easy to follow, but the lease cards at 0 s send me looking for an answer about signatures while the bars measure who makes the final call."
+    ]
+   },
+   "total": 57,
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "I scroll at 19 s; if I stayed for the last three seconds, I'd feel mildly irritated that I'm being told to send it before I've seen the couple settle anything.",
+   "sender_look": "Sending it to my partner would mostly expose that we're fighting about money and make it look like I'm trying to win the argument by proxy.",
+   "gender_dig": "It leans like a dig at men: he's the one who grabs the pen, and “His? Most said unfair” can sound like a verdict on him rather than a report of how survey respondents rated that scenario. It doesn't read as a dig at women.",
+   "changes": [
+    "Open with one clear decision: “They disagree on which apartment to rent. Does the bigger paycheck get the final say?” Use apartment choices instead of signature lines.",
+    "Show the two income setups side by side and label the bars “Who respondents thought made a fair call,” so I can see the asymmetry without mistaking it for advice.",
+    "Finish the apartment fight with a decision and a line I'd actually send: “What rent lets us both hit our savings goals?” Show them using that answer to pick an apartment instead of telling me to take turns."
+   ],
+   "_model": "gpt-6.2-sol",
+   "judge": 2
+  },
+  {
+   "understood_at_2s": "Two couples have the same income split, and I'm supposed to judge whether it matters who signs the lease. I don't know what they're fighting about or whether signing means picking the apartment.",
+   "changed_by_5s": "He grabs the pen and says, “I earn more.” Now I get that he's claiming the final say, not just volunteering to do the paperwork.",
+   "scroll_away_at": "20s — once I see “Take turns,” I know the advice, and I don't expect the rest to show me how it works.",
+   "waiting_on": "Does bringing in more money actually make it fair for one partner to overrule the other? And what do these two people do if they still disagree?",
+   "payoff_answered": "Partly. The paycheck flip is the strongest moment: who earns more doesn't predict what people call fair in the same way for men and women. But the poll tells me what people judged, not what the couple should do, and “Take turns” doesn't show me how they settle this lease fight. The overall payoff is weak.",
+   "unexplained_premises": [
+    "“Same apartment fight” never tells me what each partner wants or what's at stake if one gets their way.",
+    "The hook asks who signs, but the study card is about who makes the final call; the Reel never explains whether those are the same thing here.",
+    "He puts down the pen, she shrugs, and we never see what they decide or whether either of them agrees to take turns."
+   ],
+   "spine": {
+    "commit": "0s — two lease cards ask me to pick which is fair.",
+    "tension": "5s — he grabs the pen and claims the decision because he earns more.",
+    "reveal": "11s — swapping the paychecks breaks the symmetry suggested by the first set of bars at 7s.",
+    "mirror": "19s — “Next big one: whose turn?” points at my relationship, but it doesn't give me a situation I recognize or a conversation I'd actually start."
+   },
+   "scores": {
+    "relevance": [
+     3,
+     "At 5s, “I earn more” hits a real nerve in a one-paycheck household, even though both people on screen earn a paycheck."
+    ],
+    "scroll_stop": [
+     2,
+     "At 0s, I have to compare two nearly identical lease cards before I know why either signature matters."
+    ],
+    "retention": [
+     3,
+     "At 5s, “I earn more” gives me a specific claim I want to see tested against what people called fair."
+    ],
+    "payoff": [
+     2,
+     "The paycheck swap at 11s surprises me, but the 19s “Take turns” card skips how this couple settles the decision."
+    ],
+    "saveability": [
+     1,
+     "At 19s, the two checkboxes tell me whose turn it could be without giving me anything to consult when we disagree."
+    ],
+    "shareability": [
+     1,
+     "At 24s, “Send to: your partner” makes the most obvious share feel like an accusation rather than a useful opener."
+    ],
+    "originality": [
+     4,
+     "At 11s, flipping only the paychecks reveals that viewers of the study scenarios didn't apply the same rule to both earners."
+    ],
+    "visual": [
+     3,
+     "At 11s, the swapping paycheck tags help me see what's changed, but the bars and “+18 points” make me work out which two results I'm meant to compare."
+    ]
+   },
+   "total": 44,
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "I would already have scrolled; seeing the described final three seconds, I'd feel mildly irritated at being told to send it, not sad.",
+   "sender_look": "Sending it to my partner would mostly expose our own tension: it would sound like I'm saying they use the paycheck to win arguments, not like I'm bringing them a useful idea.",
+   "gender_dig": "There's a slight dig-at-men feel in the staging: he's the one who grabs the pen, and “His? Most said unfair” can land like a verdict on him rather than a report on survey responses. I don't hear a direct dig at women.",
+   "changes": [
+    "Open with the real argument: “I make more. Do I get the final say on where we live?” Show what each partner wants so I know what the decision costs them.",
+    "Make the reveal one clean comparison: “When she earned more, 60–62% called it fair if she decided, versus 43% if he decided.” Put those bars side by side and label them “share who said fair.”",
+    "Show them settle the lease instead of cutting to a rule: they agree on a rent ceiling and a commute limit, then take turns choosing only if both options meet those limits. End on the question I'd actually ask my partner: “What do we both need to agree on before either of us gets the final pick?”"
+   ],
+   "_model": "gpt-6.2-sol",
+   "judge": 3
+  },
+  {
+   "understood_at_2s": "Two couples, same incomes: he makes $2,800 and she makes $1,200. He signs one lease and she signs the other. I get that I'm being asked which is fair, but I don't know whether signing means choosing the apartment or just doing the paperwork.",
+   "changed_by_5s": "The two lease cards show opposite outcomes; then he grabs the pen and says, \"I earn more.\" Now I see that he's treating the bigger paycheck as a reason to get the final say.",
+   "scroll_away_at": "21 seconds, once \"Take turns\" is on screen and it's clear that's the whole answer.",
+   "waiting_on": "First I wanted to know whether people backed the bigger earner. Once the paychecks flipped, I wanted to know whether people would apply the same rule to her.",
+   "payoff_answered": "Partly. The 11-second flip answered the interesting question: people rated her call much more favorably than his when she earned more, but rated their calls about the same when he earned more. The ending was weak: \"Take turns\" didn't show how this couple settled the apartment fight.",
+   "unexplained_premises": [
+    "I never learn what they're fighting about: which apartment to rent, what they can afford, or whose name goes on the lease.",
+    "The opener treats signing the lease as making the final decision, but the video never explains why those are the same thing here.",
+    "He puts down the pen and she shrugs; we never see what they choose, what either person gives up, or who actually signs."
+   ],
+   "spine": {
+    "commit": "0s — The two lease cards and \"Fair?\" ask me to pick a side.",
+    "tension": "5s — He grabs the pen and says, \"I earn more.\"",
+    "reveal": "11s — The paycheck swap shows that people don't judge the two earners' decisions symmetrically.",
+    "mirror": "19s — \"Next big one: whose turn?\" points at my household, but I don't see the rule solve an actual disagreement."
+   },
+   "scores": {
+    "relevance": [
+     4,
+     "At 5s, \"I earn more\" turns a rent decision into a recognizable fight about how much say each partner gets."
+    ],
+    "scroll_stop": [
+     3,
+     "At 0s, the identical paychecks and opposite signers make me curious, but I have to read two cards before I know what I'm supposed to judge."
+    ],
+    "retention": [
+     4,
+     "At 5s, \"I earn more\" makes me want to see whether strangers buy that argument and whether they'd buy it from her."
+    ],
+    "payoff": [
+     2,
+     "The paycheck flip at 11s surprises me, but at 17s he asks \"So who signs?\" and the 19s tip replaces the ending instead of showing one."
+    ],
+    "saveability": [
+     1,
+     "At 19s, \"Take turns\" is easy to remember and the checkboxes don't give me a rule I'd need to pull up again."
+    ],
+    "shareability": [
+     1,
+     "At 24s, \"Send to: your partner\" makes this feel like a pointed hint about who calls the shots, not something I'd send to help us pick an apartment."
+    ],
+    "originality": [
+     4,
+     "At 11s, swapping the salaries while keeping the decision the same exposes a double standard I wouldn't have predicted from the first result."
+    ],
+    "visual": [
+     4,
+     "At 11s, watching the salary tags trade places and the bars separate lets me see the double standard rather than just hear a statistic."
+    ]
+   },
+   "total": 54,
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "Mild annoyance, not sadness: if I stayed for the last three seconds, I'd see a prompt to send it before I'd seen the couple settle anything.",
+   "sender_look": "It would mostly tell my partner that I feel overruled about money and would rather hint at it through a Reel than say it directly.",
+   "gender_dig": "A little at men: he's the one who grabs the pen, claims authority, and then drops it when the comparison goes against him; she never makes an equivalent grab, so the cartoon feels more one-sided than the survey comparison.",
+   "changes": [
+    "Open on one concrete choice both of them care about: \"He wants the $1,650 apartment. She wants the $1,400 one. Does his bigger paycheck give him the final say?\"",
+    "Make the reveal one clean comparison: show who earns more in each case and label the gap \"her call vs. his call\" so I don't have to guess what the 18 points compare.",
+    "Finish the apartment story instead of telling me to share: show them agreeing on a rent ceiling, picking between options they can both live with, and deciding who gets the next tie-break."
+   ],
+   "_model": "gpt-6.2-sol",
+   "judge": 4
+  },
+  {
+   "understood_at_2s": "I caught $2,800 for him and $1,200 for her, with two lease cards asking whether it matters who signs. I didn't yet know whether signing meant choosing the apartment or just putting a name on the lease.",
+   "changed_by_5s": "He grabs the pen and says, “I earn more.” The pen goes from sitting on the lease card to being something he's claiming because of his paycheck.",
+   "scroll_away_at": "watched to the end",
+   "waiting_on": "I wanted to see whether people give the bigger earner the final say, and whether they stick to that rule when she's the bigger earner.",
+   "payoff_answered": "The survey reveal answered that: respondents rated his call about the same as hers when he earned more, but favored her call when she earned more. That's the strongest moment. The ending was weak: “take turns” didn't show me how this couple settled the apartment fight or when I'd actually use that rule.",
+   "unexplained_premises": [
+    "“Same apartment fight” never tells me what they're fighting over: the rent, which apartment to pick, or whose name goes on the lease.",
+    "The opening asks who signs, but the study card measures who makes the final call; the Reel never establishes that those are the same thing.",
+    "He puts down the pen and she shrugs; we never see what they decide, what either person gives up, or how the lease dispute ends."
+   ],
+   "spine": {
+    "commit": "0s — two lease cards, same paychecks, different signers: which is fair?",
+    "tension": "5s — he grabs the pen and says, “I earn more.”",
+    "reveal": "11s — the paycheck tags swap, and her final call gets a noticeably higher fairness rating than his.",
+    "mirror": "19s — “Next big one: whose turn?” asks me to apply the tip to my own relationship."
+   },
+   "scores": {
+    "relevance": [
+     4,
+     "At 5s, “I earn more” turns an apartment decision into a recognizable fight about whether bringing in more money buys more say."
+    ],
+    "scroll_stop": [
+     3,
+     "At 0s, the identical paycheck figures and different signers make me glance twice, but the two lease cards take a beat to decode."
+    ],
+    "retention": [
+     4,
+     "At 5s, his “I earn more” gives me a clear claim to test, and at 7s the nearly tied bars make me want to see what happens when the incomes flip."
+    ],
+    "payoff": [
+     2,
+     "The 11s paycheck flip surprised me, but the 19s “Take turns” card skips the actual lease decision the Reel set up."
+    ],
+    "saveability": [
+     1,
+     "At 19s, the him/her checkboxes tell me to alternate but give me no rule for when a decision is too consequential to leave to whose turn it is."
+    ],
+    "shareability": [
+     2,
+     "At 24s, “Send to: your partner” names the obvious recipient, but sending it mid-disagreement would feel like forwarding a verdict rather than offering help."
+    ],
+    "originality": [
+     4,
+     "At 11s, the income swap shows something more specific than “money creates power”: the fairness ratings don't simply follow the bigger paycheck."
+    ],
+    "visual": [
+     3,
+     "At 11s, swapping the paycheck tags makes the comparison easy to follow, but the pen still blurs the difference between choosing an apartment and signing for it."
+    ]
+   },
+   "total": 56,
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "Mild deflation. I was curious at the paycheck flip, but the last three seconds feel like I'm being asked to send it before I've gotten anything I'd use.",
+   "sender_look": "Sending it to my partner would mostly reveal that I think one of us is pulling rank with money. It would feel like picking a fight by proxy, not sharing a useful tip.",
+   "gender_dig": "A mild dig at men in the staging: he's the one who grabs the pen and pulls rank, while she mostly shrugs. The survey comparison itself didn't feel like a dig at either gender.",
+   "changes": [
+    "Make the opening about who gets the final say on which apartment to rent, not who physically signs; show two apartment options so I know what the fight is.",
+    "Make the paycheck flip the visual payoff: keep the same scale and label the gap as the difference between her call and his call when she earns more, rather than leaving “+18 points” to interpretation.",
+    "Replace the share prompt with an actual ending: show them agree on a rent ceiling, then let the person whose turn it is pick between two places both would live in."
+   ],
+   "_model": "gpt-6.2-sol",
+   "judge": 5
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, why does flipping the paychecks change who's being fair? The taking-turns idea is kinda good though."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The 18-point flip got me. Would we actually flip a coin for who picks first?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, why does flipping the paychecks change who's being fair? The taking-turns idea is kinda good though."
+  },
+  {
+   "to": "my partner",
+   "message": "The 18-point flip got me. Would we actually flip a coin for who picks first?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

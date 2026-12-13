@@ -1,0 +1,221 @@
+{
+ "house_rules": [
+  {
+   "rule": "Start populated; add something new every 0.5–1 s, especially in the first 3 s",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 (image 2) starts populated: both partners, both pay tags, the lease, the pen and the question are already visible. But 0–3 s (images 2–5) shows essentially the same scene beneath the changing headline. Add a distinct visual beat to the lease or characters without delaying the opening information. The stills cannot establish cadence between samples."
+  },
+  {
+   "rule": "Use the frosted-band, word-timed Headline from reelkit.tsx",
+   "verdict": "FAIL",
+   "evidence": "The headline is in the required y 300–575 band, and the blur and orange highlights are visible at 3.0–4.0 s (images 5–6). But at 0.0 s (image 2), all of “He makes $2,800,” is already sharp before the first word starts at 0.1 s and the amount starts at 0.4 s. The loop repeats that early reveal at 25.9 s (image 25). The stills cannot verify the component import or exact easing."
+  },
+  {
+   "rule": "Use recognizable UI and draw charts to true scale",
+   "verdict": "FAIL",
+   "evidence": "The opening lease has two options and a signature line; the ending has a share preview, recipient and Send control. The chart uses a common track, and the settled fills appear proportional to the printed values. But at 12.0 s (image 13), the flipped panel visibly says “He decided 44%”; both preprint subgroup estimates are 43%. Animate fill length without publishing a transient estimate."
+  },
+  {
+   "rule": "State the contrast plainly in voice and on screen; use one term for one meaning",
+   "verdict": "FAIL",
+   "evidence": "The chart distinguishes “When he earns more” from “Flip it: she earns more” (images 11–16). But the voice says “both calls” and “nearly eighteen points more people” instead of naming the two alternatives and the percentage-point gap. The close adds “who goes first” after asking who gets the “final say,” without saying aloud that the winner chooses this time from options both approved."
+  },
+  {
+   "rule": "Use Style C characters whose moods follow the story; bounce on mood changes",
+   "verdict": "PASS",
+   "evidence": "The visible character arc works: both frown at 0.0 s (image 2), the smiles trade sides at 5.0 and 7.2 s (images 7 and 9), and both smile at 22.2 s (image 21). The stills verify the poses, not the required bounce; check that motion in playback."
+  },
+  {
+   "rule": "Use clean cards and pills, readable contrast and brand colors; no emoji, stamps or equations",
+   "verdict": "PASS",
+   "evidence": "The cover and sampled frames use warm off-white, orange and near-black, with no visible green, emoji, stamps or equations. The pen, coin and tap ripple are drawn graphics. The white “Nope.” bubble has dark text (image 9), and the dark chips have light text. Exact orange hex requires a source check."
+  },
+  {
+   "rule": "Use one white-card style and one grid; keep chips in aligned rows",
+   "verdict": "FAIL",
+   "evidence": "The proof, tip and share cards use a consistent white-card treatment. But the opening question chip is centered at about x 110 rather than aligned to the card at x 70 (image 2, full-size coordinates). “I earn more.” is left-aligned at 6.0 s (image 8), “Nope.” is right-aligned at 7.2 s (image 9), and “So who decides?” is centered at 16.6 s (image 17). Keep expressive chat alignment if needed, but snap the callout chips to the grid."
+  },
+  {
+   "rule": "Keep essential content inside the Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "The opening headline starts around y 310 and the lowest tags end around y 1638 (image 2, full-size coordinates). No sampled text or control clearly enters the 55 px side margins or the lower-right rail. The proof-card edge sits very close to x 905 where it extends below y 1150 (images 11–16); verify the exact edge and shadow at native resolution."
+  },
+  {
+   "rule": "Show each money change; do not flash financial information too quickly",
+   "verdict": "PASS",
+   "evidence": "There is no transaction or changing balance, so a ledger is not applicable. The two pay tags stay visible across the opening and swap together by 12.0 s (image 13), exactly when the higher-earner condition flips."
+  },
+  {
+   "rule": "Fit text in cards and keep the first content row present at scene changes",
+   "verdict": "FAIL",
+   "evidence": "The lease, tip and share text wraps inside its cards, and the first rows are present in the sampled arrivals. But at 7.2 s (image 9), the moving pen obscures the text on the “Final say” line. At 12.0 s (image 13), the new chart rows are present but the old “About equally fair” footer is still visible underneath them."
+  },
+  {
+   "rule": "Use a designed cover with hook and result inside y 300–1600",
+   "verdict": "PASS",
+   "evidence": "Image 1 is separately composed, not a video still. “He earns more. Same fight. Who gets the final say?” and both findings are present, with the content spanning approximately y 312–1565. The result wording and sample attribution still need the corrections listed below."
+  },
+  {
+   "rule": "Label the illustrative couple, put evidence beside the result, and separate advice from the study",
+   "verdict": "PASS",
+   "evidence": "“ILLUSTRATIVE COUPLE · REAL STUDY” is visible at frame 0 and on the cover. The 9.5–15.0 s proof card (images 11–16) includes “US survey experiment,” “2016,” and “(preprint)” beside the results. At 17.6 s (image 18), “OUR TIP, NOT THE STUDY'S” explicitly separates the advice. The evidence label is present; its sample scope is a separate failure."
+  },
+  {
+   "rule": "End with a named-recipient share sheet, last-word tap, and readable citation",
+   "verdict": "FAIL",
+   "evidence": "“Your partner” and “Send” are present at 23.5 s (image 22). At 24.6 s (image 23), the button says “Sent” with a ripple, but the stills cannot verify a cursor tap on “partner” at 24.3 s. The citation is faint at 24.6 s; only image 24 at 25.6 s confirms a readable “Pepin & Scarborough 2025,” “American Journal of Sociology,” and “Full study in the caption.” Image 25 at 25.9 s is already back at the opening. Give the complete citation a longer readable hold."
+  },
+  {
+   "rule": "No product pitch or instruction to pay minimums",
+   "verdict": "PASS",
+   "evidence": "The only asks are to shortlist, take turns, flip a coin and share with a partner. There is no product pitch or payment advice."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "$2,800/mo versus $1,200/mo, then reversed",
+   "verdict": "PASS",
+   "evidence": "The spoken opening, cover and frame-0 tags match the preprint's monthly earnings manipulation. The tags are correctly reversed in image 13 at 12.0 s."
+  },
+  {
+   "claim": "“12 MONTHS” and “2 places, 1 signature”",
+   "verdict": "PASS",
+   "evidence": "Image 1 and the opening lease card present these as props in the labeled illustrative story, not as paper findings. “1 signature” can still mislead about a real joint lease; “2 places, 1 choice” would preserve the stakes without implying only one partner signs."
+  },
+  {
+   "claim": "“US survey experiment · 3,978 adults · 2016”",
+   "verdict": "FAIL",
+   "evidence": "The count and year are correct for the full analyzed experiment, but the cover (image 1) and proof panels (images 11–16) put 3,978 immediately over condition-specific figures without identifying it as the full sample. It is not a reported per-condition N. Label it “Full study: 3,978 U.S. adults (2016); condition Ns not reported.” Do not substitute 4,020 recruited, 7,956 person-decisions or an estimated subgroup count."
+  },
+  {
+   "claim": "When he earns more: “She decided 56–58%,” “He decided 55%,” “About equally fair”",
+   "verdict": "PASS",
+   "evidence": "Images 11–12 at 9.5–10.8 s match Figure 2: 58% of men and 56% of women predicted to rate her deciding fair, versus 55% in both groups for him deciding. Table 02 gives +2.0 percentage points, not statistically significant. “About equally” is appropriate; label the chart percentages as predicted estimates."
+  },
+  {
+   "claim": "When she earns more: “She decided 60–62%,” “He decided 44% / 43%”",
+   "verdict": "FAIL",
+   "evidence": "60–62% is correct: 62% for men respondents and 60% for women respondents. “44%” at 12.0 s (image 13) is wrong even as a transition value. “43%” at 13.5 and 15.0 s (images 14–15) is correct for both respondent groups."
+  },
+  {
+   "claim": "“Nearly 18 points more people called her call fair”",
+   "verdict": "FAIL",
+   "evidence": "The magnitude is supported by Table 02: +17.7 percentage points for her deciding rather than him deciding when she earns more, pooled across high-stakes purchase types. But “18 points more people” (voice at 13.1–15.5 s; proof footer in images 14–15) blurs a difference in rates with a count of people. The cover also leaves the comparator implicit. Use “When she earned more, the share rating it fair was nearly 18 percentage points higher when she decided than when he did.”"
+  },
+  {
+   "claim": "“He decided · most said unfair”",
+   "verdict": "FAIL",
+   "evidence": "At 15.0 s (image 15), this is attached to the correct condition: he decides when she earns more. But the 43% predicted fair figure alone does not establish an observed majority choosing unfair. Use the paper's supported formulation, “more rated it unfair than fair,” or drop the extra label."
+  },
+  {
+   "claim": "The study tested ratings of hypothetical high-stakes decisions, not what real couples should do",
+   "verdict": "FAIL",
+   "evidence": "The chart's “each judged one couple · home, mattress or trip” and the illustrative label help. But the spoken question at 2.7–3.8 s is “Who gets the final say on the apartment?” and the spoken result never says the respondents judged a hypothetical scenario or that the result pools purchase types. On its own, the Reel can sound like an apartment-specific answer about who should decide. The planned caption is useful but does not repair the spoken framing."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "1. Two-person opening hides the ending",
+   "verdict": "PASS",
+   "evidence": "Frame 0 (image 2) shows both people, both monthly incomes, the bigger place versus the shorter commute, and “two picks · one lease · who gets the final say?” The pen is between them and nobody wins. The incomplete opening headline does not prevent the full scene from being understood with sound off."
+  },
+  {
+   "rule": "2. A recognizable pair and named send recipient",
+   "verdict": "PASS",
+   "evidence": "The pair is a couple making a housing decision. “Send this to your partner” begins at 23.3 s, and the share sheet says “Your partner” in images 22–24."
+  },
+  {
+   "rule": "3. Spoken rehook by second 5, middle renewal and exact payoff",
+   "verdict": "FAIL",
+   "evidence": "The initial question is in by 3.8 s, but at 4.7 s “He grabs the pen” continues the setup rather than opening a question that only the ending answers. “But flip the paychecks” at 11.1 s renews curiosity about the study, but that question is answered by 15.5 s. “So who decides?” at 16.2 s finally sets up the tip. Plant that practical question by 5 s, then renew the same question near the middle."
+  },
+  {
+   "rule": "4. 25–30 s, result first, no setup block, and a loop",
+   "verdict": "FAIL",
+   "evidence": "26.0 s is in range, and image 25 at 25.9 s matches the opening composition in image 2. But the income setup and pen exchange occupy the opening eight-plus seconds; the first evidence appears at 9.5 s (image 11), and the spoken contrast finishes at 15.5 s. Reveal the first result sooner without giving it away on frame 0."
+  },
+  {
+   "rule": "5. Adult U.S. money cues in frame 0; few numbers",
+   "verdict": "PASS",
+   "evidence": "Image 2 has a lease, competing housing options and two dollar-denominated monthly pay tags. The other numbers are the short lease term and option count, not a second data display."
+  },
+  {
+   "rule": "6. No named series or “He vs She” label",
+   "verdict": "PASS",
+   "evidence": "The cover and sampled video contain no series name or “He vs She” label. “HIS PICK” and “HER PICK” identify the options."
+  },
+  {
+   "rule": "7. A surprising, useful, proof-backed payoff both partners want to share",
+   "verdict": "FAIL",
+   "evidence": "The earnings reversal is surprising on the supplied blind record, the lease is consequential, and the joint shortlist is fair. But “flip a coin for who goes first” can land as gambling on an apartment when the voice omits the mutual-approval safeguard. The study supports the ratings contrast, not the coin procedure. The send card in image 22 foregrounds the coin and leaves out the safeguard that would make me want to try it. The 10-shares-per-1,000 target cannot be scored before posting."
+  },
+  {
+   "rule": "8. Concrete move tonight, clearly distinguished from the study",
+   "verdict": "PASS",
+   "evidence": "Images 18–21 give an actionable sequence: keep only places both would sign for, flip a coin to see who picks from that shortlist, and let the other partner pick on the next big purchase. “OUR TIP, NOT THE STUDY'S” prevents false attribution. The supplied evidence is from the paper's OSF preprint, not a press summary; the published version was not checked."
+  },
+  {
+   "rule": "9. Blind guess test is binding at each gate",
+   "verdict": "PASS",
+   "evidence": "The supplied record reports eight blind guesses, all wrong, with frame 0 shown at Gate 3. Guessing that the higher-earning husband's call would rate fairer misses the near-tie and the asymmetric reversal. This review is not a ninth guess because it includes the result. Preserve the individual gate records and rerun the blind test if the opening changes."
+  },
+  {
+   "rule": "10. Match each claim to its sample and do not ask the paper to answer what it cannot",
+   "verdict": "FAIL",
+   "evidence": "The condition panels and cover do not distinguish the full N of 3,978 from the unreported condition Ns. The paper estimates how strangers rated fictional decisions pooled across high-stakes purchases. It does not establish who should decide on a lease, how real couples decide, or whether alternating improves outcomes. Cue “What did strangers call fair?” before the evidence and reserve the decision rule for the explicitly labeled tip."
+  }
+ ],
+ "broken_frames": [
+  {
+   "image": 2,
+   "second": 0.0,
+   "issue": "“He makes $2,800,” is fully sharp before the first spoken word."
+  },
+  {
+   "image": 9,
+   "second": 7.2,
+   "issue": "The moving pen blocks the text on the “Final say” line."
+  },
+  {
+   "image": 13,
+   "second": 12.0,
+   "issue": "The flipped panel shows the wrong “44%” and retains a faint “About equally fair” footer from the prior condition."
+  },
+  {
+   "image": 15,
+   "second": 15.0,
+   "issue": "“Most said unfair” overstates what the visible predicted-fair figure directly establishes."
+  },
+  {
+   "image": 23,
+   "second": 24.6,
+   "issue": "The author and journal lines are faint, and “Full study in the caption” is not yet visible."
+  },
+  {
+   "image": 25,
+   "second": 25.9,
+   "issue": "The intentional loop is already back at frame 0, cutting off the citation hold and repeating the premature sharp headline."
+  }
+ ],
+ "gender_dig": "No overt dig at either gender. The closest is the smug “I earn more.” at 6.0 s (image 8), followed by her smiling “Nope.” at 7.2 s (image 9) and the chart's “most said unfair” at 15.0 s (image 15). Together those can make it feel like the sender is scoring a point against him. Both partners grabbing the pen and both smiling at the end help. The sender looks playful and fair only if the shared veto is as prominent as the coin: both approve the options, then either can pick.",
+ "payoff_comparison": {
+  "prefer": "S10",
+  "why": "I'd rather send “one shared account, just for shared bills.” It gives us a bounded proposal we can use every month, reassures us that we can keep our own accounts, and connects directly to what the experiment tested. This Reel's best idea is “only places we'd both sign for,” but the share card sells the coin flip instead. I'd be more likely to send “Let's agree on two places we'd both sign for. Then flip for who picks this time; the other picks next time.” As cut, S10 wins."
+ },
+ "length_s": 26.0,
+ "overall": "FAIL",
+ "must_fix": [
+  "Rebuild the proof transition: remove the stale near-tie footer before swapping conditions, never display 44%, label the plotted percentages as predicted, and replace or remove “most said unfair.”",
+  "Use “nearly 18 percentage points” with an explicit her-decides versus he-decides comparator in voice, proof card and cover. Label 3,978 as the full analyzed sample, not the N behind either condition, and retain the preprint and 2016 context.",
+  "Frame the result as strangers' fairness ratings of hypothetical decisions across purchase types. Read out the practical question by 5 s, renew it near the middle, and move the first result ahead of the extended pen exchange.",
+  "Make the send payoff lead with mutual approval and specify who picks now and who picks next time. Show that rule applied to the lease shortlist, not just a coin result, then rejudge it head-to-head against S10.",
+  "Fix the frame-0 headline timing, add a meaningful non-headline beat in the first 3 s, align the opening chip and callouts, and keep the moving pen clear of the decision label. Verify Headline usage and mood bounces in playback.",
+  "Verify the Send tap lands on “partner” at 24.3 s and hold the readable author, journal and caption line before looping. Recheck the safe zones at native resolution and rerun the blind guess test on any revised opening."
+ ],
+ "nice_to_fix": [
+  "Change “2 places, 1 signature” to “2 places, 1 choice.”",
+  "Replace “Same fight” on the cover with language that conveys a real disagreement without making the send feel accusatory.",
+  "Use a short first-person share preview such as “Let's pick two we'd both sign for” so it reads like an invitation from the sender."
+ ],
+ "_model": "gpt-6.2-sol"
+}

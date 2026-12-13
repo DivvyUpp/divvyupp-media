@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.5,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Bigger place or shorter commute? I think I already know your answer 😂"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "I didn’t see that 18-point gap coming. Would we pick more space or a shorter commute?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 59.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Bigger place or shorter commute? I think I already know your answer 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "I didn’t see that 18-point gap coming. Would we pick more space or a shorter commute?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

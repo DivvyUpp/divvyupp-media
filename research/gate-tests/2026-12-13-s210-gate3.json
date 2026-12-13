@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 51.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Bigger place or shorter commute? I feel like we'd both grab the pen 😂"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 0,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Bigger place or shorter commute? I’d take the commute. What would you pick?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 59.4,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Bigger place or shorter commute? I feel like we'd both grab the pen 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "Bigger place or shorter commute? I’d take the commute. What would you pick?"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "reaction",
+  "story"
+ ],
+ "instruction": 2.0
+}

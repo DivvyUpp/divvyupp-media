@@ -1,0 +1,62 @@
+{
+ "pre": {
+  "label": "Pre-voice, script D opening (line only)",
+  "verdict": "(not adjudicated: builder WRONG, reverse)",
+  "why": ""
+ },
+ "pre2": {
+  "label": "Pre-voice, script D opening, reader 2 (line only)",
+  "verdict": "(not adjudicated: builder WRONG, reverse)",
+  "why": ""
+ },
+ "preE": {
+  "label": "Pre-voice, script E opening (line only; E failed Gate 2)",
+  "verdict": "(not adjudicated: builder WRONG, reverse)",
+  "why": ""
+ },
+ "preE2": {
+  "label": "Pre-voice, script E opening, reader 2",
+  "verdict": "(not adjudicated: builder WRONG, reverse)",
+  "why": ""
+ },
+ "preF": {
+  "label": "Pre-voice, render-1 opening (line only)",
+  "verdict": "WRONG",
+  "why": "The guess predicted that earning more gave men a bigger advantage than women. The study found the opposite pattern in fairness ratings: when he earned more, either partner deciding was rated about equally fair; when she earned more, her deciding was rated fairer than his."
+ },
+ "preF2": {
+  "label": "Pre-voice, render-1 opening, reader 2",
+  "verdict": "WRONG",
+  "why": "The guess reverses the finding: earning more did not make the husband's final say seem fairer, but when the wife earned more, her final say was rated fairer than his. The tip was to take turns, not to split rent by income."
+ },
+ "g3": {
+  "label": "Gate 3 render 1, reader A (line + frame 0)",
+  "verdict": "WRONG",
+  "why": "The guess predicts how couples who pool money make decisions, not how respondents rated fairness. It misses the asymmetry: his higher pay gave him no fairness advantage, but her higher pay made her final say look fairer."
+ },
+ "g3b": {
+  "label": "Gate 3 render 1, reader B (line + frame 0)",
+  "verdict": "WRONG",
+  "why": "The guess was about how pooling money affects who has more say, not about perceived fairness. The study found that his higher pay gave him no fairness advantage, while her higher pay made her final say seem fairer than his."
+ },
+ "preX": {
+  "label": "Pre-voice, fix-round opening (line only)",
+  "verdict": "WRONG",
+  "why": "The guess predicts that higher earnings give men more decision-making power than women. The survey found the opposite pattern in fairness ratings: his higher pay gave his final say no advantage, while her higher pay made her final say look fairer than his."
+ },
+ "preX2": {
+  "label": "Pre-voice, fix-round opening, reader 2",
+  "verdict": "WRONG",
+  "why": "The guess describes how income might affect a partner’s influence, not how respondents rated the fairness of who got the final say. It misses the twist: his higher earnings gave him no fairness advantage, but her higher earnings gave her one."
+ },
+ "g3x": {
+  "label": "Gate 3 fix round, reader A (line + frame 0)",
+  "verdict": "WRONG",
+  "why": "The guess predicts that higher earners have more influence in real couples. The study measured perceived fairness and found an asymmetry: earning more made her final say look fairer, but it did not make his look fairer."
+ },
+ "g3x2": {
+  "label": "Gate 3 fix round, reader B (line + frame 0)",
+  "verdict": "WRONG",
+  "why": "The guess predicts that higher earners have more influence in real couples. The study measured perceived fairness and found an asymmetry: his higher pay gave him no fairness advantage, while her higher pay made her final say seem fairer than his."
+ }
+}

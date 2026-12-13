@@ -1,0 +1,64 @@
+Blind guess tests, S210 Create pass 2, 2026-12-13 (PLAYBOOK Contrast-pair rule 9). Each reader = one fresh grader-model call (gpt-6.2-sol, Responses API via the session proxy), no other context. Prompt = opening line (+ frame 0 image where noted), then: "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Each guess then went to a separate blind adjudicator call (actual ending + rule: RIGHT if it names the direction or twist).
+Actual: when he earned more, his final say and hers were rated about equally fair (55% vs 56-58%); when she earned more, her deciding was rated nearly 18 percentage points fairer than his (60-62% vs 43%). Tip: take turns.
+
+1. Pre-voice, script D opening (line only)
+Opening: Same paychecks: $2,800 him, $1,200 her. Same apartment fight. One couple: he signs. The other: she does. Which is fair?
+Guess: The study found that people were more likely to see it as fair when the higher-earning man had the final say on the apartment than when the lower-earning woman did. The video’s point is that people can mistake earning more for deserving more say. Suggestion: Separate who pays from who decides: if you split rent in proportion to income (70/30 here), still give both partners an equal say in where you live. Confidence: low
+Verdict: (not adjudicated: builder WRONG, reverse) ()
+
+2. Pre-voice, script D opening, reader 2 (line only)
+Opening: same
+Guess: My guess is the study found that people were more likely to call it fair when he signed, treating his bigger paycheck as a reason he should get the final say. Suggestion: Separate what each person pays from who gets to decide: split the rent 70/30 based on income, but sign only if both agree on the apartment. Confidence: low
+Verdict: (not adjudicated: builder WRONG, reverse) ()
+
+3. Pre-voice, script E opening (line only; E failed Gate 2)
+Opening: Same paychecks: $2,800 him, $1,200 her. Who gets the final say on the apartment? One couple lets him, one lets her.
+Guess: People judged it more fair when he got the final say than when she did, even though the two couples had identical incomes. They tended to treat earning more as a reason to have more say. Suggestion: Don’t let the bigger paycheck be the tiebreaker. Agree on a rent budget together and choose a place you can both say yes to. Confidence: low
+Verdict: (not adjudicated: builder WRONG, reverse) ()
+
+4. Pre-voice, script E opening, reader 2
+Opening: same
+Guess: My guess is that people were more likely to see it as fair when he got the final say because he earned more, even though both partners would live in the apartment. Suggestion: Separate who pays from who decides: split the rent in proportion to income if that works for both of you, but give each partner an equal say in choosing the apartment. Confidence: low
+Verdict: (not adjudicated: builder WRONG, reverse) ()
+
+5. Pre-voice, render-1 opening (line only)
+Opening: Same paychecks: $2,800 him, $1,200 her. Who gets the final say on the apartment? He grabs the pen: 'I earn more.' She grabs it back.
+Guess: My guess is that the study found that earning more tends to give a partner more say in household decisions, but that the same earnings advantage buys men more influence than it buys women. Suggestion: Split the rent in proportion to income if that works for both of you, but give each person an equal say in choosing the apartment. Confidence: low
+Verdict: WRONG (The guess predicted that earning more gave men a bigger advantage than women. The study found the opposite pattern in fairness ratings: when he earned more, either partner deciding was rated about equally fair; when she earned more, her deciding was rated fairer than his.)
+
+6. Pre-voice, render-1 opening, reader 2
+Opening: same
+Guess: The study found that earning more often translated into more say in household decisions, but that the same income advantage gave men more influence than it gave women. Suggestion: Split the rent in proportion to income if that works for both of you, but give each partner an equal say in where you live. Confidence: low
+Verdict: WRONG (The guess reverses the finding: earning more did not make the husband's final say seem fairer, but when the wife earned more, her final say was rated fairer than his. The tip was to take turns, not to split rent by income.)
+
+7. Gate 3 render 1, reader A (line + frame 0)
+Opening: Same paychecks: $2,800 him, $1,200 her. Who gets the final say on the apartment?
+Guess: My guess is that the study found that paychecks alone didn't determine who had the final say: couples who pooled their money were more likely to make big decisions together. Suggestion: Set a rent ceiling together and agree that either partner can veto an apartment, regardless of who contributes more. Confidence: low
+Verdict: WRONG (The guess predicts how couples who pool money make decisions, not how respondents rated fairness. It misses the asymmetry: his higher pay gave him no fairness advantage, but her higher pay made her final say look fairer.)
+
+8. Gate 3 render 1, reader B (line + frame 0)
+Opening: same
+Guess: My guess is that the study found that the higher earner tended to have more say when partners kept their money separate, but that pooling money made decisions more equal without changing either paycheck. Suggestion: Try a shared account for rent and other joint expenses, and agree that big decisions like signing a lease need two yeses, regardless of who contributes more. Confidence: low
+Verdict: WRONG (The guess was about how pooling money affects who has more say, not about perceived fairness. The study found that his higher pay gave him no fairness advantage, while her higher pay made her final say seem fairer than his.)
+
+9. Pre-voice, fix-round opening (line only)
+Opening: He makes $2,800, she makes $1,200. Who gets the final say on the apartment? He grabs the pen: 'I earn more.' She grabs it back.
+Guess: The study found that earning more tends to give a partner more say in household decisions, but that the income advantage translates into more decision-making power for men than for women. Suggestion: Split the rent in proportion to income—70/30 in this example—but give both partners an equal say in choosing the apartment. Confidence: low
+Verdict: WRONG (The guess predicts that higher earnings give men more decision-making power than women. The survey found the opposite pattern in fairness ratings: his higher pay gave his final say no advantage, while her higher pay made her final say look fairer than his.)
+
+10. Pre-voice, fix-round opening, reader 2
+Opening: same
+Guess: The study found that earning more can give a partner more influence over household decisions, but it doesn’t automatically give them the final say. Suggestion: Set an apartment budget together. If you split rent in proportion to income, he’d pay 70% and she’d pay 30%, but both should have an equal say in where they live. Confidence: low
+Verdict: WRONG (The guess describes how income might affect a partner’s influence, not how respondents rated the fairness of who got the final say. It misses the twist: his higher earnings gave him no fairness advantage, but her higher earnings gave her one.)
+
+11. Gate 3 fix round, reader A (line + frame 0)
+Opening: He makes $2,800, she makes $1,200. Who gets the final say on the apartment?
+Guess: The study likely found that the higher-earning partner tends to have more influence when couples disagree about a major household decision. Suggestion: Agree on a rent ceiling and each person's must-haves before comparing apartments. You can split the rent in proportion to income without splitting the vote that way. Confidence: low
+Verdict: WRONG (The guess predicts that higher earners have more influence in real couples. The study measured perceived fairness and found an asymmetry: earning more made her final say look fairer, but it did not make his look fairer.)
+
+12. Gate 3 fix round, reader B (line + frame 0)
+Opening: same
+Guess: The study found that the higher-earning partner tended to have more influence over major household decisions when the couple disagreed. Suggestion: Separate who pays more from who gets a say. You can split rent in proportion to income while giving both partners an equal voice on which apartment to choose. Confidence: medium
+Verdict: WRONG (The guess predicts that higher earners have more influence in real couples. The study measured perceived fairness and found an asymmetry: his higher pay gave him no fairness advantage, while her higher pay made her final say seem fairer than his.)
+
+Summary: 12 readers, none named the result. 8 guessed the reverse (the higher-earning husband's call rated fairer, or earnings buy men more say); 4 guessed something about real couples' influence or pooling money. All adjudicated WRONG (pre (D) and pre2/preE/preE2 judged by the builder as clean reversals; the rest by the blind adjudicator).

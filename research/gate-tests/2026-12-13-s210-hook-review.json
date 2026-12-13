@@ -1,0 +1,181 @@
+{
+ "hooks": [
+  "1. Same paychecks: he makes $2,800 a month, she makes $1,200. Same apartment fight. In one couple he signs the lease, in the other she does. Which one did Americans call fair?",
+  "2. Two couples, same paychecks, same standoff over the apartment, and he earns more in both. One husband signs the lease; one wife signs it. Guess which one people called fair.",
+  "3. \"I make more, so I pick the apartment.\" Two couples, same paychecks, same standoff: one ends with him signing, one with her. Which one did Americans back?",
+  "4. He brings home $2,800, she brings home $1,200, and they both want a different apartment. In one marriage he gets the final say, in the other she does. Which is fair?",
+  "5. Same $2,800 and $1,200 paychecks, same lease on the table. Couple one: he picks. Couple two: she picks. Almost 4,000 Americans judged which call was fair.",
+  "6. Two wives, two husbands, same paychecks, same apartment standoff, and both care equally. Who should sign: the one who earns more, or the other one?",
+  "7. Both couples split the same paychecks, he earns more, and neither will budge on the apartment. Couple A: he signs. Couple B: she signs. One of them looks unfair to most people.",
+  "8. Same lease, same stalemate, same paychecks ($2,800 him, $1,200 her). Couple one lets him decide; couple two lets her. Does the bigger paycheck buy the final say?"
+ ],
+ "persona_A": "32F, married, ~$170K together (he earns more), lease renewal in two months, they disagree on moving",
+ "persona_B": "35M, married, earns ~$130K vs wife ~$60K, house-hunting, usually makes the big calls",
+ "model": "gpt-6.2-sol (fresh call per persona; saw only the 8 lines)",
+ "A": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Wait, same paychecks as each other, or the same setup in both couples?",
+    "about_at_2s": "It sounds like a budgeting video about a couple who fights over rent. I haven't heard the twist yet.",
+    "by_5s": "Put both couples side by side with the same incomes and a big 'WHO GETS THE FINAL SAY?' label. I need to know this isn't about whose name goes on the paperwork.",
+    "send_to": "no one",
+    "dig": "No. The comparison doesn't blame either spouse; it's just hard to parse at first."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why does it matter who signs if they're both going to live there?",
+    "about_at_2s": "A comparison of two couples' apartment disagreements, but I don't know what I'm supposed to look for yet.",
+    "by_5s": "Replace 'signs the lease' with 'gets their apartment pick' and show that the husband earns more in both. Then I'd know what people were actually judging.",
+    "send_to": "no one",
+    "dig": "No. It states who earns more without assuming either spouse deserves to win."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Do people actually think earning more means you get to pick where both of you live?",
+    "about_at_2s": "Whether a bigger paycheck gets you a bigger vote in a marriage. That first quote sounds like a fight I could imagine having before our renewal.",
+    "by_5s": "Get off the quote and show the two outcomes side by side, with 'he earns more in both' pinned on screen. I want to see a real comparison, not a rant.",
+    "send_to": "My best friend, who already knows we're going back and forth on renewing.",
+    "dig": "Yes, slightly at men. The quote makes the higher-earning husband sound like a jerk before I know whether anyone in the scenario actually said it."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Do they both want to move, or does one want to stay?",
+    "about_at_2s": "A rent-affordability example. With those dollar amounts up front, I'm already wondering whether it applies to us.",
+    "by_5s": "Show what each spouse wants and make it clear the disagreement is identical in both versions. Otherwise I'm judging the apartment options, not who gets the final say.",
+    "send_to": "no one",
+    "dig": "No. Neither spouse is framed as selfish or unreasonable."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Did nearly 4,000 people give the higher earner a pass, or did they think both calls were unfair?",
+    "about_at_2s": "A side-by-side money comparison. The survey tease is what makes me want to see the result.",
+    "by_5s": "Show the actual survey question and start revealing the fairness ratings for each version. Don't make me sit through another explanation of the paychecks.",
+    "send_to": "My husband, if the result gives us something concrete to talk about before we renew.",
+    "dig": "No. 'He picks' and 'she picks' are treated the same, and the survey gives me a reason to watch beyond taking sides."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "If they care equally, why does either person have to get the deciding vote?",
+    "about_at_2s": "A relationship thought experiment. I'm still sorting out the two wives and two husbands.",
+    "by_5s": "Show one easy-to-read couple, duplicate the setup, and change only who gets their way. I'd need a survey result or a useful takeaway to stay for more than a comment-section debate.",
+    "send_to": "no one",
+    "dig": "No. It gives both people an equal stake; it just makes the choice feel forced."
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "What does 'split the same paychecks' mean? Do they pool their money?",
+    "about_at_2s": "How married couples combine income. I haven't gotten to the apartment decision yet.",
+    "by_5s": "Clarify 'same incomes in both couples,' then show two fairness bars with percentages. 'Most people' sounds like bait until I see what they actually rated.",
+    "send_to": "no one",
+    "dig": "No. The unfairness tease feels clickbaity, but it doesn't clearly target men or women."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Does my husband earning more mean his vote should count more when we decide whether to renew?",
+    "about_at_2s": "A lease deadlock where money might break the tie. That's close enough to what we're dealing with that I'd give it a few more seconds.",
+    "by_5s": "Swap the list of matching details for a split screen that makes the one difference obvious: his choice wins versus her choice wins. Then show me there's an actual finding coming.",
+    "send_to": "My husband, with 'Can we talk about how we're going to decide?'",
+    "dig": "No. 'Buy the final say' is pointed, but it's aimed at the idea that money buys authority, not at men for earning more."
+   }
+  ],
+  "top3": [
+   3,
+   8,
+   5
+  ],
+  "why_top": "3 gets me fastest because it opens with something a person might actually say in an argument. 8 feels closest to my own lease decision and is easier to send to my husband without making it personal. 5 gives me the clearest reason to stick around for the answer, but it takes longer to feel like it's about my life.",
+  "_model": "gpt-6.2-sol"
+ },
+ "B": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "Does signing the lease mean picking the apartment, or just doing the paperwork?",
+    "about_at_2s": "A comparison of two couples fighting over an apartment, with the same income gap.",
+    "by_5s": "Show two apartment listings and make it obvious that whoever signs is choosing their own pick. Otherwise I'm still trying to figure out the setup.",
+    "send_to": "no one",
+    "dig": "No — it tells me who earns what without making either person the bad guy."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to guess that people sided with the wife even though the husband earns more?",
+    "about_at_2s": "A gender-fairness poll dressed up as a lease dispute.",
+    "by_5s": "Replace the setup text with the actual survey question and show me what each spouse wanted. I'd want to know this isn't just a gotcha.",
+    "send_to": "no one",
+    "dig": "Yes — 'guess which one' makes me expect a punchline at the higher-earning husband's expense, even though the line hasn't actually taken a side."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Would people hear 'I make more, so I pick' as a reasonable tiebreaker or as me pulling rank?",
+    "about_at_2s": "Whether bringing in more money gives you more say over where you live.",
+    "by_5s": "Cut from the quote to two side-by-side outcomes, with the same income split and a clear 'he picks' or 'she picks' label. Then start revealing the vote.",
+    "send_to": "My wife, with 'How do we want to break a tie if we like different houses?'",
+    "dig": "No — the quote makes the attitude sound blunt, but the opening 'I' could be either spouse."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Fair based on what? Is one apartment more expensive, or does one of them have a much worse commute?",
+    "about_at_2s": "A hypothetical asking me to judge a marriage dispute before I know what's at stake.",
+    "by_5s": "Show the two apartment choices and which trade-offs are held constant, then reveal how people actually answered. Just leaving 'Which is fair?' on screen won't keep me.",
+    "send_to": "no one",
+    "dig": "No — neither spouse is mocked, and both are described as wanting a different place."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Okay, what did almost 4,000 people actually say, and how lopsided was it?",
+    "about_at_2s": "A survey comparing reactions to him picking versus her picking when the incomes stay the same.",
+    "by_5s": "Put the two fairness percentages side by side and name the survey on screen. The sample size gets my attention, but I want the result, not another tease.",
+    "send_to": "My brother, who'd probably guess the result before watching.",
+    "dig": "No — it presents the two outcomes symmetrically and lets the survey do the judging."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Wait, does 'both care equally' mean the spouses in each couple? And is signing the same as deciding?",
+    "about_at_2s": "A word problem about whether income should break a tie between spouses.",
+    "by_5s": "Drop the head count and show one simple split screen: 'Higher earner picks' versus 'Lower earner picks.' Make it clear both care equally about the choice.",
+    "send_to": "no one",
+    "dig": "No — once I untangle the wording, the question is about higher and lower earners, not which gender deserves control."
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Does 'split the same paychecks' mean they pool their money? And how big is 'most'?",
+    "about_at_2s": "A reveal about which spouse the audience thinks overstepped.",
+    "by_5s": "Show the individual incomes, label who actually chose the apartment, and put a percentage behind 'most.'",
+    "send_to": "no one",
+    "dig": "No — it hints that one outcome went over badly, but it doesn't tell me which spouse I'm supposed to blame."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "If I'm bringing more money to the house purchase, does that really give me a stronger vote?",
+    "about_at_2s": "Whether earning more buys you the deciding vote on a shared home.",
+    "by_5s": "Swap the setup text for a side-by-side fairness result, with the income figures still visible so I can see that only the decision-maker changed.",
+    "send_to": "My wife, before our next round of showings.",
+    "dig": "No — 'buy the final say' challenges a rule I might take for granted, but it doesn't mock me for being a man."
+   }
+  ],
+  "top3": [
+   3,
+   8,
+   5
+  ],
+  "why_top": "3 sounds like something I could actually say in a tense house conversation, so it catches me before I realize it's a survey setup. 8 asks the question I'd want to talk through with my wife, though it takes longer to get there. 5 is less personal, but 'almost 4,000 Americans' makes me expect an actual answer rather than a lecture.",
+  "_model": "gpt-6.2-sol"
+ }
+}
