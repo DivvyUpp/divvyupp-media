@@ -1,0 +1,15 @@
+Blind guess tests, research 2026-12-13 pass 3 (PLAYBOOK Contrast-pair rule 9). Two fresh grader-model calls per pitch (research/experience-grader grader.call(text), no tools, no other context), same command, method and instruction as research/gate-tests/2026-12-13-guess-tests.txt. Pitches P1-P2 = S212-S213 (research/gate-tests/2026-12-13-p3-pitches.md). Partner names removed from the openings.
+
+P1
+Opening: Friday, a taproom, two couples, the same four beers on the board. At one table the server goes around and each partner says their order out loud, one after the other. At the other table, each partner ticks a beer on a card before the server arrives. Same beers, same night.
+Reader 1: ordering aloud gave more variety but less satisfaction than ordering privately; decide before hearing others, or go first. (high)
+Reader 2: same; decide privately before anyone orders, or order first. (high)
+Verdict: actual = aloud 6.80 vs private 7.75 liking, regret 38.4% vs 12.4%, first orderer unaffected. Both readers RIGHT, including the "go first" detail -> FAIL.
+
+P2
+Opening: Same sitcom, same couch, same Sunday night. One couple pays extra each month so nothing interrupts the show. The other couple keeps the cheaper plan, ads and all. Researchers ran this on a full episode, with and without the commercials.
+Reader 1: viewers with commercials enjoyed it more (breaks stop you getting used to the humour); keep the cheaper plan. (high)
+Reader 2: same. (high)
+Verdict: actual = ad viewers enjoyed it more (reverse of what people predicted). Both readers RIGHT, including the mechanism -> FAIL.
+
+Run note: 0 of 2. Both are famous "hedonic adaptation / social influence" results from popular-psychology books, which the reader knows. Randomized studies whose move IS the treatment and that are not already in the bank are mostly either guessable classics or confirm the folk rule.
