@@ -4,7 +4,7 @@
  "attempts": [
   {
    "started_at": "2026-12-13T05:57:20-05:00",
-   "finished_at": "2026-12-13T06:40:00-05:00",
+   "finished_at": "2026-12-13T06:17:00-05:00",
    "status": "ok",
    "trigger": "scheduled",
    "pass": 1,
