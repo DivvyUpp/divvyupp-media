@@ -1,0 +1,6 @@
+{"run": "watchlist", "date": "2026-12-13", "attempts": [{
+  "started_at": "2026-12-13T05:09:00-05:00", "finished_at": "2026-12-13T05:15:34-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Re-checked all 30 YouTube accounts by handle; none removed. Added Clever Girl Finance (221K subs, 22 Shorts, all money) and The Credit Repair Shop (near miss, now mostly personal debt/credit). Niche list now 25. 40 topic searches and ~41 near-miss look-ups vetted; left-out accounts logged with reasons.",
+  "outputs": [{"label": "Watchlist", "path": "research/watchlist.md"}, {"label": "Watchlist CSV", "path": "research/watchlist.csv"}]
+}]}
