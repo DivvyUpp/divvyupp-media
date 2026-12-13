@@ -1,0 +1,10 @@
+{
+ "adj1": {
+  "verdict": "WRONG",
+  "why": "The guess notices that the label matters but predicts a gender gap, not that the stock-market label makes people less likely to take the identical bet. A viewer expecting a gender effect would be surprised by the reveal."
+ },
+ "adj2": {
+  "verdict": "WRONG",
+  "why": "The guess predicts a gender gap that depends on the label. The reveal is that the stock-market label itself made people more likely to walk away, with no gender effect. A viewer expecting a gender-gap result would be surprised by that ending."
+ }
+}

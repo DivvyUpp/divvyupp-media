@@ -1,0 +1,321 @@
+[
+ {
+  "understood_at_2s": "Two people are offered the same $30 gamble, but one phone calls it the stock market and the other calls it a random draw. I got the comparison from the headline and phone titles, not the tiny payout numbers.",
+  "changed_by_5s": "His phone went gray and said “Kept the $30”; hers switched to “Bet placed.” He crossed his arms and called stocks greedy.",
+  "scroll_away_at": "17 seconds. The 401(k) reveal got a quick “oh,” but when the Dutch survey card replaced the couple, I felt like their story was over.",
+  "waiting_on": "Would the two labels actually make them choose differently? Once he refused, I wanted to know what that had to do with our money as a couple.",
+  "payoff_answered": "Moderate, 3/5. Yes to the bet question by 4 seconds, and the 401(k) at 13 seconds gives the refusal a good ironic twist. But I never see what he does with that discovery, and the ending doesn't help me with the money conversation my partner and I actually have.",
+  "unexplained_premises": [
+   "He’s owned stocks for years, but we never learn how the S&P 500 fund got into his 401(k) or why he didn't know it counted as owning stocks.",
+   "The story ends on his confused face: we never see whether he changes his mind about stocks or whether the two of them learn anything useful about their finances together."
+  ],
+  "spine": {
+   "commit": "0 seconds: Same bet, different labels; I want to see who takes it.",
+   "tension": "4 seconds: He keeps the cash and calls stocks greedy while she takes the bet.",
+   "reveal": "13 seconds: His own 401(k) shows an S&P 500 fund.",
+   "mirror": "22 seconds: The reel asks me to open my own 401(k) with my partner, but doesn't show the couple doing anything with what they found."
+  },
+  "scores": {
+   "relevance": [
+    3,
+    "At 13 seconds, not knowing what’s in your own retirement account feels real for two busy earners, but it’s not the same problem as looking at two good paychecks and wondering where they went."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0–2 seconds, “Same thirty-dollar bet, same odds” over two differently labeled phones gives me a specific choice to watch play out."
+   ],
+   "retention": [
+    3,
+    "At 4 seconds, “He does” already answers who walks away, and the 7-second study card confirms the result rather than opening a new question."
+   ],
+   "payoff": [
+    3,
+    "The S&P 500 fund at 13 seconds makes “Stocks? Not me” funny in hindsight, but we cut away before he understands or responds."
+   ],
+   "saveability": [
+    2,
+    "The 22-second card gives me fund names to look for, but “open your 401(k)s together tonight” is easy to remember and gives me little reason to reopen the reel."
+   ],
+   "shareability": [
+    2,
+    "The 25-second “Send to: your partner” prompt gives me a recipient, but after the greedy-guy scene it would land more like a jab or a confession than a helpful nudge."
+   ],
+   "originality": [
+    3,
+    "The 13-second turn from “I don't do stocks” to an S&P 500 balance is fresher than a generic lecture about financial literacy."
+   ],
+   "visual": [
+    3,
+    "The opposing phone states at 4 seconds and the highlighted fund at 13 seconds make both turns easy to see, but the opening payout text is too dense to compare on a quick scroll."
+   ]
+  },
+  "total": 58,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild annoyance, not sadness: the share-sheet tap feels like I'm being told to forward it after the interesting part is over.",
+  "sender_look": "Sending it to my partner would mostly expose that we haven't looked at our retirement accounts together, or sound like I'm calling them the clueless one.",
+  "fixes": [
+   "Stay with the couple after the reveal: explain how he ended up in the fund without realizing what he owned, then show what he and his partner do with that information.",
+   "Give me one question I can use with my partner, such as “What are our contributions buying right now?”, and show them finding the answer instead of showing a share-sheet tap.",
+   "Make the spoken statistic match the chart's unit: the card reports 52% versus 38% of choices, while the voiceover says people were 27% less likely to bet."
+  ]
+ },
+ {
+  "understood_at_2s": "Both people get the same $30 setup and the same odds, but his phone says STOCK MARKET and hers says RANDOM DRAW. I'd pause to see if calling it investing actually makes one of them less willing to take it. I didn't read the cents.",
+  "changed_by_5s": "His phone went gray and said 'Kept the $30'; hers said 'Bet placed.' He crossed his arms and said stocks are for greedy people.",
+  "scroll_away_at": "00:25, when the share sheet appears. I've seen the 401(k) reveal and gotten the tip; I'm not staying to watch someone tap Send.",
+  "waiting_on": "Would the stock-market label actually put him off the exact same bet, and was that more than a one-person gag?",
+  "payoff_answered": "Yes. He walks away at 00:04, and the 52% vs. 38% comparison at 00:07 shows the difference in the experiment. The 401(k) reveal at 00:13 is a moderately satisfying second payoff: the guy who says stocks aren't for him already owns them. But I never learn how he missed that, and the story doesn't show what he does once he finds out.",
+  "unexplained_premises": [
+   "He has owned stocks for years and seems surprised by his own 401(k) holdings, but the story never says how he ended up in the fund without knowing what he owned.",
+   "The Dutch record-versus-survey gap shows that reported and recorded ownership differed; it doesn't explain whether those households misunderstood what they owned or why they answered the way they did.",
+   "The story ends on his confused face: I don't see whether the discovery changes his mind, his bet, or anything he does with his retirement account. Her bet is placed but never resolved, though I wasn't waiting for the draw result."
+  ],
+  "spine": {
+   "commit": "00:00 — Same offer, different labels; I want to see if that changes the choice.",
+   "tension": "00:03 — 'Who walks away?' gives me a specific answer to wait for, but only for about a second.",
+   "reveal": "00:04 — He walks away; 00:13 is the bigger reveal that he already owns stocks through his 401(k).",
+   "mirror": "00:22 — 'Open your 401(k)s together tonight' turns his blind spot into a question about my own account."
+  },
+  "scores": {
+   "relevance": [
+    4,
+    "At 00:13, the S&P 500 fund in his 401(k) makes me wonder if I know what my own payroll contributions buy, even though it doesn't tell me whether I've saved enough."
+   ],
+   "scroll_stop": [
+    4,
+    "At 00:00–00:02, STOCK MARKET and RANDOM DRAW sit over identical offers, and I want to see if the label alone changes the decision."
+   ],
+   "retention": [
+    3,
+    "'Who walks away?' at 00:03 gets me to 00:04, and the study card at 00:07 backs up the gag, but nothing tells me there's still a 401(k) reveal coming."
+   ],
+   "payoff": [
+    3,
+    "The S&P 500 holding at 00:13 makes 'Stocks? Not me' funny in hindsight, but the story never explains why he didn't know he owned it."
+   ],
+   "saveability": [
+    2,
+    "At 00:22, 'Look for a stock fund' gives me a quick account check, but I'd open the app once rather than save the Reel as a reference."
+   ],
+   "shareability": [
+    1,
+    "At 00:25, 'Send to: your partner' feels like handing them a retirement homework assignment, not giving me a natural reason to DM them."
+   ],
+   "originality": [
+    3,
+    "At 00:13, the guy who thinks stocks are for greedy people turns out to own an index fund, a sharper observation than the familiar advice to check your 401(k)."
+   ],
+   "visual": [
+    4,
+    "The matching phones at 00:00 let me see the label change, and the highlighted S&P 500 line at 00:13 lets me spot the contradiction myself."
+   ]
+  },
+  "total": 59,
+  "dm": {
+   "to": "nobody",
+   "message": ""
+  },
+  "end_emotion": "A little embarrassed, then mildly annoyed: the account check hits a nerve, and the mock tap on Send makes it feel like a chore I'm supposed to pass along.",
+  "sender_look": "Sending it would mostly expose my own situation: I earn enough that I feel I should be on top of retirement, but I'm not sure what I own or whether I've saved enough. It wouldn't make me look especially helpful, smart, or funny.",
+  "fixes": [
+   "Plant the 401(k) question just after he refuses the bet, so I have a reason to stay past the study card.",
+   "Give the illustrative character a concrete, explicitly fictional reason he missed the holding, then show what he does after he finds it.",
+   "Describe 52% versus 38% as a difference in the share of choices taken, matching the chart, and don't use the Dutch mismatch to imply a motive the comparison doesn't establish.",
+   "Replace the mock Send tap with a useful final frame: open Holdings, check what the fund owns, and note that target-date funds can hold both stocks and bonds."
+  ]
+ },
+ {
+  "understood_at_2s": "Two people are being offered the same $30 gamble, but one phone calls it the stock market and the other calls it a random draw. I got the comparison before I could read the exact dollar amounts.",
+  "changed_by_5s": "His phone switched to “Kept the $30,” hers switched to “Bet placed,” and he crossed his arms and called stocks something greedy people do.",
+  "scroll_away_at": "17 s. The 401(k) screen already gave me the punchline; when it cuts to a row of houses, I feel like the story is over.",
+  "waiting_on": "At first I wanted to see whether the label would make them choose differently. After he refused, I was waiting to find out what that had to do with money I already have.",
+  "payoff_answered": "Yes, but it was a modest payoff (3/5). At 4 s I see who walks away, and at 13 s I see the contradiction: he rejects a stock-labeled bet while already owning stocks through his 401(k). The screen shows what he owns now, not how he ended up owning it without knowing.",
+  "unexplained_premises": [
+   "The 13 s screen shows his current investment, but the narration says he’s owned stocks “for years” without showing how long he’s held the fund or how he came to hold it without realizing.",
+   "The story ends with him looking confused; I never see whether he understands what he owns or what he and his partner do with that information."
+  ],
+  "spine": {
+   "commit": "0 s — two people face the same $30 choice under different labels.",
+   "tension": "4 s — she takes the bet and he refuses specifically because he sees it as stocks.",
+   "reveal": "13 s — his 401(k) shows an S&P 500 index fund.",
+   "mirror": "22 s — “Open your 401(k)s together tonight” turns his blind spot into a question about my own household."
+  },
+  "scores": {
+   "relevance": [
+    4,
+    "At 13 s, the 401(k) reveal makes this about money my household may already have invested without knowing exactly where it sits."
+   ],
+   "scroll_stop": [
+    3,
+    "At 0 s, “STOCK MARKET” versus “RANDOM DRAW” gives me a quick puzzle, but the tiny dollar figures look like work before I know why it matters to me."
+   ],
+   "retention": [
+    3,
+    "At 4 s, his refusal answers the opening question, and the 7 s bar chart confirms it without giving me a clear reason to expect the 401(k) turn."
+   ],
+   "payoff": [
+    3,
+    "At 13 s, “You own stocks” lands as a neat reversal, but the current holdings screen doesn’t explain how he missed that fact for years."
+   ],
+   "saveability": [
+    2,
+    "At 22 s, the list gives me a few fund names to look for, but I can remember ‘check what the 401(k) is invested in’ without saving the Reel."
+   ],
+   "shareability": [
+    1,
+    "At 25 s, “Send to: your partner” would make me feel like I was kicking off an awkward money conversation, not giving my partner something they’d be glad I sent."
+   ],
+   "originality": [
+    4,
+    "At 13 s, the reveal that the guy saying “Stocks? Not me” already owns them through his retirement account is a sharper angle than another explanation of stock-market fear."
+   ],
+   "visual": [
+    4,
+    "At 13 s, highlighting “S&P 500 Index Fund · 100%” lets me see the contradiction on his own screen rather than just take the narrator’s word for it."
+   ]
+  },
+  "total": 57,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "If I stayed for 25–28 s, I’d feel a little exposed, not sad: the staged Send tap makes a private money conversation feel like something I’m being nudged to have on cue.",
+  "sender_look": "Sending it would mostly say, “I’m not sure what our one retirement account is invested in, and I’m nervous to bring it up.” That exposes more about my situation than it helps my partner.",
+  "fixes": [
+   "Once he refuses at 4 s, go straight to what he already owns; the bar chart answers the opening question a second time while the better question hasn’t been asked yet.",
+   "If he got into the fund through a default or an enrollment choice he misunderstood, show that in the illustrative story and give him a line that shows what he now understands; otherwise, drop “for years.”",
+   "Replace the staged send with one screen I can use: where to look for current holdings and what an S&P 500 fund tells me; describe a target-date fund as typically holding a mix of stocks and bonds, not simply as a stock fund."
+  ]
+ },
+ {
+  "understood_at_2s": "Two people get the same $30 setup and the same odds, but one phone calls it stocks and the other calls it a draw. I pause to see if the name alone changes who takes it; I don't read the payout math.",
+  "changed_by_5s": "His phone says “Kept the $30,” hers says “Bet placed,” and he crosses his arms and says stocks are for greedy people.",
+  "scroll_away_at": "0:08, when the bar chart takes over. I already know who walked away, and nothing yet tells me there's a second reveal coming.",
+  "waiting_on": "Who walks away from the exact same offer, and is it because the screen called it stocks?",
+  "payoff_answered": "Yes, by 0:07: he walks away, and the study card shows people took the stock-labeled offer less often. The 0:13 reveal that he already owns stocks is a decent second payoff, but I'd miss it on a normal scroll. Watching through, I'd call it 3/5: a good irony, not a finished story.",
+  "unexplained_premises": [
+   "At 0:13, she opens his 401(k) without any cue for why she'd think to look there.",
+   "He says “Stocks? Not me,” but the video never establishes whether he didn't know what his fund held or just didn't think of retirement investing as betting.",
+   "The story ends with him looking confused: we never find out what he makes of the discovery or whether it changes his mind."
+  ],
+  "spine": {
+   "commit": "0:00 — same offer, two different labels.",
+   "tension": "0:02 — “Who walks away?”",
+   "reveal": "0:13 — his 401(k) is entirely in an S&P 500 fund.",
+   "mirror": "0:22 — “Open your 401(k)s together tonight” turns the discovery into a check I could do at home."
+  },
+  "scores": {
+   "relevance": [
+    4,
+    "At 0:22, checking what our retirement money actually owns is a real household task I could do after the kids are in bed."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0:00, the two phones show the same offer under different names, which gives me a quick spot-the-difference puzzle even if I skip the tiny dollar figures."
+   ],
+   "retention": [
+    3,
+    "At 0:04, “Kept the $30” versus “Bet placed” settles the opening question, and the 0:07 chart doesn't give me a new one."
+   ],
+   "payoff": [
+    3,
+    "At 0:13, the S&P 500 screen makes “Stocks? Not me” funny, but his confused look is the last we get of his side of the story."
+   ],
+   "saveability": [
+    2,
+    "At 0:22, the fund examples give me something to look for tonight, but I'd remember “check the investments tab” without saving the Reel."
+   ],
+   "shareability": [
+    1,
+    "At 0:25, “Send to: your partner” makes the share feel like assigning my spouse a money chore rather than sending them something useful or funny."
+   ],
+   "originality": [
+    4,
+    "At 0:13, the guy who refuses the stock-labeled bet turns out to own stocks through his own retirement plan, which is a sharper angle than a generic reminder to check your 401(k)."
+   ],
+   "visual": [
+    4,
+    "At 0:04, the side-by-side status flip lets me see who took the offer before I finish reading his speech bubble."
+   ]
+  },
+  "total": 60,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "In the last three seconds, mild guilt and annoyance, not sadness: the animated Send tap feels like one more thing I'm supposed to put on tonight's list.",
+  "sender_look": "It would mostly expose that I'm not sure what we own and want my spouse to sit down and check with me; it might also sound like I'm casting them as the clueless guy.",
+  "fixes": [
+   "Move the 401(k) reveal directly after “Stocks? Not me,” and put the chart after it so the story doesn't stop at 0:07.",
+   "Give her a reason to open the account and give him one line afterward that clarifies whether he didn't know what the fund held or saw it as different from a bet.",
+   "Replace the animated share instruction with a holdable check: open your plan's investments tab and see what the fund holds; if you list target-date funds, make clear they can hold both stocks and bonds."
+  ]
+ },
+ {
+  "understood_at_2s": "Two people are being offered the same $30 gamble, but one screen calls it the stock market and the other calls it a random draw. I caught the label swap, not the exact odds. I'd stop to see if the name alone changes who takes it.",
+  "changed_by_5s": "His phone flipped to 'Kept the $30,' hers to 'Bet placed,' and he crossed his arms and said stocks are for greedy people.",
+  "scroll_away_at": "0:11 — I've read 52% versus 38%, which answers the opening question, and nothing on the card tells me there's a second reveal coming.",
+  "waiting_on": "Would calling the exact same bet 'the stock market' make someone turn it down, and was that more than a quirk of this one guy?",
+  "payoff_answered": "Yes, with a moderate payoff: the 0:07 chart answers both questions, and the 0:13 401(k) reveal is a sharper punchline, but it lands after I'd already have swiped. I see the contradiction without seeing what it changes for him.",
+  "unexplained_premises": [
+   "At 0:13, the fund screen shows what he owns now, but it doesn't establish the spoken claim that he's owned stocks 'for years.'",
+   "The story leaves his reaction unfinished: he looks confused when she shows him the fund, then we cut away without finding out whether he recognizes the contradiction or still insists stocks aren't for him."
+  ],
+  "spine": {
+   "commit": "0:00 — Same bet, two labels; I want to see whether they choose differently.",
+   "tension": "0:04 — He walks while she bets; is this just one guy's reaction, or does the label move choices more broadly?",
+   "reveal": "0:13 — The S&P 500 fund exposes the contradiction; the 0:07 chart has already resolved the opening experiment.",
+   "mirror": "0:22 — The tip asks me to check what my own 401(k) actually holds."
+  },
+  "scores": {
+   "relevance": [
+    4,
+    "At 0:13, seeing 'S&P 500 Index Fund · 100%' inside his 401(k) makes me think about whether I know what my own workplace plan holds."
+   ],
+   "scroll_stop": [
+    4,
+    "At 0:00, two screens put stock market and random draw over the same offer, a concrete comparison I can get before reading the fine print."
+   ],
+   "retention": [
+    3,
+    "At 0:04, the opposite choices make me want the study result, but the 0:07 card answers that question without opening another one."
+   ],
+   "payoff": [
+    3,
+    "At 0:13, the stock fund is a good contradiction, but the cut to Dutch households at 0:17 leaves his realization hanging."
+   ],
+   "saveability": [
+    2,
+    "At 0:22, the fund names give me something to look for, but it's a one-time check and the card doesn't show how to tell how much stock a target-date fund holds."
+   ],
+   "shareability": [
+    1,
+    "At 0:25, the 'Send to: your partner' prompt makes the share feel like a nudge that they don't understand their own account, and I don't have someone I'd send that to."
+   ],
+   "originality": [
+    3,
+    "At 0:13, pairing 'Stocks? Not me' with a stock fund he already owns is fresher than the generic advice to check your 401(k)."
+   ],
+   "visual": [
+    4,
+    "At 0:04, the two screens changing to 'Kept the $30' and 'Bet placed' let me see the split immediately without parsing the dollar amounts."
+   ]
+  },
+  "total": 59,
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild secondhand embarrassment, not sadness, when the share sheet shows the video sending itself to a partner.",
+  "sender_look": "It would mostly expose that I'm not sure what either of us owns and need a Reel to start that conversation, rather than make me look helpful.",
+  "fixes": [
+   "Put the 401(k) reveal before the study card so I meet the contradiction before the chart makes the video feel finished.",
+   "Give him one line that resolves the scene, such as 'Wait, I picked that fund when I started,' if that is the fictional backstory; otherwise drop 'for years.'",
+   "Say '38% of choices versus 52%' aloud instead of saying the label made people 27% less likely to bet; the displayed comparison is about choices.",
+   "Replace the staged send with one useful check: 'Open Investments, tap your fund, and look for the percentage in stocks,' so the ending gives me something I can actually do."
+  ]
+ }
+]

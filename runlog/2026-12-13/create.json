@@ -1,0 +1,33 @@
+{
+  "run": "create",
+  "date": "2026-12-13",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-13T06:27:00-05:00",
+      "finished_at": "2026-12-13T07:08:53-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "No 72 h reads due (nothing posted since 12-09). Built 2 Study Reels from today's new gate1-pass rows; both dropped: S203 (stock label vs random draw) and S204 (money and sick years) passed Gates 2-3 and the guess tests but lost the payoff comparison to S10 twice. All 25 playbook concepts are now built; no new hook A/B. Nothing queued.",
+      "outputs": [
+        {
+          "label": "Pass card",
+          "path": "hypotheses/2026-12-13.md"
+        },
+        {
+          "label": "S203 card",
+          "path": "hypotheses/2026-12-13-s203.md"
+        },
+        {
+          "label": "S204 card",
+          "path": "hypotheses/2026-12-13-s204.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-13/preflight-create-p1.json"
+        }
+      ],
+      "reels": []
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+ "house_rules": [
+  {
+   "rule": "Something new every 0.5–1 s; no empty start",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 is fully populated. But through 0–3 s the two offer cards, question pill and pair are largely held; the visible changes are mostly headline emphasis, a blur transition and small shifts. The comparison also holds from 13.4 to 15.3 s while the headline finishes. The stills cannot establish every animation interval, but they do not demonstrate the required visual cadence."
+  },
+  {
+   "rule": "Word-timed headline in the top frosted band",
+   "verdict": "FAIL",
+   "evidence": "The headline is in the right vertical band and later beats show progressive sharpening and orange highlights, notably at 3, 4 and 13.4 s. But the complete first clause is already sharp at 0 s, before 'Same' starts at 0.2 s, and is still fully readable at 1 s, before 'same odds' is spoken. At 2 s the old line is entirely blurred instead of leaving a readable headline. Make the instant sound-off hook independent of the spoken-word reveal."
+  },
+  {
+   "rule": "Use the published reelkit Headline component",
+   "verdict": "FAIL",
+   "evidence": "The later frames resemble the required effect, but the opening does not meet the word-timing behavior. Stills cannot establish whether the render actually imports and uses Headline from reelkit.tsx; check the source before sign-off."
+  },
+  {
+   "rule": "Real UI and charts drawn to scale",
+   "verdict": "PASS",
+   "evidence": "The offer cards show price and outcomes, the 401(k) has an Investments list, and the send beat has a share sheet. The chart progresses from unfilled tracks at 11 s to fills of about 52% and 38% of the same track width at 13.4 s. The survey graphic highlights exactly three of ten houses."
+  },
+  {
+   "rule": "Plain contrast and consistent terms",
+   "verdict": "FAIL",
+   "evidence": "The opening clearly pairs 'stock market' with 'random draw'; 7.6 s shows 'Kept the $30' versus 'Took the bet.' But the share preview changes the tested label to 'stocks' and drops the random-draw comparator. 'Same $30 bet' also blurs the difference between the $30 starting amount and the price of the risky option."
+  },
+  {
+   "rule": "Style C characters, story-driven moods and a bounce on changes",
+   "verdict": "PASS",
+   "evidence": "The pair changes from neutral at 0 s to doubtful at 6 s, then to his refusal and her smile at 7.6 s. He looks puzzled at 20.6 s and both smile at 26.2 s. Small position shifts are visible, but the stills cannot verify the bounce on every mood change or the underlying component."
+  },
+  {
+   "rule": "Clean callouts, legible pills, no green or equations, and label invented scenes",
+   "verdict": "PASS",
+   "evidence": "The pair is visibly labelled 'Illustrative pair · Real study.' Dialogue is presented in bubbles, pill text is legible against its fills, and there are no green elements, rubber stamps or equations. '401(k)' is an account name, not an equation."
+  },
+  {
+   "rule": "Instagram safe zones",
+   "verdict": "PASS",
+   "evidence": "In the supplied frames, the headline starts around y=310 at full resolution and the lowest character tags end around y=1640. The right-hand tag below y=1150 ends around x=870, inside the x=905 cutoff."
+  },
+  {
+   "rule": "No emoji; use a ripple to show a tap",
+   "verdict": "PASS",
+   "evidence": "The survey houses are drawn icons, the question marks are punctuation, and a ring appears over the Sent button at 28.8 s. No emoji or pointing hand is visible."
+  },
+  {
+   "rule": "One card style; no orange-bordered tinted boxes outside the headline",
+   "verdict": "FAIL",
+   "evidence": "The S&P 500 fund row at 18.8 and 20.6 s is a peach-tinted box with an orange outline. Use a neutral row with orange text or another permitted emphasis."
+  },
+  {
+   "rule": "One grid and tidy, left-aligned pill rows",
+   "verdict": "FAIL",
+   "evidence": "The main study, account, tip and share cards largely share the x=70 edge. The opening question pill is inset from that edge, and the character pills are centered independently under the figures rather than aligned to the two column starts."
+  },
+  {
+   "rule": "Show each enacted money change",
+   "verdict": "FAIL",
+   "evidence": "At 7.6 s she has 'Took the bet' status, but her card never shows the $27.19 purchase leaving the $30 starting amount. If this beat depicts an executed purchase, show the debit and $2.81 left before any payout. If it depicts only the choice, make that explicit; no realized payout needs to be invented."
+  },
+  {
+   "rule": "Text fits its card",
+   "verdict": "FAIL",
+   "evidence": "At 27.6 and 28.8 s, 'stocks?' runs into the borders of the tiny share thumbnail. The main share copy and recipient row fit; shorten the thumbnail copy or give it more padding."
+  },
+  {
+   "rule": "No empty beats; cards enter with content",
+   "verdict": "FAIL",
+   "evidence": "The cards themselves appear populated at the sampled transitions, including the labelled chart tracks at 11 s. The top row nevertheless has no readable words at 2 s, when the outgoing first clause is wholly blurred."
+  },
+  {
+   "rule": "Designed cover with hook and result inside the profile crop",
+   "verdict": "PASS",
+   "evidence": "The cover is a distinct layout. It includes the question and the 27% result, with meaningful content roughly between y=310 and y=1565. The cover is supposed to show the result; frame 0 is not."
+  },
+  {
+   "rule": "Send sheet, named recipient, last-word tap, then citation",
+   "verdict": "FAIL",
+   "evidence": "The sheet names 'Your partner.' It shows Send at 27.6 s and Sent with a ripple and citation at 28.8 s. That brackets the last word, 'partner,' which starts at 28.3 s, but does not verify an exact last-word tap or show a cursor. The citation is also faint and the required 'Full study in the caption' chip is absent before the reset at 29.6 s."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "$30 starting amount and 'same $30 bet' (cover, hook, offer cards, chart title and share thumbnail)",
+   "verdict": "WRONG",
+   "evidence": "Each decision started with $30, correctly shown as '$30 is yours.' But $30 was not the amount staked or paid for the risky option; the displayed example cost $27.19. Say 'Same $30 to start' or 'Same $30 choice,' including in the chart title."
+  },
+  {
+   "claim": "$27.19 price; 50–50 odds; $25.06 or $37.21 outcomes; same price, odds and payouts across labels",
+   "verdict": "OK",
+   "evidence": "These match the supplied Table 1 example, and the two cards display identical terms. They are example terms, not a claim that every decision used these figures or that either character received a payout."
+  },
+  {
+   "claim": "He kept the $30",
+   "verdict": "OK",
+   "evidence": "Keeping the full starting amount was the safe choice. His choice and dialogue belong to the fictional example, not to an observed man or a gender finding."
+  },
+  {
+   "claim": "US experiment · 515 people · Prolific; none owned stocks",
+   "verdict": "OK",
+   "evidence": "The analysis used 515 US Prolific participants who did not own stocks, after excluding 136 stockholders from 651 completions. The cover gives the correct N and source; the video result card also gives the nonowner qualifier. Carry that qualifier onto the cover."
+  },
+  {
+   "claim": "52% for a random draw and 38% for a stock-market investment",
+   "verdict": "OK",
+   "evidence": "The numbers and direction match the experiment. These are shares of decisions in which the risky option was chosen, not shares of unique people who ever chose it. Label the chart 'Share of decisions taking the offer' to make the denominator explicit."
+  },
+  {
+   "claim": "27% less likely to bet under the stock-market framing",
+   "verdict": "OK",
+   "evidence": "This is the reported relative reduction versus random-draw framing in the 515-person nonowner experiment, not a 27-point decrease. The randomized comparison supports a framing effect in that task, not a general effect on all investors or an explanation of why a given person refuses."
+  },
+  {
+   "claim": "401(k), S&P 500, roughly 500 large US companies, 100% allocated to the fund, and first job",
+   "verdict": "OK",
+   "evidence": "401(k) and S&P 500 are names; the fund provides indirect exposure to about 500 large US companies. The 100% allocation and first-job setup are details of the labelled fictional account, not measurements or recommended allocations."
+  },
+  {
+   "claim": "Three in ten Dutch stock-owning households reported no stock ownership; three orange houses out of ten",
+   "verdict": "OK",
+   "evidence": "The fraction matches the paper's introductory wording. The underlying comparison is among Dutch LISS households with complete self-reports linked to tax records; the paper also describes the category as risky financial assets, including funds, bonds, stocks and options. Ten is the pictogram denominator, not the sample size. Say 'About 3 in 10' and use 'For every 10' on the graphic. The finding is underreporting, not proof that these households forgot their holdings or had a US-style 401(k)."
+  },
+  {
+   "claim": "Tip steps 1 and 2; 2026 citation",
+   "verdict": "OK",
+   "evidence": "The digits on the tip card are step markers, not findings. Henkel & Zimpelmann 2026, Review of Financial Studies, matches the supplied publication citation."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "1. Two-person, sound-off opening with shared stakes and a hidden outcome",
+   "verdict": "PASS",
+   "evidence": "Frame 0 shows both people, matched terms, two unanswered choices and 'who walks away?' Both have similar expressions and neither is marked as taking or refusing the offer. The voice names both sides by 4.9 s. This passes the visual withholding check, not the blind guess test; the spoken question itself starts after 5 s."
+  },
+  {
+   "rule": "2. A recognizable pair and a specific recipient",
+   "verdict": "PASS",
+   "evidence": "The 401(k) scene, joint action and 'your partner' send line establish a couple and identify who should receive it."
+  },
+  {
+   "rule": "3. Spoken rehook by 5 s and renewed rehook near the middle, both paid off at the end",
+   "verdict": "FAIL",
+   "evidence": "No spoken rehook lands by 5 s. 'Who walks away?' starts at 5.7 s and is answered at 7.3 s, not at the ending. The 13–15 s beat states the experiment result; it does not renew an open question. 'Then she opens his 401(k)' at 15.6 s introduces a separate reveal rather than paying off a question planted early."
+  },
+  {
+   "rule": "4. 25–30 s, decision or result first, no setup block, and loop",
+   "verdict": "PASS",
+   "evidence": "The Reel is 29.7 s. It opens on the decision without a title or research preamble, which preserves the required hidden outcome. The 29.6 s frame returns to the opening offers, question and character expressions."
+  },
+  {
+   "rule": "5. Adult US money cue in frame 0, with few numbers",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 looks like two experimental bets, not a recognizable adult US money moment. The unmistakable 401(k) cue does not appear until the 16.8 s still. The opening repeats the starting amount, price, odds and two outcomes on both cards, plus $30 in the headline."
+  },
+  {
+   "rule": "6. No named series or 'He vs She' label",
+   "verdict": "PASS",
+   "evidence": "There is no series branding or gender-versus-gender title. The character tags identify which offer each person sees."
+  },
+  {
+   "rule": "7. A helpful send with surprise, meaningful shared stakes, proof and joint action",
+   "verdict": "FAIL",
+   "evidence": "The send is a non-insulting invitation and both can check their accounts together. The two study findings supply proof for framing and underreporting, respectively. But the opening offers little at stake between the partners, and the 401(k) discovery has no concrete shared consequence. The surprise is also unverified: 'he refuses the stock-labelled option' is a plausible guess from the opening. Actual share rate cannot be inferred from the assets."
+  },
+  {
+   "rule": "8. End with a concrete action or answer, clearly separate from the study",
+   "verdict": "FAIL",
+   "evidence": "The tip is correctly labelled 'Our tip, not the study's,' and viewers get two navigation steps. But it stops at opening each fund. Give the pair a yes/no they can answer tonight, such as 'For each account: do any of the funds you already hold invest in stocks?' No study threshold is needed."
+  },
+  {
+   "rule": "9. Fresh blind guess test at all three gates",
+   "verdict": "FAIL",
+   "evidence": "No blind guesses or gate records were supplied. This checker has seen the result and cannot substitute for a fresh tester. Record the required tests; any correct directional or twist guess, even at low confidence, fails the gate."
+  },
+  {
+   "rule": "10. Each claim carries its own sample and stays within the study's limits",
+   "verdict": "FAIL",
+   "evidence": "The video correctly labels the 515-person US nonowner experiment. The survey card says 'Netherlands · tax records vs survey' but omits the LISS linked, complete-report cohort and can read as if ten households were studied. Keep the datasets distinct and make clear that neither establishes a gender difference or measures unrecognized US 401(k) holdings."
+  },
+  {
+   "rule": "No product pitch or equations",
+   "verdict": "PASS",
+   "evidence": "The S&P 500 fund is an illustrative existing holding, with no provider, purchase prompt or product pitch. The cards contain values and a probability, not equations."
+  }
+ ],
+ "payoff_comparison": {
+  "prefers": "couples",
+  "why": "I would rather send 'Try one shared account, just for shared bills.' It addresses a recurring problem we both face and proposes a bounded change without asking us to merge everything. The 401(k) Reel gives us a useful check, but it leaves us less clear on what to compare or decide together once the accounts are open."
+ },
+ "must_fix": [
+  "Replace '$30 bet' with '$30 to start' wherever it appears. Make the experiment chart's denominator decisions, keep 'stock market' versus 'random draw' through the share preview, and label the Dutch chart as a sample-specific ratio rather than ten actual households.",
+  "Rebuild the opening around a recognizable adult US money moment with fewer figures. Plant a spoken question by 5 s, renew that same question near the midpoint, and answer it in the payoff. Run and record the blind guess gates; drop a direction or twist a fresh tester correctly guesses.",
+  "Give the partner send a stronger shared reason and an explicit yes/no to check together tonight. Preserve the 'our tip' label and do not present the Dutch survey as evidence about US retirement accounts.",
+  "Keep an instant, readable hook while timing the reelkit headline to speech. Add meaningful visual changes in the opening and remove the unreadable headline transition at 2 s.",
+  "Remove the orange-outlined fund row, align the pills to the grid, and fix the cramped share thumbnail. Show the debit if the story depicts an executed purchase rather than just a choice.",
+  "Verify the tap on 'partner' in the rendered video, then show a legible citation and 'Full study in the caption' chip before the loop."
+ ],
+ "verdict": "FAIL"
+}

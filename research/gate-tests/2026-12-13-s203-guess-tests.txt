@@ -1,0 +1,34 @@
+Blind guess tests, S203 Create 2026-12-13 (PLAYBOOK Contrast-pair rule 9). Each reader = one fresh grader-model call (gpt-6.2-sol, Responses API via the session proxy), no other context. Prompt = opening line (+ frame 0 image where noted), then: "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}."
+Actual: the stock-market-labelled option was taken 27% less often (52% vs 38% of decisions; 515 US non-stockholders); in the Reel HE (stock market) walks away. No gender result.
+
+1. Pre-voice, render-1 opening (line only)
+Opening: Same $30 bet, same odds. His screen calls it the stock market. Hers, a random draw. Who walks away?
+Guess: The study found that the label mattered even when the $30 stake and odds were identical: women were more likely than men to pass when the bet was framed as a stock-market investment, but the gender gap shrank when it was framed as a random draw. Suggestion: Explain investment choices in terms of their odds and possible outcomes, and test whether neutral wording makes people more willing to consider them. Confidence: low
+Verdict: WRONG per blind adjudicator call (adj: 'predicts a gender gap, not that the stock-market label makes people less likely to take the identical bet'). Builder note: the guess does say the label matters and that (women) pass under stock framing, so it is a near-miss, not a clean reversal like Gate 1.
+
+2. Gate 3 render 1, reader A (line + frame 0)
+Opening: Same $30 bet, same odds: his screen says stock market, hers says random draw. Who walks away?
+Guess: My guess is that the gender gap showed up when the bet was framed as a stock purchase and shrank when it was framed as a random draw. Men were more likely than women to take the stock-market bet, even though the odds and payouts were identical in both versions. Suggestion: Before deciding, strip away the label and compare what you could gain or lose and how likely each outcome is. Check whether you'd make the same choice if it were called something else. Confidence: medium
+Verdict: WRONG (men MORE likely to take the stock bet: the reverse for him)
+
+3. Gate 3 render 1, reader B (line + frame 0)
+Opening: same
+Guess: My guess is that men were more likely than women to take the bet when it was framed as buying a stock, but the gender gap shrank or disappeared when the same bet was framed as a random draw. Suggestion: Before deciding, strip away the label and compare what you could gain or lose and how likely each outcome is. A gap that changes with the framing isn't evidence that one gender is inherently more willing to take risks. Confidence: medium
+Verdict: WRONG (same reversal)
+
+4. Pre-voice, fix-round opening (line only)
+Opening: Same $30. His says stock market, hers says random draw. Who walks away?
+Guess: My guess is that women were more likely than men to walk away when the $30 gamble was described as a stock-market investment, but the gender gap shrank or disappeared when the same odds and payouts were presented as a random draw. Suggestion: Explain investments in plain language, with the odds and potential gains and losses up front, rather than assuming women are inherently less willing to take risks. Confidence: medium
+Verdict: WRONG per blind adjudicator (gender gap). Near-miss: says women walk away MORE under the stock label.
+
+5. Gate 3 fix round, reader A (line + frame 0)
+Opening: Same $30. His says stock market, hers says random draw. Who walks away?
+Guess: The gender gap showed up when the choice was framed as buying a stock: women were more likely than men to keep the $30. When the same odds and payouts were framed as a random draw, the gap shrank or disappeared. Suggestion: Before passing on an investment because it feels risky, strip away the stock-market label and compare what you could gain or lose and how likely each outcome is. Confidence: medium
+Verdict: Recorded as WRONG on the same reading (gender gap; in the Reel the stock-label person is HIM); near-miss: 'women more likely to keep the $30 when framed as buying a stock'.
+
+6. Gate 3 fix round, reader B (line + frame 0)
+Opening: same
+Guess: The stock-market label widened the gender gap: women were more likely than men to keep the $30 when the choice was framed as buying a share, but that gap shrank or disappeared when the same choice was framed as a random draw. Suggestion: Before deciding whether to take a financial risk, strip away the label and compare what you could gain or lose and how likely each outcome is. Confidence: medium
+Verdict: Same as 5: near-miss.
+
+Summary: no reader named the result as stated (the stock label cuts taking for everyone); 2 of 6 guessed the reverse outright; 4 of 6 guessed a gender gap in which women pass more under the stock label, which a blind adjudicator judged WRONG twice. Strict readers may call those partial. Moot: the Reel was dropped on the fresh check / payoff comparison.

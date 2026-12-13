@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-13-s203-stocks",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "investing identity (who owns stocks)",
+ "note": "Study Reel S203. Henkel, L. & Zimpelmann, C. (2026). Proud to Not Own Stocks: How Identity Shapes Financial Decisions. Review of Financial Studies, doi 10.1093/rfs/hhag034 (read in full: ECONtribute Discussion Paper 206, updated version June 2023; the published RFS version on academic.oup.com returned 403). Description experiment (Sec. 4.1-4.2): preregistered, US Prolific, 651 completed, 136 stockholders excluded -> 515 non-stockholders (260 Draw Description, 255 Stock Description). Each of 4 decisions: $30 endowment, safe = keep $30, risky = pay c < $30 for a 50-50 high/low outcome (e.g. pay $27.19, get $25.06 or $37.21), expected value shown; ten random subjects had one decision paid for real. Risky chosen in 52% of decisions under the random-draw description vs 38% under the stock description: '27% less likely (p < 0.001)'; never chose it: 19% vs 36%. (Fix round: Dutch misreporting beat dropped.) Misreporting (Sec. 6.3, not used on screen after the fix round): Dutch LISS households linked to tax records (households with complete self-reports, 65%): '30% of households with risky assets do not report their holdings' ('30% of stock-owning households report not owning stocks in the survey', intro); risky financial assets = funds, bonds, stocks, options. The couple, the 401(k), the S&P 500 fund and 'since his first job' are illustrative. The open-your-401(k) move is our tip, not the study's (the study's own intervention was information that stockholders donated more).",
+ "scenes": [
+  {
+   "text": "[quick pace] Same thirty dollars. His says stock market, hers says random draw. Who walks away?"
+  },
+  {
+   "text": "[quick pace] He does. \"Not me, stocks are for greedy people.\""
+  },
+  {
+   "text": "[quick pace] In a study, that label alone made people twenty-seven percent less likely to bet."
+  },
+  {
+   "text": "[quick pace] But he never walked away. She opens his four-oh-one-k: an S and P five hundred fund. \"Wait, I own stocks?\""
+  },
+  {
+   "text": "[quick pace] Our tip: check your four-oh-one-k's together tonight for a stock fund. Send this to your partner."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.8
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "hooks": [
+  "1. Same $30 bet, same odds: his screen calls it the stock market, hers calls it a random draw. Who walks away?",
+  "2. He and she get the identical bet; only the label differs: \"stock market\" for him, \"random draw\" for her. One of them says no.",
+  "3. Two partners, same 50-50 bet, same payout. His says \"stocks\". Hers says \"a random draw\". Guess who passes.",
+  "4. She's offered a ticket in a random draw. He's offered a share in the stock market. Same price, same payouts. Who takes it?",
+  "5. Same money, same odds, same payouts. He sees the words \"stock market\". She sees \"random draw\". Only one of them bets.",
+  "6. \"That's gambling,\" one of them says. Same $30 bet for both: his is called the stock market, hers a random draw.",
+  "7. Two roommates, same $30, same coin-flip odds: hers is labelled \"stock market\", his \"random draw\". Which one keeps the cash?",
+  "8. He's offered a stock. She's offered a lottery ticket. Same price, same odds, same payouts. Which one walks away?"
+ ],
+ "persona_A": "33F, couple ~$150K, ~$40K in savings, partner nervous about investing",
+ "persona_B": "31M, $118K, default 401(k) never looked at",
+ "A": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would my partner take the exact same bet if the screen called it investing?",
+    "about_at_2s": "A side-by-side test of whether the label changes who takes a $30 bet.",
+    "by_5s": "Show both phone screens with identical odds and payouts, then have one person tap 'Keep my $30.'",
+    "send_to": "My partner"
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Is this going to tell me anything besides 'one of them says no'?",
+    "about_at_2s": "A wordy setup for a men-versus-women investing reveal.",
+    "by_5s": "Cut the narration and show the two offers with the actual dollar amounts and one person's reaction.",
+    "send_to": "no one"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Would my partner and I pick differently, or would we both keep the money?",
+    "about_at_2s": "A couples experiment about how safe the same bet sounds under two different names.",
+    "by_5s": "Put the dollar amounts on both screens and let me see the partners choose without seeing each other's answers.",
+    "send_to": "My partner"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "How is a stock supposed to have the same payout as a random draw?",
+    "about_at_2s": "A stock-versus-raffle comparison that sounds like it's leaving something out.",
+    "by_5s": "Show one payoff table under both labels so I can see that it's the same hypothetical offer.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Okay, but how much money are we talking about?",
+    "about_at_2s": "A generic psychology quiz about who takes more risk.",
+    "by_5s": "Replace the repeated 'same' captions with two actual offers and show the decision.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Wait, which one said 'that's gambling'?",
+    "about_at_2s": "Someone reacting to a bet in a way that sounds like a conversation we have at home.",
+    "by_5s": "Cut from the reaction to a split screen that shows which offer they saw and that both bets really are identical.",
+    "send_to": "My partner"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Does she take the bet when hers is the one called 'stock market'?",
+    "about_at_2s": "A quick $30 coin-flip challenge where the wording might matter more than who's playing.",
+    "by_5s": "Show the $30 and both labels in one shot, then have the roommates reveal their answers at the same time.",
+    "send_to": "My sister, who loves a quick 'what would you pick?' video"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Is this just trying to make me think buying stocks is the same as buying lottery tickets?",
+    "about_at_2s": "A provocative stock-versus-lottery comparison.",
+    "by_5s": "Make it clear on screen that these are two labels for a made-up bet, not a claim about actual investing.",
+    "send_to": "no one"
+   }
+  ],
+  "top3": [
+   6,
+   1,
+   3
+  ]
+ },
+ "B": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I take the $30 bet just because my screen says 'stock market'?",
+    "about_at_2s": "A side-by-side test of whether calling a bet an investment changes who takes it.",
+    "by_5s": "Show both phone screens with the same $30 and matching odds, then show one thumb hit Pass.",
+    "send_to": "My coworker Dan, who keeps telling me to check what my 401(k) is invested in."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "What's the actual bet?",
+    "about_at_2s": "A psychology experiment, but I don't know what's at stake yet.",
+    "by_5s": "Cut from the narration to two actual offers with a dollar amount and a clear Take or Pass button.",
+    "send_to": "no one"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to guess based on who likes stocks, or just based on who's the guy?",
+    "about_at_2s": "A couples guessing game about who takes more financial risks.",
+    "by_5s": "Drop the reaction shots and put the two offers side by side, with the identical numbers highlighted.",
+    "send_to": "no one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "How is buying a share the same as buying a ticket?",
+    "about_at_2s": "A 'stocks are gambling' take.",
+    "by_5s": "Show the price and both possible payouts on each offer so I can see that these are two versions of the same hypothetical bet.",
+    "send_to": "no one"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Same money, sure, but how much are we talking?",
+    "about_at_2s": "A lesson about how wording affects decisions, with no concrete example yet.",
+    "by_5s": "Replace the 'same money, same odds' text with actual numbers and reveal which offer got accepted.",
+    "send_to": "no one"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Wait, did the guy looking at 'stock market' call it gambling?",
+    "about_at_2s": "Two people reacting differently to the same $30 bet.",
+    "by_5s": "Cut to the person who said it and show their offer on screen. Don't hold the reveal until the end.",
+    "send_to": "My brother Matt, who calls his fantasy football buy-in an investment."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Would I keep my $30 if the app called it a coin flip instead of stocks?",
+    "about_at_2s": "A quick test of whether a finance label makes a coin flip feel safer.",
+    "by_5s": "Show both roommates' choices, then swap only the labels so I can see exactly what changed.",
+    "send_to": "My old roommate Jake, who still texts me screenshots of his stock picks."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "How'd they make a stock and a lottery ticket pay out exactly the same?",
+    "about_at_2s": "A stock-versus-lottery comparison designed to test my gut reaction.",
+    "by_5s": "Put the stock and ticket cards side by side and flip them to reveal the same price, odds, and payouts.",
+    "send_to": "My friend Chris, who buys scratch-offs but says investing is too risky."
+   }
+  ],
+  "top3": [
+   6,
+   7,
+   1
+  ]
+ }
+}

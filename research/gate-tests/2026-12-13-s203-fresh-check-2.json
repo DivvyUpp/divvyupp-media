@@ -1,0 +1,207 @@
+{
+ "house_rules": [
+  {
+   "rule": "Something new every 0.5–1 s, especially in the first 3 s; no empty opening",
+   "verdict": "FAIL",
+   "evidence": "Frame 0 is populated, and headline words change across the 0, 1, 2 and 3 s samples. But the opening cards and poses barely change through 4 s, and the masked 401(k) card holds the same content at 14.5, 16 and 17.6 s. Headline progression carries those stretches without a new scene action. Stills cannot establish exact intervals between animation events."
+  },
+  {
+   "rule": "Word-timed top headline in the y 300–575 band, with orange key-word highlights; no karaoke captions or static title",
+   "verdict": "PASS",
+   "evidence": "At 2 s, “stock” is sharp while “market” is blurred ahead of its 2.1 s start. At 13 s, “27%” is highlighted and the last words are still blurred. The sampled headlines sit in the top band. Frame 0's instant “Same $30” supports sound-off viewing; the visual treatment is consistent with the required Headline, but stills cannot verify the reelkit.tsx import or the frosted-band implementation."
+  },
+  {
+   "rule": "Use recognizable UI and draw charts to true scale",
+   "verdict": "PASS",
+   "evidence": "There are two offer panels, a dialogue bubble, a recognizable Investments list and a share sheet. The chart has labeled tracks at 10 s and filled bars at 11.6 s; the fills occupy about 52% and 38% of equal-length tracks."
+  },
+  {
+   "rule": "State the contrast plainly and use one term for one meaning",
+   "verdict": "FAIL",
+   "evidence": "“Stock market” and “random draw” are clear in speech and on both cards. But at 6.1 s “He does” means he declines this bet, while at 14.1 s “he never walked away” means he already had stock exposure. The retirement reveal does not reverse his choice on the $30 bet. State those as two different facts."
+  },
+  {
+   "rule": "Style C characters with story-driven moods and a small bounce on changes",
+   "verdict": "PASS",
+   "evidence": "The visible character treatment is consistent. Both start neutral; at 6.5 s he frowns and she smiles; at 21 s he looks puzzled; by 22.8 s both smile. The sampled poses show the mood changes, but do not establish whether each change has a bounce."
+  },
+  {
+   "rule": "Clean callouts, readable pills, brand colors, no emojis or equations, and label illustration",
+   "verdict": "PASS",
+   "evidence": "The pills have readable text against solid fills, the callouts are cards or dialogue bubbles, and there are no stamps, hand emojis, green elements or equations. “ILLUSTRATIVE PAIR · REAL STUDY” identifies the characters as fictional; keep the boundary equally clear in the narration. The orange marks near his head are drawn accents, not emoji."
+  },
+  {
+   "rule": "Safe zones: y 255–1660 and no content at x > 905 below y 1150",
+   "verdict": "PASS",
+   "evidence": "On the 1080 × 1920 canvas, sampled content runs from roughly y 310 to y 1640. The lower character pills stop around x 870. The wider opening cards and headlines sit above y 1150."
+  },
+  {
+   "rule": "One white card style with gray caps labels and ink or orange key text",
+   "verdict": "FAIL",
+   "evidence": "The chart, tip and share cards largely follow the style. The opening offer cards and the 401(k) panel use a second treatment: thick ink outlines, black header bands and white header text instead of the specified white-card and gray-label treatment. The orange headline boxes are not the issue."
+  },
+  {
+   "rule": "One grid: x 70 and x 1010, two columns, left-aligned chip rows",
+   "verdict": "FAIL",
+   "evidence": "The study and tip cards start around x 70, but the opening cards start around x 90 and their right edge is around x 990. The odds chip and character chips use different left edges rather than lining up on the card grid. These are alignment issues, not safe-zone violations."
+  },
+  {
+   "rule": "Show every deduction as a readable line and tick the remaining balance",
+   "verdict": "FAIL",
+   "evidence": "At 6.5 s, he visibly keeps $30, but her card switches to “Takes the bet” while leaving the purchase price as a static offer detail. It does not show the −$27.19 debit or what remains after it. If the example depicts an accepted purchase, show the debit, the remaining cash and the pending draw as distinct states; do not invent a realized payout."
+  },
+  {
+   "rule": "Text fits its cards, including the share card",
+   "verdict": "PASS",
+   "evidence": "The 8 s dialogue wraps inside its bubble, the three tip steps fit at 25.6 s, and the 27–28.9 s share preview wraps without crossing the card border or colliding with Send."
+  },
+  {
+   "rule": "No empty cards or empty top rows during scene changes",
+   "verdict": "PASS",
+   "evidence": "The first sampled chart frame at 10 s already has its title, sample and category rows, even before the bars fill. The retirement panel arrives with an account header and masked holding at 14.5 s, and the tip card has step 1 at 22.8 s."
+  },
+  {
+   "rule": "Designed cover with hook and result inside y 300–1600",
+   "verdict": "PASS",
+   "evidence": "The cover is separately composed, not a video still. It combines the question, both offers and the 27% result. Its content fits approximately within y 310–1565 at full size."
+  },
+  {
+   "rule": "Send ending with identified recipient, tap on the last word, then small bottom citation",
+   "verdict": "FAIL",
+   "evidence": "The sheet identifies “Your partner” and shows Send at 27 s, then a ripple and Sent at 28 s, consistent with a tap around the final word “partner” at 27.4 s. The exact tap and citation onset are between samples. The citation and “Full study in the caption” chip appear beneath the share card but above the characters, not at the bottom of the composition."
+  }
+ ],
+ "numbers": [
+  {
+   "claim": "$30 / “Same thirty dollars” / “Keeps the $30”",
+   "verdict": "OK",
+   "evidence": "The experiment gave participants $30 per decision to keep or use for the risky choice. The man's decision to keep it is illustrative, not a reported individual outcome."
+  },
+  {
+   "claim": "$27.19 price",
+   "verdict": "OK",
+   "evidence": "This is the supplied Table 1 example price, correctly held equal across the two labels. It is an example offer, not the price in every decision."
+  },
+  {
+   "claim": "50–50 odds; $25.06 or $37.21",
+   "verdict": "OK",
+   "evidence": "These are the Table 1 example's two equally likely payouts, not the amount of cash left after paying the price. The experiment also displayed expected value; these simplified cards are not a complete reproduction of the decision screen."
+  },
+  {
+   "claim": "515 people · US experiment · Prolific · none owned stocks",
+   "verdict": "OK",
+   "evidence": "This is the exact analyzed sample of US Prolific non-stockholders: 651 completed and 136 stockholders were excluded. The cover and chart do not substitute the separate survey sample."
+  },
+  {
+   "claim": "52% random draw and 38% stock market",
+   "verdict": "OK",
+   "evidence": "Both rates match the experiment. The chart correctly calls them shares of decisions taking the bet, not percentages of unique participants or rates of actual stock ownership."
+  },
+  {
+   "claim": "“27% less likely to bet” on the cover, in narration and on the study chart",
+   "verdict": "OK",
+   "evidence": "This is the reported relative reduction in choosing the risky option under the stock-market label, not a 27-point drop. The causal wording is appropriate for the label manipulation in this experiment. The chart beside the spoken claim and the cover both identify the analyzed sample."
+  },
+  {
+   "claim": "Share preview: “stock market” made people 27% less likely to bet than “random draw”",
+   "verdict": "WRONG",
+   "evidence": "The value is right, but the standalone share preview drops the analyzed sample. “REAL STUDY” above the card does not tell the reader that the result came from decisions by 515 US Prolific participants who did not own stocks. Qualify the repeated claim or use the share preview for the invitation alone."
+  },
+  {
+   "claim": "401(k), S&P 500, “stocks of 500 big US companies,” and 100%",
+   "verdict": "OK",
+   "evidence": "401(k) is an account type, and S&P 500 is the index name; the 500-company description is reasonable shorthand. The 100% is a fictional allocation in his illustrated account, not a study estimate or allocation recommendation. The source setup supports him having the fund, not a measured 100% allocation."
+  },
+  {
+   "claim": "“First job” and tip steps 1, 2 and 3",
+   "verdict": "OK",
+   "evidence": "“First job” belongs to the supplied fictional backstory. The other numbers are checklist ordinals, not research statistics. Step 3's conclusion is still faulty: a stock fund in one person's account does not establish that both people have stock exposure."
+  },
+  {
+   "claim": "Henkel & Zimpelmann 2026 · Review of Financial Studies",
+   "verdict": "OK",
+   "evidence": "The year, authors and journal match the supplied publication citation. The June 2023 discussion paper is a different version, not the publication year shown here."
+  }
+ ],
+ "contrast_pair": [
+  {
+   "rule": "Two-person opening with the same stakes, readable at frame 0, without showing who wins",
+   "verdict": "PASS",
+   "evidence": "Frame 0 shows both people and both $30 offers, with identical odds and payouts and two question marks. Neither face reveals a choice. The spoken contrast is clear by 3.7 s, although it is split across short lines rather than delivered as the specified single opening sentence."
+  },
+  {
+   "rule": "Recognizable pair with a recipient the viewer can name",
+   "verdict": "PASS",
+   "evidence": "The account scene and joint check establish a partner use case. The voiceover and share sheet both say “your partner.”"
+  },
+  {
+   "rule": "By 5 s, open a question that only the ending answers",
+   "verdict": "FAIL",
+   "evidence": "“Who walks away?” begins at 4.4 s, but “He does” answers it at 6.1 s, and the 6.5 s cards confirm it. The ending answers a different question: whether he already has stock exposure. No spoken line by 5 s sets up that discovery."
+  },
+  {
+   "rule": "Renew the question near the middle and pay it off",
+   "verdict": "PASS",
+   "evidence": "The reversal at 14.1 s and the masked fund row create a new question about what he already owns. The S&P 500 row at 19.4 s and his reaction at 20.4–21.4 s answer that question. This works as a second rehook, but it does not fix the first rehook or the changed meaning of “walked away.”"
+  },
+  {
+   "rule": "25–30 s, no setup block, decision first without spoiling the ending, and loop back to frame 0",
+   "verdict": "FAIL",
+   "evidence": "29.2 s is in range, and the decision is visible from frame 0 with no title-card setup. The 28.9 s still is still on Sent; the supplied frames do not show a return or matched transition to the opener before the cut. The actual final frame was not supplied."
+  },
+  {
+   "rule": "Adult US money cue at frame 0 and few numbers",
+   "verdict": "FAIL",
+   "evidence": "The stock-market offer and dollar pricing supply an adult investing cue, though the more distinctive US retirement cue arrives later. The opener repeats four dollar figures and the odds on two cards. That is more arithmetic detail than viewers need to read the stakes: same $30, same terms, different label."
+  },
+  {
+   "rule": "No named series, “He vs She” label, product pitch or equations",
+   "verdict": "PASS",
+   "evidence": "The character chips identify the two labels, not a named series or a “He vs She” format. The S&P 500 fund is a generic illustration, not a pitch for a provider or purchase. The odds and dollar amounts are not equations."
+  },
+  {
+   "rule": "Send as a useful suggestion, never an insult",
+   "verdict": "PASS",
+   "evidence": "“Send this to your partner” is paired with “Check our 401(k)s tonight?” in the share sheet. That is an invitation to do something together. The fictional “greedy people” line is not aimed at the recipient."
+  },
+  {
+   "rule": "Surprising, consequential, evidence-backed payoff that both people can act on",
+   "verdict": "FAIL",
+   "evidence": "The fund reveal adds a distinct twist, and both partners can check their accounts. But the experiment supports the labeling result, not the illustrated retirement discovery or a benefit of checking together. The immediate stakes are a small hypothetical choice; the retirement scene never establishes a meaningful consequence for the pair beyond one person's surprise."
+  },
+  {
+   "rule": "Concrete move tonight, with no invented study threshold",
+   "verdict": "FAIL",
+   "evidence": "“Open Investments” and look for a stock fund is a concrete yes/no check, and the card explicitly says “OUR TIP, NOT THE STUDY'S.” But “Any stock fund? You're both already in” gives the wrong decision rule. Check each account separately; a fund establishes exposure for that account holder, not automatically for both partners."
+  },
+  {
+   "rule": "Blind guess test is binding",
+   "verdict": "PASS",
+   "evidence": "No failure assigned for omitted records, per the builder's note that separate fresh readers ran the tests. This review saw the full script and is not an independent blind guess or verification of the recorded outcomes."
+  },
+  {
+   "rule": "Use the exact claim sample and keep the hook within what the study can answer",
+   "verdict": "FAIL",
+   "evidence": "The cover and chart carry the right sample and distinguish decision rates from ownership. The share preview drops the sample. The experiment answers how labeling changed choices among non-stockholders; it cannot predict which member of a couple walks away or whether a person already owns stocks through a 401(k). The visible illustration label helps, but the spoken transition should explicitly separate the experiment from the fictional couple's reveal."
+  },
+  {
+   "rule": "Carry over compatible V2 study presentation: visible contrast, short evidence label and end citation",
+   "verdict": "PASS",
+   "evidence": "The offer cards change state side by side, the chart uses a common scale and places the sample next to the result, and the final sheet includes the authors, journal and caption chip. The actual caption and first-comment link cannot be checked from the stills."
+  }
+ ],
+ "payoff_comparison": {
+  "prefers": "couples",
+  "why": "I'd send “Try one shared account, just for shared bills.” It gives us a specific way to handle a recurring shared task without merging everything. “Check our 401(k)s tonight” is low-friction and useful, but it mostly tells us what we already hold; the Reel doesn't show what we'd do differently together once we know."
+ },
+ "must_fix": [
+  "Rebuild the first rehook so a question spoken by 5 s remains open until the payoff. Keep “declined this bet” separate from “already owns stocks through a fund,” and explicitly mark the switch from research result to fictional story.",
+  "Change the checklist to an account-by-account yes/no: “Stock fund in your account? You already have stock exposure.” Remove “you're both already in” unless both accounts have been checked.",
+  "Add the analyzed sample to the repeated 27% claim in the share preview, or remove the stat there and keep the shared invitation.",
+  "Simplify frame 0 to the shared $30 and the label contrast. Reveal detailed offer terms later, and visibly show the accepted offer's debit and cash remaining without inventing a draw result.",
+  "Add non-headline visual beats to the early hold and the masked-account hold. Align the cards and chips to the specified grid and use the common white-card treatment.",
+  "Put the citation in the bottom safe area after the send tap, with a readable hold, and render a verifiable loop back to the opening.",
+  "Strengthen the reason a partner would want to send the check by making its shared consequence clear, without claiming the experiment tested a retirement-account intervention. Compare that payoff against the shared-bills Reel again before shipping."
+ ],
+ "verdict": "FAIL"
+}

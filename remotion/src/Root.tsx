@@ -65,6 +65,8 @@ import {S160Desk, S160DeskCover, END_S160} from './S160Desk';
 import {S166Counter, S166CounterCover, END_S166} from './S166Counter';
 import {S177Cushion, S177CushionCover, END_S177} from './S177Cushion';
 import {S193Windfall, S193WindfallCover, END_S193W} from './S193Windfall';
+import {S203Stocks, S203StocksCover, END_S203S} from './S203Stocks';
+import {S204SickYear, S204SickYearCover, END_S204SY} from './S204SickYear';
 import {C22RollingBudget, C22RollingBudgetCover, END_C22R} from './C22RollingBudget';
 
 // Every Reel registers two compositions: the Reel and its designed cover (1 frame). Add new ones at the bottom.
@@ -211,6 +213,10 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="C23SharedNumberCover" component={C23SharedNumberCover} durationInFrames={1} {...V}/>
   <Composition id="S193Windfall" component={S193Windfall} durationInFrames={END_S193W} {...V}/>
   <Composition id="S193WindfallCover" component={S193WindfallCover} durationInFrames={1} {...V}/>
+  <Composition id="S203Stocks" component={S203Stocks} durationInFrames={END_S203S} {...V}/>
+  <Composition id="S203StocksCover" component={S203StocksCover} durationInFrames={1} {...V}/>
+  <Composition id="S204SickYear" component={S204SickYear} durationInFrames={END_S204SY} {...V}/>
+  <Composition id="S204SickYearCover" component={S204SickYearCover} durationInFrames={1} {...V}/>
   <Composition id="C22RollingBudget" component={C22RollingBudget} durationInFrames={END_C22R} {...V}/>
   <Composition id="C22RollingBudgetCover" component={C22RollingBudgetCover} durationInFrames={1} {...V}/>
 </>);
