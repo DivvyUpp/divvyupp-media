@@ -1,66 +1,80 @@
 {
-  "run": "create",
-  "date": "2026-12-14",
-  "attempts": [
+ "run": "create",
+ "date": "2026-12-14",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-14T06:27:30-05:00",
+   "finished_at": "2026-12-14T07:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Weekly review W50: 3 Reels posted (target 5), avg 550 views, mean skip 44.2%, 1 Instagram landing, 1 sign-up / 1 bank link, followers flat at 10; Growth Tracker updated; backlog #15 retired. No Reel built: no qualifying bet or unbuilt gate1-pass study with an open full text; several finished Reels are still waiting on Srini's call.",
+   "outputs": [
     {
-      "pass": 1,
-      "started_at": "2026-12-14T06:27:30-05:00",
-      "finished_at": "2026-12-14T07:20:00-05:00",
-      "status": "ok",
-      "trigger": "scheduled",
-      "summary": "Weekly review W50: 3 Reels posted (target 5), avg 550 views, mean skip 44.2%, 1 Instagram landing, 1 sign-up / 1 bank link, followers flat at 10; Growth Tracker updated; backlog #15 retired. No Reel built: no qualifying bet or unbuilt gate1-pass study with an open full text; several finished Reels are still waiting on Srini's call.",
-      "outputs": [
-        {
-          "label": "Card and weekly review",
-          "path": "hypotheses/2026-12-14.md"
-        },
-        {
-          "label": "Learnings",
-          "path": "learnings.md"
-        },
-        {
-          "label": "Backlog",
-          "path": "backlog.md"
-        },
-        {
-          "label": "Weekly funnel",
-          "path": "funnel/2026-W50.json"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-14/preflight-create-p1.json"
-        }
-      ]
+     "label": "Card and weekly review",
+     "path": "hypotheses/2026-12-14.md"
     },
     {
-      "pass": 2,
-      "started_at": "2026-12-14T12:06:00-05:00",
-      "finished_at": "2026-12-14T12:45:00-05:00",
-      "status": "ok",
-      "trigger": "scheduled",
-      "summary": "Two new gate1-pass studies from Research p2. S218 not built: in a preview of the Gate 3 payoff comparison both readers preferred S10. S219 scripted (Gate 2 61.5) but failed the pre-voice guess test (both readers named 'lingers but not permanent') and all five cold-review judges sent it to nobody, so it was dropped. Nothing built or queued.",
-      "outputs": [
-        {
-          "label": "Card (Pass 2)",
-          "path": "hypotheses/2026-12-14.md"
-        },
-        {
-          "label": "S10 payoff preview",
-          "path": "research/gate-tests/2026-12-14-p2-s10-preview.txt"
-        },
-        {
-          "label": "S219 guess test",
-          "path": "research/gate-tests/2026-12-14-s219-guess-tests.txt"
-        },
-        {
-          "label": "S219 cold review",
-          "path": "research/gate-tests/2026-12-14-s219-cold-review.json"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-14/preflight-create-p2.json"
-        }
-      ]
+     "label": "Learnings",
+     "path": "learnings.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Weekly funnel",
+     "path": "funnel/2026-W50.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-14/preflight-create-p1.json"
     }
-  ]
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-14T12:06:00-05:00",
+   "finished_at": "2026-12-14T12:45:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Two new gate1-pass studies from Research p2. S218 not built: in a preview of the Gate 3 payoff comparison both readers preferred S10. S219 scripted (Gate 2 61.5) but failed the pre-voice guess test (both readers named 'lingers but not permanent') and all five cold-review judges sent it to nobody, so it was dropped. Nothing built or queued.",
+   "outputs": [
+    {
+     "label": "Card (Pass 2)",
+     "path": "hypotheses/2026-12-14.md"
+    },
+    {
+     "label": "S10 payoff preview",
+     "path": "research/gate-tests/2026-12-14-p2-s10-preview.txt"
+    },
+    {
+     "label": "S219 guess test",
+     "path": "research/gate-tests/2026-12-14-s219-guess-tests.txt"
+    },
+    {
+     "label": "S219 cold review",
+     "path": "research/gate-tests/2026-12-14-s219-cold-review.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-14/preflight-create-p2.json"
+    }
+   ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-14T17:06:00-05:00",
+   "finished_at": "2026-12-14T17:12:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built. The only new gate1-pass study (S224, peer-investment message) is abstract-only with no exact sample, and it lost the S10 payoff preview 0-2; S218 was not retried for the same reason as pass 2. Several finished Reels are still waiting on Srini's call.",
+   "outputs": [
+    {
+     "label": "Hypotheses (Pass 3)",
+     "path": "hypotheses/2026-12-14.md"
+    }
+   ]
+  }
+ ]
 }
