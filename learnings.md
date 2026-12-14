@@ -134,6 +134,21 @@ None yet (maturity levels in `PLAYBOOK.md` noise rules).
 - **Grader calibration (n = 39):** one more high-scored Reel (50.0) with 0 sends. No change: weak skip predictor, no
   sends predictor.
 
+## Update 2026-12-14 (weekly review W50)
+- **W50 scorecard** (`funnel/2026-W50.json`, targets W50): 3 Reels posted (target 5, behind; nothing posted after
+  2026-12-09); avg 550 views per Reel (target 450, ahead); mean skip 44.2% (target <= 65%, on track); Instagram
+  landings on divvyupp.com **1** (target 25, behind); site landings 40 (direct 31); sign-ups 1 and bank links 1, all
+  sources (targets 2 and 1: behind / on track); paying 0 (target 1; billing not live). Followers 10 -> 10 all week.
+- **All three W50 Reels refuted at 72 h on sends** (x01 0, x03 0, c08-49-a-day 0 sends/1k). No pattern won twice this
+  week, so no rule enters; none leaves beyond those already noted (2026-12-09, 12-10, 12-12).
+- **The build rate is now the bottleneck.** Since 2026-12-10 every built Reel has been dropped or left as "your call"
+  (most for losing the Gate 3 payoff comparison with S10), and nothing is queued. Week-on-week, views per Reel held but
+  the number of Reels fell from 26 to 3.
+- **Grader calibration (n = 36 with 100+ reached, of 39 rows):** experience score vs sends/1k Spearman +0.12 (p 0.49, no
+  signal), vs skip -0.47 (p 0.004). Unchanged read: a skip predictor, not a sends predictor. n < 50, so the
+  YouTube-trained weights are not re-tested yet.
+- **Backlog #15 retired from building** (research 2026-12-14 kill pass).
+
 ## What the data says so far (2026-11-20)
 - **Reach is the bottleneck.** The two Reels with stats got 16 and 21 views (2026-11-14-a, 2026-11-15-a).
 - **Most viewers leave in the first 3 seconds.** Skip rates were 90.9% and 85.7% on those two Reels, against a

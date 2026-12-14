@@ -1,0 +1,36 @@
+{
+  "run": "create",
+  "date": "2026-12-14",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-14T06:27:30-05:00",
+      "finished_at": "2026-12-14T07:20:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Weekly review W50: 3 Reels posted (target 5), avg 550 views, mean skip 44.2%, 1 Instagram landing, 1 sign-up / 1 bank link, followers flat at 10; Growth Tracker updated; backlog #15 retired. No Reel built: no qualifying bet or unbuilt gate1-pass study with an open full text; several finished Reels are still waiting on Srini's call.",
+      "outputs": [
+        {
+          "label": "Card and weekly review",
+          "path": "hypotheses/2026-12-14.md"
+        },
+        {
+          "label": "Learnings",
+          "path": "learnings.md"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Weekly funnel",
+          "path": "funnel/2026-W50.json"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-14/preflight-create-p1.json"
+        }
+      ]
+    }
+  ]
+}
