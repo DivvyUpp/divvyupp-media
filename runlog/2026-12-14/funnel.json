@@ -1,0 +1,19 @@
+{
+ "run": "funnel",
+ "date": "2026-12-14",
+ "attempts": [
+  {
+   "started_at": "2026-12-14T06:29:02-05:00",
+   "finished_at": "2026-12-14T06:29:02-05:00",
+   "status": "ok",
+   "trigger": "manual",
+   "summary": "Funnel weekly export (last Mon-Sun): wrote funnel/2026-W50.json.",
+   "outputs": [
+    {
+     "label": "Funnel export",
+     "path": "funnel/2026-W50.json"
+    }
+   ]
+  }
+ ]
+}
