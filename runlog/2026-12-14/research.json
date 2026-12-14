@@ -31,6 +31,36 @@
      "path": "runlog/2026-12-14/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-14T11:28:40-05:00",
+   "finished_at": "2026-12-14T12:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Income-and-happiness study pass: 2 of 4 pitches passed the blind guess test (S218 richer neighbours at the same pay, S219 bouncing back after poverty); Akay 2026 still blocked and guessed anyway. Contradiction-word titles run under base on finance Shorts (6.8% vs 10.3%), so reversals belong in the payoff, not the hook.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-14-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-14-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-14-p2-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-14/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }
