@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-14",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-14T05:57:46-05:00",
+   "finished_at": "2026-12-14T06:15:49-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Kill pass on backlog #15 (same income, different outcome): one 3x+ outlier in 90 days (Money Guy 3.5x), last season's only same-income title ran 0.6x, so it stays needs proof and is proposed for retirement. Couple verdicts keep producing outliers (Caleb Hammer 3.5x adds a fourth account to #3). 0 of 3 study pitches passed the guess test (S214-S216); no bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-14.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-14.csv"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-14-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-14-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-14/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
