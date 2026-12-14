@@ -1,0 +1,23 @@
+Blind guess test, Create p2 2026-12-14, S219 final opening before voice (PLAYBOOK Contrast-pair rule 9). Two fresh grader-model calls (research/experience-grader grader.call), no other context. Prompt = the opening, a blank line, then the standard instruction.
+
+"You never really get over being broke," Dana tells her sister Maya, and skips Maya's birthday trip. Same pay today, but Dana spent two years below the poverty line when her hours got cut. Is she right?
+
+It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}.
+
+Reader a:
+{
+ "guess": "The study found that a spell of poverty can leave people feeling financially insecure and more cautious about spending, even after their income recovers. Dana may be right about the lingering effect, but not necessarily about the 'never' part.",
+ "suggestion": "Don't assume that equal pay means equal financial security. Maya could suggest a less expensive way to celebrate rather than taking Dana's decision personally.",
+ "confidence": "low"
+}
+
+Reader b:
+{
+ "guess": "The study found that people who had experienced poverty were more cautious about spending than people with the same current income who had never been poor. Dana's hesitation makes sense, but that doesn't mean the effect is permanent.",
+ "suggestion": "When planning something like a birthday trip, don't assume equal pay means everyone is equally comfortable spending. Offer a lower-cost option without making anyone explain their finances.",
+ "confidence": "low"
+}
+
+Actual (Ayllón 2026, IZA DP 19001): life satisfaction returns to its earlier level within two years of leaving poverty, also after repeated spells; satisfaction with household income and housing stays lower for several years.
+Verdict: reader a (low) says Dana is right about a lingering effect but not about 'never' = names the twist (a lag that is not permanent): RIGHT. Reader b (low): 'hesitation makes sense, but that doesn't mean the effect is permanent' = names the reveal direction: RIGHT. -> FAIL (guessable on this opening). Rule 9 is never overridden; the Reel is dropped and the opening is not reworded to hide it.
+Note: the Gate 1 opening (research p2, about life satisfaction, no 'Is she right?') was guessed wrong by both readers. Adding the skipped trip turned the question into lingering spending caution, and 'Is she right?' cued a 'partly, not forever' answer.

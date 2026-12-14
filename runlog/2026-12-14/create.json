@@ -31,6 +31,36 @@
           "path": "runlog/2026-12-14/preflight-create-p1.json"
         }
       ]
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-14T12:06:00-05:00",
+      "finished_at": "2026-12-14T12:45:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Two new gate1-pass studies from Research p2. S218 not built: in a preview of the Gate 3 payoff comparison both readers preferred S10. S219 scripted (Gate 2 61.5) but failed the pre-voice guess test (both readers named 'lingers but not permanent') and all five cold-review judges sent it to nobody, so it was dropped. Nothing built or queued.",
+      "outputs": [
+        {
+          "label": "Card (Pass 2)",
+          "path": "hypotheses/2026-12-14.md"
+        },
+        {
+          "label": "S10 payoff preview",
+          "path": "research/gate-tests/2026-12-14-p2-s10-preview.txt"
+        },
+        {
+          "label": "S219 guess test",
+          "path": "research/gate-tests/2026-12-14-s219-guess-tests.txt"
+        },
+        {
+          "label": "S219 cold review",
+          "path": "research/gate-tests/2026-12-14-s219-cold-review.json"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-14/preflight-create-p2.json"
+        }
+      ]
     }
   ]
 }

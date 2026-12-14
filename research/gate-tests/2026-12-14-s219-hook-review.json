@@ -1,0 +1,141 @@
+{
+ "hooks_file": "see hypotheses/2026-12-14.md Pass 2",
+ "persona_A": "34, back at a $105K job after a layoff; married, one kid; younger sister",
+ "persona_B": "39, single parent $120K; brother had an unemployed patch",
+ "A": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does getting a good paycheck again actually make you feel okay about money?",
+    "about_at_2s": "Whether the stress of a layoff sticks around after you're earning again.",
+    "by_5s": "Cut to her checking the bank app right after payday. That's the part I'd recognize.",
+    "send_to": "My spouse, if it nails what that stretch felt like."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "How would you know the money is why one sister is happier?",
+    "about_at_2s": "A study comparing two sisters' happiness.",
+    "by_5s": "Show one everyday choice they make differently instead of asking me to guess who's happier.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Who says it scars you for good?",
+    "about_at_2s": "Someone telling me a layoff messes you up forever.",
+    "by_5s": "Drop the 'everyone says' and show me something she still does because of the layoff.",
+    "send_to": "No one."
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Is Dana still waiting for the other shoe to drop, even at a good job?",
+    "about_at_2s": "How it feels to be back on your feet when your sister never had to start over.",
+    "by_5s": "Put both sisters in the same moment, like booking a trip: Maya hits pay and Dana checks what's left in savings.",
+    "send_to": "My spouse. I'd probably text, 'This is why I still check the balance first.'"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What just happened that made Dana say that?",
+    "about_at_2s": "A conversation between sisters about why being broke still feels recent.",
+    "by_5s": "Show me what set off the line. I'd rather see an unexpected bill land than hear more backstory.",
+    "send_to": "My younger sister, if it feels like a conversation we'd actually have."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What does 'drag her life down' mean\u2014debt, stress, or something else?",
+    "about_at_2s": "A broad claim about the lasting effects of poverty.",
+    "by_5s": "Pick one thing and make it visible, like the old credit card balance she's still paying down.",
+    "send_to": "No one."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Did the researchers find that the stress fades, or just that the paycheck comes back?",
+    "about_at_2s": "Research on whether a rough financial stretch still affects how you feel once you're earning again.",
+    "by_5s": "Show the finding in plain English. I'd scroll if it kept teasing the answer.",
+    "send_to": "A friend who's been laid off, if the finding is more useful than bleak."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Is this just a quiz where I'm supposed to pick the sister who got laid off?",
+    "about_at_2s": "A guess-who's-less-happy setup.",
+    "by_5s": "Tell me whether both sisters are doing okay financially now. Otherwise I'd assume one is just still struggling.",
+    "send_to": "No one."
+   }
+  ]
+ },
+ "B": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Did getting back on her feet actually make her feel okay again? I wonder that about my brother sometimes.",
+    "about_at_2s": "Whether a layoff still affects how you feel once the money is coming in again.",
+    "by_5s": "Cut the text to a simple timeline: laid off \u2192 two years broke \u2192 doing fine now. Then show me what still feels different.",
+    "send_to": "Maybe my brother, if the video gets past the obvious and doesn't make him feel like a case study."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why am I supposed to guess which sister is happier?",
+    "about_at_2s": "A quiz about poverty and happiness.",
+    "by_5s": "Lose the guessing game. Put 'Same pay now. Different pasts.' on screen and show me one way their lives feel different.",
+    "send_to": null
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Who says it scars you for good?",
+    "about_at_2s": "A reel telling me that going broke damages you permanently.",
+    "by_5s": "Replace 'scars you for good' with an actual finding. Did the effect fade, stick around, or vary from person to person?",
+    "send_to": null
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What does 'still carry it' look like when the bills are paid?",
+    "about_at_2s": "Two sisters who make the same money now but might not feel equally secure.",
+    "by_5s": "Show me a scene, not more setup. Maybe they both get the same surprise car bill, but only Dana immediately checks her bank balance.",
+    "send_to": "My brother, if it feels like recognition rather than me telling him how he feels."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "What happened today that made her say that?",
+    "about_at_2s": "A woman admitting to her sister that she still doesn't feel financially safe.",
+    "by_5s": "Show me the conversation and what prompted it. Don't leave the quote floating over stock footage.",
+    "send_to": "A close friend who knows what my brother went through."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What does 'drag her life down' even mean\u2014worry, mood, what she can afford?",
+    "about_at_2s": "A broad claim that poverty follows you after your income recovers.",
+    "by_5s": "Swap 'drag her life down' for the specific thing they're measuring and show me what it looks like.",
+    "send_to": null
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Okay, what did they actually find? Did the difference go away over time?",
+    "about_at_2s": "A study on whether hard financial years still affect how people feel after their income recovers.",
+    "by_5s": "Put the result on screen in plain English, with how long after recovery they measured it.",
+    "send_to": "My brother, if the result is useful or surprising."
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "Aren't I just supposed to guess it's the sister who lost her job?",
+    "about_at_2s": "A predictable before-and-after about a layoff.",
+    "by_5s": "Stop making me guess which sister. Show me whether there was still a gap years later and how big it was.",
+    "send_to": null
+   }
+  ]
+ }
+}

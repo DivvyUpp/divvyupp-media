@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 61.5,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "The ‘wait, I’m fine?’ part is me every time I check my account since my hours came back."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": true,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who just got back to full-time hours",
+    "message": "That part about still feeling broke after your pay recovers stuck with me. How’ve you been feeling lately?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "The ‘wait, I’m fine?’ part is me every time I check my account since my hours came back."
+  },
+  {
+   "to": "My friend who just got back to full-time hours",
+   "message": "That part about still feeling broke after your pay recovers stuck with me. How’ve you been feeling lately?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "tell_someone",
+  "turn"
+ ],
+ "instruction": 1.0
+}

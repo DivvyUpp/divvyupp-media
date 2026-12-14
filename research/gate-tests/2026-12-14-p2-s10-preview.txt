@@ -1,0 +1,20 @@
+Plan-stage payoff comparison with S10 (Create p2 2026-12-14; not a formal gate: a cheap preview of the Gate 3 fresh-check comparison). Two fresh grader-model calls per study. Prompts:
+
+You scroll Instagram and see two short videos. Each ends with a payoff and a suggestion. Which payoff would you rather send to someone you know, and why? Be honest and specific.
+
+VIDEO A: She pays the rent. He pays the groceries. Couples like them got less happy over two years. Couples given one joint account? Just as happy. They also fought less about money. The researchers think one shared account makes it feel like our money. You don't have to merge everything. Try one shared account, just for shared bills. Send this to your partner. (Randomized study, 230 couples, 2 years.)
+
+VIDEO B: Two brothers earn exactly the same. One moves to a street where most of the neighbors earn more than he does; the other to a street where he's one of the better-off. Which one is more satisfied with his money? Researchers followed 6,800 people in Denmark for eight years. At the same pay, people on richer streets were MORE satisfied with their money, not less. (Being higher up the street still helped too.) So when you two pick a place: same rent, don't rule out the nicer street just because the neighbors earn more. Send this to whoever you're apartment hunting with. (Observational study, Denmark, 1994-2001.)
+
+Answer as JSON {prefer: "A"|"B", why}.
+
+You scroll Instagram and see two short videos. Each ends with a payoff and a suggestion. Which payoff would you rather send to someone you know, and why? Be honest and specific.
+
+VIDEO A: She pays the rent. He pays the groceries. Couples like them got less happy over two years. Couples given one joint account? Just as happy. They also fought less about money. The researchers think one shared account makes it feel like our money. You don't have to merge everything. Try one shared account, just for shared bills. Send this to your partner. (Randomized study, 230 couples, 2 years.)
+
+VIDEO B: Two sisters, both earning fine today. Years ago one spent two years below the poverty line after a layoff; the other never did. Is the sister who went broke still less satisfied with her life? Researchers followed 66,000 adults in Germany for up to 27 years. Within two years of getting out of poverty, people were back to their old life satisfaction, even after more than one broke stretch. But how they felt about their income stayed lower for years. So if you're just out of a hard stretch: your feelings about money lag behind your actual money. Check your real monthly surplus once a month instead of going by how tight it feels. Send this to the sibling or friend who had a hard year. (Observational, Germany.)
+
+Answer as JSON {prefer: "A"|"B", why}.
+
+Results: S218 r1 A (S10), r2 A (S10). S219 r1 A (S10), r2 B (S219).
+S218 r1: randomized study + concrete joint conversation beats an observational neighborhood finding. S218 r2: 'B has the more surprising payoff, but the study doesn't tell me whether moving to a richer street would actually make us happier.' S219 r2 preferred S219: 'puts words to something they might be experiencing'.

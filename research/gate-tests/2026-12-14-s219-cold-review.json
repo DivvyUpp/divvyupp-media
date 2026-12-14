@@ -1,0 +1,345 @@
+{
+ "script": "research/gate-tests/2026-12-14-s219-words-C.txt",
+ "judges": [
+  "two-income couple",
+  "high earner",
+  "single income",
+  "parent",
+  "early career"
+ ],
+ "reviews": {
+  "1": {
+   "understood_at_2s": "Dana and Maya earn the same now, but Dana spent two years below the poverty line. The opening quote and the on-screen question make me expect an answer to which sister is less happy today.",
+   "changed_by_5s": "The birthday-trip ticket flips to \u201cskipped\u201d while Dana frowns. Now there\u2019s a concrete consequence: Dana is missing Maya\u2019s birthday trip. I still don\u2019t know whether she can\u2019t afford it or is afraid she can\u2019t.",
+   "scroll_away_second": 12,
+   "payoff_strength": "Weak (2/5). At about second 12, I\u2019d scroll at \u201cSixty-six thousand Germans, tracked for years, say no\u201d because the Reel switches from Dana\u2019s decision to a study before telling me what made her skip the trip. If I stayed, I\u2019d get a useful distinction: life satisfaction recovered while satisfaction with income lagged. But the study doesn\u2019t tell me which sister is less happy, and \u201cSix hundred dollars\u201d doesn\u2019t tell me whether Dana can afford the trip or is financially fine.",
+   "unexplained": [
+    "The hours cut explains why Dana fell below the poverty line. What\u2019s never established is why she skipped this particular trip: the script implies lingering fear but never tells me what the trip costs or what Dana thought she could spend.",
+    "The frame-zero question, \u201cwho is less happy?\u201d, is never answered for Dana and Maya. The study chart shows a pattern over time, not a comparison of the two sisters.",
+    "Dana finds $600 left after bills, but I don\u2019t know what that money still needs to cover. The story never returns to the trip or shows what Dana decides after checking."
+   ],
+   "spine": {
+    "commit": "Second 0: \u201cYou never really get over being broke\u201d and the same-pay cards set up a comparison I want resolved.",
+    "tension": "About second 4: the ticket flips to \u201cskipped,\u201d giving Dana\u2019s belief a cost.",
+    "reveal": "About second 20: \u201cBut one feeling lagged for years: how they felt about their income\u201d delivers the research turn.",
+    "mirror": "About second 23: \u201cWhat\u2019s actually left after bills?\u201d gives me a question I could ask my partner, even though Dana\u2019s answer doesn\u2019t resolve her decision."
+   },
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "ending_emotion": "A flicker of relief when Dana smiles, then doubt: I still don\u2019t know whether $600 is enough. The share prompt arrives before that doubt is resolved.",
+   "sender_look": "If I sent this to my partner, it could sound like I was saying their money worries are outdated, rather than helping us figure out where our paychecks went.",
+   "scores": [
+    {
+     "line": "Audience relevance",
+     "points": 4,
+     "evidence": "\u201cSame pay today\u201d and \u201cwhat\u2019s actually left after bills?\u201d connect good earnings to a real household question: why doesn\u2019t it feel like we have money left?"
+    },
+    {
+     "line": "Scroll-stopping power",
+     "points": 3,
+     "evidence": "At second 0, \u201cYou never really get over being broke\u201d makes me pause, but the two comparison cards and \u201cwho is less happy?\u201d compete with that line for my first glance."
+    },
+    {
+     "line": "Retention incentive",
+     "points": 3,
+     "evidence": "The ticket flipping to \u201cskipped\u201d around second 4 makes me want to know whether Dana can afford the trip, but \u201cSixty-six thousand Germans\u201d around second 12 redirects that question instead of developing it."
+    },
+    {
+     "line": "Payoff",
+     "points": 2,
+     "evidence": "\u201cSix hundred dollars\u201d followed by \u201cWait. I\u2019m fine?\u201d gives Dana a reaction but never shows what the money means for the birthday trip that opened the story."
+    },
+    {
+     "line": "Saveability",
+     "points": 2,
+     "evidence": "\u201cCheck what is left after bills once a month\u201d is easy to remember, but the $600 example gives me no way to tell what\u2019s genuinely free to spend."
+    },
+    {
+     "line": "Shareability",
+     "points": 2,
+     "evidence": "\u201cSend this to whoever had a hard year\u201d names a broad group, but even the share sheet\u2019s \u201cmy sister\u201d would make this feel more like commentary on her finances than a helpful DM."
+    },
+    {
+     "line": "Originality",
+     "points": 4,
+     "evidence": "\u201cBut one feeling lagged for years: how they felt about their income\u201d gives me a less obvious idea than the opening quote: life can feel better before money does."
+    },
+    {
+     "line": "Visual experience",
+     "points": 4,
+     "evidence": "The chart\u2019s life-satisfaction line returns to its old level while the income-satisfaction line stays lower, so I can see the gap as the narration names it."
+    }
+   ],
+   "total": 56
+  },
+  "2": {
+   "understood_at_2s": "The first frame tells me two sisters earn the same pay now, but Dana spent two years below the poverty line and Maya never did. Over that, I hear the start of \u201cYou never really get over being broke.\u201d I\u2019d pause to see whether the same paycheck feels different to each sister.",
+   "changed_by_5s": "In the planned opening, Dana frowns and the birthday-trip ticket flips to \u201cskipped,\u201d turning the comparison into a missed trip. The plan doesn\u2019t give the flip an exact timestamp.",
+   "scroll_away_second": 10,
+   "payoff_strength": "Weak (2/5). I\u2019d scroll at about 0:10, on \u201cIs she right?\u201d The skipped trip made me want to know whether Dana was right to sit it out, but that question pivots to whether people get over poverty in general. Watching through, the distinction between recovering life satisfaction and lingering dissatisfaction with income is the real reward. Then \u201cSix hundred dollars\u201d tries to settle Dana\u2019s situation without telling me what she needs that money for or whether she can afford the trip.",
+   "unexplained": [
+    "The script explains why Dana fell below the poverty line\u2014her hours were cut\u2014but doesn\u2019t establish whether she skipped the trip because she couldn\u2019t afford it, because spending felt unsafe, or for another reason.",
+    "The trip price and Dana\u2019s savings needs are missing, so \u201cLeft after bills: $600\u201d doesn\u2019t establish that she\u2019s fine or that skipping was a mistake.",
+    "The story never returns to the birthday trip: I don\u2019t learn whether Dana goes, still skips it, or feels differently about her choice.",
+    "The opening asks \u201cwho is less happy?\u201d but the study describes a group over time; it doesn\u2019t tell me how Dana and Maya compare. \u201cSay no\u201d also sounds more categorical than the finding as presented, which includes a lasting effect on how people feel about their income."
+   ],
+   "spine": {
+    "commit": "0:00 \u2014 Same pay today, different histories with poverty: does that difference still matter?",
+    "tension": "About 0:04 \u2014 Dana skips Maya\u2019s birthday trip; now there\u2019s a decision to explain.",
+    "reveal": "About 0:18 \u2014 Life satisfaction recovered, but satisfaction with income lagged.",
+    "mirror": "About 0:23 \u2014 \u201cWhat\u2019s actually left after bills?\u201d invites me to check my own number, but not whether it\u2019s enough for what I need to save."
+   },
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "ending_emotion": "Skepticism. In the last three seconds, the share prompt wants me to pass along reassurance I don\u2019t think Dana\u2019s balance earned.",
+   "sender_look": "Sending it to someone who had a hard year would make me look like I\u2019m second-guessing their spending choices from the outside, not helping them make a decision.",
+   "scores": [
+    {
+     "line": "Audience relevance",
+     "points": 3,
+     "evidence": "\u201cSame pay today\u201d speaks to the gap between what I earn and how secure I feel, but \u201cwhat\u2019s actually left after bills?\u201d doesn\u2019t address whether I\u2019m saving enough at my income."
+    },
+    {
+     "line": "Scroll-stopping power",
+     "points": 3,
+     "evidence": "At 0:00, the same-pay cards and \u201cYou never really get over being broke\u201d make me pause, though the frame asks who\u2019s happier rather than posing a money decision I recognize."
+    },
+    {
+     "line": "Retention incentive",
+     "points": 3,
+     "evidence": "\u201cSkips Maya\u2019s birthday trip\u201d makes me want to know whether Dana could afford to go, but \u201cIs she right?\u201d redirects that curiosity to a broader claim."
+    },
+    {
+     "line": "Payoff",
+     "points": 2,
+     "evidence": "\u201cSix hundred dollars\u201d followed by \u201cWait. I\u2019m fine?\u201d gives Dana a reaction without resolving what the money has to cover or what happens with the trip."
+    },
+    {
+     "line": "Saveability",
+     "points": 1,
+     "evidence": "\u201cCheck what is left after bills once a month\u201d is repeatable, but the tip card gives me no way to judge the number against my savings goals, so I don\u2019t need to save the Reel."
+    },
+    {
+     "line": "Shareability",
+     "points": 0,
+     "evidence": "\u201cSend this to whoever had a hard year\u201d gives me no specific recipient I could help without implying that their money worries are misplaced."
+    },
+    {
+     "line": "Originality",
+     "points": 4,
+     "evidence": "\u201cBut one feeling lagged for years: how they felt about their income\u201d makes a sharper distinction than the familiar claim that money anxiety sticks around."
+    },
+    {
+     "line": "Visual experience",
+     "points": 3,
+     "evidence": "The planned chart lets me see life satisfaction recover while income satisfaction stays lower, but the phone screen shows only \u201cLeft after bills: $600,\u201d so I can\u2019t use it to test Dana\u2019s conclusion."
+    }
+   ],
+   "total": 44
+  },
+  "3": {
+   "understood_at_2s": "I hear \u201cYou never really get over being broke\u201d and see two sisters labeled \u201csame pay today,\u201d one with a history of poverty and one without. I get the question: if the pay is the same now, does having been broke still change how it feels?",
+   "changed_by_5s": "In the planned visuals, the birthday-trip ticket flips to \u201cskipped.\u201d Now Dana\u2019s fear has a visible cost: she\u2019s missing her sister\u2019s birthday trip. The flip isn\u2019t assigned an exact frame.",
+   "scroll_away_second": 12,
+   "payoff_strength": "Weak (2/5). At about 12s, \u201cSixty-six thousand Germans, tracked for years, say no\u201d sounds like the verdict, so I\u2019d scroll before the more interesting distinction: overall life satisfaction recovered, but satisfaction with income lagged. Watching to the end for this review, I still don\u2019t buy \u201cI\u2019m fine?\u201d Neither Dana nor I know whether that $600 needs to cover groceries, an upcoming expense, or savings, much less the trip.",
+   "unexplained": [
+    "The script explains why Dana fell below the poverty line: her hours got cut. It doesn\u2019t explain what changed financially afterward; \u201csame pay today\u201d compares her with Maya but doesn\u2019t establish that Dana is financially secure.",
+    "The story never establishes what the $600 still has to cover or what the trip costs, so I can\u2019t tell whether skipping it was lingering fear or a reasonable choice.",
+    "The trip sets up the story, but the ending never returns to it: we don\u2019t learn whether Dana reconsiders, keeps her decision, or talks it through with Maya."
+   ],
+   "spine": {
+    "commit": "0s: \u201cYou never really get over being broke\u201d over the same-pay comparison.",
+    "tension": "About 5s: Dana skips Maya\u2019s birthday trip, making the difference between the sisters matter.",
+    "reveal": "About 18\u201322s: overall life satisfaction returns to its earlier level, but satisfaction with income stays lower.",
+    "mirror": "About 24\u201327s: \u201cWhat\u2019s actually left after bills?\u201d gives me a question I can apply to my own household, though Dana\u2019s $600 doesn\u2019t tell me how to interpret my answer."
+   },
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "ending_emotion": "Unease. I want Dana to feel relief, but on one income I\u2019d be thinking, \u201cWhat does that $600 still need to cover?\u201d",
+   "sender_look": "If I sent it to my sister after a hard year, I\u2019d risk sounding like I think her money worries are in her head rather than helping her figure out what she can afford.",
+   "scores": [
+    {
+     "line": "Audience relevance",
+     "points": 4,
+     "evidence": "At about 23\u201325s, \u201cWhat\u2019s actually left after bills?\u201d is exactly the question I ask when our one good salary covers the bills but leaves little to save."
+    },
+    {
+     "line": "Scroll-stopping power",
+     "points": 3,
+     "evidence": "At 0\u20132s, \u201cYou never really get over being broke\u201d catches my ear, but the two history cards, same-pay labels, and \u201cwho is less happy?\u201d prompt compete with it on the first screen."
+    },
+    {
+     "line": "Retention incentive",
+     "points": 2,
+     "evidence": "The \u201cskipped\u201d ticket around 5s makes me want to know whether Dana can afford the trip, but around 12s \u201cSixty-six thousand Germans, tracked for years, say no\u201d answers a broader question and gives me a place to leave."
+    },
+    {
+     "line": "Payoff",
+     "points": 2,
+     "evidence": "At about 26\u201328s, \u201cSix hundred dollars\u201d leads straight to \u201cWait. I\u2019m fine?\u201d without establishing what that money must cover or resolving the trip decision."
+    },
+    {
+     "line": "Saveability",
+     "points": 2,
+     "evidence": "The closing card, \u201ccheck what is left after bills once a month,\u201d is a usable reminder, but it doesn\u2019t give me a way to decide how much of that balance I can actually spend."
+    },
+    {
+     "line": "Shareability",
+     "points": 1,
+     "evidence": "In the last three seconds, \u201cSend this to whoever had a hard year\u201d and the \u201cmy sister\u201d share sheet tell me whom to send it to without giving me a helpful reason to put it in her inbox."
+    },
+    {
+     "line": "Originality",
+     "points": 4,
+     "evidence": "At about 18\u201322s, \u201cBut one feeling lagged for years: how they felt about their income\u201d makes a distinction I didn\u2019t expect after hearing that overall life satisfaction recovered."
+    },
+    {
+     "line": "Visual experience",
+     "points": 3,
+     "evidence": "In the planned chart around 14\u201322s, the recovering life-satisfaction line and the still-low income-satisfaction line let me see the difference the narration is describing."
+    }
+   ],
+   "total": 49
+  },
+  "4": {
+   "understood_at_2s": "I heard \u201cYou never really get over being broke\u201d and saw two sisters being compared. I got that this was about whether money stress sticks around, but I hadn't read both cards or understood the birthday-trip stakes yet.",
+   "changed_by_5s": "In the scripted opening, the birthday-trip ticket flips to \u201cskipped\u201d while Dana frowns. That's the first visible consequence: the money worry has cost her something. Timing is estimated from the script and visual plan, not a rendered cut.",
+   "scroll_away_second": 14,
+   "payoff_strength": "Weak (2/5). I'd scroll at roughly 14s, when \u201cSixty-six thousand Germans, tracked for years, say no\u201d sounds like a verdict before I've heard the more interesting distinction: overall life satisfaction recovered, but satisfaction with income lagged. The ending then asks one $600 balance to prove Dana is fine without showing what that money still has to cover or whether she can take the trip. Fails the Stranger Test: the opening gives me a personal reason to stop, but the study verdict weakens my reason to stay, and the ending gives me no strong reason to save or send it.",
+   "unexplained": [
+    "The script explains why Dana fell below the poverty line\u2014her hours got cut\u2014but not how her income recovered.",
+    "The story implies Dana skipped the trip because of lingering money fear, but never establishes whether she could actually afford the trip.",
+    "\u201cLeft after bills: $600\u201d doesn't tell me the time period, the trip cost, or whether groceries, childcare, and upcoming expenses still need to come out of it.",
+    "The birthday-trip story never closes: I don't find out whether Dana changes her mind, talks it through with Maya, or still sits it out."
+   ],
+   "spine": {
+    "commit": "0s \u2014 \u201cYou never really get over being broke\u201d sets up a claim I want tested.",
+    "tension": "5s \u2014 the ticket flips to \u201cskipped,\u201d giving that claim a cost.",
+    "reveal": "21s \u2014 approximately here, the second chart line shows the distinction: life satisfaction recovered, but satisfaction with income stayed lower.",
+    "mirror": "28s \u2014 \u201cWait. I'm fine?\u201d invites me to compare my own money fear with what's actually left after bills, but Dana hasn't shown enough to make that comparison convincing."
+   },
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "ending_emotion": "Skepticism. In the last three seconds, I'm still thinking, \u201cFine until when?\u201d while the Reel is already asking me to hit Send.",
+   "sender_look": "Sending it would make me look like I'm telling someone their money worry is outdated without knowing what their next childcare bill looks like.",
+   "scores": [
+    {
+     "line": "Audience relevance",
+     "points": 4,
+     "evidence": "\u201cWhat's actually left after bills?\u201d is a question I use to decide what my family can say yes to, though the Reel doesn't show which expenses Dana has counted."
+    },
+    {
+     "line": "Scroll-stopping power",
+     "points": 3,
+     "evidence": "At 0s, \u201cYou never really get over being broke\u201d gets my attention, but two comparison cards and \u201cwho is less happy?\u201d compete with the spoken hook before I know what's at stake."
+    },
+    {
+     "line": "Retention incentive",
+     "points": 3,
+     "evidence": "The \u201cskipped\u201d ticket around 5s makes me want to know whether Dana was right to sit out, but \u201cSixty-six thousand Germans, tracked for years, say no\u201d around 14s sounds like it settles the question without resolving her decision."
+    },
+    {
+     "line": "Payoff",
+     "points": 2,
+     "evidence": "\u201cSix hundred dollars. \u2018Wait. I'm fine?\u2019\u201d gives Dana a moment of relief without showing what the money has to cover or what happens with Maya's trip."
+    },
+    {
+     "line": "Saveability",
+     "points": 2,
+     "evidence": "\u201cCheck what is left after bills once a month\u201d is memorable on its own, and the card gives me no checklist or method I'd need to reopen the Reel for."
+    },
+    {
+     "line": "Shareability",
+     "points": 0,
+     "evidence": "\u201cSend this to whoever had a hard year\u201d gives me a broad category, not a person I'd help by sending a clip that jumps from a $600 balance to \u201cI'm fine?\u201d"
+    },
+    {
+     "line": "Originality",
+     "points": 4,
+     "evidence": "\u201cBut one feeling lagged for years: how they felt about their income\u201d gives me a distinction I didn't expect after hearing that overall life satisfaction recovered."
+    },
+    {
+     "line": "Visual experience",
+     "points": 3,
+     "evidence": "The returning life-satisfaction line and the still-low income-satisfaction line make the reveal easy to see, but the closing bank screen shows only $600 when I need to see what it's meant to cover."
+    }
+   ],
+   "total": 49
+  },
+  "5": {
+   "understood_at_2s": "Dana thinks being broke sticks with you. The opening cards tell me she and Maya earn the same pay now but have different histories with poverty. I don't yet know why I should care which sister is happier.",
+   "changed_by_5s": "The birthday-trip ticket flips to \u201cskipped,\u201d turning Dana's opening line into a decision that affects her sister. The flip is in the opening visual plan; its exact timestamp isn't specified.",
+   "scroll_away_second": 28,
+   "payoff_strength": "Weak (2/5). I'd leave at about 0:28, after \u201cWait. I'm fine?\u201d The study's distinction between life satisfaction and income satisfaction is worth hearing, but the story treats $600 left after bills as proof that Dana is fine without showing what that money still needs to cover. The trip that made me care never gets resolved. Stranger Test: fail. The skipped trip gives me a reason to stop, and the sisters' different histories give me a reason to watch for an answer, but there's no convincing reason to save or send it.",
+   "unexplained": [
+    "The script explains why Dana fell below the poverty line: her hours were cut. It implies that old money fears caused her to skip the trip, but never shows whether the trip was actually unaffordable or Dana only felt it was.",
+    "The $600 balance is labeled illustrative, but nothing in Dana's story establishes whether that amount covers the trip, savings, or other upcoming costs. The observational study doesn't answer that question for her.",
+    "We never learn whether Dana reconsiders the trip, talks to Maya about missing it, or still decides not to go."
+   ],
+   "spine": {
+    "commit": "0:00 \u2014 \u201cYou never really get over being broke,\u201d alongside the sisters' same-pay cards.",
+    "tension": "0:05 \u2014 Dana skips Maya's birthday trip; the money fear now has a consequence.",
+    "reveal": "0:20 \u2014 \u201cBut one feeling lagged for years\u201d: income satisfaction, even after life satisfaction recovered.",
+    "mirror": "0:25 \u2014 \u201cWhat's actually left after bills?\u201d gives me a question I could ask about my own finances.",
+    "timing_note": "Timestamps are estimates from the script and visual plan, not measurements from a rendered Reel."
+   },
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "ending_emotion": "Skepticism. Dana looks relieved, but I'm still wondering whether $600 is enough and what happened with Maya's trip.",
+   "sender_look": "Sending it would make me look like I'm telling someone that their money worries are outdated, not helping them figure out whether they can afford something.",
+   "scores": [
+    {
+     "line": "Audience relevance",
+     "points": 4,
+     "evidence": "At about 0:05\u20130:10, \u201cSame pay today, but Dana spent two years below the poverty line when her hours got cut\u201d speaks to earning more now without feeling more secure."
+    },
+    {
+     "line": "Scroll-stopping power",
+     "points": 3,
+     "evidence": "At 0:00, \u201cYou never really get over being broke\u201d is provocative, but the opening cards ask me to compare the sisters' happiness before the skipped trip gives that comparison stakes."
+    },
+    {
+     "line": "Retention incentive",
+     "points": 3,
+     "evidence": "At about 0:05, the flipped \u201cskipped\u201d ticket makes me want to know whether Dana can afford the trip, but \u201cIs she right?\u201d at about 0:10 pivots to a broader question."
+    },
+    {
+     "line": "Payoff",
+     "points": 2,
+     "evidence": "At about 0:26\u20130:28, \u201cSix hundred dollars\u201d and \u201cWait. I'm fine?\u201d provide a balance and a reaction, but neither answers whether Dana could afford the trip or what she decides to do."
+    },
+    {
+     "line": "Saveability",
+     "points": 2,
+     "evidence": "The closing tip, \u201ccheck what is left after bills once a month,\u201d is usable but gives me no way to decide how much of that balance is actually safe to spend."
+    },
+    {
+     "line": "Shareability",
+     "points": 1,
+     "evidence": "At about 0:28, \u201cSend this to whoever had a hard year\u201d gives me a generic recipient, and the \u201cmy sister\u201d share sheet doesn't give me a helpful reason to send it to my own sister."
+    },
+    {
+     "line": "Originality",
+     "points": 4,
+     "evidence": "At about 0:20, \u201cone feeling lagged for years: how they felt about their income\u201d makes a surprising distinction between feeling better about life and feeling better about money."
+    },
+    {
+     "line": "Visual experience",
+     "points": 4,
+     "evidence": "At about 0:15\u20130:22, the planned chart shows the life-satisfaction line returning to baseline while the income-satisfaction line stays lower, making the distinction visible without relying on narration alone."
+    }
+   ],
+   "total": 53
+  }
+ }
+}

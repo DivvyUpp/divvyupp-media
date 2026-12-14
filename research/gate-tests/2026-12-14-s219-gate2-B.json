@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A close friend who told me money still feels tight after finding steady work again",
+    "message": "The part about money still feeling tight even after things improve made me think of what you said last week."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "A friend who got back on their feet after a layoff",
+    "message": "The part about feeling better overall but still feeling broke caught me off guard. Does that ring true for you?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A close friend who told me money still feels tight after finding steady work again",
+   "message": "The part about money still feeling tight even after things improve made me think of what you said last week."
+  },
+  {
+   "to": "A friend who got back on their feet after a layoff",
+   "message": "The part about feeling better overall but still feeling broke caught me off guard. Does that ring true for you?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

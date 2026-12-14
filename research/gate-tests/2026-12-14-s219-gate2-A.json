@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "a close friend whose hours were cut last year",
+    "message": "The part about money still feeling tight after things get better caught me off guard. Thought you might find it interesting too."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A close friend who had their hours cut last year",
+    "message": "That bit about money still feeling tight even after things get better caught me off guard. Thought you might find it interesting too."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "a close friend whose hours were cut last year",
+   "message": "The part about money still feeling tight after things get better caught me off guard. Thought you might find it interesting too."
+  },
+  {
+   "to": "A close friend who had their hours cut last year",
+   "message": "That bit about money still feeling tight even after things get better caught me off guard. Thought you might find it interesting too."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}
