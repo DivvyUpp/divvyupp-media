@@ -61,6 +61,36 @@
      "path": "runlog/2026-12-14/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-14T16:27:40-05:00",
+   "finished_at": "2026-12-14T17:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Debt, saving and investing pass: 1 of 4 study pitches passed the blind guess test (S224, abstract only), and it lost the S10 payoff preview 0-2. On finance Shorts, debt breaks out only as one person's story (27.8% at 3x+ vs 10.3% base, 3 accounts); our own three debt Reels held viewers but got 0-1.8 sends/1k.",
+   "outputs": [
+    {
+     "label": "Research brief p3",
+     "path": "research/2026-12-14-p3.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-14-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-14-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    }
+   ]
   }
  ]
 }
