@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-15",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-15T05:57:30-05:00",
+   "finished_at": "2026-12-15T06:24:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Couples studies with a joint move: 1 of 4 new pitches passed the blind guess test (S228, talking about money lowers money anxiety, most when shared online; abstract only), and it lost the S10 payoff preview 0-2. Two-person titles still break out at twice the base rate (20.2% vs 10.3%, 9 accounts); adding a question or a move word to the title doesn't help. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-15.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-15-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-15-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-15.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-15/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
