@@ -9,6 +9,19 @@
    "trigger": "scheduled",
    "summary": "Funnel weekly export (last Mon-Sun): no new data.",
    "outputs": []
+  },
+  {
+   "started_at": "2026-12-15T06:30:21-05:00",
+   "finished_at": "2026-12-15T06:30:21-05:00",
+   "status": "ok",
+   "trigger": "manual",
+   "summary": "Funnel one-day export for 2026-12-14: wrote funnel/custom-2026-12-14_2026-12-14.json.",
+   "outputs": [
+    {
+     "label": "Funnel export",
+     "path": "funnel/custom-2026-12-14_2026-12-14.json"
+    }
+   ]
   }
  ]
 }
