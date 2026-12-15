@@ -1,0 +1,29 @@
+{
+ "run": "create",
+ "date": "2026-12-15",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-15T06:27:00-05:00",
+   "finished_at": "2026-12-15T06:30:41-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "No Reel built: no unbuilt qualifying bet, and the only new gate1-pass study (S228) is abstract-only and lost the S10 payoff preview 0-2. Instagram numbers unavailable because the metrics pull failed (Windsor paused); no postmortem was due.",
+   "blocker": "Metrics pull failed: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade to Basic, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card (pass 1)",
+     "path": "hypotheses/2026-12-15.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-15/preflight-create-p1.json"
+    },
+    {
+     "label": "Funnel 2026-12-14",
+     "path": "funnel/custom-2026-12-14_2026-12-14.json"
+    }
+   ]
+  }
+ ]
+}
