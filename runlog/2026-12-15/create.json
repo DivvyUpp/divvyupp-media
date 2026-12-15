@@ -24,6 +24,25 @@
      "path": "funnel/custom-2026-12-14_2026-12-14.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-15T12:05:00-05:00",
+   "finished_at": "2026-12-15T12:10:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "No Reel built: Research p2 produced no gate1-pass study (S229 off-audience, S230 guessable), the backlog and artifact concepts are all built or waiting on Srini. Instagram numbers still unavailable (Windsor paused).",
+   "blocker": "Metrics pull failed: Windsor Free plan allows 1 connected account and 2 are connected (unchanged since pass 1).",
+   "outputs": [
+    {
+     "label": "Hypothesis card (pass 2)",
+     "path": "hypotheses/2026-12-15.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-15/preflight-create-p2.json"
+    }
+   ]
   }
  ]
 }
