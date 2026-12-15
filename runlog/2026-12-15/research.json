@@ -31,6 +31,32 @@
      "path": "runlog/2026-12-15/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-15T11:27:00-05:00",
+   "finished_at": "2026-12-15T12:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Open-access spending studies: 2 pitches, 0 pass Gate 1 (S229 fooled both blind readers, a famous 'luxury cars don't stop' claim that a replication overturned, but has no money move for our audience; S230 was guessed). Outside two-person topic outliers match couple Reels we built that got 1.8-5.2 sends/1k vs C02's 36.7. One firsthand pain phrase added. No bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-15-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-15-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-15-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-15/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

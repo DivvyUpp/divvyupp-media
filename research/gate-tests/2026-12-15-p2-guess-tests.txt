@@ -1,0 +1,19 @@
+Blind guess tests, research 2026-12-15 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method and instruction as research/gate-tests/2026-12-15-guess-tests.txt: two fresh grader-model calls per pitch (grader.call, no tools, no other context); both must guess wrong for a pass. Pitches S229-S230 = research/gate-tests/2026-12-15-p2-pitches.md.
+
+S229
+Opening: Two neighbours pull up to the same crosswalk a few seconds apart: one in a brand-new luxury SUV, one in a fifteen-year-old hatchback. A woman steps off the curb. Researchers stood on that corner for months and wrote down every car that stopped and every car that didn't.
+Reader a: Drivers of more expensive cars were less likely to yield; odds of yielding fell about 3% per $1,000 of car value. Suggestion: wait until the driver actually slows or stops. Confidence: medium
+Reader b: Drivers of more expensive cars were less likely to yield to pedestrians; about 3% lower odds per $1,000. Suggestion: wait until the driver stops, whatever the car. Confidence: medium
+Verdict: actual (Jung, Smeets, Stoop & Vosgerau 2023, JEP: General, doi:10.1037/xge0001333, full text read at pure.uva.nl) = two preregistered field replications in Berkeley, 2022: car value unrelated to cutting off drivers (r = .013, p = .73, N = 683) or failing to yield to a pedestrian (r = .028, p = .58, N = 394). Both readers gave the original Piff et al. 2012 / 2020-era "luxury cars yield less" result -> both WRONG -> PASS rule 9 (a reversal of a famous claim the reader also believes, the shape that passes).
+
+S230
+Opening: Two flatmates do the weekly shop at the same supermarket. One always reaches for the biggest pack, the other buys the small ones. Researchers walked through 38 supermarkets and wrote down every shelf price, pack by pack.
+Reader a: Bigger packs often cheaper per unit, but not always: some large packs cost more per unit. Suggestion: compare unit prices on shelf labels. Confidence: medium
+Reader b: Same (some bigger packs cost more per unit; compare unit prices). Confidence: medium
+Verdict: actual (Banerjee & Feld 2026, NZ Economic Papers, doi:10.1080/00779954.2026.2694029, abstract only, tandfonline 403) = about 1 in 4 products had a larger pack costing more per unit. Both readers RIGHT -> FAIL (guessable).
+
+S10 payoff preview: not run (no pitch passed Gate 1; see S229 Stranger Test below).
+
+Stranger Test (VIEWER-FIRST.md):
+S229: stop = luxury SUV vs old hatchback at a crosswalk; keep watching = "everyone knows BMW drivers don't stop"; send = the friend who always says "of course it's a BMW". Fails on the money side: no spending, saving or debt move for our audience; any move would be invented (our tip), and the payoff is about wealth stereotypes, not the viewer's money. Off-audience like S19 (relevance under 4). gate1-fail despite passing the guess test.
+S230: guessable (above); the move is everyone's existing advice.
