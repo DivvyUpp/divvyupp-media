@@ -1,48 +1,67 @@
 {
- "run": "create",
- "date": "2026-12-16",
- "attempts": [
-  {
-   "started_at": "2026-12-16T06:27:30-05:00",
-   "finished_at": "2026-12-16T06:40:00-05:00",
-   "status": "partial",
-   "trigger": "scheduled",
-   "pass": 1,
-   "summary": "No Reel built: the only new gate1-pass study (S236) lost the S10 payoff preview 0-2, and the backlog and artifact concepts are all built or waiting on Srini. Instagram numbers unavailable (Windsor paused, second day); no postmortem was due; funnel for 2026-12-15 shows no Instagram activity.",
-   "blocker": "Metrics pull failed: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade to Basic, then re-run the Metrics pull.",
-   "outputs": [
+  "run": "create",
+  "date": "2026-12-16",
+  "attempts": [
     {
-     "label": "Hypothesis card",
-     "path": "hypotheses/2026-12-16.md"
+      "started_at": "2026-12-16T06:27:30-05:00",
+      "finished_at": "2026-12-16T06:40:00-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "pass": 1,
+      "summary": "No Reel built: the only new gate1-pass study (S236) lost the S10 payoff preview 0-2, and the backlog and artifact concepts are all built or waiting on Srini. Instagram numbers unavailable (Windsor paused, second day); no postmortem was due; funnel for 2026-12-15 shows no Instagram activity.",
+      "blocker": "Metrics pull failed: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade to Basic, then re-run the Metrics pull.",
+      "outputs": [
+        {
+          "label": "Hypothesis card",
+          "path": "hypotheses/2026-12-16.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-16/preflight-create-p1.json"
+        },
+        {
+          "label": "Funnel 2026-12-15",
+          "path": "funnel/custom-2026-12-15_2026-12-15.json"
+        }
+      ]
     },
     {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-16/preflight-create-p1.json"
+      "started_at": "2026-12-16T12:22:00-05:00",
+      "finished_at": "2026-12-16T12:27:00-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "pass": 2,
+      "summary": "No Reel built: Research p2's five pitches all failed Gate 1 (guessable), no other gate1-pass row is buildable, and the backlog's proven bets are built and waiting on Srini. Instagram numbers still unavailable (Windsor paused).",
+      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+      "outputs": [
+        {
+          "label": "Hypothesis card (Pass 2)",
+          "path": "hypotheses/2026-12-16.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-16/preflight-create-p2.json"
+        }
+      ]
     },
     {
-     "label": "Funnel 2026-12-15",
-     "path": "funnel/custom-2026-12-15_2026-12-15.json"
+      "pass": 3,
+      "started_at": "2026-12-16T16:42:30-05:00",
+      "finished_at": "2026-12-16T16:42:26-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "summary": "No Reel built: Research p3's five field-experiment pitches all failed Gate 1 (guessable), no other gate1-pass row is buildable, and the backlog's proven bets are built and waiting on Srini. Instagram numbers still unavailable (Windsor paused).",
+      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+      "outputs": [
+        {
+          "label": "Hypotheses (pass 3)",
+          "path": "hypotheses/2026-12-16.md"
+        },
+        {
+          "label": "Preflight",
+          "path": "runlog/2026-12-16/preflight-create-p3.json"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "started_at": "2026-12-16T12:22:00-05:00",
-   "finished_at": "2026-12-16T12:27:00-05:00",
-   "status": "partial",
-   "trigger": "scheduled",
-   "pass": 2,
-   "summary": "No Reel built: Research p2's five pitches all failed Gate 1 (guessable), no other gate1-pass row is buildable, and the backlog's proven bets are built and waiting on Srini. Instagram numbers still unavailable (Windsor paused).",
-   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
-   "outputs": [
-    {
-     "label": "Hypothesis card (Pass 2)",
-     "path": "hypotheses/2026-12-16.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-16/preflight-create-p2.json"
-    }
-   ]
-  }
- ]
+  ]
 }
