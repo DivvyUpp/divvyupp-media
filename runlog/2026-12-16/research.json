@@ -31,6 +31,32 @@
      "path": "runlog/2026-12-16/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "started_at": "2026-12-16T11:27:30-05:00",
+   "finished_at": "2026-12-16T12:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 2,
+   "summary": "Five two-person study pitches from consumer and relationship research (S240-S244), each with a joint money move; all five were guessed by the blind readers, so none passed Gate 1. One firsthand couples phrase added to pain-language; no new bets.",
+   "outputs": [
+    {
+     "label": "Research brief p2",
+     "path": "research/2026-12-16-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-16-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-16-p2-guess-tests.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-16/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }
