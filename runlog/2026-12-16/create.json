@@ -1,0 +1,29 @@
+{
+ "run": "create",
+ "date": "2026-12-16",
+ "attempts": [
+  {
+   "started_at": "2026-12-16T06:27:30-05:00",
+   "finished_at": "2026-12-16T06:40:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "No Reel built: the only new gate1-pass study (S236) lost the S10 payoff preview 0-2, and the backlog and artifact concepts are all built or waiting on Srini. Instagram numbers unavailable (Windsor paused, second day); no postmortem was due; funnel for 2026-12-15 shows no Instagram activity.",
+   "blocker": "Metrics pull failed: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade to Basic, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-16.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-16/preflight-create-p1.json"
+    },
+    {
+     "label": "Funnel 2026-12-15",
+     "path": "funnel/custom-2026-12-15_2026-12-15.json"
+    }
+   ]
+  }
+ ]
+}
