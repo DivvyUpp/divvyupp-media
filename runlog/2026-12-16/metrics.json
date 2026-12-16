@@ -1,0 +1,17 @@
+{
+ "run": "metrics",
+ "date": "2026-12-16",
+ "attempts": [
+  {
+   "started_at": "2026-12-16T05:53:00-05:00",
+   "finished_at": "2026-12-16T05:56:45-05:00",
+   "status": "failed",
+   "trigger": "scheduled",
+   "summary": "No Instagram numbers today (second day running): every Windsor read was refused, so no metrics file, experiment-log or followers update was written, and no media_id could be filled in.",
+   "blocker": "Windsor still has reads paused: the Free plan includes 1 connected account and 2 are connected (instagram: 1, youtube: 1). Fix: in Windsor, disconnect the YouTube account (YouTube stats come from Postproxy, not Windsor) or upgrade to the Basic plan, wait a minute, then re-run this task.",
+   "outputs": [
+    {"label": "Run log", "path": "runlog/2026-12-16/metrics.json"}
+   ]
+  }
+ ]
+}
