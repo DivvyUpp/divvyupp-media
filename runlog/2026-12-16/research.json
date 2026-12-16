@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-16",
+ "attempts": [
+  {
+   "started_at": "2026-12-16T05:57:30-05:00",
+   "finished_at": "2026-12-16T06:45:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Non-finance studies (open full text): 5 pitches, 2 beat the blind reader (S236 buying time helps money-first people most; S238 'sleep on it' doesn't replicate), but S238 has no money move and S236 lost the S10 payoff preview 0-2. Firsthand pain phrases read from Shorts comments via the YouTube API (2 added). No new format reached the proof bar; no bets added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-16.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-16-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-16-guess-tests.txt"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-16.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-16/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

@@ -98,3 +98,5 @@ Checked 2026-12-05 (research p3, [research/2026-12-05-p3.md](research/2026-12-05
 Checked 2026-12-06 (research p2, [research/2026-12-06-p2.md](research/2026-12-06-p2.md)): no bets added or removed. #21: saves proven on our own data, absorbed by the Artifact format. Order unchanged.
 
 Checked 2026-12-13 (research p1, [research/2026-12-13.md](research/2026-12-13.md)): added #27 "Before January 1st" (supported, 24, seasonal) after #26; removed #22 (two-plans parable, built 2026-11-29: skip 34.5% but 2.4 sends/1k at 72 h, settled by `learnings.md` 2026-12-03). #25 and the gift-obligation pain moment move to supported (3 orgs within 12 months). 25 items.
+
+Checked 2026-12-16 (research p1, [research/2026-12-16.md](research/2026-12-16.md)): no bets added or removed. Kill pass on today's pull: #16/#20, #17, #18, #21 still need proof (the data isn't there: 0-1 matching outliers); #3/#26 still proven (22 two-person outliers, 9 accounts). Holiday-budget titles: 4 outliers but 2 orgs (Ramsey ×3, Vivian Tu), not proof for a new bet. Order unchanged, 25 items.

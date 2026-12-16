@@ -1,0 +1,54 @@
+Blind guess tests, research 2026-12-16 pass 1 (PLAYBOOK Contrast-pair rule 9). Each reader: one fresh grader-model call (research/experience-grader grader.call, model gpt-6.2-sol, no tools, no other context). Prompt = the opening, a blank line, then: "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Pitches = research/gate-tests/2026-12-16-pitches.md (P1-P5 = S235-S239).
+
+S235
+Opening: Two coworkers both want to quit smoking, and their company offers about $800 to anyone who stays quit for six months. One signs up for the team version, where six people's payouts grow the more of them make it, with a group chat. The other takes the solo version, same money, nobody else involved.
+Reader a: The team version had a slightly higher six-month quit rate than the solo version, but the difference wasn't statistically significant. Financial incentives helped compared with usual care. Suggestion: Offer a straightforward individual cash reward rather than adding a team component in the hope that it will improve quit rates. Confidence: medium
+Reader b: The team version didn’t significantly improve six-month quit rates: about 14% stayed quit with group incentives versus 12% with solo incentives. Suggestion: If employers want to pay workers to quit smoking, offer a straightforward individual reward rather than assuming that tying payouts to coworkers’ success will help more. Confidence: medium
+Verdict: Both readers: team pot no better than solo (~14% vs 12%) -> both RIGHT -> FAIL (guessable).
+
+S236
+Opening: Two roommates split the cost of a cleaner every other week. One of them always says her free time matters more to her than money; the other would rather keep the cash, every time. Researchers asked more than fifteen thousand Americans whether they pay to save time, which one they value more, and how happy they are.
+Reader a: People who valued time more than money reported being happier, and those who paid to free up time—by hiring a cleaner, for example—also reported greater life satisfaction. Suggestion: If you have room in your budget, try spending a little money to buy back time from a chore you dislike. Confidence: high
+Reader b: People who valued time over money tended to report being happier, and those who paid to free up time also tended to be happier than those who didn't. Suggestion: If you can afford it, try spending a little money to reclaim time from a chore you dislike, then use that time for something you enjoy. Confidence: medium
+Verdict: Actual: buying time went with more happiness mainly for money-first people (d = 0.13); time-first d = 0.05, under the paper's bar. Both readers said time-first people are happier and buying time helps everyone; neither named that it helps the money-first person more -> both WRONG -> PASS the guess test.
+
+S237
+Opening: Two cousins, both 24. One gets help from her parents several times a week: advice, a ride, some money, a long call when work goes badly. The other's parents mostly step back and let him figure it out.
+Reader a: Young adults who received frequent help from their parents reported greater life satisfaction and better psychological adjustment than those who got less help. The study found an association, not proof that the help caused the difference. Suggestion: Parents don't have to step back just because their children are adults. They can keep offering help when it's welcome while leaving decisions in their children's hands. Confidence: medium
+Reader b: Young adults who received frequent help from their parents reported greater life satisfaction and better psychological adjustment than those who received less help. The study found an association, not proof that the help caused those outcomes. Suggestion: Parents needn't step back just because their children are adults. They can offer help when it's wanted while leaving decisions in their children's hands. Confidence: medium
+Verdict: Both readers: heavy parental help goes with higher life satisfaction -> both RIGHT -> FAIL (guessable).
+
+S238
+Opening: Two friends are choosing between the same four apartments, each with a long list of pros and cons. One reads everything, then goes off to do something else and picks whichever feels right when she comes back. The other sits down and works through every feature before choosing.
+Reader a: In the study, people who were distracted before choosing were more likely to pick the apartment with the best overall mix of features than people who deliberately weighed the pros and cons. Suggestion: For a complex choice, take in all the information, then do something unrelated for a while before deciding. Confidence: high
+Reader b: In the study, people who read about the apartments and then did an unrelated task were more likely to pick the apartment the researchers had designed to be the best overall than people who spent that time consciously weighing the features. Suggestion: For a complex choice, take in the information, then step away for a bit before deciding. Your first impression when you come back may be worth listening to. Confidence: high
+Verdict: Actual: no difference (61.9% vs 58.2%, n.s.; the 2006 'sleep on it' advantage did not replicate). Both readers guessed the break wins (high) -> both WRONG -> PASS the guess test (but see Stranger Test: no money move).
+
+S239
+Opening: Two coworkers join the same weight-loss program: same diet, same group sessions, same phone check-ins. Six months in, one of them gets a wearable tracker that counts every step and calorie burned; the other just keeps logging on a website. Researchers weighed both groups for two years.
+Reader a: After two years, the wearable group lost less weight on average than the group that logged on a website: about 7.7 pounds (3.5 kg) versus 13 pounds (5.9 kg). Suggestion: If your goal is weight loss, don't assume a fitness tracker will improve your results. Focus on diet, physical activity, and consistent self-monitoring; treat the tracker as optional. Confidence: high
+Reader b: After two years, the group given wearable trackers lost less weight on average: about 3.5 kg (7.7 lb), compared with 5.9 kg (13 lb) in the group that logged on the website. Suggestion: Don't assume a wearable will help you lose more weight. Focus on eating and activity habits you can sustain, and use a tracker only if it helps you stick with them. Confidence: high
+Verdict: Both readers gave the tracker group losing less, 3.5 vs 5.9 kg (high) -> both RIGHT -> FAIL (guessable).
+
+S10 payoff comparison preview (plan-stage, not a formal gate; same format as 2026-12-15). Run only for S236, the one pitch that passed the readers and the Stranger Test. Two fresh calls. Prompt:
+
+You scroll Instagram and see two short videos. Each ends with a payoff and a suggestion. Which payoff would you rather send to someone you know, and why? Be honest and specific.
+
+VIDEO A: She pays the rent. He pays the groceries. Couples like them got less happy over two years. Couples given one joint account? Just as happy. They also fought less about money. The researchers think one shared account makes it feel like our money. You don't have to merge everything. Try one shared account, just for shared bills. Send this to your partner. (Randomized study, 230 couples, 2 years.)
+
+VIDEO B: Two roommates split the cost of a cleaner every other week. One always says her free time matters more than money; the other would rather keep the cash, every time. Who gets happier from it? In a survey of 15,545 Americans, paying to save time went with more happiness mostly for the people who put money first. For the people who put time first, the difference was too small to count. So if you're the one who'd rather keep the money, try paying for the one chore you hate most this month. Send this to the roommate who never pays for help. (Survey, 15,545 US adults, correlational.)
+
+Answer as JSON {prefer: "A"|"B", why}.
+
+Results: S236 r1 A (S10), r2 A (S10).
+S236 r1: I’d send A to my partner because the payoff is specific: a joint account might make shared bills feel like a team expense instead of a running tally of who paid for what. It’s an easy conversation to start without suggesting we merge all our money. And the randomized study gives me more reason to try it than B’s survey gives me to tell a reluctant roommate they’d be happier spending the cash.
+S236 r2: I’d send it to a partner because it gives us something specific to talk about: could we make shared bills feel like a shared responsibility without merging all our money? The randomized study makes me more comfortable suggesting a trial. B has the more surprising twist, but sending it to a roommate who doesn’t pay for help could come off as a jab about how they spend their money.
+
+Stranger Test (judged here, VIEWER-FIRST.md):
+S236: stop = two roommates splitting a cleaner, who gets happier; keep watching = most expect the 'my time is precious' roommate to gain; save = weak; send = the partner or roommate who never pays for help, "apparently YOU'RE the one who'd be happier with a cleaner 😅"; weak points: correlational and small (d 0.13), authors call the time-first result tentative, the move is our tip, and the send can read as a jab (S10 reader 2 said so). PASS (the twist is real and the DM is natural), lost the S10 preview 0-2.
+S238: stop = two friends choosing an apartment; keep watching = gut vs spreadsheet; send = nobody in particular; no money move for our audience (the result is 'no difference', so the only move is 'stop agonizing', which is generic), Dutch students, hypothetical choices. FAIL (no money move, no natural DM), though it beat the readers.
+S235, S237, S239: guessable (above). S237 also fails our audience: the link vanished for grown children living away from home, not students or with kids.
+
+Retry: S146: onlinelibrary.wiley.com full text and PDF 403; OpenAlex and Semantic Scholar list only the Wiley PDF; a Penn repository working paper named in a search was not found there -> still blocked-source.
+
+Run note: 2 of 5 got past both readers (4 of 10 reads wrong), both from outside finance (a consumer-happiness survey and a decision-making replication), confirming the pattern that non-finance reversals beat the reader. But one has no money move and the other lost the S10 preview 0-2. Health trials with money incentives (P1, P5) were guessed, often to the decimal. Since 2026-12-11 (all passes): 17 of 59 past the readers, 0 past the S10 preview.
