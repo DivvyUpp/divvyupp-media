@@ -1,0 +1,47 @@
+{
+ "part of a two-income couple who earn well together and still argue about where the money went": {
+  "understood_at_2s": "Same better-paying offer, but Dev signed something that might stop him from taking it.",
+  "changed_by_5s": "I figured Dev would turn it down. Seeing him hit Accept made me stick around. I didn't catch what the 35% meant.",
+  "scroll_away_at": "never \u2014 once the reminder landed, I wanted to see if he'd actually give up the extra pay.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "fix": "Say 'the reminder made people less likely to take the offer' instead of 'that email did what the clause couldn't.' I'd be more likely to send it if it didn't sound like legal advice."
+ },
+ "a high earner who \"should have more saved\" at your income and age": {
+  "understood_at_2s": "Same better-paying offer, but one person signed something that might stop him from taking it.",
+  "changed_by_5s": "I figured Dev would turn it down. Seeing him hit Accept bought another few seconds, but I had to guess what the 35% meant.",
+  "scroll_away_at": "22s \u2014 the reminder got my attention, but 'search your contract' doesn't tell me what to do if I actually find the clause.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "fix": "Replace the search tip with: 'Found a non-compete? Don\u2019t assume a reminder means it\u2019s enforceable. Get local employment-law advice before turning down the raise.'"
+ },
+ "in a single-income family with one good salary that does not leave much saved": {
+  "understood_at_2s": "Same better-paying offer, but Dev signed something that might stop him from taking it.",
+  "changed_by_5s": "I figured Dev would say no. Seeing him hit Accept made me want to know if it stuck. The 35% flashed by before I knew what it meant.",
+  "scroll_away_at": "Never. On one income, I want to know what could get in the way of a pay raise. The contract search is quick enough that I'd actually do it.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "fix": "Put \u2018A reminder made fewer people take the offer. The study didn\u2019t test whether the clause would hold up in court\u2019 on the email scene. I wouldn\u2019t want a coworker to see Dev back out and assume they have to do the same."
+ },
+ "a parent juggling childcare and household bills": {
+  "understood_at_2s": "They both got offered more money, but Dev signed something that might stop him from taking it.",
+  "changed_by_5s": "I figured Dev would turn it down. Seeing him hit Accept made me want to know what happened next. I didn't catch what the 35% meant.",
+  "scroll_away_at": "Never. The reminder email felt like the kind of thing that would make me panic, and searching my contract sounded doable after bedtime.",
+  "would_share": "yes",
+  "dm": "Hey, you just signed your new contract, right? Might be worth searching it for \u2018non-compete\u2019 so you know what\u2019s in there.",
+  "to": "My friend who just started a new job.",
+  "fix": "At the end, say \u2018Finding a clause doesn\u2019t mean it\u2019s enforceable.\u2019 I\u2019d feel better sending it if I knew it wouldn\u2019t scare my friend into thinking she\u2019s stuck."
+ },
+ "an early-career professional earning more than $100K within a few years of starting": {
+  "understood_at_2s": "Same better offer, but Dev signed a non-compete. I'm guessing he's the one who can't take it.",
+  "changed_by_5s": "The experts seem to make the same guess I did. The 35% flashes by too fast for me to tell what it's measuring.",
+  "scroll_away_at": "never \u2014 Dev accepting when I expected him to say no buys another few seconds, and then I want to know what the email changes.",
+  "would_share": "no",
+  "dm": "nobody",
+  "to": "nobody",
+  "fix": "Replace the Decline tap with a side-by-side of the actual take-up rates with and without the reminder. Right now the scene makes it look like the email stopped everyone, even though the chart says 20 percentage points fewer took the work."
+ }
+}

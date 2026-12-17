@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a new contract",
+    "message": "Hey, did your new contract have a non-compete? This made me think of you."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 0,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a non-compete",
+    "message": "Made me think of the agreement you just signed. Might be worth checking if that clause actually holds here."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My coworker who just signed a new contract",
+   "message": "Hey, did your new contract have a non-compete? This made me think of you."
+  },
+  {
+   "to": "My coworker who just signed a non-compete",
+   "message": "Made me think of the agreement you just signed. Might be worth checking if that clause actually holds here."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 2.0
+}

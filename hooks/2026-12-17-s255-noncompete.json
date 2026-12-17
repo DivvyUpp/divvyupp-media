@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-17-s255-noncompete",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "contracts and job offers (non-compete salience)",
+ "note": "Study Reel S255. Cowgill, B., Freiberg, B. & Starr, E. (July 2026). Clause and Effect: Theory and Field Experimental Evidence on Noncompete Clauses. IZA DP 18820 (full text). Randomized real job offers to 13,851 US freelance HR recruiters (2023): no, up-front or page-7 non-compete. Before any reminder, 2SLS: no evidence the clause reduced joining the rival (no-clause mean 0.64; signed clauses +0.06/+0.05). 33 experts predicted 35.5% would join despite an up-front clause; actual 68.6%. After the old firm's reminder, a page-7 clause cut joining by 20 points (base 0.39), overall 52% less (hidden) / 36% (up-front). Median time on page 7 about 2 s. Priya, Dev, their offer and Dev backing out are illustrative. The search tip is ours, not the study's.",
+ "scenes": [
+  {
+   "text": "[quick pace] Priya and Dev both get a better offer from a competitor. Only Dev signed a non-compete. Who takes the money?"
+  },
+  {
+   "text": "[quick pace] Experts bet Dev says no. He says yes. So did most, in a test of nearly fourteen thousand job offers."
+  },
+  {
+   "text": "[quick pace] Then Dev's old firm emails: \"Reminder: your agreement.\""
+  },
+  {
+   "text": "[quick pace] After that email, about half as many took the rival's work. Dev backs out."
+  },
+  {
+   "text": "[quick pace] Our tip: search your contract for \"non-compete\" tonight. Send this to the coworker who just signed."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ }
+}

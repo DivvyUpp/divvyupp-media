@@ -1,0 +1,116 @@
+{
+ "A": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does Dev actually have to turn it down because of one clause buried on page seven?",
+    "send_to": "My roommate, who just signed a new work contract."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Is the twist just that Dev takes it anyway?",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Who are these 33 experts, and why are they betting on this?",
+    "send_to": "No one."
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "What happens when you realize what you signed only after a better offer comes in?",
+    "send_to": "My friend who's interviewing right now."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Did it actually surprise anyone, or is this just bait?",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Okay, neither of them read it. What happened that made it matter?",
+    "send_to": "No one."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Wait, if the non-compete didn't stop him, what did?",
+    "send_to": "My friend who's been talking about leaving her job."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Did Dev take the money anyway, and did his old employer actually do anything?",
+    "send_to": "Probably no one unless the payoff is good."
+   }
+  ],
+  "top3": [
+   7,
+   8,
+   4
+  ]
+ },
+ "B": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "If only Dev has a non-compete, how is it the same contract?",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Am I supposed to guess Priya, or is this just setting up a twist?",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Why did 33 experts think he'd turn it down, and were they wrong?",
+    "send_to": "A coworker who's been interviewing"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Did Dev even know he'd signed one when the rival called?",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "What actually happened, and who are these experts?",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Okay, neither read it. What happened that made it matter?",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "If it wasn't the non-compete, what made him walk away from better pay?",
+    "send_to": "A buddy who's weighing a job switch"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Did Dev take the money anyway, and did his old employer do anything about it?",
+    "send_to": "My wife if one of us was looking at a job offer"
+   }
+  ],
+  "top3": [
+   7,
+   8,
+   3
+  ]
+ }
+}

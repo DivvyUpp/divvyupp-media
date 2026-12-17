@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a new contract",
+    "message": "Hey, didn’t you just sign your new contract? Might be worth a quick Ctrl+F for ‘non-compete.’"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a new contract",
+    "message": "Hey, did your new contract have a non-compete? The reminder email part made me think of you."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My coworker who just signed a new contract",
+   "message": "Hey, didn’t you just sign your new contract? Might be worth a quick Ctrl+F for ‘non-compete.’"
+  },
+  {
+   "to": "My coworker who just signed a new contract",
+   "message": "Hey, did your new contract have a non-compete? The reminder email part made me think of you."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.5
+}
