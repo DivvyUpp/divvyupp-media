@@ -40,11 +40,11 @@ export const END_S255N = Math.round((RAW[RAW.length - 1].e + 1.0) * 30);
 
 // ---------------- the two coworkers (one persistent layer) ----------------
 const H = 380, SW = H * 600 / 810, SY = 1180;
-const PX = 292 - SW / 2, DX = 760 - SW / 2;
+const PX = 292 - SW / 2, DX = 715 - SW / 2;
 const mood = (f: number, steps: [number, Mood][]) => { let m = steps[0][1]; for (const [t, v] of steps) if (f >= t) m = v; return m; };
 const lastChange = (f: number, steps: [number, Mood][]) => { let c = -99; for (const [t] of steps) if (f >= t && t > 0) c = t; return c; };
-const PRIYA: [number, Mood][] = [[0, 'happy'], [w(16), 'confused'], [w(25), 'happy'], [w(48), 'neutral'], [w(59), 'happy'], [w(62), 'neutral'], [w(70), 'happy']];
-const DEV: [number, Mood][] = [[0, 'worried'], [w(20), 'confused'], [w(25), 'happy'], [w(44), 'worried'], [w(59), 'sad'], [w(62), 'neutral'], [w(70), 'happy']];
+const PRIYA: [number, Mood][] = [[0, 'happy'], [w(6), 'neutral'], [w(16), 'confused'], [w(25), 'happy'], [w(48), 'neutral'], [w(59), 'happy'], [w(62), 'neutral'], [w(70), 'happy']];
+const DEV: [number, Mood][] = [[0, 'worried'], [w(8), 'neutral'], [w(13), 'worried'], [w(20), 'confused'], [w(25), 'happy'], [w(44), 'worried'], [w(59), 'sad'], [w(62), 'neutral'], [w(70), 'happy']];
 const Figure: React.FC<{who: 'him' | 'her'; steps: [number, Mood][]; x: number; delay: number}> = ({who, steps, x, delay}) => {
   const f = useCurrentFrame();
   const m = mood(f, steps), c = lastChange(f, steps), b = f - c;
@@ -67,7 +67,7 @@ const People: React.FC<{still?: boolean}> = ({still}) => {
       <Figure who="her" steps={PRIYA} x={PX} delay={0}/>
       <Figure who="him" steps={DEV} x={DX} delay={3}/>
       <NameTag x={292} t={late ? 'Priya · kept the work' : 'Priya · no clause'}/>
-      <NameTag x={760} t={late ? 'Dev · backed out' : 'Dev · non-compete'} orange/>
+      <NameTag x={715} t={late ? 'Dev · backed out' : 'Dev · non-compete'} orange/>
     </AbsoluteFill>
   );
 };
@@ -76,29 +76,29 @@ const pulseAt = (f: number, a: number) => interpolate(f, [a, a + 5, a + 12], [0,
 
 // ---------------- an offer on a phone-like card, with the contract page under it ----------------
 const PW = 445;
-const Offer: React.FC<{who: string; clause: boolean; q: number; pulse: number; accepted?: number; declined?: number; clauseP?: number}> =
-  ({who, clause, q, pulse, accepted = 0, declined = 0, clauseP = 1}) => (
+const Offer: React.FC<{who: string; clause: boolean; q: number; pulse: number; accepted?: number; declined?: number; clauseP?: number; ring?: number; glow?: number}> =
+  ({who, clause, q, pulse, accepted = 0, declined = 0, clauseP = 1, ring = 0, glow = 0}) => (
   <Box w={PW} style={{position: 'relative', padding: '18px 20px 18px'}}>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
       <Cap t={who}/>
       <div style={{fontSize: 52, fontWeight: 800, color: C.orange, lineHeight: 1, transform: `scale(${q})`, transformOrigin: 'right center'}}>?</div>
     </div>
     <div style={{marginTop: 8, padding: '14px 16px', borderRadius: 18, background: ROW, transform: `scale(${1 + 0.05 * pulse})`}}>
-      <div style={{fontSize: 26, fontWeight: 800, color: GREY}}>RIVAL FIRM · NEW OFFER</div>
+      <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>RIVAL FIRM · NEW OFFER</div>
       <div style={{fontSize: 38, fontWeight: 800, color: C.ink, lineHeight: 1.1, marginTop: 4}}>More work,<br/>more pay</div>
       <div style={{display: 'flex', gap: 10, marginTop: 12}}>
-        <div style={{flex: 1, textAlign: 'center', fontSize: 28, fontWeight: 800, borderRadius: 999, padding: '10px 0',
+        <div style={{flex: 1, textAlign: 'center', fontSize: 30, fontWeight: 800, borderRadius: 999, padding: '10px 0', transform: `scale(${1 + 0.1 * glow})`, boxShadow: glow > 0 ? `0 0 0 ${4 * glow}px ${C.orange}` : 'none',
           background: accepted > 0 && declined === 0 ? C.ink : WHITE, color: accepted > 0 && declined === 0 ? WHITE : C.ink}}>{accepted > 0 && declined === 0 ? 'Accepted' : 'Accept'}</div>
-        <div style={{flex: 1, textAlign: 'center', fontSize: 28, fontWeight: 800, borderRadius: 999, padding: '10px 0',
+        <div style={{flex: 1, textAlign: 'center', fontSize: 30, fontWeight: 800, borderRadius: 999, padding: '10px 0',
           background: declined > 0 ? C.orange : WHITE, color: declined > 0 ? WHITE : C.ink}}>{declined > 0 ? 'Backed out' : 'Decline'}</div>
       </div>
     </div>
-    <div style={{marginTop: 14, display: 'flex', alignItems: 'center', gap: 12}}>
+    <div style={{marginTop: 14, display: 'flex', alignItems: 'center', gap: 12, borderRadius: 14, boxShadow: ring > 0 ? `0 0 0 ${5 * ring}px ${C.orange}` : 'none', transform: `scale(${1 + 0.06 * ring})`}}>
       <div style={{width: 54, height: 68, flexShrink: 0, borderRadius: 8, border: `3px solid ${DIV}`, background: WHITE, position: 'relative'}}>
         {[14, 26, 38].map((y) => <div key={y} style={{position: 'absolute', left: 9, right: 9, top: y, height: 4, borderRadius: 2, background: DIV}}/>)}
       </div>
       <div>
-        <div style={{fontSize: 26, fontWeight: 800, color: GREY}}>YOUR CONTRACT · PAGE 7</div>
+        <div style={{fontSize: 30, fontWeight: 800, color: GREY}}>YOUR CONTRACT · PAGE 7</div>
         <div style={{fontSize: 32, fontWeight: 800, color: clause ? C.orange : C.ink, opacity: clause ? Math.min(clauseP * 1.6, 1) : 1}}>{clause ? 'Non-compete' : 'Nothing here'}</div>
       </div>
     </div>
@@ -112,11 +112,12 @@ const Hook: React.FC<{still?: boolean}> = ({still}) => {
   const po = pulseAt(f, w(6)) + pulseAt(f, w(10));
   const cl = still ? 1 : sp(f, w(15), bounce);
   const cam = interpolate(f, [0, S2], [1, 1.03], CL);
+  const in1 = still ? 1 : 0.6 + 0.4 * sp(f, w(2), bounce), in2 = still ? 1 : 0.6 + 0.4 * sp(f, w(2) + 4, bounce);
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '540px 860px'}}>
-        <div style={{position: 'absolute', left: GRID.l, top: 630}}><Offer who="Priya's phone" clause={false} q={q} pulse={po}/></div>
-        <div style={{position: 'absolute', left: GRID.r - PW, top: 630}}><Offer who="Dev's phone" clause q={q} pulse={po} clauseP={Math.max(cl, f < w(15) ? 1 : 0)}/></div>
+        <div style={{position: 'absolute', left: GRID.l, top: 630, transform: `translateY(${(1 - Math.min(in1, 1)) * 30}px)`}}><Offer who="Priya's phone" clause={false} q={q} pulse={po} ring={pulseAt(f, w(11))} glow={pulseAt(f, w(17))}/></div>
+        <div style={{position: 'absolute', left: GRID.r - PW, top: 630, transform: `translateY(${(1 - Math.min(in2, 1)) * 30}px)`}}><Offer who="Dev's phone" clause q={q} pulse={po} clauseP={Math.max(cl, f < w(15) ? 1 : 0)} ring={pulseAt(f, w(13)) + pulseAt(f, w(15))} glow={pulseAt(f, w(17) + 4)}/></div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -133,7 +134,7 @@ const Bet: React.FC = () => {
       <div style={{position: 'absolute', left: GRID.l, top: 630, opacity: Math.min(card * 1.5, 1), transform: `translateY(${(1 - Math.min(card, 1)) * 40}px)`}}>
         <Box w={PW} style={{padding: '22px 24px'}}>
           <Cap t="Experts' bet"/>
-          <div style={{fontSize: 30, fontWeight: 700, color: GREY, marginTop: 6}}>33 US experts, asked before the test</div>
+          <div style={{fontSize: 30, fontWeight: 800, color: GREY, marginTop: 6}}>33 US experts, asked before the test</div>
           <div style={{height: 2, background: DIV, margin: '14px 0'}}/>
           <div style={{fontSize: 46, fontWeight: 800, color: C.ink, lineHeight: 1.1}}>With the clause,</div>
           <div style={{fontSize: 64, fontWeight: 800, color: C.orange, lineHeight: 1.1, opacity: Math.min(no * 1.6, 1), transform: `scale(${0.85 + 0.15 * Math.min(no, 1.05)})`, transformOrigin: 'left center'}}>most say no</div>
@@ -162,7 +163,7 @@ const ResBar: React.FC<{label: string; v: number; p: number; hot?: boolean; txt:
 );
 const Test: React.FC = () => {
   const f = useCurrentFrame();
-  const n = sp(f, w(36), bounce);
+  const n = sp(f, S3 + 4, bounce);
   const a = sp(f, S3 + 10, soft), b = sp(f, w(30), soft);
   const foot = sp(f, w(38), bounce);
   return (
@@ -175,12 +176,12 @@ const Test: React.FC = () => {
             <span style={{fontSize: 32, fontWeight: 800, color: C.ink}}>job offers, randomized</span>
           </div>
           <div style={{height: 2, background: DIV, margin: '12px 0 2px'}}/>
-          <div style={{fontSize: 30, fontWeight: 800, color: C.ink, marginTop: 6}}>Took the rival's work, clause up front</div>
+          <div style={{fontSize: 30, fontWeight: 800, color: C.ink, marginTop: 6}}>Of those who signed one up front:<br/>took the rival's work anyway</div>
           <ResBar label="experts' guess" v={35.5} p={a} txt="35.5%"/>
           <ResBar label="what happened" v={68.6} p={b} hot txt="68.6%"/>
-          <div style={{fontSize: 24, fontWeight: 700, color: GREY, marginTop: 6}}>before any reminder · bars to scale, 0-100%</div>
+          <div style={{fontSize: 30, fontWeight: 700, color: GREY, marginTop: 6}}>before any reminder · bars to scale</div>
           <div style={{marginTop: 10, paddingTop: 10, borderTop: `2px solid ${DIV}`, fontSize: 32, fontWeight: 800, color: C.ink, lineHeight: 1.2,
-            opacity: Math.min(foot * 1.6, 1)}}>Time most spent on page 7: <span style={{color: C.orange}}>about 2 seconds</span></div>
+            opacity: Math.min(foot * 1.6, 1)}}>Median time on page 7: <span style={{color: C.orange}}>about 2 seconds</span></div>
         </Box>
       </At>
     </AbsoluteFill>
@@ -204,7 +205,7 @@ const Email: React.FC = () => {
                 display: 'flex', alignItems: 'center', justifyContent: 'center'}}>HR</div>
               <div style={{minWidth: 0}}>
                 <div style={{fontSize: 30, fontWeight: 800, color: C.ink}}>Your old firm</div>
-                <div style={{fontSize: 26, fontWeight: 700, color: GREY}}>to Dev · now</div>
+                <div style={{fontSize: 30, fontWeight: 700, color: GREY}}>to Dev · now</div>
               </div>
             </div>
             <div style={{fontSize: 46, fontWeight: 800, color: C.orange, marginTop: 14, letterSpacing: -1, opacity: Math.min(subj * 1.6, 1),
@@ -227,12 +228,12 @@ const After: React.FC = () => {
       <At y={625} p={sp(f, S5 + 2, soft)}>
         <Box w={CW} style={{padding: '18px 28px 20px'}}>
           <Cap t="After the reminder email"/>
-          <div style={{fontSize: 28, fontWeight: 800, color: GREY, marginTop: 4}}>randomized · 13,851 job offers · freelancers</div>
+          <div style={{fontSize: 30, fontWeight: 800, color: GREY, marginTop: 4}}>randomized · 13,851 job offers · freelancers</div>
           <div style={{height: 2, background: DIV, margin: '12px 0 2px'}}/>
           <div style={{fontSize: 30, fontWeight: 800, color: C.ink, marginTop: 6}}>Took the rival's work</div>
           <ResBar label="no clause" v={39} p={a} txt="39%"/>
           <ResBar label="signed a page-7 clause" v={19} p={b} hot txt="19%"/>
-          <div style={{fontSize: 24, fontWeight: 700, color: GREY, marginTop: 6}}>20 points fewer · bars to scale, 0-100% · IZA working paper</div>
+          <div style={{fontSize: 34, fontWeight: 800, color: C.ink, marginTop: 8}}>20 points fewer</div><div style={{fontSize: 30, fontWeight: 700, color: GREY}}>bars to scale · IZA working paper</div>
           <div style={{marginTop: 10, paddingTop: 10, borderTop: `2px solid ${DIV}`, fontSize: 34, fontWeight: 800, color: C.orange, lineHeight: 1.2,
             opacity: Math.min(foot * 1.6, 1), transform: `scale(${0.92 + 0.08 * Math.min(foot, 1.05)})`, transformOrigin: 'left center'}}>
             The email did what the clause didn't.</div>
@@ -249,7 +250,7 @@ const Step: React.FC<{n: number; t: string; sub: string; p: number; hot?: boolea
     <div style={{width: 52, height: 52, flexShrink: 0, borderRadius: 26, background: hot ? C.orange : C.ink, color: WHITE, fontSize: 28, fontWeight: 800,
       display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{n}</div>
     <div><div style={{fontSize: 36, fontWeight: 800, color: C.ink, lineHeight: 1.15}}>{t}</div>
-      <div style={{fontSize: 28, fontWeight: 700, color: GREY}}>{sub}</div></div>
+      <div style={{fontSize: 30, fontWeight: 700, color: GREY}}>{sub}</div></div>
   </div>
 );
 const TipCard: React.FC = () => {
@@ -265,7 +266,7 @@ const TipCard: React.FC = () => {
             <div style={{width: 30, height: 30, borderRadius: 15, border: `5px solid ${GREY}`, flexShrink: 0}}/>
             <div style={{fontSize: 40, fontWeight: 800, color: C.ink}}>{typed.slice(0, k)}<span style={{color: C.orange, opacity: f % 20 < 10 ? 1 : 0}}>|</span></div>
           </div>
-          <Step n={1} t="Search your contract tonight" sub="also: non-solicit, restrictive covenant" p={sp(f, w(64), bounce)} hot={f < w(69)}/>
+          <Step n={1} t="Search your contract tonight" sub="also: non-solicit" p={sp(f, w(64), bounce)} hot={f < w(69)}/>
           <Step n={2} t="Found one? Check if it holds" sub="the rules differ by state" p={sp(f, w(69), bounce)} hot={f >= w(69)}/>
         </Box>
       </At>
@@ -278,11 +279,11 @@ const End: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <ShareSheet start={S7 + 2} tap={TAP} w={835} title="Search yours for 'non-compete'?" sub="The reminder email is what stopped people."
+      <ShareSheet start={S7 + 2} tap={TAP} w={835} title="Search yours for 'non-compete'?" sub="A reminder email cut it in half."
         thumbTop="Page 7" thumbBottom="?" who="Your coworker" whoSub="just signed a new contract" initials="C"/>
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1090, textAlign: 'center', fontSize: 30, fontWeight: 700, color: GREY, lineHeight: 1.25,
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1010, textAlign: 'center', fontSize: 30, fontWeight: 700, color: GREY, lineHeight: 1.25,
         opacity: interpolate(f, [TAP + 4, TAP + 9], [0, 1], CL)}}>Cowgill, Freiberg &amp; Starr 2026<br/>IZA working paper</div>
-      <Center y={1180}><Tag p={sp(f, TAP + 6, soft)} t="Full study in the caption" size={30}/></Center>
+      <Center y={1100}><Tag p={sp(f, TAP + 6, soft)} t="Full study in the caption" size={30}/></Center>
     </AbsoluteFill>
   );
 };
