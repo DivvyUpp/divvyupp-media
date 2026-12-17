@@ -1,0 +1,44 @@
+Blind guess tests, research 2026-12-17 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method as pass 1: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Pitches = research/gate-tests/2026-12-17-p2-pitches.md (P1-P5 = S255-S259).
+
+S255 opening: Priya and Dev, freelance recruiters, take the same contract. Dev's contract has a non-compete clause on page 7. Priya's doesn't. A few weeks later, a direct competitor offers both of them more work.
+Reader a: Dev less likely than Priya to accept the rival's offer, even if the clause is unenforceable. (medium)
+Reader b: Dev less likely to accept; the clause deters even when unenforceable. (medium)
+Verdict: Actual: before any reminder, no evidence the clause reduced joining the rival (about 64-69% joined); only after the old firm's reminder did signers join 12-20 points less. Both readers named deterrence by the clause itself -> WRONG -> passes the readers.
+
+S256 opening: Neighbors Lars and Mette both have five-year adjustable mortgages. Rates jump from about 0% to about 3%. Lars's rate resets in April and his monthly payment nearly doubles. Mette's won't reset until a year later.
+Reader a: Lars's household cut spending at the reset; Mette's less. (low)
+Reader b: Lars cut at his reset, Mette at hers; effects come in waves. (medium)
+Verdict: Actual: spending fell about 1 cent per extra krone at the reset (covered from deposits; some cut ahead). Both said spending fell at the reset -> WRONG -> passes the readers.
+
+S257 opening: Sisters Anna and Bea. A tax change made part of their pension savings a bad deal. Anna fixed hers within the year. Bea never touched it. A few years later, mortgage rates drop enough that refinancing would save each of them thousands.
+Reader a: Anna more likely to refinance; inertia carries across decisions. (medium)
+Reader b: same. (medium)
+Verdict: Actual: no difference, 79% missed the refinance either way. -> WRONG -> passes the readers.
+
+S258 opening: Tasha and Rosa do the same job for the same chain in neighboring states, both paid every Friday. Tasha's state lets employers pay every other week, and her store switches.
+Reader a: switched workers more likely to run short before payday. (low)
+Reader b: same, more trouble covering expenses. (low)
+Verdict: Actual: moves into unemployment +0.9 pts (layoffs, not quits). Readers named cash shortfalls -> WRONG -> passes the readers.
+
+S259 opening: Klaus and Jonas are laid off the same day. Klaus has been there exactly three years, so he walks out with two months' salary. Jonas is one month short and gets nothing.
+Reader a: severance group searched longer, no better jobs. (medium)
+Reader b: same. (medium)
+Verdict: Actual: next job 5.7 km farther and more often in another province. Readers named search length, not distance -> WRONG -> passes the readers.
+
+S10 payoff comparison preview (plan-stage, same prompt as pass 1 plus "Answer as JSON {choice, why}"). Run for S255 and S257, the two that looked strongest on the Stranger Test. Video A = the S10 text used on 2026-12-16.
+S255 Video B: Two coworkers take the same freelance contract. One has a non-compete clause buried on page 7. A few weeks later, a rival firm offers both of them more work. You'd think the clause stops him. In a randomized test on nearly 14,000 US freelancers, most people with the clause took the rival's work anyway; the median one spent about two seconds on page 7. What stopped them was a reminder email from the old firm: then they joined about 20 points less. And signing it came with no extra pay. So tonight, search your contract for 'non-compete' and check whether your state even enforces it, before a reminder scares you off an offer. Send this to the coworker who just signed a new contract. (Randomized, 13,851 US freelancers.)
+Results: r1 B, r2 B (S255 beat S10 2-0).
+S255 r1: "I'd send it to a friend who just signed a freelance contract. The part that stuck with me was that the reminder email, more than the clause itself, made people turn down work."
+S255 r2: "The surprise is that the reminder email, more than the buried clause itself, made people turn down work. That gives my friend something useful to do before an offer comes in."
+Build note: 13,851 is randomized OFFERS (the mobility table's N, 2SLS); say "randomized job offers to 13,851 freelancers", never "13,851 people took the job".
+S257 Video B: (sisters / refinance text, see pitch P3; "about 79% missed the refinance either way").
+Results: r1 B, r2 A (split 1-1). r2: "B has the better twist, but sending it to my organized sibling would feel a little like assigning homework."
+
+Stranger Test (judged here, VIEWER-FIRST.md):
+S255: stop = two coworkers, same contract, a hidden clause, a rival's offer (job money); keep watching = everyone assumes the clause works; save/send = check your own contract tonight; DM "most people with a noncompete took the rival's job anyway, it was the reminder email that stopped them. check yours?"; motive useful/caring; ending emotion surprise; sender looks in-the-know. Weak: small freelance gigs, career money not spending, working paper. PASS, won the S10 preview 2-0.
+S256: off-audience (avg age about 63, very liquid Danes), observational, bank co-authors. FAIL (relevance, as S253).
+S257: split preview; DM reads as homework; generic move. FAIL.
+S258: magnitude not credible per switched worker; two figures for one effect. FAIL (no reveal that can be shown honestly).
+S259: old Austrian data, small effects, weak move, off-audience. FAIL.
+
+Run note: 5 of 5 past both readers (10 of 10 reads wrong), against 4 of 5 in pass 1: recent working papers keep beating the readers. Since 2026-12-11 (all passes): 26 of 79 past the readers, 2 past the S10 preview (S250, S255).
