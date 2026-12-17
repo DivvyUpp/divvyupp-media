@@ -1,0 +1,154 @@
+{
+ "hooks": "1. Maya and Jo split the same ride home. Jo's app shows one extra option: a fast ride for $38. Who books the cheapest ride?\n2. Same ride home, same two prices. Only Jo's screen adds a pricier fast ride. Who's more likely to take the cheap one?\n3. Two roommates, one ride home at 1 a.m. One of them sees a $38 fast ride, the other doesn't. Guess who goes cheap.\n4. Maya sees two rides: $12 or $19. Jo sees three: $12, $19 or $38. Who picks the $12 ride?\n5. Same trip, same prices, two tired roommates. One extra button on Jo's phone changes what she books. Which way?\n6. Jo's app adds a $38 fast ride. Maya's doesn't. Everyone thinks they know which of them picks the middle one.\n7. Two friends, one ride home: Maya's menu has two rides, Jo's has three. Seven million riders showed which menu sends people to the cheapest ride.\n8. Maya and Jo both need a ride home. Only Jo is offered a pricier fast ride. Does that make her spend more, or less?\n",
+ "persona_A": "29F, ~$95K, roommate, splits rides on weekends",
+ "persona_B": "36M, married, two kids, ~$150K household",
+ "model": "gpt-6.2-sol",
+ "A": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does seeing a $38 ride make Jo more likely to pick the cheapest one?",
+    "about_at_2s": "Whether an expensive extra option changes what someone books for the same ride home.",
+    "need_by_5s": "Put both phones side by side and show the two shared prices, with $38 only on Jo’s screen.",
+    "send_to": "My friend who usually books our ride home on Saturdays."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "What are the two prices?",
+    "about_at_2s": "Whether adding a pricier ride makes the cheapest ride more appealing.",
+    "need_by_5s": "Show the actual prices on both screens instead of just saying they’re the same.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Is $38 actually tempting when it’s 1 a.m. and you just want to get home?",
+    "about_at_2s": "Two roommates choosing how much to spend on a late-night ride.",
+    "need_by_5s": "Show what the cheaper rides cost and how much longer they’d have to wait.",
+    "send_to": "My roommate."
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Why would the $38 option change whether Jo picks $12?",
+    "about_at_2s": "A side-by-side test of what happens when the same ride menu gets a third price.",
+    "need_by_5s": "Keep both menus visible and reveal which group picked $12 more often.",
+    "send_to": "My friend who always compares ride prices before we leave the bar."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "What does the extra button even offer?",
+    "about_at_2s": "A ride app offers one roommate an extra choice, but I don’t know what it is.",
+    "need_by_5s": "Show the extra button with its price and what Jo gets for it.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "The middle of what? Does Maya even have a middle option?",
+    "about_at_2s": "Something about how an expensive ride affects the appeal of another option.",
+    "need_by_5s": "Show both menus and highlight which ride counts as the middle one.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "What did seven million riders actually pick?",
+    "about_at_2s": "A large comparison of whether people book the cheapest ride more often on a two-option or three-option menu.",
+    "need_by_5s": "Replace the big rider count with the two menus and a labeled cheapest-ride booking rate for each.",
+    "send_to": "My friend who always asks if those viral stats are real."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Wait, could seeing a more expensive ride actually make Jo spend less?",
+    "about_at_2s": "Whether adding a pricier ride changes how much someone ends up spending.",
+    "need_by_5s": "Show both sets of prices, then flash an up or down arrow for what people actually spent.",
+    "send_to": "My friend who always says the upgraded ride is only a few bucks more each."
+   }
+  ],
+  "top3": [
+   4,
+   8,
+   7
+  ],
+  "_model": "gpt-6.2-sol"
+ },
+ "B": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "SCROLL",
+    "question": "If they're splitting the ride, why are they booking separately?",
+    "about_at_2s": "Two people looking at different options for a shared ride home.",
+    "need_by_5s": "Show both phones side by side with all the prices and make it clear they're each choosing independently.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Does adding an expensive ride make the cheapest one look better?",
+    "about_at_2s": "Whether an extra pricey option changes which ride people book.",
+    "need_by_5s": "Put actual prices on both screens and show the pricier option appearing only on Jo's.",
+    "send_to": "my wife"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "How long is the wait for the cheap ride?",
+    "about_at_2s": "A late-night choice between getting home faster and saving money.",
+    "need_by_5s": "Show the price and pickup time for every option so I can actually make a guess.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 4,
+    "verdict": "STOP",
+    "question": "Does the $38 option make $19 feel cheap enough to upgrade?",
+    "about_at_2s": "Whether seeing $38 changes how people choose between $12 and $19.",
+    "need_by_5s": "Show matching $12 and $19 ride cards on both phones, then start revealing which menu got more $12 bookings.",
+    "send_to": "my wife"
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "What's the extra button?",
+    "about_at_2s": "A ride app changes one person's choice somehow.",
+    "need_by_5s": "Zoom in on Jo's phone and show what the extra button buys and how much it costs.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What's the middle price?",
+    "about_at_2s": "A prediction about who picks the middle-priced ride, without showing me the full menu.",
+    "need_by_5s": "Show both menus with every price, then reveal whether the middle option got picked more often.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "What did seven million riders actually do?",
+    "about_at_2s": "Real booking data on whether adding a third option changes how often people pick the cheapest ride.",
+    "need_by_5s": "Show the two priced menus and start revealing the percentage who booked the cheapest ride in each group.",
+    "send_to": "my wife"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "How could adding a more expensive ride make her spend less?",
+    "about_at_2s": "Whether adding a premium ride makes people spend more or less.",
+    "need_by_5s": "Show both menus with dollar amounts and start revealing which one led to higher spending.",
+    "send_to": "my wife"
+   }
+  ],
+  "top3": [
+   7,
+   4,
+   8
+  ],
+  "_model": "gpt-6.2-sol"
+ }
+}

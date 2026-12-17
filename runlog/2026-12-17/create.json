@@ -1,0 +1,41 @@
+{
+  "run": "create",
+  "date": "2026-12-17",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-17T06:27:30-05:00",
+      "finished_at": "2026-12-17T07:05:00-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "summary": "Built S250 (Lyft fast-ride study) in Remotion, 29.7 s: Gate 2 pass, blind guesses all wrong, zones clean, but Gate 3 is borderline (46.5, then 49.1 after the cover fix; bar 50), so it is not queued and went to Srini as 'your call'. No postmortem due; Instagram numbers unavailable (Windsor paused, third day); funnel 2026-12-16 shows no Instagram activity.",
+      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+      "outputs": [
+        {
+          "label": "Hypothesis card",
+          "path": "hypotheses/2026-12-17.md"
+        },
+        {
+          "label": "S250 card",
+          "path": "hypotheses/2026-12-17-s250.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-17/preflight-create-p1.json"
+        },
+        {
+          "label": "Gate 3 (fix round)",
+          "path": "research/gate-tests/2026-12-17-s250-gate3-r2.json"
+        },
+        {
+          "label": "Zone sheet",
+          "path": "runlog/2026-12-17/2026-12-17-s250-fast-ride-zones.png"
+        },
+        {
+          "label": "Funnel 2026-12-16",
+          "path": "funnel/custom-2026-12-16_2026-12-16.json"
+        }
+      ]
+    }
+  ]
+}

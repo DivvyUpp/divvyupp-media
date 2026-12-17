@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend I usually split rides with",
+    "message": "Apparently seeing a $38 ride makes people more likely to pick the $12 one. Honestly, same."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend I usually split Lyfts with",
+    "message": "Lol the $38 option would make me pick the $12 ride too."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "The friend I usually split rides with",
+   "message": "Apparently seeing a $38 ride makes people more likely to pick the $12 one. Honestly, same."
+  },
+  {
+   "to": "The friend I usually split Lyfts with",
+   "message": "Lol the $38 option would make me pick the $12 ride too."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

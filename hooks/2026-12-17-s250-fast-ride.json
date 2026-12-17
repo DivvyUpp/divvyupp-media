@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-17-s250-fast-ride",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "menus and tiers (anti-compromise effect)",
+ "note": "Study Reel S250. Gennaioli, N., List, J. A., Rodemeier, M. & Sun, G. (Nov 2026). Irregular Demand: The Anti-Compromise Effect in the Field. NBER Working Paper 36013 (read in full as the co-author's posted PDF). Natural field experiment with Lyft, Nov 5 2020 - Jan 20 2021, 7,242,942 riders randomized, 47,616,543 sessions. Control saw Wait & Save and Standard; treated riders also saw Fast Pass at a Low/Medium/High markup. Table 1 (first session, 6,587,607 riders): Wait & Save baseline 10.7%; +0.2 pts (Medium) and +0.3 pts (High), none at Low; Standard -2.4/-1.8/-1.4 pts (Fast Pass took 2.5/1.5/1.0 pts); no ride baseline 40.6%, up 0.1-0.2 pts. Authors: 'the premium tier did not move riders up the menu: it moved them down'; larger at higher Fast Pass prices and across later sessions. Small effect; working paper; pandemic winter. Never claim the premium tier made people spend less overall. Maya, Jo, the $12/$19/$38 prices and their choices are illustrative. 'Check the top price first, then ask if the cheapest is enough' is our tip, not the study's.",
+ "scenes": [
+  {
+   "text": "[quick pace] Same ride home. Maya sees twelve or nineteen dollars. Jo sees twelve, nineteen, or thirty-eight. Who books the twelve?"
+  },
+  {
+   "text": "[quick pace] Most guess the thirty-eight makes nineteen look sensible. A Lyft test on seven million riders found the opposite."
+  },
+  {
+   "text": "[quick pace] Maya: \"Just get the nineteen.\" Jo: \"Thirty-eight? Nope. Twelve.\""
+  },
+  {
+   "text": "[quick pace] A few more riders took the cheapest ride, or no ride."
+  },
+  {
+   "text": "[quick pace] Our tip: check the top price first. Is the cheapest enough? Send this to whoever you split rides with."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.82
+ }
+}

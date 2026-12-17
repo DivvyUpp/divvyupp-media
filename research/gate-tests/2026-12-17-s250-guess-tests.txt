@@ -1,0 +1,19 @@
+Blind guess tests, Create 2026-12-17 pass 1, S250 (PLAYBOOK Contrast-pair rule 9). Each reader = one fresh grader-model call (gpt-6.2-sol), no tools, no other context; prompt = the opening + 'It is about a real study and ends with a suggestion. Guess how it ends...'.
+
+Pre-voice, script A-F opening
+Opening: Maya sees two rides home: $12 or $19. Jo sees three: $12, $19, or a fast one for $38. Who books the $12 ride?
+Reader a: Maya is more likely to book the $12 ride. Adding the $38 option makes the $19 ride look like a reasonable middle choice, so Jo is more likely to pick it. Suggestion: Decide how much a faster ride is worth to you before comparing prices, so a pricey option doesn't make you spend more than you intended. Confidence: medium
+Reader b: Maya is more likely to book the $12 ride. The study probably found that adding a $38 express option made the $19 ride feel like a reasonable compromise, even though its price hadn't changed. Suggestion: If you wouldn't actually pay $38 for the faster ride, set it aside and ask whether the $19 ride is worth $7 more than the $12 one. Confidence: medium
+Verdict: actual = the pricier fast ride moved a few more riders DOWN to the cheapest ride (Jo's side) and to no ride (anti-compromise). Both readers guessed the compromise effect (Maya books $12; Jo nudged to the $19 middle), medium -> WRONG -> pass.
+
+Pre-voice, final opening (script G)
+Opening: Maya and Jo split a ride home. Maya's app: $12 or $19. Jo's: $12, $19, or fast for $38. Who books the $12?
+Reader c: Maya is more likely to book the $12 ride. The study likely found that adding a $38 option made the $19 ride feel like a reasonable middle choice, even though the $12 ride was still available. Suggestion: If the $12 ride meets your needs, book it. Compare what you get for the extra $7 rather than judging the $19 ride against the $38 one. Confidence: medium
+Reader d: Maya is more likely to book the $12 ride. The study found that adding a pricey third option made the $19 ride feel like a reasonable middle choice, even though the original fares hadn't changed. Suggestion: Before picking the middle option, ask whether you'd still pay $19 if the $38 ride weren't on the screen. Confidence: medium
+Verdict: actual = the pricier fast ride moved a few more riders DOWN to the cheapest ride (Jo's side) and to no ride (anti-compromise). Both readers guessed the compromise effect (Maya books $12; Jo nudged to the $19 middle), medium -> WRONG -> pass.
+Pre-voice, final opening (script H, voiced)
+Opening: Same ride home. Maya sees $12 or $19. Jo sees $12, $19, or $38. Who books the $12?
+Reader e: Maya is more likely to book the $12 ride. The study likely found that adding a $38 option made the $19 ride feel like a reasonable middle choice, even though the $12 ride hadn’t changed. Suggestion: Decide what you need from the ride and what you’re willing to pay before looking at the full price menu. Confidence: medium
+Reader f: Maya is more likely to book the $12 ride. The study found that adding a $38 option made the $19 ride feel like a reasonable middle choice, even though the $12 ride hadn't changed. Suggestion: Decide what you're willing to pay before looking at the options, and compare what you actually get for the extra $7. Confidence: medium
+Verdict: both guessed the compromise effect (Maya books $12, Jo nudged to $19), medium -> WRONG -> pass.
+

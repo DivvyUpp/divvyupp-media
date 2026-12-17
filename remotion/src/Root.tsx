@@ -1,4 +1,5 @@
 import React from 'react';
+import {S250FastRide, S250FastRideCover, END_S250F} from './S250FastRide';
 import {C21SafeToSpend, C21Cover, END_C21} from './C21SafeToSpend';
 import {X01PayingToFeelBad, X01Cover, END_X01} from './X01PayingToFeelBad';
 import {X02ConstantFixing, X02Cover, END_X02} from './X02ConstantFixing';
@@ -222,4 +223,6 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S204SickYearCover" component={S204SickYearCover} durationInFrames={1} {...V}/>
   <Composition id="C22RollingBudget" component={C22RollingBudget} durationInFrames={END_C22R} {...V}/>
   <Composition id="C22RollingBudgetCover" component={C22RollingBudgetCover} durationInFrames={1} {...V}/>
+  <Composition id="S250FastRide" component={S250FastRide} durationInFrames={END_S250F} {...V}/>
+  <Composition id="S250FastRideCover" component={S250FastRideCover} durationInFrames={1} {...V}/>
 </>);

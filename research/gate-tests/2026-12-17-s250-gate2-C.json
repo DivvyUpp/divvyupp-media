@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 42.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "the friend I usually split Lyfts with",
+    "message": "Us seeing a $38 Lyft and suddenly deciding we can wait."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend I usually split Lyfts with",
+    "message": "Lol, the $38 ride would make me hit $12 too."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend I usually split Lyfts with",
+   "message": "Us seeing a $38 Lyft and suddenly deciding we can wait."
+  },
+  {
+   "to": "The friend I usually split Lyfts with",
+   "message": "Lol, the $38 ride would make me hit $12 too."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "story"
+ ],
+ "instruction": 2.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "the friend I usually split rides home with",
+    "message": "Lol next time we’re staring at Lyft prices after dinner, let’s just get the $12 one."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I usually split rides home with",
+    "message": "Lol that’s us. Is the $12 ride good enough? Yes, go home."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend I usually split rides home with",
+   "message": "Lol next time we’re staring at Lyft prices after dinner, let’s just get the $12 one."
+  },
+  {
+   "to": "My friend I usually split rides home with",
+   "message": "Lol that’s us. Is the $12 ride good enough? Yes, go home."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

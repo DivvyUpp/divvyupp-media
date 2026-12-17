@@ -1,0 +1,211 @@
+{
+ "script": "Maya sees two rides: twelve or nineteen dollars. Jo sees three: twelve, nineteen, or a fast one for thirty-eight. Who books the twelve? You'd guess the thirty-eight makes nineteen look sensible. In a test on seven million Lyft riders, it went the other way. Jo winces at thirty-eight. \"Nope.\" Twelve. A few more riders took the cheapest ride, or no ride. The pricier the fast ride, the bigger the shift. Our tip: check the top price first. Is the cheapest enough? Send this to whoever you split rides with.\n",
+ "plan": "Visual plan (9:16, warm off-white, orange and near-black; flat cartoon characters; a word-timed headline at the top shows each spoken line as it is said):\n0 s: two phones side by side, a cartoon woman under each (Maya left, Jo right), both tired at night. Maya's ride menu: Wait & save $12, Standard $19. Jo's: the same two plus \"Fast $38\". Big orange \"?\" over both phones. Chip: \"same trip · same prices · one extra option\". Label \"ILLUSTRATIVE · REAL STUDY\".\n~5 s: an arrow and a faint \"sensible middle?\" glow lands on $19 on both phones (the guess).\n~8 s: a stamp-free white card drops in: \"Randomized test · 7.2M Lyft riders · 2020-21\". The glow on $19 fades.\n~11 s: Jo's face winces at $38, bubble \"Nope.\", her tap ripple lands on $12.\n~14 s: chart card, two rows to true scale: \"Took the cheapest ride: a bit more\", \"Took no ride: a bit more\", with the label \"small effect\"; a slider \"Fast ride price: low -> high\" and the shift grows as it moves.\n~20 s: tip card \"Our tip, not the study's: 1. Look at the top price first. 2. Is the cheapest enough?\"\n~24 s: share sheet with \"Roommate\" selected, tap on Send; citation small: Gennaioli, List, Rodemeier & Sun, NBER working paper, 2026. Full study in the caption. Loops to frame 0.\n",
+ "judges": {
+  "couple": {
+   "understood_at_2s": "Two tired people are looking at rides for the same trip. Both can pay $12 or $19, but only one sees a $38 option. I can tell I'm supposed to compare their choices, but I don't yet know what I'm guessing.",
+   "changed_by_5s": "The arrow and the faint “sensible middle?” glow land on $19 on both phones. My eye goes straight to $19, but highlighting it on Maya's phone too blurs the prediction: only Jo has a $38 option that can make $19 look cheap.",
+   "scroll_away_s": 17,
+   "spine": {
+    "commit": "0s — Two ride menus and an orange question mark invite me to compare the choices.",
+    "tension": "5s — The $19 glow gives me a prediction to test: does seeing $38 make Jo pick $19?",
+    "reveal": "8s — “It went the other way” gives away the direction; at 11s Jo makes it concrete by tapping $12.",
+    "mirror": "20s — “Is the cheapest enough?” puts me in the conversation we have when we're splitting a ride home."
+   },
+   "unexplained": "The payoff is 3/5. The reversal answers the pricing question, but “Who books the twelve?” sets up a two-person story and only Jo's booking is shown; Maya disappears without making a choice. Jo's wince explains her fictional choice, not why real riders switched or skipped the ride. At 17s I've seen the reversal, and the chart's “a bit more” labels don't give me a concrete enough second payoff to stay.",
+   "dm": {
+    "to": "My partner, who usually taps Standard when we're both tired after dinner.",
+    "message": "Next ride home: let's ask if a shorter wait is worth $7, not whether $19 looks cheap next to $38."
+   },
+   "end_emotion": "If I stay for the last three seconds, mild amusement at the roommate send, but no new surprise.",
+   "sender_look": "Practical rather than stingy: I'm suggesting a way to make the next ride decision together, not blaming my partner for the last fare.",
+   "scores": {
+    "relevance": 4,
+    "scroll_stop": 3,
+    "retention": 4,
+    "payoff": 3,
+    "saveability": 2,
+    "shareability": 4,
+    "originality": 4,
+    "visual": 4
+   },
+   "evidence": {
+    "relevance": "At 0s, the $12 versus $19 menus show a real shared-spending decision we make when we're tired: pay more or wait longer.",
+    "scroll_stop": "At 0s, the extra orange $38 option catches my eye, but the two menus ask me to scan for the difference before I hear “Who books the twelve?”",
+    "retention": "At 5s, the “sensible middle?” glow gives me a specific prediction I want to see tested: Jo will pick $19 after seeing $38.",
+    "payoff": "At 11s, Jo's $12 tap gives me the reversal, but the 14s chart says only “a bit more,” and Maya never books anything.",
+    "saveability": "At 20s, “Is the cheapest enough?” is easy to remember without bookmarking a 29-second video.",
+    "shareability": "At 20s, “Is the cheapest enough?” gives me a useful DM for my partner before our next ride home: decide whether the shorter wait is worth $7.",
+    "originality": "At 8s, “it went the other way” flips the familiar idea that a pricey option makes the middle one more appealing.",
+    "visual": "At 11s, Jo's wince at $38 followed by the tap ripple on $12 makes the reversal visible without needing to read the headline."
+   },
+   "total_100": 69,
+   "fix_one_thing": "Make the opening question “Does adding a $38 ride make people more likely to pick $19?” instead of “Who books the twelve?” That makes the study result the promised payoff and lets Maya serve as the comparison without leaving her story unfinished.",
+   "_model": "gpt-6.2-sol"
+  },
+  "high earner": {
+   "understood_at_2s": "It’s the same ride on two phones: both people can pay $12 or $19, but only Jo sees a $38 option. I get that I’m being asked to compare their choices, not yet why that matters.",
+   "changed_by_5s": "An arrow and a faint “sensible middle?” glow appear on $19 on both phones. The menus haven’t changed; the animation points me toward the expected choice.",
+   "scroll_away_s": 24,
+   "spine": {
+    "commit": "0s — Two people face nearly identical ride menus, with a big question mark over them.",
+    "tension": "~5s — The $19 highlight sets up the prediction that $38 will make $19 feel reasonable.",
+    "reveal": "~8s — “It went the other way”; at ~11s Jo taps $12, and at ~14s the chart shows the aggregate shift was small.",
+    "mirror": "~20s — “Is the cheapest enough?” asks me to make the same call on my next ride."
+   },
+   "unexplained": "“Who books the twelve?” sets up a two-person comparison, but only Jo books on screen; Maya’s choice and what either rider gives up in wait time are left open. Jo’s wince illustrates one possible reaction, but it doesn’t establish why more riders chose the cheapest ride or no ride, or why looking at the top price first would help.",
+   "dm": {
+    "to": "My roommate, who usually books our ride home and picks Standard before asking if I’m in a rush.",
+    "message": "For Saturday: can we check the wait on the $12 ride before we split the $19 one? The $38 option doesn’t make $19 a deal."
+   },
+   "end_emotion": "In the final three seconds, mild indifference: I’ve already gotten the surprise, and watching a demo tap Send adds nothing.",
+   "sender_look": "Practical and a little funny: I’m proposing a cheaper plan for Saturday, not confessing that I’m bad with money.",
+   "scores": {
+    "relevance": 4,
+    "scroll_stop": 3,
+    "retention": 4,
+    "payoff": 3,
+    "saveability": 2,
+    "shareability": 3,
+    "originality": 4,
+    "visual": 4
+   },
+   "evidence": {
+    "relevance": "At 0s, the $12 Wait & Save versus $19 Standard choice nails a small, recurring way I spend extra without deciding whether the convenience is worth it.",
+    "scroll_stop": "At 0–2s, the extra $38 option gives me a real comparison to puzzle over, but two menus, a chip and a study label are a lot to read before I know what’s at stake.",
+    "retention": "“Who books the twelve?” gives me a prediction to test, and the ~5s “sensible middle?” glow makes me want to see whether $19 actually wins.",
+    "payoff": "At ~11–14s, Jo’s $12 tap and the small shift toward the cheapest ride or no ride reward the prediction, but Maya never chooses and the wince doesn’t explain the group result.",
+    "saveability": "At ~20s, “Is the cheapest enough?” is useful in the moment, but the card gives me no way to weigh the wait against the $7 difference, so there’s little to reopen.",
+    "shareability": "The $12-versus-$19 choice gives me a helpful DM to the roommate booking Saturday’s ride, but “Send this to whoever you split rides with” at ~24s doesn’t give me much reason to send it outside that specific situation.",
+    "originality": "“You’d guess the thirty-eight makes nineteen look sensible” followed by “it went the other way” reverses a familiar pricing prediction instead of just telling me to resist an upsell.",
+    "visual": "The ~5s $19 glow followed by the ~11s $12 tap lets me see the prediction and its reversal, though the ~24s share sheet stops helping me discover anything."
+   },
+   "total_100": 66,
+   "fix_one_thing": "Finish the two-person story at ~11s: show Maya tap $19 and Jo tap $12, with the same wait estimates on both menus so I can see what each is choosing, and clearly label those taps as illustrative rather than the study result.",
+   "_model": "gpt-6.2-sol"
+  },
+  "single income": {
+   "understood_at_2s": "Same trip, same $12 and $19 rides, but Jo has a $38 fast option that Maya doesn't. The question mark tells me that extra option is the puzzle.",
+   "changed_by_5s": "An arrow and a faint “sensible middle?” glow land on $19 on both phones. Now there's a prediction I can disagree with: the $38 option makes $19 look reasonable.",
+   "scroll_away_s": 22,
+   "spine": {
+    "commit": "0s: The side-by-side menus and big question mark invite me to guess what one extra price changes.",
+    "tension": "~5s: “Who books the twelve?” and the $19 glow turn the comparison into a prediction.",
+    "reveal": "~11s: Jo winces at $38 and taps $12; at ~14s the chart shows that the real shift toward the cheapest ride or no ride was small.",
+    "mirror": "~20s: “Is the cheapest enough?” turns the choice back on me, but I don't see what I'd give up by picking it."
+   },
+   "unexplained": "At ~5s, “Who books the twelve?” sets up a Maya-versus-Jo answer, but only Jo books on screen. Maya's choice and how either trip ended are missing. Jo's wince shows why she rejects $38, not why she skips $19. The study result shows what changed across riders, not why they made those choices.",
+   "dm": {
+    "to": "nobody",
+    "message": "nobody"
+   },
+   "end_emotion": "Mild anticlimax: I was curious about the price reversal, but the last three seconds are a Send prompt for a tip I wouldn't use.",
+   "sender_look": "I'd look like I was telling my partner to pick the cheap ride, without helping us decide when paying more is worth it.",
+   "scores": {
+    "relevance": 3,
+    "scroll_stop": 3,
+    "retention": 4,
+    "payoff": 3,
+    "saveability": 2,
+    "shareability": 2,
+    "originality": 4,
+    "visual": 4
+   },
+   "evidence": {
+    "relevance": "At 0s, $12 versus $19 is a real spending choice I'd make on one income, but the Reel doesn't show whether the cheaper ride works for my evening.",
+    "scroll_stop": "At 0s, the $38 option beside two otherwise identical menus is enough to make me glance, but I don't get the concrete challenge, “Who books the twelve?”, until around 5s.",
+    "retention": "At ~5s, the “sensible middle?” glow gives me a specific prediction to test: will the extra $38 option push Jo toward $19 instead of $12?",
+    "payoff": "At ~11–14s, Jo's $12 tap and the “small effect” chart deliver a real reversal, but I never see what Maya books after being asked to compare them.",
+    "saveability": "At ~20s, “Look at the top price first” is easy to remember, but the card gives me no way to weigh the extra wait against the $7 savings.",
+    "shareability": "At ~24s, the “Roommate” share sheet names a plausible recipient, but the Reel gives me no useful way to settle our next $12-versus-$19 disagreement.",
+    "originality": "At ~14s, I learn that the extra expensive option nudged a few more riders toward the cheapest ride or no ride, the opposite of the middle-price prediction.",
+    "visual": "From ~5s to ~11s, the $19 glow fades and Jo's tap lands on $12, so I can see the prediction lose without having to read the chart first."
+   },
+   "total_100": 60,
+   "fix_one_thing": "Replace the generic tip card with the end of the illustrative story: show what both women book, why, and what the $7 difference actually buys in wait time, so I can use the comparison the next time my partner and I split a ride.",
+   "_model": "gpt-6.2-sol"
+  },
+  "parent": {
+   "understood_at_2s": "Same trip, same $12 and $19 rides. Jo also gets a $38 option. I'd stop to see whether just adding that expensive ride changes what she picks.",
+   "changed_by_5s": "An arrow and a faint “sensible middle?” glow point to $19 on both phones. I see the prediction, but highlighting Maya’s $19 too blurs the comparison: she never saw $38.",
+   "scroll_away_s": 24,
+   "spine": {
+    "commit": "0s — Two menus for the same trip, with one conspicuously expensive extra option.",
+    "tension": "~5s — $19 lights up as the supposedly sensible choice; I want to see whether Jo actually picks it.",
+    "reveal": "~11s — Jo says “Nope” to $38 and taps $12; at ~14s the chart shows the small shift in the study.",
+    "mirror": "~20s — “Is the cheapest enough?” gives me a question I can use the next time I book."
+   },
+   "unexplained": "“Who books the twelve?” sets up a two-person comparison, but only Jo books anything. Maya’s side is left unfinished, and the chart doesn’t show the two groups’ booking rates side by side. Jo’s wince makes the reversal feel plausible, but it’s an illustration, not proof of why riders changed their choices.",
+   "dm": {
+    "to": "My partner, when we’re booking a ride home from a sitter night",
+    "message": "For the ride home Saturday: before we tap Standard, let's check if Wait & Save still gets us back before the sitter has to leave."
+   },
+   "end_emotion": "Mild satisfaction at the reversal, then impatience in the last three seconds: I already know what I’d do with the tip, and now I’m watching a fake Send tap.",
+   "sender_look": "Practical and considerate: I’m looking for a way to save on our ride without making the sitter stay late.",
+   "scores": {
+    "relevance": 4,
+    "scroll_stop": 4,
+    "retention": 4,
+    "payoff": 3,
+    "saveability": 2,
+    "shareability": 4,
+    "originality": 4,
+    "visual": 4
+   },
+   "evidence": {
+    "relevance": "At 0s, the $12 Wait & Save and $19 Standard options put a real budget-versus-time decision on screen.",
+    "scroll_stop": "At 0s, the extra $38 option on just one of two otherwise matching menus makes me wonder whether it can change the choice without changing the cheaper fares.",
+    "retention": "At ~5s, the “sensible middle?” glow gives me a prediction I can test by watching for Jo’s tap.",
+    "payoff": "At ~11s Jo taps $12 and at ~14s the chart shows a small shift toward the cheapest ride or no ride, but the Reel never closes Maya’s side of “Who books the twelve?”",
+    "saveability": "At ~20s, “Is the cheapest enough?” is useful, but it’s short enough to remember without reopening the Reel.",
+    "shareability": "The ~20s prompt gives me a reason to send this to my partner before a sitter-night ride: check the cheaper pickup estimate against when we need to be home.",
+    "originality": "At ~14s, the surprising result is that making the fast ride pricier nudges more people toward the cheapest ride or no ride, not toward the middle.",
+    "visual": "The ~11s tap ripple makes the reversal legible without sound, though the ~5s glow on both phones muddies which menu is supposed to make $19 look sensible."
+   },
+   "total_100": 72,
+   "fix_one_thing": "Finish the comparison on the two phones: after Jo taps $12, show the study’s cheapest-ride booking rate for each menu side by side, if the paper reports both rates, rather than inventing a choice for Maya.",
+   "_model": "gpt-6.2-sol"
+  },
+  "early career": {
+   "understood_at_2s": "Same trip, two phones: both show $12 and $19, but only Jo sees a $38 fast ride. I stop to see whether that extra option changes what she picks.",
+   "changed_by_5s": "An arrow and a faint “sensible middle?” glow land on $19 on both phones. I get the prediction for Jo, but $19 isn't the middle of anything on Maya's two-option screen.",
+   "scroll_away_s": 20,
+   "spine": {
+    "commit": "0s — The two menus differ by one $38 option, and the question mark turns that difference into a choice I can predict.",
+    "tension": "~5s — The $19 glow makes the prediction concrete: will $38 make $19 feel sensible?",
+    "reveal": "~8s — “It went the other way” flips the prediction; Jo taps $12 at ~11s, and the ~14s card tells me a few more riders chose the cheapest ride or no ride.",
+    "mirror": "~20s — “Is the cheapest enough?” puts me back in my own ride app, but it doesn't give me a new way to decide."
+   },
+   "unexplained": "“Who books the twelve?” sets up a two-person result, but only Jo books anything on screen; Maya's side of the story never closes. Jo's “Nope” shows why she rejects $38, not why seeing $38 would make her choose $12 over $19. The study result tells me what shifted, not what caused that reaction in riders' heads.",
+   "dm": {
+    "to": "My roommate, who splits the Lyft home with me after a night out.",
+    "message": "Next time we split a Lyft: if the app offers a $38 fast ride, let's check whether the $12 wait actually works before we call $19 the sensible option."
+   },
+   "end_emotion": "Mild letdown: the reversal surprised me, but the last three seconds are a staged Send tap rather than a sharper takeaway.",
+   "sender_look": "Practical and considerate: I'm suggesting a cheaper shared ride without assuming my roommate is always willing to wait.",
+   "scores": {
+    "relevance": 4,
+    "scroll_stop": 4,
+    "retention": 4,
+    "payoff": 3,
+    "saveability": 1,
+    "shareability": 3,
+    "originality": 4,
+    "visual": 3
+   },
+   "evidence": {
+    "relevance": "At 0s, the $12 Wait & Save, $19 Standard, and $38 Fast menu puts a real time-versus-money decision on screen.",
+    "scroll_stop": "At 0s, two nearly identical menus and one conspicuous $38 difference give me a specific puzzle before I need to know either character.",
+    "retention": "At ~5s, the “sensible middle?” glow gives me a prediction to test, so I want to see which price actually wins.",
+    "payoff": "At ~14s, “a bit more” answers the study question directionally, but the promised side-by-side story never shows what Maya picks.",
+    "saveability": "At ~20s, “Look at the top price first” and “Is the cheapest enough?” are easy to remember but offer no decision rule I'd reopen the Reel to use.",
+    "shareability": "At ~24s, the roommate share sheet fits a real recipient because the $12-versus-$19 choice gives us something concrete to agree on before our next shared ride.",
+    "originality": "At ~14s, the finding that an expensive fast option nudged some riders toward the cheapest ride or no ride reverses the middle-option prediction.",
+    "visual": "At ~5s, highlighting $19 on both phones muddies the comparison because it's the middle option only on Jo's screen."
+   },
+   "total_100": 66,
+   "fix_one_thing": "Replace the generic tip and staged send with a side-by-side ending: return to both phones and show how often riders picked $12 with versus without the fast option, using the study's actual figures rather than inventing a choice for Maya.",
+   "_model": "gpt-6.2-sol"
+  }
+ }
+}
