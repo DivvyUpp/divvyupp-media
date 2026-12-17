@@ -36,6 +36,37 @@
           "path": "funnel/custom-2026-12-16_2026-12-16.json"
         }
       ]
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-17T12:21:00-05:00",
+      "finished_at": "2026-12-17T13:20:00-05:00",
+      "status": "partial",
+      "trigger": "scheduled",
+      "summary": "Built S255 (non-compete: most took the rival's job anyway until one reminder email) in Remotion, 29.97 s: Gate 2 58.5, Gate 3 68.0, blind guesses wrong, beat S10 2-0. The fresh house-rules check failed twice on small fixes, so it is not queued; the corrected video went to Srini as his call.",
+      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected.",
+      "outputs": [
+        {
+          "label": "Hypothesis card",
+          "path": "hypotheses/2026-12-17.md"
+        },
+        {
+          "label": "S255 card",
+          "path": "hypotheses/2026-12-17-s255.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-17/preflight-create-p2.json"
+        },
+        {
+          "label": "Gate 3 (fix round)",
+          "path": "research/gate-tests/2026-12-17-s255-gate3-r2.json"
+        },
+        {
+          "label": "Zone sheet",
+          "path": "runlog/2026-12-17/2026-12-17-s255-noncompete-zones.png"
+        }
+      ]
     }
   ]
 }

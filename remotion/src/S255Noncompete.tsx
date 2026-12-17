@@ -281,9 +281,9 @@ const End: React.FC = () => {
     <AbsoluteFill>
       <ShareSheet start={S7 + 2} tap={TAP} w={835} title="Search yours for 'non-compete'?" sub="A reminder email cut it in half."
         thumbTop="Page 7" thumbBottom="?" who="Your coworker" whoSub="just signed a new contract" initials="C"/>
-      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1010, textAlign: 'center', fontSize: 30, fontWeight: 700, color: GREY, lineHeight: 1.25,
-        opacity: interpolate(f, [TAP + 4, TAP + 9], [0, 1], CL)}}>Cowgill, Freiberg &amp; Starr 2026<br/>IZA working paper</div>
-      <Center y={1100}><Tag p={sp(f, TAP + 6, soft)} t="Full study in the caption" size={30}/></Center>
+      <div style={{position: 'absolute', left: GRID.l, width: CW, top: 1094, textAlign: 'center', fontSize: 30, fontWeight: 700, color: GREY, lineHeight: 1.25,
+        opacity: interpolate(f, [TAP + 4, TAP + 9], [0, 1], CL)}}>Cowgill, Freiberg &amp; Starr 2026 · IZA working paper</div>
+      <Center y={1140}><Tag p={sp(f, TAP + 6, soft)} t="Full study in the caption" size={30}/></Center>
     </AbsoluteFill>
   );
 };

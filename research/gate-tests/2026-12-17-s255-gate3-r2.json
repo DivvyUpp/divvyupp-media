@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a new contract",
+    "message": "Did yours have a non-compete? The part about how many people backed out after one reminder email surprised me."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My coworker who just signed a new contract",
+    "message": "Remember that contract you just signed? Might be worth doing a quick search for ‘non-compete.’ The bit about the reminder email surprised me."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 68.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My coworker who just signed a new contract",
+   "message": "Did yours have a non-compete? The part about how many people backed out after one reminder email surprised me."
+  },
+  {
+   "to": "My coworker who just signed a new contract",
+   "message": "Remember that contract you just signed? Might be worth doing a quick search for ‘non-compete.’ The bit about the reminder email surprised me."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 2.0
+}
