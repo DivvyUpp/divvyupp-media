@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 28.6,
+ "reads": [
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Wait, what would we actually cut first if one of us took a pay cut?"
+   }
+  },
+  {
+   "story": 0,
+   "turn": 3,
+   "reaction": 0,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Huh, I figured it wouldn't matter whose paycheck took the hit. What would we cut first?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Wait, what would we actually cut first if one of us took a pay cut?"
+  },
+  {
+   "to": "my partner",
+   "message": "Huh, I figured it wouldn't matter whose paycheck took the hit. What would we cut first?"
+  }
+ ],
+ "weakest": [
+  "story",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

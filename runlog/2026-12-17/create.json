@@ -1,72 +1,99 @@
 {
-  "run": "create",
-  "date": "2026-12-17",
-  "attempts": [
+ "run": "create",
+ "date": "2026-12-17",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-17T06:27:30-05:00",
+   "finished_at": "2026-12-17T07:05:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Built S250 (Lyft fast-ride study) in Remotion, 29.7 s: Gate 2 pass, blind guesses all wrong, zones clean, but Gate 3 is borderline (46.5, then 49.1 after the cover fix; bar 50), so it is not queued and went to Srini as 'your call'. No postmortem due; Instagram numbers unavailable (Windsor paused, third day); funnel 2026-12-16 shows no Instagram activity.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+   "outputs": [
     {
-      "pass": 1,
-      "started_at": "2026-12-17T06:27:30-05:00",
-      "finished_at": "2026-12-17T07:05:00-05:00",
-      "status": "partial",
-      "trigger": "scheduled",
-      "summary": "Built S250 (Lyft fast-ride study) in Remotion, 29.7 s: Gate 2 pass, blind guesses all wrong, zones clean, but Gate 3 is borderline (46.5, then 49.1 after the cover fix; bar 50), so it is not queued and went to Srini as 'your call'. No postmortem due; Instagram numbers unavailable (Windsor paused, third day); funnel 2026-12-16 shows no Instagram activity.",
-      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
-      "outputs": [
-        {
-          "label": "Hypothesis card",
-          "path": "hypotheses/2026-12-17.md"
-        },
-        {
-          "label": "S250 card",
-          "path": "hypotheses/2026-12-17-s250.md"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-17/preflight-create-p1.json"
-        },
-        {
-          "label": "Gate 3 (fix round)",
-          "path": "research/gate-tests/2026-12-17-s250-gate3-r2.json"
-        },
-        {
-          "label": "Zone sheet",
-          "path": "runlog/2026-12-17/2026-12-17-s250-fast-ride-zones.png"
-        },
-        {
-          "label": "Funnel 2026-12-16",
-          "path": "funnel/custom-2026-12-16_2026-12-16.json"
-        }
-      ]
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-17.md"
     },
     {
-      "pass": 2,
-      "started_at": "2026-12-17T12:21:00-05:00",
-      "finished_at": "2026-12-17T13:20:00-05:00",
-      "status": "partial",
-      "trigger": "scheduled",
-      "summary": "Built S255 (non-compete: most took the rival's job anyway until one reminder email) in Remotion, 29.97 s: Gate 2 58.5, Gate 3 68.0, blind guesses wrong, beat S10 2-0. The fresh house-rules check failed twice on small fixes, so it is not queued; the corrected video went to Srini as his call.",
-      "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected.",
-      "outputs": [
-        {
-          "label": "Hypothesis card",
-          "path": "hypotheses/2026-12-17.md"
-        },
-        {
-          "label": "S255 card",
-          "path": "hypotheses/2026-12-17-s255.md"
-        },
-        {
-          "label": "Pre-flight",
-          "path": "runlog/2026-12-17/preflight-create-p2.json"
-        },
-        {
-          "label": "Gate 3 (fix round)",
-          "path": "research/gate-tests/2026-12-17-s255-gate3-r2.json"
-        },
-        {
-          "label": "Zone sheet",
-          "path": "runlog/2026-12-17/2026-12-17-s255-noncompete-zones.png"
-        }
-      ]
+     "label": "S250 card",
+     "path": "hypotheses/2026-12-17-s250.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-17/preflight-create-p1.json"
+    },
+    {
+     "label": "Gate 3 (fix round)",
+     "path": "research/gate-tests/2026-12-17-s250-gate3-r2.json"
+    },
+    {
+     "label": "Zone sheet",
+     "path": "runlog/2026-12-17/2026-12-17-s250-fast-ride-zones.png"
+    },
+    {
+     "label": "Funnel 2026-12-16",
+     "path": "funnel/custom-2026-12-16_2026-12-16.json"
     }
-  ]
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-17T12:21:00-05:00",
+   "finished_at": "2026-12-17T13:20:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Built S255 (non-compete: most took the rival's job anyway until one reminder email) in Remotion, 29.97 s: Gate 2 58.5, Gate 3 68.0, blind guesses wrong, beat S10 2-0. The fresh house-rules check failed twice on small fixes, so it is not queued; the corrected video went to Srini as his call.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-17.md"
+    },
+    {
+     "label": "S255 card",
+     "path": "hypotheses/2026-12-17-s255.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-17/preflight-create-p2.json"
+    },
+    {
+     "label": "Gate 3 (fix round)",
+     "path": "research/gate-tests/2026-12-17-s255-gate3-r2.json"
+    },
+    {
+     "label": "Zone sheet",
+     "path": "runlog/2026-12-17/2026-12-17-s255-noncompete-zones.png"
+    }
+   ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-17T16:57:00-05:00",
+   "finished_at": "2026-12-17T17:20:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Tried S260 (same household pay cut, hers vs his): Gate 2 passed at 61.5 after one rewrite, but the binding guess test on the final opening was right and it lost the S10 comparison 0-2, so it was dropped before the voice. Nothing built or queued; S250 and S255 still wait on Srini.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-17.md"
+    },
+    {
+     "label": "S260 card",
+     "path": "hypotheses/2026-12-17-s260.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-17/preflight-create-p3.json"
+    },
+    {
+     "label": "Guess test (final opening)",
+     "path": "research/gate-tests/2026-12-17-s260-guess-prevoice.json"
+    }
+   ]
+  }
+ ]
 }

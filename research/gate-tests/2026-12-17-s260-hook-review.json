@@ -1,0 +1,90 @@
+{
+ "A": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, does it matter whose paycheck shrinks if the household loses the same amount?",
+    "send_to": "My boyfriend"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Would we cut back more if I took the pay cut or if he did?",
+    "send_to": "My boyfriend"
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "Are these two different couples, or did both people in one couple get a pay cut?",
+    "send_to": "No one"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What do I know about either couple that would help me guess?",
+    "send_to": "No one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Does the person who loses income give up their own fun money, or does their partner cut back too?",
+    "send_to": "My friend who keeps a separate fun-money budget from her partner"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What's different about the two couples?",
+    "send_to": "No one"
+   }
+  ]
+ },
+ "B": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does it really matter which of us takes the pay cut if we lose the same amount?",
+    "send_to": "My wife"
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Do they each lose 10% of their own paycheck, or do both households lose the same amount?",
+    "send_to": "No one"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Why would we change our spending if my pay dropped but not if hers did?",
+    "send_to": "My wife"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "What do I know about either couple that would make me guess?",
+    "send_to": "No one"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Does the person who took the pay cut give up their own extras first, or does their spouse?",
+    "send_to": "My wife"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Is this just going to be about which couple had more saved?",
+    "send_to": "No one"
+   }
+  ]
+ },
+ "hooks": [
+  "Same street. Same income. Same pay cut. One house cuts back way more. Whose paycheck was it?",
+  "Two couples lose the same ten percent of their pay. In one house it's her paycheck. In the other, his. Which house tightens up?",
+  "Her pay drops. His pay drops. Same hit to the household. Only one of these couples really changes how they spend.",
+  "Maya and Josh lose ten percent of their income. So do Sam and Leah next door. Guess whose spending actually moves.",
+  "Same household pay cut. Couple one: it's her check. Couple two: his. Who stops buying stuff for themselves?",
+  "Two couples, same income, same pay cut. One of them barely changes a thing. Which one?"
+ ]
+}

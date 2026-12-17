@@ -1,0 +1,14 @@
+{
+ "S260final": {
+  "a": {
+   "guess": "It was the woman\u2019s paycheck. The study found that households cut spending more after a drop in the woman\u2019s earnings than after an equally large drop in the man\u2019s earnings.",
+   "suggestion": "When designing income support, consider whose paycheck took the hit, not just how much income the household lost.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "It was the wife's paycheck. The study found that households cut spending more after a pay cut to the wife than after an equally large cut to the husband.",
+   "suggestion": "When designing income support, consider whose earnings fell, not just how much income the household lost.",
+   "confidence": "low"
+  }
+ }
+}
