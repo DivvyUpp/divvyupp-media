@@ -1,0 +1,92 @@
+[
+ [
+  "S250",
+  "a",
+  {
+   "guess": "Riders like Jo were more likely to choose the standard ride. Adding a faster, pricier option made the standard ride feel like a reasonable middle ground, even though its price hadn\u2019t changed.",
+   "suggestion": "Judge each ride by whether the time saved is worth the extra cost to you, not by whether it looks like the middle option.",
+   "confidence": "medium"
+  }
+ ],
+ [
+  "S250",
+  "b",
+  {
+   "guess": "Jo was more likely than Maya to choose the standard ride. The faster, pricier option made standard look like a reasonable middle ground, even though its price hadn\u2019t changed.",
+   "suggestion": "When checking whether riders are treated fairly, compare the options they\u2019re shown, not just the prices. Different menus can steer riders toward spending more.",
+   "confidence": "medium"
+  }
+ ],
+ [
+  "S251",
+  "a",
+  {
+   "guess": "People whose medical collections fell just below $500 saw their credit scores rise after the debts disappeared from their reports, but the study found little evidence that they gained better access to credit than people just above the cutoff.",
+   "suggestion": "Don't rely on credit-report removal alone to help patients. Pair it with policies that prevent or reduce medical debt in the first place.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S251",
+  "b",
+  {
+   "guess": "People whose medical collections fell just below $500 saw their credit scores rise compared with people whose debts fell just above the cutoff, but the score gains did not clearly translate into better access to credit.",
+   "suggestion": "Keep medical collections off credit reports regardless of the balance, but pair that change with help paying the bills: removing a collection from a report does not erase the debt.",
+   "confidence": "medium"
+  }
+ ],
+ [
+  "S252",
+  "a",
+  {
+   "guess": "The study found that a surprise bonus can feel less rewarding when coworkers are told that only one person received it. The public announcement can create awkwardness and resentment that take some of the pleasure out of the reward.",
+   "suggestion": "Tell employees about individual cash bonuses privately. If you want to recognize someone publicly, praise their work without announcing the payout.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S252",
+  "b",
+  {
+   "guess": "The study found that announcing an individual bonus could make coworkers feel slighted, even though the recipient got the same amount as someone whose bonus was kept private.",
+   "suggestion": "Give individual cash bonuses privately, and explain how bonuses are earned without naming who received one.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S253",
+  "a",
+  {
+   "guess": "The study found that investors who used financial advisors did not earn higher returns after fees than investors who managed their own portfolios.",
+   "suggestion": "Compare the advisor\u2019s total fees and services with the cost of a diversified, low-cost index portfolio before deciding whether ongoing advice is worth paying for.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S253",
+  "b",
+  {
+   "guess": "The study found that retirees who worked with a financial advisor were more likely to have a plan for drawing down their savings and felt more confident their money would last than retirees who invested on their own.",
+   "suggestion": "Even if you prefer picking your own funds, consider a one-time checkup with a fee-only fiduciary advisor to review your retirement withdrawal plan.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S254",
+  "a",
+  {
+   "guess": "The study found that when parents give one adult child more financial help, people tend to expect that child to do more of the caregiving as the parents age, even when the siblings live equally far away.",
+   "suggestion": "Talk openly about the gift and any expectations for future care rather than assuming everyone sees the gift the same way.",
+   "confidence": "low"
+  }
+ ],
+ [
+  "S254",
+  "b",
+  {
+   "guess": "The study found that when adult siblings see their parents\u2019 financial help as favoritism, it can strain the sibling relationship\u2014even if the parents were responding to one child\u2019s greater need.",
+   "suggestion": "Rather than keeping the gift secret, Mom and Dad should tell Sam and explain why they helped Tom.",
+   "confidence": "low"
+  }
+ ]
+]

@@ -1,0 +1,44 @@
+{
+ "run": "research",
+ "date": "2026-12-17",
+ "attempts": [
+  {
+   "started_at": "2026-12-17T05:58:00-05:00",
+   "finished_at": "2026-12-17T06:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Five pitches from 2025-2026 papers: 4 beat the blind readers. One, S250 (Lyft riders shown a pricier option moved down to the cheapest ride), passed Gate 1 and won the S10 preview 2-0, the first since 2026-12-11. No new format reached the proof bar, and the 'who earns more' guessing game has 0 accounts at 3x+.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-17.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-17-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-17-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-17.csv"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-17/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
