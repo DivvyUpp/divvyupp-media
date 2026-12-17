@@ -73,6 +73,40 @@
      "path": "runlog/2026-12-17/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-17T16:27:30-05:00",
+   "finished_at": "2026-12-17T16:55:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Five 2025-2026 couples and household pitches, mostly from the economics job market; 2 beat the blind readers. S260 (the same pay cut cut household spending more when it came from her paycheck) passed Gate 1 with weak points, but the S10 preview split 1-1. No new format bet.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-17-p3.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-17-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-17-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-17/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

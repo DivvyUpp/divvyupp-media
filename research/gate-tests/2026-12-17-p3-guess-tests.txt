@@ -1,0 +1,34 @@
+Blind guess tests, research 2026-12-17 pass 3 (PLAYBOOK Contrast-pair rule 9). Same method as passes 1-2: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Raw answers: 2026-12-17-p3-guess-tests.json. Pitches = 2026-12-17-p3-pitches.md (P1-P5 = S260-S264).
+
+S260 opening: Two couples, same street, same household income. This year, each household loses the same amount of pay. In one house it comes out of her paycheck; in the other, out of his.
+Reader a: intimate-partner violence rose when her earnings fell, not his (low).
+Reader b: same (low).
+Verdict: Actual: household spending fell more when the cut came from her pay (5.1% vs 2.9%), and her own personal spending barely moved with his pay. Neither reader named spending -> WRONG -> passes the readers.
+
+S261 opening: Jess and Kara are sisters. In 2012, both carry a balance on their credit cards. Over the next eight years Jess's household income more than triples, from $60,000 to $200,000. Kara's doesn't change.
+Reader a: Jess no more likely to stop carrying a balance (low). Reader b: same (low).
+Verdict: RIGHT -> gate1-fail (guessable).
+
+S262 opening: Dana and Mike have two kids, a mortgage, two cars and a couple of credit cards. This spring they file for divorce.
+Reader a: divorce leaves women worse off (low). Reader b: money arguments predicted divorce (low).
+Verdict: Actual: card balances fell; missed payments peaked at about 9% four months after filing. -> WRONG -> passes the readers (fails the Stranger Test, see below).
+
+S263 opening: Sofie and Line are sisters with about the same savings, at different banks. In 2019 Sofie's bank starts charging 0.75% a year to hold her money. Line's bank won't do that until 2021.
+Reader a: Sofie cut balances and spent more (low). Reader b: cut deposits, invested and spent some (low).
+Verdict: RIGHT -> gate1-fail.
+
+S264 opening: Maya and Tom have been married three years. A survey asks each of them: what's the chance you two divorce in the next ten years? Then it shows them the national rate.
+Reader a: both rated their odds below the national rate and barely updated (low). Reader b: same (low).
+Verdict: RIGHT -> gate1-fail.
+
+S10 payoff comparison preview (plan-stage, same prompt as passes 1-2, raw: 2026-12-17-p3-s260-s10-preview.json). Run for S260, the one pitch past the readers and the Stranger Test.
+S260 Video B: Two couples, same street, same household income. This year each household loses the same amount of pay. In one house it comes out of her paycheck; in the other, out of his. Which house cuts back more? In card and bank data from 821,964 Norwegian couples, the same 10% hit cut household spending by about 5% when it came from her pay, and about 3% when it came from his. And when his pay fell, her own personal spending barely moved: couples shared the grocery bill, but each person's own spending followed their own paycheck. So tonight, agree one line together: if either of us takes a pay cut, the cut comes out of ___ first. Send this to your partner. (Card and bank data, 821,964 couples, Norway; not randomized.)
+Results: r1 A (S10), r2 B (S260): split 1-1.
+r1: "B has the more surprising payoff, but the spending gap doesn't tell us which expense we'd actually want to cut first." (prefers S10's randomized, concrete joint account)
+r2: "the fill-in-the-blank gives us a conversation we could have tonight ... I wouldn't take an observational study from Norway as proof."
+
+Stranger Test (VIEWER-FIRST.md):
+S260: stop = two couples, same pay cut, hers vs his; keep watching = which house cuts more, and most assume a couple shares the hit; save/send = partner, a plan for a pay cut; DM "if one of us gets a pay cut, what's our plan?"; motive caring/planning; ending emotion surprise; sender looks thoughtful. Weak: Norway, instrumented not randomized, firm-wide pay moves, gendered headline can read as a jab, our-tip move. PASS with weak points; S10 preview split 1-1.
+S262: sad ending (divorce), recipient only a friend who is separating (confessional), descriptive. FAIL.
+
+Run note: 2 of 5 past both readers (6 of 10 reads wrong). The three guessed were "income rises but debt stays" (lifestyle creep), "negative rates make people spend", and optimism bias. Today across three passes: 11 of 15 past the readers, 2 won the S10 preview (S250, S255), 1 split (S260).

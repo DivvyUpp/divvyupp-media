@@ -1,0 +1,62 @@
+{
+ "S260": {
+  "a": {
+   "guess": "The study found that the risk of intimate partner violence rose when the woman lost earnings, but not when the man lost the same amount. The proposed explanation was that her own earnings gave her more options, including the ability to leave an abusive relationship.",
+   "suggestion": "Protect women's access to income they control directly, rather than assuming that support paid to the household will have the same effect.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "The study found that a pay cut increased the risk of intimate partner violence more when it hit her paycheck than when it hit his, even though the household lost the same amount.",
+   "suggestion": "Protect women\u2019s access to income they control, rather than relying on household income alone to identify who needs support.",
+   "confidence": "low"
+  }
+ },
+ "S261": {
+  "a": {
+   "guess": "Jess was no more likely than Kara to stop carrying a credit card balance. The study found that earning more didn't necessarily help households get out of credit card debt.",
+   "suggestion": "Don't wait for a raise to pay down credit card debt. Make a repayment plan now, and earmark part of any future raise for the balance before increasing your spending.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "Despite her much higher income, Jess was no more likely than Kara to stop carrying a credit card balance. Earning more didn't automatically get her out of debt.",
+   "suggestion": "When you get a raise, automatically put some of the extra take-home pay toward your credit card balance before your spending grows.",
+   "confidence": "low"
+  }
+ },
+ "S262": {
+  "a": {
+   "guess": "The study found that divorce tends to leave women worse off financially than men, even when both spouses face new expenses from running separate households.",
+   "suggestion": "Before agreeing to a settlement, make a realistic post-divorce budget and get independent financial advice about how to divide assets and shared debts.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "The study found that frequent arguments about money predicted divorce more strongly than other common disagreements, even after accounting for income and debt.",
+   "suggestion": "Talk openly about debts, spending habits, and financial expectations before marriage, and agree on how to handle shared expenses.",
+   "confidence": "low"
+  }
+ },
+ "S263": {
+  "a": {
+   "guess": "Households like Sofie\u2019s, whose banks introduced negative deposit rates earlier, cut their bank balances and spent more than comparable households like Line\u2019s, whose banks hadn\u2019t started charging yet.",
+   "suggestion": "Central banks could consider negative rates when conventional rate cuts are exhausted: if banks pass them through to depositors, they may stimulate household spending.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "Households like Sofie\u2019s reduced their bank deposits once the charge kicked in, compared with similar households like Line\u2019s that weren\u2019t yet charged. They shifted some of the money into investments and spent some of it.",
+   "suggestion": "Central banks shouldn\u2019t assume that cutting rates below zero will leave household behavior unchanged: if banks pass the cuts on to savers, they can encourage spending as well as a shift into investments.",
+   "confidence": "low"
+  }
+ },
+ "S264": {
+  "a": {
+   "guess": "Both spouses put their own odds of divorce well below the national rate. Seeing that rate did little to change their estimates: they accepted that other couples divorce but still saw their own marriage as an exception.",
+   "suggestion": "Instead of just quoting the national rate, use it to start a conversation about what could strain their own marriage and how they'd handle it.",
+   "confidence": "low"
+  },
+  "b": {
+   "guess": "Both spouses thought their own odds of divorce were lower than the national rate, and seeing that rate did little to change their estimates.",
+   "suggestion": "Ask each other what makes you think your marriage is less likely to end in divorce, and use that conversation to talk about risks you might be overlooking.",
+   "confidence": "low"
+  }
+ }
+}
