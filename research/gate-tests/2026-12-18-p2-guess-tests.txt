@@ -1,0 +1,8 @@
+Blind guess tests, research 2026-12-18 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method as pass 1: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings per pitch (scene; scene + question), as pass 1 proposed. Raw answers: 2026-12-18-p2-guess-tests.json. Pitch: 2026-12-18-p2-pitches.md (P1 = S270).
+
+S270 (P1, free smart thermostat, PG&E RCT). Actual: no statistically or economically significant energy saving; users overrode the schedule 1.699 times a day, mostly toward using more.
+Opening 1: readers a/b: no significant saving, people overrode the schedules (medium; medium). RIGHT (null and mechanism).
+Opening 2 ("Eighteen months later, which house used less energy?"): readers a/b: neither, no significant saving, overrides (medium; medium). RIGHT.
+Verdict: RIGHT on both openings -> gate1-fail (guessable). No S10 preview run (nothing passed the readers).
+
+Run note: 0 of 1 past the readers. The scout found only one pitch that met the recipient-breadth bar and was not already in the bank; the shared-household topics (bill splits, Venmo, joint accounts, gifts, lending, groceries) are mined out across 33 pitch files.

@@ -1,0 +1,38 @@
+[
+ {
+  "guess": "The homes that got free smart thermostats didn\u2019t use significantly less energy than the homes that kept their old thermostats. One likely reason is that people often overrode the energy-saving schedules.",
+  "suggestion": "Before subsidizing smart thermostats as an energy-saving measure, test how people actually use them and base savings estimates on what households do, not what the devices can do in theory.",
+  "confidence": "medium",
+  "id": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two houses on the same street, same size, same summer. The Parks get a smart thermostat installed free: schedules, an app, a little nudge about what the neighbors set. The Riveras keep the beige dial from 1998."
+ },
+ {
+  "guess": "Homes offered a free smart thermostat used about as much energy as homes that kept their old thermostats. Residents often overrode the schedules, so the projected savings didn't materialize.",
+  "suggestion": "Before subsidizing smart thermostats as an energy-saving measure, verify the savings in real homes rather than assuming residents will stick with the programmed settings.",
+  "confidence": "medium",
+  "id": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two houses on the same street, same size, same summer. The Parks get a smart thermostat installed free: schedules, an app, a little nudge about what the neighbors set. The Riveras keep the beige dial from 1998."
+ },
+ {
+  "guess": "Neither had a clear edge. Over 18 months, households given smart thermostats used about as much energy as those that kept their old thermostats. People often overrode the settings that were supposed to save energy.",
+  "suggestion": "Design thermostats around how people actually use them, and verify real-world energy savings before subsidizing widespread installation.",
+  "confidence": "medium",
+  "id": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two houses on the same street, same size, same summer. The Parks get a smart thermostat installed free: schedules, an app, a little nudge about what the neighbors set. The Riveras keep the beige dial from 1998. Eighteen months later, which house used less energy?"
+ },
+ {
+  "guess": "Neither house was a clear winner. Over 18 months, the study found no statistically significant energy savings from installing a smart thermostat. People often overrode the energy-saving settings.",
+  "suggestion": "Design thermostats around how people actually use them, and estimate savings from real-world use rather than assuming households will stick to the programmed schedules.",
+  "confidence": "medium",
+  "id": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two houses on the same street, same size, same summer. The Parks get a smart thermostat installed free: schedules, an app, a little nudge about what the neighbors set. The Riveras keep the beige dial from 1998. Eighteen months later, which house used less energy?"
+ }
+]
