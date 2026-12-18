@@ -1,0 +1,54 @@
+{
+ "S271": {
+  "o1": {
+   "a": {
+    "guess": "The study found that many households stuck with their default electricity plan even when switching could save them money. Who switched depended partly on who noticed and acted on the offer, not just on who stood to save.",
+    "suggestion": "Notify customers when a cheaper comparable plan is available and make switching easy, so savings don't depend on opening a mailer.",
+    "confidence": "low"
+   },
+   "b": {
+    "guess": "The study found that many households stayed on the utility\u2019s default rate even when a cheaper plan was available. Who saved depended partly on who opened the offer and acted on it.",
+    "suggestion": "Make a low-cost plan the default and let customers opt out, rather than requiring them to sign up to get the savings.",
+    "confidence": "low"
+   }
+  },
+  "o2": {
+   "a": {
+    "guess": "The fixed-rate offer beat the utility\u2019s default rate only rarely\u2014my guess is about one time in ten.",
+    "suggestion": "Stick with the utility\u2019s default rate unless you\u2019ve checked the offer\u2019s full cost, including fees, and are willing to pay any premium for a predictable rate.",
+    "confidence": "low"
+   },
+   "b": {
+    "guess": "The 12-month fixed-rate offers rarely beat the utility\u2019s default rate. They mostly paid off when electricity prices rose sharply after signup.",
+    "suggestion": "Stick with the utility\u2019s default rate if your goal is to save money. Choose a fixed rate if predictable bills are worth a possible premium to you.",
+    "confidence": "low"
+   }
+  }
+ },
+ "S272": {
+  "o1": {
+   "a": {
+    "guess": "Households switched to monthly billing used more water than households that stayed on every-other-month billing. The smaller bills may have made water use feel less costly, even though households saw their usage more often.",
+    "suggestion": "If the goal is water conservation, don't assume more frequent bills will help. Keep every-other-month billing or make cumulative usage and costs more visible on monthly bills.",
+    "confidence": "medium"
+   },
+   "b": {
+    "guess": "Households switched to monthly billing used more water than households that stayed on bills every two months. The smaller bills may have made water feel cheaper, even though the rate hadn\u2019t changed.",
+    "suggestion": "If utilities bill monthly, they could show a running two-month total alongside the monthly charge so that a smaller bill isn\u2019t mistaken for lower water costs.",
+    "confidence": "medium"
+   }
+  },
+  "o2": {
+   "a": {
+    "guess": "The Okafors\u2019 household likely used more water. The study found that households switched to monthly billing used more water on average than those that stayed on bimonthly billing.",
+    "suggestion": "If utilities bill monthly, they should show usage and costs over a consistent period so that a smaller bill isn't mistaken for lower water use.",
+    "confidence": "medium"
+   },
+   "b": {
+    "guess": "The Okafors. On average, households switched to monthly billing used more water than those that stayed on bimonthly billing. One possible explanation is that smaller bills made water feel less expensive even though the rate hadn\u2019t changed.",
+    "suggestion": "If the goal is conservation, give households monthly usage updates without switching them to smaller monthly bills.",
+    "confidence": "medium"
+   }
+  }
+ }
+}

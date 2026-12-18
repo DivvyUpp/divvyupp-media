@@ -65,6 +65,40 @@
      "path": "runlog/2026-12-18/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-18T16:28:00-05:00",
+   "finished_at": "2026-12-18T16:43:25-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Searched for a household-bill study not about who pays (electricity, water, rent, insurance): two pitches, both guessed. S271 (72% of Ohio fixed-rate electricity offers cost more than the default) passed the scene but was guessed on the question; S272 (monthly water bills raised use) was guessed on both. No new bet; one pain-language row.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-18-p3.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-18-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-18-p3-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-18/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,13 @@
+Blind guess tests, research 2026-12-18 pass 3 (PLAYBOOK Contrast-pair rule 9). Same method as passes 1 and 2: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings per pitch (scene; scene + question). Raw answers: 2026-12-18-p3-guess-tests.json. Pitches: 2026-12-18-p3-pitches.md (P1 = S271, P2 = S272).
+
+S271 (P1, Ohio retail electricity offers). Actual: 72.1% of 12-month fixed-rate offers cost more than the utility's default rate; pricier ones ~25-30% above, cheaper ones ~5-10% below.
+Opening 1 (scene): readers a/b: many stayed on the default when a cheaper plan was available; savings depended on who opened the offer (low; low). WRONG.
+Opening 2 ("...how often was it the cheaper deal?"): reader a: "rarely, about one time in ten" (low); reader b: "rarely beat the utility's default rate" (low). RIGHT (direction). A right guess at low confidence is a fail.
+Verdict: gate1-fail (guessable on the question opening). Same pattern as S268/S269 in pass 1: the scene passes, the question gives it away.
+
+S272 (P2, monthly vs bimonthly water bills, Durham). Actual: monthly-billed households used 3.5-5% more water.
+Opening 1: readers a/b: monthly-billed house used more, smaller bills made water feel cheaper (medium; medium). RIGHT.
+Opening 2 ("which house was using more water?"): readers a/b: the Okafors (monthly) (medium; medium). RIGHT.
+Verdict: gate1-fail (guessable on both). No S10 preview run (nothing passed the readers).
+
+Run note: 0 of 2 past the readers. Readers now expect the "twist" in any question that sets a deal or a nudge against doing nothing: the more a question hints a reversal, the more they guess the reversal.
