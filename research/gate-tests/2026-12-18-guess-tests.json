@@ -1,0 +1,182 @@
+[
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Lena and Jonas are both 32, both live alone, and both take home about \u20ac1,900 a month. For three years, Lena gets an extra \u20ac1,200 every month, no strings attached. Jonas gets nothing extra. Then Lena's payments stop.",
+  "guess": "The extra \u20ac1,200 a month didn\u2019t make recipients work less than the comparison group. It did improve their mental health and life satisfaction, and many saved some of the money.",
+  "suggestion": "Take unconditional basic income seriously as a policy option and test it at a larger scale, rather than assuming it will discourage people from working.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Lena and Jonas are both 32, both live alone, and both take home about \u20ac1,900 a month. For three years, Lena gets an extra \u20ac1,200 every month, no strings attached. Jonas gets nothing extra. Then Lena's payments stop.",
+  "guess": "In the German basic-income experiment, people who received \u20ac1,200 a month for three years did not work less on average than the control group. They reported better mental health and greater life satisfaction, and saved a substantial share of the money.",
+  "suggestion": "Test unconditional basic income on a larger scale rather than assuming it will make people stop working. The study does not settle what would happen under a permanent nationwide program.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Lena and Jonas are both 32, both live alone, and both take home about \u20ac1,900 a month. For three years, Lena gets an extra \u20ac1,200 every month, no strings attached. Jonas gets nothing extra. Then Lena's payments stop. A year and a half later, which one is happier with their life?",
+  "guess": "Lena. My guess is that the study found that people who received the extra income still reported higher life satisfaction than the control group 18 months after the payments stopped.",
+  "suggestion": "Consider time-limited, unconditional cash payments as a way to improve well-being: the benefits may outlast the payments.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Lena and Jonas are both 32, both live alone, and both take home about \u20ac1,900 a month. For three years, Lena gets an extra \u20ac1,200 every month, no strings attached. Jonas gets nothing extra. Then Lena's payments stop. A year and a half later, which one is happier with their life?",
+  "guess": "Lena. My guess is that recipients still reported higher life satisfaction than the comparison group 18 months after the payments stopped.",
+  "suggestion": "Consider time-limited, no-strings-attached cash payments as a way to improve well-being, since the benefits may outlast the payments.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Marcus and Dev are Navy sailors, both at 15 years in. Each has to choose: take $30,000 now and a smaller pension later, or skip the cash and keep the bigger pension. On Marcus's ship, lots of the senior sailors took the $30,000. On Dev's ship, almost none did.",
+  "guess": "Marcus was more likely than Dev to take the $30,000. The study found a peer effect: sailors were more likely to choose the cash and accept a smaller pension when more senior sailors on their ship had made that choice.",
+  "suggestion": "Give sailors a clear comparison of what each option is worth over time, and involve trusted senior sailors in explaining the trade-off so that shipmates\u2019 choices don\u2019t substitute for doing the math.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Marcus and Dev are Navy sailors, both at 15 years in. Each has to choose: take $30,000 now and a smaller pension later, or skip the cash and keep the bigger pension. On Marcus's ship, lots of the senior sailors took the $30,000. On Dev's ship, almost none did.",
+  "guess": "Sailors were more likely to take the $30,000 and accept a smaller pension if senior sailors on their ship had made that choice. So Marcus was more likely than Dev to take the cash.",
+  "suggestion": "Give sailors personalized estimates of what the upfront payment would cost them in retirement, and equip trusted senior sailors to explain the trade-off rather than just share what they chose.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Marcus and Dev are Navy sailors, both at 15 years in. Each has to choose: take $30,000 now and a smaller pension later, or skip the cash and keep the bigger pension. On Marcus's ship, lots of the senior sailors took the $30,000. On Dev's ship, almost none did. Which one is more likely to take the $30,000?",
+  "guess": "Marcus is more likely to take the $30,000. The study likely found that sailors were more likely to choose the cash bonus and smaller pension when more senior sailors on their ship had made that choice.",
+  "suggestion": "Give sailors an individualized comparison of the upfront cash and the pension income they'd give up, so they don't have to rely on what their shipmates chose.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Marcus and Dev are Navy sailors, both at 15 years in. Each has to choose: take $30,000 now and a smaller pension later, or skip the cash and keep the bigger pension. On Marcus's ship, lots of the senior sailors took the $30,000. On Dev's ship, almost none did. Which one is more likely to take the $30,000?",
+  "guess": "Marcus. The study found that sailors were more likely to take the $30,000 and accept a smaller pension if senior sailors on their ship had made the same choice.",
+  "suggestion": "Give sailors independent financial counseling before they decide, so they can compare the cash with the long-term value of the pension rather than simply following their shipmates\u2019 lead.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Ana and Bri are roommates, both 24, each with the same small federal student loan. The government hands their loans to different servicers by rotation. Bri's servicer is one whose borrowers end up in default more often.",
+  "guess": "The study found that otherwise similar borrowers were more likely to default if they happened to be assigned to a servicer with a higher default rate. In other words, who serviced the loan mattered, not just how much the borrower owed.",
+  "suggestion": "Use borrower outcomes to hold servicers accountable and route more loans to servicers that do a better job of keeping comparable borrowers out of default.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Ana and Bri are roommates, both 24, each with the same small federal student loan. The government hands their loans to different servicers by rotation. Bri's servicer is one whose borrowers end up in default more often.",
+  "guess": "Borrowers assigned by rotation to some servicers were more likely to default than otherwise similar borrowers assigned to others. That suggests Bri\u2019s higher risk was partly due to who serviced her loan, not just her finances.",
+  "suggestion": "Tie federal servicing contracts to how well servicers help borrowers avoid default, including by helping eligible borrowers enroll in affordable repayment plans.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Ana and Bri are roommates, both 24, each with the same small federal student loan. The government hands their loans to different servicers by rotation. Bri's servicer is one whose borrowers end up in default more often. Six years later, which roommate has the lower credit score?",
+  "guess": "Bri, on average. The study likely found that borrowers assigned to servicers with higher default rates had lower credit scores six years later. That doesn't tell us which individual roommate had the lower score.",
+  "suggestion": "Hold federal loan servicers accountable for avoidable defaults and have them connect struggling borrowers with affordable repayment plans before they fall behind.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Ana and Bri are roommates, both 24, each with the same small federal student loan. The government hands their loans to different servicers by rotation. Bri's servicer is one whose borrowers end up in default more often. Six years later, which roommate has the lower credit score?",
+  "guess": "Bri. My guess is that borrowers assigned to servicers with higher default rates had lower credit scores on average six years later. That doesn't mean Bri necessarily had a lower score than Ana.",
+  "suggestion": "Hold servicers accountable for preventable defaults and have them connect struggling borrowers with income-driven repayment before they fall behind.",
+  "confidence": "low"
+ },
+ {
+  "id": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Kai and Sam got their first credit cards the same month, both with small limits. Six months later, Kai opens a second card at a different bank. Sam sticks with the one card and keeps paying it on time.",
+  "guess": "The study found that opening a second card didn\u2019t necessarily help people who were new to credit build a better score than sticking with one card and paying on time.",
+  "suggestion": "Don\u2019t open a second card just to build credit. Start by paying on time and keeping your balance low relative to your limit.",
+  "confidence": "low"
+ },
+ {
+  "id": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Kai and Sam got their first credit cards the same month, both with small limits. Six months later, Kai opens a second card at a different bank. Sam sticks with the one card and keeps paying it on time.",
+  "guess": "The study found that people who opened a second credit card tended to spend more overall, rather than simply moving purchases from the first card to the second.",
+  "suggestion": "If one card meets your needs, stick with it. If you open a second, set one spending budget across both cards.",
+  "confidence": "low"
+ },
+ {
+  "id": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Kai and Sam got their first credit cards the same month, both with small limits. Six months later, Kai opens a second card at a different bank. Sam sticks with the one card and keeps paying it on time. A year later, whose FIRST card has the bigger credit limit?",
+  "guess": "Kai\u2019s first card ended up with the higher limit. My guess is that the study found that opening a card with a competing bank made the original issuer more likely to raise the limit.",
+  "suggestion": "If you want a higher limit, consider shopping around rather than relying on loyalty alone\u2014but only open a second card if you can manage both without overspending.",
+  "confidence": "low"
+ },
+ {
+  "id": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Kai and Sam got their first credit cards the same month, both with small limits. Six months later, Kai opens a second card at a different bank. Sam sticks with the one card and keeps paying it on time. A year later, whose FIRST card has the bigger credit limit?",
+  "guess": "Kai. My guess is that the study found that people who opened a second card at a different bank tended to get larger credit-limit increases on their first card than people who stuck with one card.",
+  "suggestion": "If you want a higher limit on your first card, consider shopping around for a second card rather than just waiting for an increase. It\u2019s not a guarantee, and it\u2019s not a reason to take on more debt.",
+  "confidence": "low"
+ },
+ {
+  "id": "P5",
+  "opening": 1,
+  "reader": "a",
+  "text": "Priya and Hannah do the same job for the same pay at two companies on the same street. Priya's company has 260 staff, so the law makes it publish its gender pay gap. Hannah's has 240, so it doesn't.",
+  "guess": "The study found that mandatory reporting narrowed the gender pay gap at firms just above the 250-employee threshold compared with similar firms just below it. The gap shrank mainly because men's pay grew more slowly, not because women's pay rose.",
+  "suggestion": "Lower the 250-employee threshold so that smaller employers like Hannah's also have to report their gender pay gaps.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P5",
+  "opening": 1,
+  "reader": "b",
+  "text": "Priya and Hannah do the same job for the same pay at two companies on the same street. Priya's company has 260 staff, so the law makes it publish its gender pay gap. Hannah's has 240, so it doesn't.",
+  "guess": "The study found that mandatory reporting narrowed the gender pay gap at firms just above the 250-employee threshold compared with firms just below it. The gap shrank mainly because men's pay grew more slowly, not because women's pay rose faster.",
+  "suggestion": "Lower the 250-employee threshold so that smaller employers also have to publish their gender pay gaps.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P5",
+  "opening": 2,
+  "reader": "a",
+  "text": "Priya and Hannah do the same job for the same pay at two companies on the same street. Priya's company has 260 staff, so the law makes it publish its gender pay gap. Hannah's has 240, so it doesn't. Which one is more likely to quit, and does quitting get her better-paid work?",
+  "guess": "Priya is more likely to quit, but women who quit after their employer discloses its gender pay gap do not, on average, move into better-paid jobs.",
+  "suggestion": "Pair mandatory reporting with action plans to close pay gaps, rather than relying on employees to find better pay by switching employers.",
+  "confidence": "low"
+ },
+ {
+  "id": "P5",
+  "opening": 2,
+  "reader": "b",
+  "text": "Priya and Hannah do the same job for the same pay at two companies on the same street. Priya's company has 260 staff, so the law makes it publish its gender pay gap. Hannah's has 240, so it doesn't. Which one is more likely to quit, and does quitting get her better-paid work?",
+  "guess": "Priya was more likely to quit, but women who left employers covered by the reporting rule did not, on average, move into better-paid jobs.",
+  "suggestion": "Pair mandatory gender pay gap reporting with action plans to close the gaps, rather than relying on disclosure alone.",
+  "confidence": "low"
+ }
+]

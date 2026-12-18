@@ -1,0 +1,14 @@
+{
+ "video_A": "She pays the rent. He pays the groceries. Couples like them got less happy over two years. Couples given one joint account? Just as happy. They also fought less about money. The researchers think one shared account makes it feel like our money. You don't have to merge everything. Try one shared account, just for shared bills. Send this to your partner. (Randomized study, 230 couples, 2 years.)",
+ "video_B": "Two coworkers, both 15 years in. Each has to choose: take $30,000 now and a smaller pension later, or skip the cash and keep the bigger pension. On Marcus's ship, lots of the senior sailors took the $30,000. On Dev's ship, almost none did. Which one takes the cash? In US Navy records on 76,733 sailors and officers, it went the other way from what you'd expect: the more of a sailor's shipmates had taken the bonus, the less likely he was to take it. And the cash could cost a sailor up to $162,000 in pension later. So before you trade future money for cash now, like a pension buyout or cashing out your 401(k) when you change jobs, ask one person who took that deal years ago: would you do it again? Send this to the coworker weighing a buyout. (US Navy records, 76,733 people; not randomized.)",
+ "answers": [
+  {
+   "prefer": "A",
+   "why": "I'd send A to my partner because it gives us something concrete to try without merging all our finances: one account for shared bills. The two-year randomized study makes me more confident in that suggestion. B has the better twist, but I'd only send it to someone actually weighing a buyout, and I'd want them to run the numbers rather than lean on one person's hindsight."
+  },
+  {
+   "prefer": "A",
+   "why": "I\u2019d send it to my partner because one shared account for shared bills feels like a concrete thing we could try without merging everything. The payoff isn\u2019t that a joint account magically made couples happier; it\u2019s that their happiness held steady and they fought less about money. The randomized study makes that result more persuasive to me than the surprising shipmate pattern in B."
+  }
+ ]
+}

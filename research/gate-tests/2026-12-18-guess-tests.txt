@@ -1,0 +1,38 @@
+Blind guess tests, research 2026-12-18 pass 1 (PLAYBOOK Contrast-pair rule 9). Same method as 2026-12-17: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." New today: each pitch was tested on TWO openings, (1) the scene and (2) the same scene ending in the explicit question a video would ask, because S260 passed on a scene opening at Gate 1 on 2026-12-17 and was then guessed on its question-form final opening in Create. A right guess on either opening fails the pitch. Raw answers: 2026-12-18-guess-tests.json. Pitches: 2026-12-18-pitches.md (P1-P5 = S266-S269).
+
+S265 (P1, basic income, Germany). Actual: the recipient (Lena) is happier, and 91% of the wellbeing gain was still there 18 months after the payments stopped.
+Opening 1: readers a/b: recipients had better mental health and life satisfaction, did not work less (medium; medium). Names the direction.
+Opening 2: readers a/b: "Lena", still higher life satisfaction 18 months on (medium; medium). RIGHT.
+Verdict: RIGHT -> gate1-fail (guessable).
+
+S266 (P2, Navy $30K bonus vs pension). Actual: Dev (few shipmates took it) is MORE likely to take the cash; the more shipmates took the bonus, the less likely a sailor took it (-3.9 points per SD, 16.2% of the 24% take-up).
+Opening 1: readers a/b: Marcus more likely to take the cash (peer effect / social proof) (medium; medium).
+Opening 2: readers a/b: Marcus (medium; medium).
+Verdict: all 4 reads WRONG -> passes the readers.
+
+S267 (P3, student-loan servicer). Actual: the worse servicer raised default odds by 2 points, but credit scores moved by no more than about 2 points either way.
+Opening 1: readers a/b: borrowers at the worse servicer defaulted more (medium; medium) - true part of the paper, not the twist.
+Opening 2: readers a/b: Bri has the lower score on average (medium; low). WRONG (the twist is the null).
+Verdict: passes the readers on the twist (fails the Stranger Test, below).
+
+S268 (P4, second credit card). Actual: Kai's first card got the bigger limit raise (142.6% vs 22.58%).
+Opening 1: readers: second card didn't help the score (low); second card meant more spending (low). Wrong.
+Opening 2: readers a/b: Kai, the original issuer raised the limit when a competing card appeared (low; low). RIGHT.
+Verdict: RIGHT on opening 2 -> gate1-fail (guessable). The scene opening alone would have passed: the S260 lesson holds.
+
+S269 (P5, UK pay-gap publishing). Actual: Priya ~1.4 points (~15%) more likely to leave; 60% of the extra leavers did not move to better-paid work.
+Opening 1: readers a/b: reporting narrowed the gap via slower male pay growth (medium; medium). Wrong topic.
+Opening 2: readers a/b: Priya quits more, and quitting did not get her better pay (low; low). RIGHT.
+Verdict: RIGHT on opening 2 -> gate1-fail (guessable).
+
+S10 payoff comparison preview (plan-stage, same prompt as 2026-12-16/17; raw: 2026-12-18-s266-s10-preview.json). Run for S266, the one pitch past the readers and the Stranger Test.
+Results: r1 A (S10), r2 A (S10): S266 lost 0-2.
+r1: "B has the better twist, but I'd only send it to someone actually weighing a buyout, and I'd want them to run the numbers rather than lean on one person's hindsight."
+r2: "The randomized study makes that result more persuasive to me than the surprising shipmate pattern in B."
+
+Stranger Test (VIEWER-FIRST.md):
+S266: stop = two coworkers, $30,000 now vs a bigger pension, one whose whole crew took the cash; keep watching = everyone expects him to follow the crowd; send = a coworker weighing a buyout or a 401(k) cash-out, DM "apparently when everyone around you takes the cash, you DON'T. ask someone who took it if they'd do it again"; motive helpful; ending emotion surprise; sender looks smart. Weak points: Navy sailors (mostly married men, enlisted), a choice that no longer exists (replaced 2018), quasi-random not randomized, mechanism (peers' regret/information) inferred, numbers read in the authors' Dec 2023 version (journal REStat 2026 403), no effect for officers, the move is our tip, and a pension buyout is a rare moment for a 25-44 viewer (relevance about 3-4). PASS with weak points; lost the S10 preview 0-2 (the recipient is narrow: only someone facing that choice).
+S267: passes the readers on the null, but no money move follows from it (you can't choose your servicer; "check autopay" is generic), off-audience (24-year-olds, ~$2,900 loans, average score 609), and the null is partly mechanical (the servicer moved default only 2 points; the IV estimate is wide). FAIL (no move, relevance).
+S265, S268, S269: guessable (above).
+
+Run note: 2 of 5 past the readers on every opening (S266, S267); 1 passed Gate 1 and lost S10 0-2. Two pitches (S268, S269) passed on the scene opening and were caught only by the question-form opening: testing both openings at Gate 1 would have caught S260 on 2026-12-17 before Create spent a pass on it.

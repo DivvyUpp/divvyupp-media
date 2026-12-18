@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-18",
+ "attempts": [
+  {
+   "started_at": "2026-12-18T05:57:30-05:00",
+   "finished_at": "2026-12-18T06:20:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Five 2025-2026 debt, saving and income pitches, each tested on the scene and the question opening: two that beat the scene were guessed on the question, the S260 failure caught early. S266 (Navy sailors whose shipmates took a $30,000 bonus were less likely to take it) passed Gate 1 but lost the S10 preview 0-2. No new format bet.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-18.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-18-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-18-guess-tests.txt"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-18.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-18/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
