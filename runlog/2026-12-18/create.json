@@ -43,6 +43,25 @@
      "path": "runlog/2026-12-18/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-18T16:48:00-05:00",
+   "finished_at": "2026-12-18T16:43:42-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Nothing built: Research p3 produced no gate1-pass row (S271 electricity offers and S272 water bills were both guessed), S266 stays out, backlog unchanged. S250, S255 and c25b-coffee still wait on Srini.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-18.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-18/preflight-create-p3.json"
+    }
+   ]
   }
  ]
 }
