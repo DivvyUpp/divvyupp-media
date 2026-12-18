@@ -1,0 +1,29 @@
+{
+ "run": "create",
+ "date": "2026-12-18",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-18T06:27:30-05:00",
+   "finished_at": "2026-12-18T06:45:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Nothing built: the only new gate1-pass row, S266 (Navy peers and the $30,000 bonus), already lost the S10 payoff comparison 0-2 and its numbers can't be checked against the closed published article. No postmortem due; Instagram numbers unavailable (Windsor paused, fourth day); funnel 2026-12-17 shows no Instagram activity. S250 and S255 still wait on Srini.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-18.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-18/preflight-create-p1.json"
+    },
+    {
+     "label": "Funnel 2026-12-17",
+     "path": "funnel/custom-2026-12-17_2026-12-17.json"
+    }
+   ]
+  }
+ ]
+}
