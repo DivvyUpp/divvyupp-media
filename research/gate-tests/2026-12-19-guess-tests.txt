@@ -1,0 +1,21 @@
+Blind guess tests, research 2026-12-19 pass 1 (PLAYBOOK Contrast-pair rule 9). Same method as 2026-12-18: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Each pitch was tested on TWO openings, (1) the scene and (2) the same scene ending in the question the video would ask; the scout wrote the question first (proposal from 2026-12-18 p3). A right guess on either opening fails. Raw answers: 2026-12-19-guess-tests.json. Pitches: 2026-12-19-pitches.md (P1-P4 = S274, S275, S276, S273).
+
+S274 (P1, Michelin star lost). Actual: ratings rose after a restaurant lost its star (+0.311); no change after winning one.
+Opening 1: readers a/b: ratings fell after gaining a star and rose after losing one, expectations (medium; medium). RIGHT.
+Opening 2: readers a/b: the one that lost its star (medium; medium). RIGHT.
+Verdict: RIGHT -> gate1-fail (guessable).
+
+S275 (P2, Scotland multi-buy ban). Actual: Scottish alcohol purchases ROSE about 8% vs England and Wales.
+Opening 1: readers a/b: no significant change in total alcohol bought; more trips, less per trip (medium; medium). WRONG.
+Opening 2: readers a/b: no significant change / neither (medium; medium). WRONG.
+Verdict: passes the readers; fails the Stranger Test (no viewer move: a 2011 government ban; alcohol).
+
+S276 (P3, opt-in supermarket flyers). Actual: no meaningful difference in grocery spending (+EUR 0.40/week, CI -0.45 to 1.24).
+Opening 1: readers a/b: the flyer reader (Eva) spends more (low; low). WRONG.
+Opening 2: readers a/b: Eva (low; low). WRONG.
+Verdict: passes the readers; fails the Stranger Test (stakes of cents, the null saves the viewer nothing).
+
+S273 (P4, EUR 300 card and the savings cushion). Actual: no reliable difference by savings (p = 0.453); spending stayed high with 2+ months' income saved; by the before-payday measure the most cash-strapped quarter spent the least.
+Opening 1: readers a/b: Julie (near zero) spends more, Claire saves it (medium; medium). WRONG.
+Opening 2: readers a/b: Julie (medium; medium). WRONG.
+Verdict: all 4 reads WRONG -> passes the readers. Gate 1 pass (weak points). S10 preview (2026-12-19-s273-s10-preview.json): split 1-1.

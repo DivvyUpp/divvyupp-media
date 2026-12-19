@@ -1,0 +1,146 @@
+[
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Priya and Sam book their anniversary dinner at a top-price restaurant that has just won its first Michelin star. Their friends Leah and Tom book the same kind of tasting menu across town, at a place that has just lost its star.",
+  "guess": "Diners tended to rate their meals less favorably after a restaurant gained a Michelin star and more favorably after it lost one. The likely explanation is that the star changed expectations more than it changed the food.",
+  "suggestion": "For a special dinner, try the restaurant that just lost its star rather than the one that just earned its first.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Priya and Sam book their anniversary dinner at a top-price restaurant that has just won its first Michelin star. Their friends Leah and Tom book the same kind of tasting menu across town, at a place that has just lost its star.",
+  "guess": "Diners tended to rate their experience less favorably after a restaurant gained a Michelin star and more favorably after it lost one. The star may have raised expectations faster than the food or service changed.",
+  "suggestion": "For a special dinner, consider the restaurant that just lost its star rather than assuming the newly starred one will be more satisfying.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Priya and Sam book their anniversary dinner at a top-price restaurant that has just won its first Michelin star. Their friends Leah and Tom book the same kind of tasting menu across town, at a place that has just lost its star. Over the next few months, which restaurant's diners start rating it higher?",
+  "guess": "Diners started rating the restaurant that lost its star more highly. The newly starred restaurant faced higher expectations, while the one that lost its star had an easier time exceeding them.",
+  "suggestion": "For a special dinner, consider a restaurant that has just lost a Michelin star rather than one that has just gained its first.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Priya and Sam book their anniversary dinner at a top-price restaurant that has just won its first Michelin star. Their friends Leah and Tom book the same kind of tasting menu across town, at a place that has just lost its star. Over the next few months, which restaurant's diners start rating it higher?",
+  "guess": "The restaurant that lost its star. Diners started rating it higher, while ratings slipped at the restaurant that gained its first star. The likely explanation is that losing a star lowered expectations, while winning one raised the bar.",
+  "suggestion": "For your next special dinner, consider a restaurant that has just lost a Michelin star rather than one that has just won one.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Fiona in Glasgow and her sister Kate in Leeds both pick up wine and beer with the weekly shop, and both used to grab the '3 for \u00a310' deals. In October 2011, Scotland bans those multi-buy deals on alcohol. England doesn't.",
+  "guess": "After the ban, Scottish households did not buy significantly less alcohol overall than households in England. They bought less beer and cider per shopping trip but bought it on more trips.",
+  "suggestion": "Pair the multibuy ban with a policy such as minimum unit pricing, since retailers can replace multibuy deals with discounts on individual items.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Fiona in Glasgow and her sister Kate in Leeds both pick up wine and beer with the weekly shop, and both used to grab the '3 for \u00a310' deals. In October 2011, Scotland bans those multi-buy deals on alcohol. England doesn't.",
+  "guess": "Scottish households did not buy significantly less alcohol overall than households in England and Wales after the ban. They bought less beer and cider per shopping trip, but bought them on more trips.",
+  "suggestion": "A multibuy ban alone may not cut alcohol purchases if shoppers can still get the same discount on a single bottle or pack. Consider broader pricing measures, such as minimum unit pricing.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Fiona in Glasgow and her sister Kate in Leeds both pick up wine and beer with the weekly shop, and both used to grab the '3 for \u00a310' deals. In October 2011, Scotland bans those multi-buy deals on alcohol. England doesn't. Over the next year, which sister's household ends up buying more alcohol than before?",
+  "guess": "The study found no significant change in the total amount of alcohol Scottish households bought relative to households in England and Wales. Scottish shoppers bought beer and cider on more trips but bought less per trip, so the study doesn\u2019t establish that either sister\u2019s household bought more.",
+  "suggestion": "If the goal is to reduce alcohol purchases, consider broader pricing measures, such as minimum unit pricing, rather than banning multi-buy deals alone.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Fiona in Glasgow and her sister Kate in Leeds both pick up wine and beer with the weekly shop, and both used to grab the '3 for \u00a310' deals. In October 2011, Scotland bans those multi-buy deals on alcohol. England doesn't. Over the next year, which sister's household ends up buying more alcohol than before?",
+  "guess": "Neither sister\u2019s household can be singled out. The study found no statistically significant change in total alcohol purchased in Scotland relative to England and Wales. Scottish shoppers bought beer and cider on more trips, but bought less per trip.",
+  "suggestion": "Consider restricting a wider range of price promotions, not just multibuys. Retailers can get around a multibuy ban by offering the same discount on single bottles or cans.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Sanne and her sister Eva each do the weekly grocery shop for their households. Sanne's city stops pushing supermarket flyers through letterboxes unless you ask, and she never asks. Eva's town keeps delivering them, and she leafs through every one before she shops.",
+  "guess": "Shoppers who stopped receiving supermarket flyers spent more on groceries than shoppers who kept reading them, because they missed some of the weekly deals.",
+  "suggestion": "If you no longer get paper flyers, check the weekly offers online before making your shopping list.",
+  "confidence": "low"
+ },
+ {
+  "id": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Sanne and her sister Eva each do the weekly grocery shop for their households. Sanne's city stops pushing supermarket flyers through letterboxes unless you ask, and she never asks. Eva's town keeps delivering them, and she leafs through every one before she shops.",
+  "guess": "My guess is that shoppers like Eva bought more promoted items and spent more overall, even if they saved on individual products.",
+  "suggestion": "Make supermarket flyers opt-in, and if you use them, look for deals on things already on your shopping list.",
+  "confidence": "low"
+ },
+ {
+  "id": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Sanne and her sister Eva each do the weekly grocery shop for their households. Sanne's city stops pushing supermarket flyers through letterboxes unless you ask, and she never asks. Eva's town keeps delivering them, and she leafs through every one before she shops. A year later, which sister is spending more on groceries?",
+  "guess": "Eva. My guess is that shoppers who read supermarket flyers spent more overall: the deals prompted extra purchases that outweighed the savings.",
+  "suggestion": "Make your shopping list before looking at the flyers, and use the deals only for things you already planned to buy.",
+  "confidence": "low"
+ },
+ {
+  "id": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Sanne and her sister Eva each do the weekly grocery shop for their households. Sanne's city stops pushing supermarket flyers through letterboxes unless you ask, and she never asks. Eva's town keeps delivering them, and she leafs through every one before she shops. A year later, which sister is spending more on groceries?",
+  "guess": "Eva is likely spending more. My guess is that the study found that flyers prompted enough extra purchases to outweigh the savings from advertised deals.",
+  "suggestion": "If you want to cut your grocery bill, make your list before looking at flyers and use them only to find deals on things you already planned to buy.",
+  "confidence": "low"
+ },
+ {
+  "id": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Claire and her sister Julie each get a \u20ac300 card from their bank, no strings attached. Claire has more than two months' pay sitting in savings. Julie's account is close to zero by the end of every month.",
+  "guess": "Julie spent more of the \u20ac300 soon after receiving it, while Claire saved more of it. The study found that households with little cash on hand tend to spend more of an unexpected windfall.",
+  "suggestion": "If the goal is to boost spending quickly, target cash payments to households with little readily available savings.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Claire and her sister Julie each get a \u20ac300 card from their bank, no strings attached. Claire has more than two months' pay sitting in savings. Julie's account is close to zero by the end of every month.",
+  "guess": "Julie spent more of the \u20ac300 soon after receiving it, while Claire saved more of it. The study found that people with little cash on hand tend to spend more of an unexpected windfall.",
+  "suggestion": "If the goal is to boost spending quickly, target cash transfers to households with little in liquid savings.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Claire and her sister Julie each get a \u20ac300 card from their bank, no strings attached. Claire has more than two months' pay sitting in savings. Julie's account is close to zero by the end of every month. Over the next month, which sister spends more of the \u20ac300?",
+  "guess": "Julie spends more of the \u20ac300 over the next month. The study found that people with little cash on hand spent a larger share of the windfall than people with a savings cushion.",
+  "suggestion": "If the goal is to boost spending quickly, target stimulus payments to households with little readily available savings.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Claire and her sister Julie each get a \u20ac300 card from their bank, no strings attached. Claire has more than two months' pay sitting in savings. Julie's account is close to zero by the end of every month. Over the next month, which sister spends more of the \u20ac300?",
+  "guess": "Julie spent more of the \u20ac300 over the next month. The study found that people with little cash on hand spent a larger share of an unexpected payment than people with a savings cushion.",
+  "suggestion": "If the goal is to boost spending quickly, target payments to households with little readily available savings rather than relying on income alone.",
+  "confidence": "medium"
+ }
+]
