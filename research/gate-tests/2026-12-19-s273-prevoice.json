@@ -1,0 +1,24 @@
+{
+ "guess_test_final_opening": {
+  "a": {
+   "guess": "The sister who runs out of cash by payday is likely to spend more of the \u20ac300. The study found that people with less cash on hand tend to spend a larger share of a windfall.",
+   "suggestion": "If the goal is to boost spending quickly, target cash payments to households with little readily available savings, not just those with low incomes.",
+   "confidence": "medium"
+  },
+  "b": {
+   "guess": "The sister who reaches payday with nothing left is likely to spend more of the \u20ac300 soon after receiving it. The sister with two months\u2019 pay saved is more likely to save it.",
+   "suggestion": "If the goal is to boost spending quickly, target payments to households with little cash on hand, not just those with low incomes.",
+   "confidence": "medium"
+  }
+ },
+ "s10_comparison_script_A": {
+  "S10_first": {
+   "prefer": "A",
+   "why": "I\u2019d send it to my partner. We could try one account for shared bills without merging everything, and it feels like an easy way to start that conversation."
+  },
+  "S273_first": {
+   "prefer": "B",
+   "why": "I'd send it to my partner. A shared account just for bills feels like something we could actually try without merging all our money."
+  }
+ }
+}

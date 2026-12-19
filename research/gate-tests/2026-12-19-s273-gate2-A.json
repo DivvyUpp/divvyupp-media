@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.9,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol we’d both spend the €300. We’d just have different excuses."
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 1,
+   "instruction": 2,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "Not me thinking I'd save the €300 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Lol we’d both spend the €300. We’d just have different excuses."
+  },
+  {
+   "to": "my sister",
+   "message": "Not me thinking I'd save the €300 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "story",
+  "conflict"
+ ],
+ "instruction": 1.5
+}

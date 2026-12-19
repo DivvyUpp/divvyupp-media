@@ -1,0 +1,116 @@
+{
+ "hr_A.txt": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, does the sister with savings feel more comfortable spending it?",
+    "send_to": "My sister"
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Who are Claire and Julie? This feels like the start of a word problem.",
+    "send_to": ""
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Does the one who hits zero actually manage to keep it for a whole month?",
+    "send_to": "My friend who also rents alone"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "I already feel judged by 'blows it.' Holiday spending isn't automatically a waste.",
+    "send_to": ""
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "I'm already swiping by the time it gets from 915 people to the two sisters.",
+    "send_to": ""
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "Did the broke sister hang onto it? And did the bank track when they used the card or what they bought?",
+    "send_to": "My friend who sends me money Reels"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Okay, rude. But would I keep it, or would it just disappear into my next rent payment?",
+    "send_to": "My sister, with 'don't say a word'"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "You already called one the spender, so 'nobody guesses' sounds like a forced twist.",
+    "send_to": ""
+   }
+  ],
+  "top3": [
+   7,
+   6,
+   3
+  ]
+ },
+ "hr_B.txt": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Is the one with savings actually more likely to spend it because she can afford to?",
+    "send_to": "My wife, if the answer surprises me."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "I don't know Claire or Julie, and it sounds like a word problem.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, does the one with no cushion still have it a month later? Ours would probably be gone by Sunday.",
+    "send_to": "My wife."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "It's the holidays. If it goes to groceries and gifts for the kids, did she really blow it?",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "Why am I hearing about two sisters if they tracked 915 people? Feels like it'll take a while to get to the point.",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What did the bank actually find? And does a gift card count the same as cash?",
+    "send_to": "My brother. We'd probably bet on different sisters."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Would I stash it or use it to cover the stuff we somehow forgot to budget for again?",
+    "send_to": "My wife, with 'Okay, what would we actually do?'"
+   },
+   {
+    "n": 8,
+    "verdict": "SCROLL",
+    "question": "'Something nobody guesses' sounds like clickbait. You already told me one saves and one spends.",
+    "send_to": "No one."
+   }
+  ],
+  "top3": [
+   7,
+   3,
+   6
+  ]
+ }
+}

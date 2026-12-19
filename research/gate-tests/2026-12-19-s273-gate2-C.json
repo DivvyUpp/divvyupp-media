@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 47.2,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "I guessed wrong lol. Which one did you pick?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "I guessed wrong lol. Which one did you pick?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "I guessed wrong lol. Which one did you pick?"
+  },
+  {
+   "to": "my sister",
+   "message": "I guessed wrong lol. Which one did you pick?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

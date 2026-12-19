@@ -1,0 +1,37 @@
+{
+ "run": "create",
+ "date": "2026-12-19",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-19T06:27:30-05:00",
+   "finished_at": "2026-12-19T07:20:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Nothing queued: S273 (savings didn't stop people spending a €300 card) passed Gate 2 (52.9; rewrite 47.2) and every blind guess was wrong, but it lost the S10 payoff comparison 0-2 twice and no cold judge would send it, so it was dropped before the voice. No postmortem due; Instagram numbers unavailable (Windsor paused, fifth day); funnel 2026-12-18 shows no Instagram activity. S250 and S255 still wait on Srini.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-19.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-19/preflight-create-p1.json"
+    },
+    {
+     "label": "Funnel 2026-12-18",
+     "path": "funnel/custom-2026-12-18_2026-12-18.json"
+    },
+    {
+     "label": "S273 Gate 2",
+     "path": "research/gate-tests/2026-12-19-s273-gate2-A.json"
+    },
+    {
+     "label": "S273 S10 comparison",
+     "path": "research/gate-tests/2026-12-19-s273-s10-C.json"
+    }
+   ]
+  }
+ ]
+}
