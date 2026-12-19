@@ -1,0 +1,38 @@
+[
+ {
+  "pitch": "H1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, both home with the kids most of the week, both married to the one who brings in most of the money. This month each opens a credit card in her own name. On the form, Maya writes the household's income. Jess writes only what she earns herself.",
+  "guess": "Applicants like Jess who reported only their personal earnings were less likely to qualify for a credit card or received lower credit limits than applicants like Maya who reported household income they could access.",
+  "suggestion": "If you're 21 or older and a credit card application allows it, include your spouse's income that you can reasonably expect to access, not just what you earn yourself.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "H1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, both home with the kids most of the week, both married to the one who brings in most of the money. This month each opens a credit card in her own name. On the form, Maya writes the household's income. Jess writes only what she earns herself.",
+  "guess": "The study found that stay-at-home spouses who listed only their own earnings were less likely to qualify for a credit card or received lower credit limits than those who listed household income they could access.",
+  "suggestion": "If you're 21 or older and applying for a U.S. credit card, include income you reasonably expect to have access to, including a spouse's income if it's available to you.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "H1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, both home with the kids most of the week, both married to the one who brings in most of the money. This month each opens a credit card in her own name. On the form, Maya writes the household's income. Jess writes only what she earns herself. Two years later, which sister's household is in more trouble with its card bills?",
+  "guess": "Maya\u2019s household was more likely to fall behind on its card bills. My guess is that reporting household income made it easier to get a higher limit without necessarily giving Maya reliable access to the money needed to repay it.",
+  "suggestion": "Card issuers should base credit limits on the income applicants can actually access to pay the bill, rather than assuming all household income is available to them.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "H1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, both home with the kids most of the week, both married to the one who brings in most of the money. This month each opens a credit card in her own name. On the form, Maya writes the household's income. Jess writes only what she earns herself. Two years later, which sister's household is in more trouble with its card bills?",
+  "guess": "Maya\u2019s household. My guess is that reporting household income led to a higher credit limit and that, two years later, households in that group were more likely to fall behind on card payments.",
+  "suggestion": "When setting a credit limit, lenders should ask how much income the applicant can actually use to pay the bill rather than assuming all household income is available.",
+  "confidence": "low"
+ }
+]

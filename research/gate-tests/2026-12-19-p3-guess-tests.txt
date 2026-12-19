@@ -1,0 +1,6 @@
+Blind guess tests, research 2026-12-19 pass 3 (PLAYBOOK Contrast-pair rule 9). Same method as passes 1-2: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings: (1) the scene, (2) the same scene ending in the question the scout wrote first. A right guess on either opening fails. Raw answers: 2026-12-19-p3-guess-tests.json. Pitch: 2026-12-19-p3-pitches.md (H1 = S279).
+
+S279 (H1, Kim 2023 "Credit and the Family"). Actual: listing household income raised the lower earner's limit about $1,506 and her spending $1,685 over two years; household spending rose only $953; late payments did not rise measurably.
+Opening 1: readers a/b: Jess (own pay only) got lower limits or no card; suggestion "include your spouse's income you can reasonably access" (medium; medium): RIGHT on direction and on the move.
+Opening 2: readers a/b: Maya's household falls behind (low; low): wrong.
+Verdict: two RIGHT at medium on opening 1 -> gate1-fail (guessable). The move is the study's own, and readers name it from the scene alone.
