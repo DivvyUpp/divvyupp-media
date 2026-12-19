@@ -40,6 +40,7 @@ def opener_from(responses, seen=None):
 
 
 BODY_IG = {"generated_at": "2026-11-16T10:40:01Z", "timezone": "America/New_York", "source_filter": "instagram", "days": []}
+BODY_DM = {"generated_at": "2026-11-16T10:40:01Z", "timezone": "America/New_York", "source_filter": "instagram_dm", "days": []}
 BODY_ALL = {"generated_at": "2026-11-16T10:40:02Z", "timezone": "America/New_York", "source_filter": None, "days": []}
 ENV = {"FUNNEL_EXPORT_TOKEN": TOKEN}
 MONDAY = dt.date(2026, 11, 16)
@@ -59,13 +60,14 @@ def test_iso_week_filename_at_year_boundary(tmp_path):
 
 def test_success_writes_documented_shape(tmp_path, capsys):
     seen = []
-    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_ALL], seen), sleep=lambda s: None, now=NOW)
+    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_DM, BODY_ALL], seen), sleep=lambda s: None, now=NOW)
     assert rc == 0
     doc = json.loads((tmp_path / "funnel" / "2026-W46.json").read_text())
-    assert set(doc) == {"week", "fetched_at", "from", "to", "instagram", "all_sources"}
+    assert set(doc) == {"week", "fetched_at", "from", "to", "instagram", "instagram_dm", "all_sources"}
     assert doc["week"] == "2026-W46" and doc["from"] == "2026-11-09" and doc["to"] == "2026-11-15"
-    assert doc["instagram"] == BODY_IG and doc["all_sources"] == BODY_ALL
-    assert "source=instagram" in seen[0].full_url and "source" not in seen[1].full_url
+    assert doc["instagram"] == BODY_IG and doc["instagram_dm"] == BODY_DM and doc["all_sources"] == BODY_ALL
+    assert seen[0].full_url.endswith("source=instagram") and "source=instagram_dm" in seen[1].full_url
+    assert "source" not in seen[2].full_url
     assert seen[0].get_header("Authorization") == f"Bearer {TOKEN}"
     out = capsys.readouterr()
     assert TOKEN not in out.out and TOKEN not in out.err
@@ -82,7 +84,7 @@ def test_one_failed_fetch_writes_nothing(tmp_path, capsys, second):
 
 def test_429_honours_retry_after_then_succeeds(tmp_path):
     slept = []
-    responses = [http_error(429, "7"), BODY_IG, BODY_ALL]
+    responses = [http_error(429, "7"), BODY_IG, BODY_DM, BODY_ALL]
     rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from(responses), sleep=slept.append, now=NOW)
     assert rc == 0 and slept == [7.0]
 
@@ -94,20 +96,20 @@ def test_401_is_not_retried(tmp_path):
 
 
 def test_unchanged_content_is_not_rewritten(tmp_path, capsys):
-    ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_ALL]), sleep=lambda s: None, now=NOW)
+    ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_DM, BODY_ALL]), sleep=lambda s: None, now=NOW)
     p = tmp_path / "funnel" / "2026-W46.json"
     before = p.read_text()
     later = NOW + dt.timedelta(hours=1)
     # The API stamps a fresh generated_at on every response; same numbers => unchanged.
     ig2, all2 = dict(BODY_IG, generated_at="2026-11-16T11:40:01Z"), dict(BODY_ALL, generated_at="2026-11-16T11:40:02Z")
-    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([ig2, all2]), sleep=lambda s: None, now=later)
+    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([ig2, BODY_DM, all2]), sleep=lambda s: None, now=later)
     assert rc == 0 and p.read_text() == before
     assert "unchanged" in capsys.readouterr().out
 
 
 def test_custom_range_writes_custom_file(tmp_path):
     env = dict(ENV, FROM_DATE="2026-11-01", TO_DATE="2026-11-03")
-    rc = ff.run(env, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_ALL]), sleep=lambda s: None, now=NOW)
+    rc = ff.run(env, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_DM, BODY_ALL]), sleep=lambda s: None, now=NOW)
     assert rc == 0
     assert os.listdir(tmp_path / "funnel") == ["custom-2026-11-01_2026-11-03.json"]
 
@@ -123,9 +125,9 @@ def test_bad_configuration_fails_without_requests(tmp_path, env):
 
 
 def test_changed_numbers_are_rewritten(tmp_path):
-    ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_ALL]), sleep=lambda s: None, now=NOW)
+    ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_DM, BODY_ALL]), sleep=lambda s: None, now=NOW)
     changed = dict(BODY_IG, days=[{"date": "2026-11-09", "sources": []}])
-    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([changed, BODY_ALL]), sleep=lambda s: None, now=NOW)
+    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([changed, BODY_DM, BODY_ALL]), sleep=lambda s: None, now=NOW)
     assert rc == 0
     assert json.loads((tmp_path / "funnel" / "2026-W46.json").read_text())["instagram"]["days"]
 
@@ -136,3 +138,14 @@ def test_non_json_200_fails_cleanly(tmp_path, capsys):
     rc = ff.run(ENV, str(tmp_path), MONDAY, _open, sleep=lambda s: None, now=NOW)
     assert rc == 1
     assert "not JSON" in capsys.readouterr().err
+
+
+def test_file_from_before_instagram_dm_is_rewritten(tmp_path):
+    # Weekly files written before 2026-11-30 have no instagram_dm key; the next fetch adds it.
+    p = tmp_path / "funnel" / "2026-W46.json"
+    p.parent.mkdir()
+    p.write_text(json.dumps({"week": "2026-W46", "from": "2026-11-09", "to": "2026-11-15",
+                             "instagram": BODY_IG, "all_sources": BODY_ALL}))
+    rc = ff.run(ENV, str(tmp_path), MONDAY, opener_from([BODY_IG, BODY_DM, BODY_ALL]), sleep=lambda s: None, now=NOW)
+    assert rc == 0
+    assert json.loads(p.read_text())["instagram_dm"] == BODY_DM

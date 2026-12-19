@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Fetch last week's DivvyUpp funnel (instagram + all sources) into funnel/.
+"""Fetch last week's DivvyUpp funnel (instagram, instagram_dm + all sources) into funnel/.
+
+`instagram_dm` is the source for links sent in Instagram DMs (engage/PLAN.md):
+the app keeps an unaliased utm_source as its own source, so DM clicks never
+mix with bio-link visits. Total Instagram traffic = instagram + instagram_dm.
 
 Called by .github/workflows/funnel-weekly.yml. Stdlib only.
 
@@ -10,7 +14,7 @@ Env:
 
 Writes funnel/<ISO-year>-W<ISO-week>.json for the default (previous Mon-Sun ET)
 range, or funnel/custom-<from>_<to>.json for a custom range. Nothing is written
-unless BOTH requests return 200. Exit 0 = written or unchanged, 1 = failure.
+unless ALL THREE requests return 200. Exit 0 = written or unchanged, 1 = failure.
 """
 import datetime as dt
 import json
@@ -83,7 +87,7 @@ def comparable(doc):
     """The doc minus timestamps that change on every fetch (ours and the API's),
     so an identical week of numbers is recognised as unchanged."""
     out = {k: v for k, v in doc.items() if k != "fetched_at"}
-    for key in ("instagram", "all_sources"):
+    for key in ("instagram", "instagram_dm", "all_sources"):
         if isinstance(out.get(key), dict):
             out[key] = {k: v for k, v in out[key].items() if k != "generated_at"}
     return out
@@ -108,6 +112,7 @@ def run(env, root, today, opener=urllib.request.urlopen, sleep=time.sleep, now=N
 
     try:
         instagram = fetch(base, token, start, end, "instagram", opener, sleep)
+        instagram_dm = fetch(base, token, start, end, "instagram_dm", opener, sleep)
         all_sources = fetch(base, token, start, end, None, opener, sleep)
     except FetchError as e:
         print(f"funnel fetch failed: {e}; nothing written", file=sys.stderr)
@@ -120,6 +125,7 @@ def run(env, root, today, opener=urllib.request.urlopen, sleep=time.sleep, now=N
         "from": start.isoformat(),
         "to": end.isoformat(),
         "instagram": instagram,
+        "instagram_dm": instagram_dm,
         "all_sources": all_sources,
     }
     path = output_path(root, start, end, custom)
