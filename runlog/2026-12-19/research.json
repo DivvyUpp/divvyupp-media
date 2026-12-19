@@ -8,7 +8,7 @@
    "finished_at": "2026-12-19T06:29:00-05:00",
    "status": "ok",
    "trigger": "scheduled",
-   "summary": "Searched everyday spending studies with a seasonal angle, writing each Reel's question first: 3 of 4 pitches beat the blind readers on both openings. S273 (a French bank RCT: people with two months' pay saved spent a €300 card about as fast as people with none) passed Gate 1 and split the S10 preview 1-1; S275/S276 beat the readers but give no viewer move; S274 was guessed. No new format bet, no new Shorts outliers.",
+   "summary": "Searched everyday spending studies with a seasonal angle, writing each Reel's question first: 3 of 4 pitches beat the blind readers on both openings. S273 (a French bank RCT: people with two months' pay saved spent a \u20ac300 card about as fast as people with none) passed Gate 1 and split the S10 preview 1-1; S275/S276 beat the readers but give no viewer move; S274 was guessed. No new format bet, no new Shorts outliers.",
    "outputs": [
     {
      "label": "Research brief",
@@ -33,6 +33,36 @@
     {
      "label": "Preflight",
      "path": "runlog/2026-12-19/preflight-research-p1.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-19T11:27:40-05:00",
+   "finished_at": "2026-12-19T12:05:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Searched saving and goal studies with a New Year angle. S278 (calling a January savings start 'New Year's' did nothing measurable in a ~6,000-employee randomized trial) beat all 4 blind reads and split the S10 preview 1-1; S277 (start now vs now-or-later) was guessed. No new format bet.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-19-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-19-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-19-p2-guess-tests.txt"
+    },
+    {
+     "label": "S10 preview",
+     "path": "research/gate-tests/2026-12-19-p2-s10-preview.json"
+    },
+    {
+     "label": "Preflight",
+     "path": "runlog/2026-12-19/preflight-research-p2.json"
     }
    ]
   }

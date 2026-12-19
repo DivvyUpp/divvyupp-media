@@ -1,0 +1,11 @@
+Blind guess tests, research 2026-12-19 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method as pass 1: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings per pitch: (1) the scene, (2) the same scene ending in the question the scout wrote first. A right guess on either opening fails. Raw answers: 2026-12-19-p2-guess-tests.json. Pitches: 2026-12-19-p2-pitches.md (P1 = S277, P2 = S278).
+
+S277 (P1, "start now" vs "start now or later"). Actual: the now-or-later letter cut immediate sign-ups by 1.9 points, total sign-ups did not rise, and the eight-month savings rate was 16.5% lower.
+Opening 1: reader a: the now-or-later group was LESS likely to raise contributions (medium): RIGHT. Reader b: the later option got more to commit (medium): wrong.
+Opening 2: readers a/b: Marcus (the now-or-later letter) saved more (medium; medium): wrong.
+Verdict: one RIGHT at medium -> gate1-fail (guessable).
+
+S278 (P2, the same January start labelled "New Year's"). Actual: the "New Year's" label had a point estimate close to zero (no better than "in three months"); pooled fresh-start labels, led by birthdays, raised delayed sign-ups 1.4 points on a 2.6% base.
+Opening 1: readers a/b: the "New Year's" framing raised commitment (high; high): WRONG.
+Opening 2: readers a/b: Priya ("New Year's") follows through more (high; high): WRONG.
+Verdict: all 4 reads WRONG -> passes the readers. Gate 1 pass (weak points). S10 preview (2026-12-19-p2-s10-preview.json): split 1-1 (reader a kept S10: "a shared account just for bills is a concrete idea"; reader b picked S278: "setting up the transfer tonight is a tip they can actually use ... upfront about what didn't work").

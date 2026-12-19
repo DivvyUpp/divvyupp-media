@@ -1,0 +1,74 @@
+[
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same office, same pay. Dana's letter from HR says: raise your retirement saving by 3%, starting now. Marcus gets the same letter, except his says: starting now, or in a few months, your choice.",
+  "guess": "Employees offered the choice to start now or in a few months were less likely to raise their retirement contributions than employees offered only the immediate increase.",
+  "suggestion": "If the goal is to get more employees saving, ask them to start now rather than giving them an easy way to put it off.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same office, same pay. Dana's letter from HR says: raise your retirement saving by 3%, starting now. Marcus gets the same letter, except his says: starting now, or in a few months, your choice.",
+  "guess": "Employees offered a later start were more likely to commit to saving an extra 3 percentage points of pay than employees who had to start immediately.",
+  "suggestion": "Let employees commit now to a contribution increase that takes effect automatically later, ideally when they get their next raise.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same office, same pay. Dana's letter from HR says: raise your retirement saving by 3%, starting now. Marcus gets the same letter, except his says: starting now, or in a few months, your choice. Eight months later, which of them has put more of their pay into savings?",
+  "guess": "Marcus. The option to start later got more employees to commit to the 3-percentage-point increase, and after eight months they had saved more overall than employees offered only an immediate start.",
+  "suggestion": "Let employees commit now to an automatic contribution increase that starts in a few months, while keeping the option to start immediately.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same office, same pay. Dana's letter from HR says: raise your retirement saving by 3%, starting now. Marcus gets the same letter, except his says: starting now, or in a few months, your choice. Eight months later, which of them has put more of their pay into savings?",
+  "guess": "Marcus\u2019s group saved more on average over eight months. Giving people the option to commit now to a later increase boosted saving, especially when the later date was framed as a fresh start.",
+  "suggestion": "Let employees commit today to raising their retirement contributions on a meaningful future date, while keeping the option to start immediately.",
+  "confidence": "medium"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "In October, Priya and Tom both decide to raise their retirement saving by 3%, starting in January. Priya's form says 'starting New Year's'. Tom's says 'starting in three months'. Same date, same 3%.",
+  "guess": "People were more likely to commit to increasing their retirement savings when the start date was framed as a fresh start, like New Year's, rather than as 'in three months,' even though the date was the same.",
+  "suggestion": "When asking people to save more, tie the start date to a meaningful milestone, such as New Year's or a birthday, instead of just saying how far away it is.",
+  "confidence": "high"
+ },
+ {
+  "id": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "In October, Priya and Tom both decide to raise their retirement saving by 3%, starting in January. Priya's form says 'starting New Year's'. Tom's says 'starting in three months'. Same date, same 3%.",
+  "guess": "People were more likely to commit to a future savings increase when the start date was framed as a fresh start, like New Year's, than when the same date was described as 'in three months.'",
+  "suggestion": "When asking people to save more, offer a start date tied to a meaningful milestone, such as New Year's or a birthday, rather than just stating how far away it is.",
+  "confidence": "high"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "In October, Priya and Tom both decide to raise their retirement saving by 3%, starting in January. Priya's form says 'starting New Year's'. Tom's says 'starting in three months'. Same date, same 3%. By spring, which of them is more likely to actually be saving more?",
+  "guess": "Priya. The study found that people were more likely to follow through on a savings increase when the start date was framed as a fresh start, like New Year\u2019s, rather than as the same date described in ordinary calendar terms.",
+  "suggestion": "When you want to save more, schedule the increase to start on a meaningful date, like New Year\u2019s or your birthday.",
+  "confidence": "high"
+ },
+ {
+  "id": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "In October, Priya and Tom both decide to raise their retirement saving by 3%, starting in January. Priya's form says 'starting New Year's'. Tom's says 'starting in three months'. Same date, same 3%. By spring, which of them is more likely to actually be saving more?",
+  "guess": "Priya. The study found that framing the same future date as a fresh start, like New Year\u2019s, made people more likely to increase their retirement contributions than framing it as simply three months away.",
+  "suggestion": "Schedule your savings increase now and tie it to a meaningful fresh start, like New Year\u2019s or your birthday.",
+  "confidence": "high"
+ }
+]
