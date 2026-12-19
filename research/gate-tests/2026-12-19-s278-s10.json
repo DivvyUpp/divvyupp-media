@@ -1,0 +1,22 @@
+{
+ "A_S10_first": {
+  "prefer": "A",
+  "why": "I\u2019d send it to my partner because a shared account just for bills feels like something we could actually try without merging all our money.",
+  "picked": "S10"
+ },
+ "A_S278_first": {
+  "prefer": "B",
+  "why": "I\u2019d send it to my partner because one shared account for bills is a concrete idea we could try without merging all our money.",
+  "picked": "S10"
+ },
+ "B_S10_first": {
+  "prefer": "A",
+  "why": "I\u2019d send it to a couple who split bills. Trying one shared account for shared expenses is a concrete step they can discuss without having to merge everything.",
+  "picked": "S10"
+ },
+ "B_S278_first": {
+  "prefer": "B",
+  "why": "I'd send it to my partner because it gives us a concrete idea to talk about: one shared account for bills without merging everything.",
+  "picked": "S10"
+ }
+}

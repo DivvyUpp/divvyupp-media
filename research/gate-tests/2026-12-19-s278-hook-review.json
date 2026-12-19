@@ -1,0 +1,128 @@
+{
+ "hooks": [
+  "Same 3% raise to savings. Same January start. She calls it her New Year's resolution. He calls it 'in three months.' Who actually follows through?",
+  "Two coworkers sign up to save 3% more starting in January. Hers says 'New Year's.' His says 'in three months.' Who sticks with it?",
+  "You both say 'we'll start saving January 1st.' A trial with 6,000 people tested that exact promise.",
+  "She says 'New Year's, I'm saving more.' He says 'in three months.' Same day. Bet on one.",
+  "91% of people say New Year's is a fresh start. Two coworkers put that to the test with their paycheck.",
+  "Priya circles January 1st. Tom just writes 'in three months.' Same start date, same 3% to savings. Who's still saving by spring?",
+  "Two people promise to save more in January. One calls it New Year's. Watch what that word did.",
+  "Same paycheck, same plan to save more in January. One of them made it a New Year's resolution. By spring, who's actually saving?"
+ ],
+ "reviews": {
+  "A": {
+   "items": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Wait, did they get a raise or are they just saving more?",
+     "send_to": ""
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Does calling it a New Year's goal actually make you stick with it?",
+     "send_to": "My partner"
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "Did people who said they'd start January 1st actually save more, or did they keep putting it off like we do?",
+     "send_to": "My partner"
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Same day to make the promise or same day to start saving?",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "What did they actually do with their paychecks?",
+     "send_to": ""
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Can calling it a New Year's goal really make the difference between still saving in April and giving up?",
+     "send_to": "My partner"
+    },
+    {
+     "n": 7,
+     "verdict": "SCROLL",
+     "question": "What happened besides one person calling it New Year's?",
+     "send_to": ""
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "Do resolutions wear off by spring, or does making it a resolution actually help?",
+     "send_to": "My friend who makes a new budget every January"
+    }
+   ],
+   "best": {
+    "n": 3,
+    "about_at_2s": "A big study tested whether people actually follow through when they say, 'We'll start saving January 1st.'",
+    "send_to": "My partner"
+   }
+  },
+  "B": {
+   "items": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Wait, did they get a 3% raise or are they saving 3% more?",
+     "send_to": ""
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Does calling it New Year's really make you more likely to stick with it?",
+     "send_to": ""
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "Did any of those 6,000 people actually start saving, or did they just keep putting it off like we do?",
+     "send_to": "My wife"
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Same day for what?",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "What did they actually do with their paychecks?",
+     "send_to": ""
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "If we set aside another 3% in January, would we still be doing it by spring?",
+     "send_to": "My wife"
+    },
+    {
+     "n": 7,
+     "verdict": "SCROLL",
+     "question": "Did saying 'New Year's' help or hurt?",
+     "send_to": ""
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "If nothing else changes, does making it a resolution mean there's actually money in savings by spring?",
+     "send_to": "My wife"
+    }
+   ],
+   "best": {
+    "n": 8,
+    "about_at_2s": "Two people with the same paycheck plan to save more in January. The question is whether making it a New Year's resolution helps one of them stick with it.",
+    "send_to": "My wife"
+   }
+  }
+ }
+}

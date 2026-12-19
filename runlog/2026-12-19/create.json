@@ -8,7 +8,7 @@
    "finished_at": "2026-12-19T07:20:00-05:00",
    "status": "partial",
    "trigger": "scheduled",
-   "summary": "Nothing queued: S273 (savings didn't stop people spending a €300 card) passed Gate 2 (52.9; rewrite 47.2) and every blind guess was wrong, but it lost the S10 payoff comparison 0-2 twice and no cold judge would send it, so it was dropped before the voice. No postmortem due; Instagram numbers unavailable (Windsor paused, fifth day); funnel 2026-12-18 shows no Instagram activity. S250 and S255 still wait on Srini.",
+   "summary": "Nothing queued: S273 (savings didn't stop people spending a \u20ac300 card) passed Gate 2 (52.9; rewrite 47.2) and every blind guess was wrong, but it lost the S10 payoff comparison 0-2 twice and no cold judge would send it, so it was dropped before the voice. No postmortem due; Instagram numbers unavailable (Windsor paused, fifth day); funnel 2026-12-18 shows no Instagram activity. S250 and S255 still wait on Srini.",
    "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
    "outputs": [
     {
@@ -30,6 +30,37 @@
     {
      "label": "S273 S10 comparison",
      "path": "research/gate-tests/2026-12-19-s273-s10-C.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-19T12:05:00-05:00",
+   "finished_at": "2026-12-19T12:30:00-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Nothing queued: S278 (calling a January savings start 'New Year's' did nothing measurable) passed Gate 2 (41.5 / 42.9; rewrite 40.0) but lost the S10 payoff comparison 0-2 on all three scripts, so it was dropped before the voice. Instagram numbers still unavailable (Windsor paused); S250 and S255 still wait on Srini.",
+   "blocker": "Metrics pull still blocked: Windsor Free plan allows 1 connected account and 2 are connected. Disconnect YouTube in Windsor or upgrade, then re-run the Metrics pull.",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-19.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-19/preflight-create-p2.json"
+    },
+    {
+     "label": "S278 hook review",
+     "path": "research/gate-tests/2026-12-19-s278-hook-review.json"
+    },
+    {
+     "label": "S278 Gate 2",
+     "path": "research/gate-tests/2026-12-19-s278-gate2-B.json"
+    },
+    {
+     "label": "S278 S10 comparison",
+     "path": "research/gate-tests/2026-12-19-s278-s10-C.json"
     }
    ]
   }
