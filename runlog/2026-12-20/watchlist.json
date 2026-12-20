@@ -1,0 +1,6 @@
+{"run": "watchlist", "date": "2026-12-20", "attempts": [{
+  "started_at": "2026-12-20T05:09:00-05:00", "finished_at": "2026-12-20T05:16:37-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Re-checked all 32 YouTube accounts by handle. Removed Mrs Dow Jones (last 10 Shorts are celebrity/luxury, not household money). Added Michela Allocca (Break Your Budget) and Marissa Lyda (new, from search) to the niche list and Credit Karma (near miss, now 14 Shorts) as a fintech brand. Niche list now 26. 40 topic searches and 39 near-miss look-ups vetted; left-out accounts logged with reasons.",
+  "outputs": [{"label": "Watchlist", "path": "research/watchlist.md"}, {"label": "Watchlist CSV", "path": "research/watchlist.csv"}]
+}]}
