@@ -1,0 +1,11 @@
+Blind guess tests, research 2026-12-20 pass 1 (PLAYBOOK Contrast-pair rule 9). Same method as 2026-12-19: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Each pitch was tested on TWO openings: (1) the scene; (2) the same scene ending in the question the video would ask. A right guess on either opening fails. Raw answers: 2026-12-20-guess-tests.json. Pitches: 2026-12-20-pitches.md (P1 = S280, P2 = S281).
+
+S280 (P1, CV gap: dates + explanation vs years in each role). Actual: years-only CV got about 14.6% more callbacks (+4.8 points on 32.9%); explaining the gap did nothing.
+Opening 1: readers a/b: Jess gets more callbacks; explaining the gap didn't help (high; high). RIGHT.
+Opening 2: readers a/b: Jess (high; high). RIGHT.
+Verdict: RIGHT -> gate1-fail (guessable).
+
+S281 (P2, the "current salary" box). Actual: candidates who left it blank were offered about $7,300 (7.5%) less; recruiters assumed a blank meant bottom-quarter pay.
+Opening 1: readers a/b: Dev gets the higher offer; recruiters assume a blank means lower pay (medium; medium). RIGHT.
+Opening 2: readers a/b: Dev (medium; medium). RIGHT.
+Verdict: RIGHT -> gate1-fail (guessable). The "never name your number first" belief in the opening points readers at the reversal.

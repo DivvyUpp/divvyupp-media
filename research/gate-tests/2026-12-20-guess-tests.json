@@ -1,0 +1,50 @@
+{
+ "P1-opening1-a": {
+  "opening": "Maya and her sister Jess both stepped away from work two and a half years ago to look after their kids. Now they're both sending out CVs. Maya lists her jobs with dates and adds a line: 'Left to care for my children.' Jess deletes the dates and writes how long she did each job: '4 years', '5 years'.",
+  "guess": "Jess\u2019s CV was more likely to get a callback. Listing how long she held each job drew attention to her experience, while explaining the childcare gap did not improve callback rates.",
+  "suggestion": "List how long you held each job instead of giving start and end dates. Employers and job platforms could make this the default CV format.",
+  "confidence": "high"
+ },
+ "P1-opening1-b": {
+  "opening": "Maya and her sister Jess both stepped away from work two and a half years ago to look after their kids. Now they're both sending out CVs. Maya lists her jobs with dates and adds a line: 'Left to care for my children.' Jess deletes the dates and writes how long she did each job: '4 years', '5 years'.",
+  "guess": "Jess\u2019s CV was more likely to get a callback. Applicants who listed how long they\u2019d held each job got about 15% more callbacks than applicants whose CVs showed a career gap. Explaining the gap as time spent caring for children didn\u2019t improve callback rates.",
+  "suggestion": "If you\u2019re returning to work after a career break, list how long you held each job rather than its start and end dates, so recruiters see your experience first.",
+  "confidence": "high"
+ },
+ "P1-opening2-a": {
+  "opening": "Maya and her sister Jess both stepped away from work two and a half years ago to look after their kids. Now they're both sending out CVs. Maya lists her jobs with dates and adds a line: 'Left to care for my children.' Jess deletes the dates and writes how long she did each job: '4 years', '5 years'. Which sister gets more calls back for interviews?",
+  "guess": "Jess gets more interview callbacks. The study found that listing how long applicants held each job worked better than listing employment dates and explaining the childcare gap.",
+  "suggestion": "List the time you spent in each role rather than its start and end dates. Employers can also ask for time in each role instead of dates on application forms.",
+  "confidence": "high"
+ },
+ "P1-opening2-b": {
+  "opening": "Maya and her sister Jess both stepped away from work two and a half years ago to look after their kids. Now they're both sending out CVs. Maya lists her jobs with dates and adds a line: 'Left to care for my children.' Jess deletes the dates and writes how long she did each job: '4 years', '5 years'. Which sister gets more calls back for interviews?",
+  "guess": "Jess gets more interview callbacks. The study found that listing how long applicants held each job worked better than listing dates and explaining that they took time off to care for their children.",
+  "suggestion": "List how long you held each role instead of giving start and end dates, so employers focus on your experience rather than the gap.",
+  "confidence": "high"
+ },
+ "P2-opening1-a": {
+  "opening": "Dev and Sam are engineers on the same team, on the same solid salary. Both apply for the same job at another company. The form asks: 'Current salary?' Dev types it in. Sam leaves it blank, because everyone says never name your number first.",
+  "guess": "Dev got a higher salary offer. Recruiters tended to assume that applicants who left their salary blank earned less than otherwise similar applicants who disclosed a solid salary.",
+  "suggestion": "If your current salary is strong for the role, consider sharing it when asked. Leaving it blank isn't necessarily neutral.",
+  "confidence": "medium"
+ },
+ "P2-opening1-b": {
+  "opening": "Dev and Sam are engineers on the same team, on the same solid salary. Both apply for the same job at another company. The form asks: 'Current salary?' Dev types it in. Sam leaves it blank, because everyone says never name your number first.",
+  "guess": "Dev tended to get a higher salary offer than Sam. Recruiters treated a solid disclosed salary as a positive signal and tended to infer that applicants who left the field blank earned less.",
+  "suggestion": "Don\u2019t treat \u201cnever name a number first\u201d as a blanket rule. If your current pay is strong for the role, disclosing it may help.",
+  "confidence": "medium"
+ },
+ "P2-opening2-a": {
+  "opening": "Dev and Sam are engineers on the same team, on the same solid salary. Both apply for the same job at another company. The form asks: 'Current salary?' Dev types it in. Sam leaves it blank, because everyone says never name your number first. Which of them gets offered the higher salary?",
+  "guess": "Dev gets the higher offer, on average. The study found that recruiters tended to assume applicants who left the salary field blank earned less, so staying silent could lead to a lower offer.",
+  "suggestion": "If your current pay is strong for the role, consider sharing it rather than leaving the field blank. If it\u2019s low, try redirecting the conversation to the role\u2019s pay range.",
+  "confidence": "medium"
+ },
+ "P2-opening2-b": {
+  "opening": "Dev and Sam are engineers on the same team, on the same solid salary. Both apply for the same job at another company. The form asks: 'Current salary?' Dev types it in. Sam leaves it blank, because everyone says never name your number first. Which of them gets offered the higher salary?",
+  "guess": "Dev gets the higher offer. The study found that recruiters tended to interpret a blank salary-history field as a sign that the applicant earned less, so staying silent didn\u2019t necessarily avoid a low anchor.",
+  "suggestion": "Don\u2019t treat \u2018never name a number first\u2019 as a blanket rule. If your current pay is high for the role and you\u2019re comfortable sharing it, disclosing it may help.",
+  "confidence": "medium"
+ }
+}

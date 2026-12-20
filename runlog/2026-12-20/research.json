@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-20",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-20T05:57:44-05:00",
+   "finished_at": "2026-12-20T06:16:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "The year-turn checklist bet (#27) is now proven on Shorts: 4 accounts at 3x+ in the last 90 days, posted Dec 6-17, so the brief proposes building it now rather than Dec 26-29. Two new study pitches on job hunting (S280 CV gap, S281 salary box) were both guessed by the blind readers and marked gate1-fail.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-20.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-20.csv"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-20-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-20-guess-tests.txt"
+    },
+    {
+     "label": "Backlog",
+     "path": "backlog.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-20/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
