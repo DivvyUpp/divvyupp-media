@@ -1,0 +1,132 @@
+{
+ "bet": "backlog #27 Before January 1st",
+ "model": "gpt-6.2-sol",
+ "hooks": [
+  "1. \"Same salary. Same Christmas. Same resolution: save five hundred a month. By January twenty-second, one of them is twelve hundred short. Neither spent more in January.\"",
+  "2. \"Two friends, same paycheck. Both say 2027 is the year they finally save. One writes a resolution. The other does three things before January first.\"",
+  "3. \"She and her sister earn the same. Both start saving on January first. By the twenty-second, one of them has to pull it all back out.\"",
+  "4. \"Same salary. Both promise to save five hundred in January. They spent the holidays exactly the same. Only one of them can.\"",
+  "5. \"Two roommates, same paycheck, same holiday spending. On January first they both start saving. Only one is still saving on the twenty-third.\"",
+  "6. \"He writes 'save more' on New Year's Day. His best friend, same salary, spends ten minutes on December thirtieth. Watch January.\"",
+  "7. \"Same salary, same holidays, same January budget. One of them has twelve hundred dollars due that isn't in it.\"",
+  "8. \"Two best friends both say 'this is my year.' Same pay, same plan to save. By January twenty-second, one of them has already broken it, without buying a thing.\""
+ ],
+ "personas": {
+  "A": "29F renter ~$95K",
+  "B": "36M married two kids ~$150K household"
+ },
+ "A": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, how are you $1,200 short if you didn't spend more? Is there a bill coming that I'm forgetting too?",
+    "send_to": "My friend who also swears January is going to be a reset."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "\u2018Three things before January first\u2019 sounds like another list telling me to set up an automatic transfer.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What hit on the 22nd? I've definitely moved money to savings and then had to move it right back.",
+    "send_to": "My sister, with \u2018this is me every January.\u2019"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "\u2018Only one of them can\u2019 is too vague. I don't know what I'm supposed to be curious about yet.",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "I already know one of them gives up. The 23rd feels weirdly specific without telling me why it matters.",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What did he do in those ten minutes? I have ten minutes, even if I don't have it in me to redo my whole budget.",
+    "send_to": "My friend who keeps saying we'll deal with our budgets after the holidays, if the tip is actually useful."
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "What's the $1,200 bill? Is it one of those annual bills I forget exists until I get the email?",
+    "send_to": "My friend who also lives alone and has to cover every surprise bill herself."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "How do you break a savings plan without buying anything? Did a payment from December finally go through?",
+    "send_to": "Probably no one unless the reveal is good."
+   }
+  ],
+  "top3": [
+   1,
+   7,
+   3
+  ]
+ },
+ "B": {
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Wait, how are they $1,200 short if they didn't spend more? Is there a bill I'm forgetting about too?",
+    "send_to": "My spouse, if it actually explains the gap."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "This sounds like a generic 'three things to do before New Year's' list. I'd assume I've heard them already.",
+    "send_to": "No one."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "What hit three weeks into January that made her pull every dollar back out? That's exactly how saving feels at our house sometimes.",
+    "send_to": "My spouse."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Okay, what else is different? 'Only one of them can' feels like it's withholding the whole story.",
+    "send_to": "No one."
+   },
+   {
+    "n": 5,
+    "verdict": "SCROLL",
+    "question": "The twenty-third is weirdly specific, but I still don't know what happened or why I'd care about these roommates.",
+    "send_to": "No one."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "What can I do in ten minutes before New Year's that would actually make January easier?",
+    "send_to": "My spouse, with 'Want to do this tonight?'"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "What's the $1,200 bill, and is there one like it missing from our budget?",
+    "send_to": "My spouse, with 'Do we have anything like this due in January?'"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "How do you blow the savings plan without buying anything? Does an old bill finally come due?",
+    "send_to": "Maybe my spouse, if the answer isn't just a wording trick."
+   }
+  ],
+  "top3": [
+   7,
+   1,
+   6
+  ]
+ }
+}

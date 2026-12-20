@@ -1,0 +1,37 @@
+{
+ "model": "gpt-6.2-sol",
+ "prompt": "opening line only + \"two people the viewer could know, illustrative example, ends with a suggestion\"; separate fresh call per reader",
+ "planned_reveal": "December's card bill is due in January (about the 22nd), so the friend who 'starts fresh' on January 1 has to pull her savings back out",
+ "reads": {
+  "1. \"Same salary. Same Christmas. Same resolution: save five hundred a month. By January twenty-second, one of them is twelve hundred short. Neither spent more in January.\"": [
+   {
+    "guess": "My guess: one paid for Christmas in December, while the other put $1,200 on a credit card and had to pay the bill in January. Neither bought more in January, but the one who\u2019d already paid for Christmas came out ahead on January\u2019s savings goal. The Reel probably ends by suggesting a holiday savings fund.",
+    "confidence": "medium"
+   },
+   {
+    "guess": "My guess: one paid for Christmas in December, and the other put the same $1,200 on a credit card whose bill came due January 22. The first has $1,200 more room in January\u2019s budget, but neither spent less overall if there was no interest. The Reel probably ends by suggesting a Christmas savings fund so the bill doesn\u2019t derail January\u2019s savings goal.",
+    "confidence": "medium"
+   }
+  ],
+  "3. \"She and her sister earn the same. Both start saving on January first. By the twenty-second, one of them has to pull it all back out.\"": [
+   {
+    "guess": "My guess is that one sister puts too much of her first paycheck into savings and has to pull it back out when a bill comes due on the 22nd. The other sets aside enough for bills first and saves a smaller amount she can actually leave untouched. The second sister comes out ahead, though the opening doesn't say which sister she is. The Reel probably ends by suggesting you start with an amount you can keep saved until your next payday.",
+    "confidence": "low"
+   },
+   {
+    "guess": "My guess is that one sister saves whatever she can on January 1 without leaving enough in checking for a bill due on the 22nd, so she has to pull it all back out. The other sets aside bill money first and saves a smaller amount each payday. The second sister comes out ahead because her savings actually stay saved. The Reel probably ends by suggesting you plan around bill due dates before automating your savings.",
+    "confidence": "low"
+   }
+  ],
+  "7. \"Same salary, same holidays, same January budget. One of them has twelve hundred dollars due that isn't in it.\"": [
+   {
+    "guess": "My guess: one paid for holiday gifts as they went, and the other put $1,200 on a credit card without budgeting for the January bill. The first comes out ahead because their January income isn't already spoken for. The reel probably ends by suggesting a holiday savings fund.",
+    "confidence": "medium"
+   },
+   {
+    "guess": "My guess: one paid for holiday gifts and travel with buy-now-pay-later plans and left the $1,200 in January installments out of the budget. The other saved up and paid upfront, so they come out ahead on January cash flow. The Reel probably ends by suggesting a holiday savings fund or putting installment due dates in the budget before buying.",
+    "confidence": "low"
+   }
+  ]
+ }
+}

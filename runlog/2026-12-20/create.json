@@ -1,0 +1,22 @@
+{
+ "run": "create",
+ "date": "2026-12-20",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-20T06:27:00-05:00",
+   "finished_at": "2026-12-20T06:32:21-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Nothing built: backlog #27 'Before January 1st' (newly proven) was dropped at the guess test. Its best twist (December's card bill falls due in January) was called by all 6 blind readers across three openings, and the backlog's own opening was scrolled by both hook reviewers. No new gate1-pass study row. Instagram numbers unavailable (Windsor paused, sixth day); funnel 2026-12-19 shows no Instagram activity.",
+   "outputs": [
+    {"label": "Hypotheses and drop record", "path": "hypotheses/2026-12-20.md"},
+    {"label": "Hook review", "path": "research/gate-tests/2026-12-20-b27-hook-review.json"},
+    {"label": "Guess test", "path": "research/gate-tests/2026-12-20-b27-guess.json"},
+    {"label": "Pre-flight", "path": "runlog/2026-12-20/preflight-create-p1.json"},
+    {"label": "Funnel 2026-12-19", "path": "funnel/custom-2026-12-19_2026-12-19.json"}
+   ],
+   "reels": []
+  }
+ ]
+}
