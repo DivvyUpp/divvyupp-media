@@ -1,0 +1,74 @@
+[
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters' 16-year-olds both enter the city's summer-jobs lottery. Maya's son gets a spot: seven weeks of paid work and his first real paycheck. Her sister's son gets turned away and spends the summer at home.",
+  "guess": "Teens who won the summer-jobs lottery were less likely to be incarcerated or die in the years that followed, but they didn\u2019t see a lasting boost in earnings.",
+  "suggestion": "Expand access to paid summer jobs for teens, and judge the programs by their effects on safety and well-being as well as on future earnings.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters' 16-year-olds both enter the city's summer-jobs lottery. Maya's son gets a spot: seven weeks of paid work and his first real paycheck. Her sister's son gets turned away and spends the summer at home.",
+  "guess": "Teens who won the summer-jobs lottery were less likely to be incarcerated or die prematurely in the years that followed, but the program did not reliably increase their earnings after the summer.",
+  "suggestion": "Expand access to paid summer jobs for teens, especially in underserved neighborhoods, and judge the programs by more than their effect on future wages.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters' 16-year-olds both enter the city's summer-jobs lottery. Maya's son gets a spot: seven weeks of paid work and his first real paycheck. Her sister's son gets turned away and spends the summer at home. Five years later, which cousin is earning more?",
+  "guess": "Five years later, neither cousin was predictably earning more. The lottery winners earned more during the program summer, but the study found no lasting earnings advantage.",
+  "suggestion": "If the goal is to raise long-term earnings, pair summer jobs with skills training and connections to employers who can offer work after the summer ends.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters' 16-year-olds both enter the city's summer-jobs lottery. Maya's son gets a spot: seven weeks of paid work and his first real paycheck. Her sister's son gets turned away and spends the summer at home. Five years later, which cousin is earning more?",
+  "guess": "Neither cousin is clearly ahead. The lottery winners earned more during the program summer, but five years later they weren\u2019t earning significantly more than the lottery losers.",
+  "suggestion": "Keep summer jobs for the immediate income and work experience they provide. If the goal is to raise long-term earnings, test pairing them with skills training and follow-up job placement.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, each with a 13-year-old. Dana moves money into savings every single month, and her daughter sees her do it. Her sister Jess saves nothing; every paycheck goes out. Both girls get the same pocket money.",
+  "guess": "The study found that teens who saw their parents save regularly were more likely to save some of their own pocket money, even when they received the same amount as other teens.",
+  "suggestion": "Make saving visible: let your child see you set money aside regularly and explain what you're saving for.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, each with a 13-year-old. Dana moves money into savings every single month, and her daughter sees her do it. Her sister Jess saves nothing; every paycheck goes out. Both girls get the same pocket money.",
+  "guess": "The study found that children who saw their parents save regularly were more likely to save some of their own pocket money, even when they received the same amount.",
+  "suggestion": "Let your kids see you save, and tell them what you\u2019re saving for.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, each with a 13-year-old. Dana moves money into savings every single month, and her daughter sees her do it. Her sister Jess saves nothing; every paycheck goes out. Both girls get the same pocket money. Which girl is more likely to be saving some of hers?",
+  "guess": "Dana\u2019s daughter. My guess is that the study found that children who see their parents save regularly are more likely to save some of their own pocket money.",
+  "suggestion": "Make saving visible: let your child see you set money aside and encourage them to save a little of their own money toward a goal they choose.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, each with a 13-year-old. Dana moves money into savings every single month, and her daughter sees her do it. Her sister Jess saves nothing; every paycheck goes out. Both girls get the same pocket money. Which girl is more likely to be saving some of hers?",
+  "guess": "Dana\u2019s daughter is more likely to save some of her pocket money. My guess is that the study found that kids who see their parents save regularly are more likely to save themselves.",
+  "suggestion": "Make saving visible: let your child see you set money aside, explain what you\u2019re saving for, and help them pick a goal for their own pocket money.",
+  "confidence": "medium"
+ }
+]

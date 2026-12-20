@@ -1,0 +1,11 @@
+Blind guess tests, research 2026-12-20 pass 3 (PLAYBOOK Contrast-pair rule 9). Same method as earlier passes: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings: (1) the scene, (2) the same scene ending in a neutral question. A right guess on either opening fails. Raw answers: 2026-12-20-p3-guess-tests.json. Pitches: 2026-12-20-p3-pitches.md (P1 = S284, P2 = S285).
+
+S284 (P1, Gelber, Isen & Kessler 2016, NYC summer-jobs lotteries). Actual: no later earnings gain (about $100 a year less for three years, then no difference), no college effect; lower odds of prison and death.
+Opening 1: a "no lasting earnings boost, less incarceration and death" (medium): RIGHT; b same (medium): RIGHT.
+Opening 2: a "neither ahead, no lasting earnings advantage" (medium): RIGHT; b same (medium): RIGHT.
+Verdict: 4 of 4 RIGHT -> gate1-fail (guessable). The reader knows the study.
+
+S285 (P2, Brown & Taylor 2016, BHPS youth panel). Actual: the parent's own saving had no link to whether the child saved; more pocket money went with LESS chance of saving, part-time-job pay with MORE.
+Opening 1: a "kids who see parents save regularly save more" (medium): WRONG; b same (medium): WRONG.
+Opening 2: a "Dana's daughter" (medium): WRONG; b "Dana's daughter" (medium): WRONG.
+Verdict: 4 of 4 WRONG (all named the direction the paper rules out) -> guess test passed.

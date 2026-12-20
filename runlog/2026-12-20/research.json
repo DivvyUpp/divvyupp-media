@@ -61,6 +61,32 @@
           "path": "runlog/2026-12-20/preflight-research-p2.json"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-20T16:27:00-05:00",
+      "finished_at": "2026-12-20T16:58:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Searched money-and-kids and insurance studies, areas the bank had never touched. S285 (parents' own saving shows no link to whether their kid saves; more pocket money, less saving) fooled all 4 blind reads and is gate1-pass; S284 (NYC summer jobs) was guessed.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-20-p3.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-20-p3-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-20-p3-guess-tests.txt"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        }
+      ]
     }
   ]
 }
