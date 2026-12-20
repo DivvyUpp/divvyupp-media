@@ -1,40 +1,66 @@
 {
- "run": "research",
- "date": "2026-12-20",
- "attempts": [
-  {
-   "pass": 1,
-   "started_at": "2026-12-20T05:57:44-05:00",
-   "finished_at": "2026-12-20T06:16:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "The year-turn checklist bet (#27) is now proven on Shorts: 4 accounts at 3x+ in the last 90 days, posted Dec 6-17, so the brief proposes building it now rather than Dec 26-29. Two new study pitches on job hunting (S280 CV gap, S281 salary box) were both guessed by the blind readers and marked gate1-fail.",
-   "outputs": [
+  "run": "research",
+  "date": "2026-12-20",
+  "attempts": [
     {
-     "label": "Research brief",
-     "path": "research/2026-12-20.md"
+      "pass": 1,
+      "started_at": "2026-12-20T05:57:44-05:00",
+      "finished_at": "2026-12-20T06:16:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "The year-turn checklist bet (#27) is now proven on Shorts: 4 accounts at 3x+ in the last 90 days, posted Dec 6-17, so the brief proposes building it now rather than Dec 26-29. Two new study pitches on job hunting (S280 CV gap, S281 salary box) were both guessed by the blind readers and marked gate1-fail.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-20.md"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-20.csv"
+        },
+        {
+          "label": "Study pitches",
+          "path": "research/gate-tests/2026-12-20-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-20-guess-tests.txt"
+        },
+        {
+          "label": "Backlog",
+          "path": "backlog.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-20/preflight-research-p1.json"
+        }
+      ]
     },
     {
-     "label": "Shorts pull",
-     "path": "research/shorts-2026-12-20.csv"
-    },
-    {
-     "label": "Study pitches",
-     "path": "research/gate-tests/2026-12-20-pitches.md"
-    },
-    {
-     "label": "Guess tests",
-     "path": "research/gate-tests/2026-12-20-guess-tests.txt"
-    },
-    {
-     "label": "Backlog",
-     "path": "backlog.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-20/preflight-research-p1.json"
+      "pass": 2,
+      "started_at": "2026-12-20T11:27:00-05:00",
+      "finished_at": "2026-12-20T11:46:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Searched reversals of famous money advice in areas the bank never touched. Both pitches were guessed by all 4 blind reads: S282 (weatherization upgrades: costs about twice actual savings) and S283 (55.2% of US stocks underperform T-bills over their lives). No Gate 1 pass, no new bet.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-20-p2.md"
+        },
+        {
+          "label": "Study pitches",
+          "path": "research/gate-tests/2026-12-20-p2-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-20-p2-guess-tests.txt"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-20/preflight-research-p2.json"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

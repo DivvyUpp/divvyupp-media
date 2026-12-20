@@ -1,0 +1,11 @@
+Blind guess tests, research 2026-12-20 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method as earlier passes: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings: (1) the scene, (2) the same scene ending in the question the scout wrote first. A right guess on either opening fails. Raw answers: 2026-12-20-p2-guess-tests.json. Pitches: 2026-12-20-p2-pitches.md (P1 = S282, P2 = S283).
+
+S282 (P1, Fowlie, Greenstone & Wolfram 2018, weatherization). Actual: upfront costs about twice actual savings; projections more than 3x actual; no rebound.
+Opening 1: a "bills fell much less than predicted, savings didn't cover the cost" (low): RIGHT; b same (medium): RIGHT.
+Opening 2: a "probably not, about 40% of predicted" (medium): RIGHT; b "no, recovered about half the cost" (medium): RIGHT.
+Verdict: 4 of 4 RIGHT -> gate1-fail (guessable).
+
+S283 (P2, Bessembinder et al. 2023, single stocks vs T-bills). Actual: 55.2% of US stocks underperform one-month T-bills over their lives.
+Opening 1: a "Tom, most stocks underperform T-bills" (high): RIGHT; b names Bessembinder's result (high): RIGHT.
+Opening 2: a and b "Tom", same finding (high; high): RIGHT.
+Verdict: 4 of 4 RIGHT at high -> gate1-fail (guessable). The study is well known to the reader.
