@@ -1,0 +1,22 @@
+{
+ "A_S10_first": {
+  "prefer": "A",
+  "why": "I\u2019d send it to my partner because opening one account for shared bills seems like a simple way to make money feel more like a team effort without merging everything.",
+  "picked": "S10"
+ },
+ "A_S285_first": {
+  "prefer": "B",
+  "why": "I'd send it to my partner because trying one shared account for bills feels doable without combining all our finances.",
+  "picked": "S10"
+ },
+ "B_S10_first": {
+  "prefer": "A",
+  "why": "I'd send it to a friend who's moving in with their partner because one shared account for bills is a practical first step that lets them keep the rest of their money separate.",
+  "picked": "S10"
+ },
+ "B_S285_first": {
+  "prefer": "B",
+  "why": "I\u2019d send it to my partner because trying one shared account for bills feels doable without giving up our separate accounts.",
+  "picked": "S10"
+ }
+}

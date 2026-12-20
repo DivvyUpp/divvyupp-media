@@ -1,0 +1,22 @@
+{
+ "A_S10_first": {
+  "prefer": "A",
+  "why": "I\u2019d send it to my partner because we could try using one joint account for shared bills without merging the rest of our finances.",
+  "picked": "S10"
+ },
+ "A_S285_first": {
+  "prefer": "B",
+  "why": "I'd send it to my partner because trying one shared account for bills feels like a practical way to make money conversations easier without merging everything.",
+  "picked": "S10"
+ },
+ "B_S10_first": {
+  "prefer": "A",
+  "why": "I\u2019d send it to my partner because we could try one shared account for bills without merging all our finances.",
+  "picked": "S10"
+ },
+ "B_S285_first": {
+  "prefer": "B",
+  "why": "I\u2019d send it to my partner because one shared account for bills is something we could try without merging all our finances.",
+  "picked": "S10"
+ }
+}

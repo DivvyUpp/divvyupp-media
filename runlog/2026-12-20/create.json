@@ -51,6 +51,28 @@
         }
       ],
       "reels": []
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-20T16:58:00-05:00",
+      "finished_at": "2026-12-20T17:10:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing built: the one new gate1-pass row, S285 (kids' saving), lost the S10 payoff comparison 0-4 at plan stage and 0-4 again after one rewrite, so it was dropped before any voice or render. No artifact concept or new hook A/B left. Instagram numbers still unavailable.",
+      "outputs": [
+        {
+          "label": "Hypotheses (pass 3)",
+          "path": "hypotheses/2026-12-20.md"
+        },
+        {
+          "label": "S10 comparison",
+          "path": "research/gate-tests/2026-12-20-s285-s10-preview.json"
+        },
+        {
+          "label": "S10 comparison, rewrite",
+          "path": "research/gate-tests/2026-12-20-s285-s10-preview-r2.json"
+        }
+      ]
     }
   ]
 }
