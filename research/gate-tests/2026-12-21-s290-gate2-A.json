@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 40.0,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my friend who bets on football",
+    "message": "The ‘next month I break even’ line got me lol"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my friend who bets on football",
+   "message": "The ‘next month I break even’ line got me lol"
+  },
+  {
+   "to": "nobody",
+   "message": ""
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "story",
+  "reaction"
+ ],
+ "instruction": 2.0
+}

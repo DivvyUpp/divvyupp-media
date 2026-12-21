@@ -1,0 +1,134 @@
+[
+ {
+  "key": "A",
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does seeing you're down actually make you less sure you'll win next month?",
+    "about_at_2s": "A guy checks his betting record and finds he's losing $7.50 per $100 bet.",
+    "send_to": "The friend who posts his winning slips but never his losses."
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "If they're both betting $200 a week, does checking the record actually change how confident they feel?",
+    "about_at_2s": "Two guys on the same app betting $200 a week.",
+    "send_to": "My group chat before the playoffs."
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, is the guy who saw all his losses the one who still thinks he'll break even?",
+    "about_at_2s": "A bettor finally checks how much he's lost.",
+    "send_to": "The buddy who always says he's basically even."
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Changes what\u2014their next bets or just how they feel about them?",
+    "about_at_2s": "Two brothers who bet every Sunday.",
+    "send_to": "Nobody."
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Is Dev actually close to even, or is that just what he tells himself?",
+    "about_at_2s": "A guy claiming he's basically even on his betting app.",
+    "send_to": "My betting group chat with 'which one of you is Dev?'"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "What stat sheet\u2014his own bets or the teams' stats?",
+    "about_at_2s": "A guy looking at stats before the playoffs; not clear yet that it's his betting record.",
+    "send_to": "Nobody."
+   },
+   {
+    "n": 7,
+    "verdict": "SCROLL",
+    "question": "Does 'bigger next month' mean betting more or expecting to win more?",
+    "about_at_2s": "Someone's brother saying he's up on a betting app.",
+    "send_to": "Nobody."
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Did people actually bet less after seeing their losses, or did they just keep going?",
+    "about_at_2s": "A guy finds out how much he's losing per $100 bet.",
+    "send_to": "The friend who'd ask whether they actually studied this."
+   }
+  ],
+  "top3": [
+   5,
+   8,
+   3
+  ]
+ },
+ {
+  "key": "B",
+  "items": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Does seeing how much he actually loses make Marcus less sure he'll win next month?",
+    "about_at_2s": "A guy checks his football betting record and finds he's losing $7.50 per $100 bet.",
+    "send_to": "My husband"
+   },
+   {
+    "n": 2,
+    "verdict": "STOP",
+    "question": "Is that $200 a week what they're putting up or what they're actually spending? And does checking the record change how sure they are?",
+    "about_at_2s": "Two brothers are betting $200 a week on the same app.",
+    "send_to": "The group chat with my husband and brother-in-law"
+   },
+   {
+    "n": 3,
+    "verdict": "STOP",
+    "question": "Wait, is the guy who just saw all those losses the one who still thinks he'll break even?",
+    "about_at_2s": "Marcus finally checks what football betting has cost him.",
+    "send_to": "My husband"
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Changes what\u2014their bets, their confidence, or how much they lose?",
+    "about_at_2s": "Two brothers who bet every Sunday.",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Is Dev actually about even, or is that just what he tells himself because he hasn't checked?",
+    "about_at_2s": "A guy says he's 'about even' on his betting app.",
+    "send_to": "The group chat with my husband and brother-in-law"
+   },
+   {
+    "n": 6,
+    "verdict": "SCROLL",
+    "question": "Is the stat sheet about the teams or about how much Marcus has won and lost?",
+    "about_at_2s": "A guy looking at stats before the playoffs; it's not clear yet that it's about his money.",
+    "send_to": "Nobody"
+   },
+   {
+    "n": 7,
+    "verdict": "STOP",
+    "question": "Does the guy who says he's up actually know, and is he about to bet more because of it?",
+    "about_at_2s": "Someone's brother claims he's up on his betting app.",
+    "send_to": "My husband"
+   },
+   {
+    "n": 8,
+    "verdict": "STOP",
+    "question": "Did seeing their losses make people bet less, or did they keep betting the same amount?",
+    "about_at_2s": "Marcus finds out he's losing $7.50 for every $100 he bets.",
+    "send_to": "My husband"
+   }
+  ],
+  "top3": [
+   5,
+   2,
+   3
+  ]
+ }
+]

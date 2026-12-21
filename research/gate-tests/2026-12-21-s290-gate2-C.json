@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 37.1,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "My friend I watch the playoffs with",
+    "message": "Lol we both say 'playoffs are different.'"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 2,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who bets on the playoffs",
+    "message": "Lol 'playoffs are different' sounds like our group chat."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "borderline",
+ "dm": [
+  {
+   "to": "My friend I watch the playoffs with",
+   "message": "Lol we both say 'playoffs are different.'"
+  },
+  {
+   "to": "My friend who bets on the playoffs",
+   "message": "Lol 'playoffs are different' sounds like our group chat."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "story"
+ ],
+ "instruction": 2.0
+}

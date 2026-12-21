@@ -1,12 +1,62 @@
-{"run": "create", "date": "2026-12-21", "attempts": [{
-  "pass": 1,
-  "started_at": "2026-12-21T06:27:30-05:00", "finished_at": "2026-12-21T06:55:00-05:00",
-  "status": "ok", "trigger": "scheduled",
-  "summary": "Weekly review W51: 0 Reels posted (target 5), 39 site landings (1 Instagram), 3 sign-ups / 2 bank links all sources (on track), Instagram numbers unavailable all week; Growth Tracker updated. No Reel built: no gate1-pass study row, no artifact concept left, and #27 (year-turn) needs Srini's call after its twist was guessed yesterday.",
-  "outputs": [
-    {"label": "Card and weekly review", "path": "hypotheses/2026-12-21.md"},
-    {"label": "Weekly funnel", "path": "funnel/2026-W51.json"},
-    {"label": "Funnel 2026-12-20", "path": "funnel/custom-2026-12-20_2026-12-20.json"},
-    {"label": "Pre-flight", "path": "runlog/2026-12-21/preflight-create-p1.json"}
-  ]
-}]}
+{
+ "run": "create",
+ "date": "2026-12-21",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-21T06:27:30-05:00",
+   "finished_at": "2026-12-21T06:55:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Weekly review W51: 0 Reels posted (target 5), 39 site landings (1 Instagram), 3 sign-ups / 2 bank links all sources (on track), Instagram numbers unavailable all week; Growth Tracker updated. No Reel built: no gate1-pass study row, no artifact concept left, and #27 (year-turn) needs Srini's call after its twist was guessed yesterday.",
+   "outputs": [
+    {
+     "label": "Card and weekly review",
+     "path": "hypotheses/2026-12-21.md"
+    },
+    {
+     "label": "Weekly funnel",
+     "path": "funnel/2026-W51.json"
+    },
+    {
+     "label": "Funnel 2026-12-20",
+     "path": "funnel/custom-2026-12-20_2026-12-20.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-21/preflight-create-p1.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-21T11:56:00-05:00",
+   "finished_at": "2026-12-21T12:25:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "S290 (sports bettors shown their real losses still expect to break even) passed Gate 2 (58.5), the final-opening guess test and 5 of 5 judges, but lost the S10 payoff comparison 0-2 and 0-4 after a rewrite, so nothing was built or queued. Instagram numbers still unavailable.",
+   "outputs": [
+    {
+     "label": "Card (Pass 2)",
+     "path": "hypotheses/2026-12-21.md"
+    },
+    {
+     "label": "Gate 2",
+     "path": "research/gate-tests/2026-12-21-s290-gate2-D1.json"
+    },
+    {
+     "label": "Cold review, guess test, S10 compare",
+     "path": "research/gate-tests/2026-12-21-s290-cold-review.json"
+    },
+    {
+     "label": "S10 compare (rewrite)",
+     "path": "research/gate-tests/2026-12-21-s290-s10-compare-E.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-21/preflight-create-p2.json"
+    }
+   ]
+  }
+ ]
+}

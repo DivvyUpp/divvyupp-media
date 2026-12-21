@@ -1,0 +1,76 @@
+[
+ {
+  "key": "judge1",
+  "at_2s": "One guy's betting app says he's losing $7.50 for every $100 he bets. That stops me: it's a number I could actually check against our spending.",
+  "by_5s": "The captions move from Marcus's loss to Dev refusing to look. The phones still show the same thing, but now I want to see whether the brother who knows he's losing actually expects to do any better.",
+  "scroll_away_s": 26,
+  "share": "yes",
+  "dm_to": "My partner, who bets during the playoffs",
+  "dm": "The 'playoffs are different' line is us. Can we pick a weekly cap before the first game instead of arguing about what we spent after?",
+  "fix": "Replace the vague tip with a screenshot-ready question: 'What's the most we'd both be okay losing on bets this week? Set that as your limit before the first game.'"
+ },
+ {
+  "key": "judge2",
+  "at_2s": "Marcus loses $7.50 for every $100 he bets. I get the loss, but I don't yet know what the brother with the closed app has to do with it.",
+  "by_5s": "Mostly just more words on the same shot. The narration gets to Marcus showing Dev his record, but I haven't seen Dev refuse to look.",
+  "scroll_away_s": 25,
+  "share": "yes",
+  "dm_to": "My friend who tracks every bet in a spreadsheet and still says he'll get even during the playoffs.",
+  "dm": "The guy with the receipts and the guy who won't look both go \u2018playoffs are different.\u2019 Tell me that's not our group chat.",
+  "fix": "By second 5, show Marcus turn his phone toward Dev and Dev wave it away. Replace the orange question mark with \u2018Who thinks he\u2019ll do better next month?\u2019 so I have a guess I want to see tested."
+ },
+ {
+  "key": "judge3",
+  "at_2s": "I read \u2018Down $7.50 per $100 bet\u2019 on Marcus\u2019s phone. I\u2019d stop because $7.50 sounds small until I realize it\u2019s for every $100 he puts through the app, not his total loss.",
+  "by_5s": "The words tell me Dev won\u2019t look, but the picture is still basically two brothers and a question mark. I\u2019m waiting to see whether knowing his losses makes Marcus less confident than Dev.",
+  "scroll_away_s": 26,
+  "share": "yes",
+  "dm_to": "My brother, who bets more once the playoffs start.",
+  "dm": "The \u2018playoffs are different\u2019 line got me \ud83d\ude02 Even the guy who checked his losses still thought he\u2019d break even.",
+  "fix": "Replace \u2018set your weekly limit to what you\u2019d actually like to bet\u2019 with \u2018Pick the dollar amount you could lose this week without touching bills or savings. Set that limit before the first game.\u2019 \u2018What I\u2019d like to bet\u2019 and \u2018what we can afford to lose\u2019 are two different numbers."
+ },
+ {
+  "key": "judge4",
+  "at_2s": "Marcus is losing $7.50 for every $100 he bets. That\u2019s grocery money. I don\u2019t yet know why his brother is there.",
+  "by_5s": "Marcus turns the phone toward Dev, who won\u2019t look. That sets up the question I\u2019d stay for: does seeing how much you\u2019ve lost change what you expect to win?",
+  "scroll_away_s": 26,
+  "share": "yes",
+  "dm_to": "My brother who bets on playoff games",
+  "dm": "This is you saying \u2018playoffs are different\u2019 \ud83d\ude02 Both guys thought they\u2019d break even, even after one saw how much he\u2019d lost.",
+  "fix": "Replace the vague tip with a saveable prompt: \u2018After bills, groceries, and childcare, what could you lose this week without having to move money around? Set that as your cap before kickoff. $0 counts.\u2019"
+ },
+ {
+  "key": "judge5",
+  "at_2s": "One brother is down $7.50 for every $100 he bets. The number on his phone makes me stop: it tells me what a $100 bet is actually costing him.",
+  "by_5s": "Dev refuses to look at the record. The phone and orange question mark are still doing most of the visual work, but now I want to know which brother thinks he'll do better next month.",
+  "scroll_away_s": 27,
+  "share": "yes",
+  "dm_to": "My college roommate who bets on NBA games and always says the playoffs are different.",
+  "dm": "\u2018Playoffs are different\u2019 is literally you \ud83d\ude02 What does your app say you're down per $100?",
+  "fix": "Put \u2018Who thinks he'll do better next month?\u2019 on screen by second 2 so I can pick a brother before the study card gives away the answer."
+ },
+ {
+  "key": "guess_a",
+  "guess": "Dev. My guess is that bettors who saw how much they\u2019d actually lost expected to win less the following month than bettors who didn\u2019t look at their records.",
+  "suggestion": "Sportsbooks should show bettors their net wins or losses prominently and routinely, rather than making them dig through their betting history.",
+  "confidence": "medium"
+ },
+ {
+  "key": "guess_b",
+  "guess": "Dev. My guess is that bettors who avoided checking their records expected to win more the following month than bettors who saw how much they\u2019d actually lost.",
+  "suggestion": "Have betting apps show players their net losses by default, rather than making them seek out their betting history.",
+  "confidence": "low"
+ },
+ {
+  "key": "s10_a",
+  "pick": 2,
+  "why": "I\u2019d send it to my partner because a shared account just for bills is a practical way to feel more like a team without merging all our money.",
+  "dm": "Hey, what do you think about opening a joint account just for rent and groceries? We could keep everything else separate and see if it makes splitting bills easier."
+ },
+ {
+  "key": "s10_b",
+  "pick": 1,
+  "why": "I\u2019d send the first ending to my partner because it offers a small experiment we could try without merging all our money.",
+  "dm": "Hey, what do you think about trying one shared account just for rent and groceries? We could keep everything else separate and see if it makes bills easier."
+ }
+]
