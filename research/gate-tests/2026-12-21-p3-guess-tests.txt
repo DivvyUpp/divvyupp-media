@@ -1,0 +1,49 @@
+Blind guess tests, research 2026-12-21 pass 3 (PLAYBOOK Contrast-pair rule 9). Same method as passes 1-2: each reader is one fresh grader-model call, no tools, no other context. Prompt = the opening + "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is." Openings: (1) scene, (2) scene + neutral question. Raw: 2026-12-21-p3-guess-tests.json.
+Setup note: the first two batches of calls failed for a missing API key variable and returned nothing; no guesses were discarded.
+
+P1 (S295). Actual: the two-year couple guesses better.
+  Opening 1: Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one.
+    reader a (high): The couples who had been together longer were more confident that they knew their partners’ tastes, but they predicted their choices less accurately than the newer couples did.
+    reader b (high): The younger couples were better at predicting what their partners would pick. Being together for decades didn’t mean knowing each other’s current tastes better.
+  Opening 2: Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one. Which couple guesses better?
+    reader a (medium): Sam and Ana guess better. In the study, couples who had been together for about two years predicted each other's preferences more accurately than couples who had been together for decades.
+    reader b (medium): Sam and Ana, the newer couple, guessed more accurately. The longtime couples were more confident in their guesses, even though they got more wrong.
+  Verdict: 4 of 4 RIGHT -> gate1-fail guessable.
+
+P2 (S296). Actual: imagining his day did not help (it slightly hurt); asking him did.
+  Opening 1: Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks.
+    reader a (high): Ana was no better than Bea at predicting her partner’s answers. Imagining a day in his shoes didn’t make her guesses more accurate.
+    reader b (high): Ana was no better than Bea at predicting her partner’s answers. Imagining her husband’s perspective didn’t make her guesses more accurate.
+  Opening 2: Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks. Who gets more right?
+    reader a (high): Ana didn’t get more right. Imagining a day in her husband’s shoes didn’t make her predictions more accurate than Bea’s guesses.
+    reader b (high): Ana didn’t get more right. Imagining a day in her husband’s shoes didn’t make her predictions more accurate than Bea’s.
+  Verdict: 4 of 4 RIGHT -> gate1-fail guessable.
+
+P3 (S297). Actual: the renter cuts spending; the owner does not change.
+  Opening 1: Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents.
+    reader a (low): Homeowners like Maria tended to spend more because they expected their homes to gain value, while renters like Dan tended to save more because they expected buying a home to get harder.
+    reader b (low): Homeowners like Maria tended to spend more after hearing the forecast, while renters like Dan who hoped to buy tended to cut back and save more for a down payment.
+  Opening 2: Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents. Whose everyday spending changes?
+    reader a (medium): Dan, the renter, cuts back on everyday spending as he expects buying a home to get more expensive. Maria, the homeowner, doesn't noticeably change her spending.
+    reader b (medium): Dan cuts back on everyday spending, while Maria's spending barely changes. Higher expected home prices make it harder for Dan to save enough to buy, while Maria already owns her home.
+  Verdict: 4 of 4 RIGHT on the renter (the two scene reads also said the owner spends more, which is wrong) -> gate1-fail guessable.
+
+P4 (S298). Actual: the text sent once overdrawn cut fees; the early low-balance text mostly did not.
+  Opening 1: Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn.
+    reader a (medium): The study found that texts sent when customers went into overdraft reduced overdraft fees, while earlier low-balance warnings had little or no measurable effect.
+    reader b (medium): Low-balance texts didn’t measurably reduce overdraft fees, but texts sent as soon as customers went overdrawn did.
+  Opening 2: Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn. Who ends up paying less in overdraft fees?
+    reader a (medium): He pays less. The study likely found that alerts sent when an account went overdrawn reduced fees more than low-balance warnings, because customers could still move money in before the bank charged a fee.
+    reader b (medium): He does. The study found that alerts sent when customers went into overdraft reduced fees, while low-balance warnings didn't reliably help.
+  Verdict: 4 of 4 RIGHT -> gate1-fail guessable.
+
+P5 (S299). Actual: the 2026 paper: no consistent difference between tapping and PIN.
+  Opening 1: Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid.
+    reader a (medium): Shoppers who tapped their cards were less likely to accurately recall how much they had just paid than shoppers who inserted their cards and entered a PIN.
+    reader b (medium): Shoppers who tapped their cards were less likely to remember how much they’d just paid than shoppers who inserted their cards and entered a PIN.
+  Opening 2: Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid. Who remembers the total better?
+    reader a (medium): She remembers the total more accurately. The study found that shoppers who inserted their card and entered a PIN recalled what they paid better than shoppers who tapped.
+    reader b (medium): She remembers the total more accurately. The study likely found that shoppers who inserted their card and entered a PIN recalled what they paid better than shoppers who tapped.
+  Verdict: 0 of 4 RIGHT -> passes the guess test; gate1-fail on evidence.
+
+Recognition check (new, information only; 2026-12-21-p3-reader-recognition.json): one more fresh call per scene opening asked whether it recognised the study. It named the exact paper, authors and year for P1 (Scheibehenne, Mata & Todd 2011) and P2 (Eyal, Steffel & Epley 2018), and said no for P3, P4 and P5.

@@ -57,6 +57,24 @@
      "path": "runlog/2026-12-21/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-21T16:31:40-05:00",
+   "finished_at": "2026-12-21T16:32:47-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built or queued: no new gate1-pass study row, no artifact concept left, and #27 (year-turn, post by about Dec 28), S250, S255 and c25b-coffee wait on Srini. Instagram numbers still unavailable.",
+   "outputs": [
+    {
+     "label": "Card (Pass 3)",
+     "path": "hypotheses/2026-12-21.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-21/preflight-create-p3.json"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,182 @@
+[
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one.",
+  "guess": "The couples who had been together longer were more confident that they knew their partners’ tastes, but they predicted their choices less accurately than the newer couples did.",
+  "suggestion": "Ask your partner what they like now instead of assuming their tastes haven’t changed.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one.",
+  "guess": "The younger couples were better at predicting what their partners would pick. Being together for decades didn’t mean knowing each other’s current tastes better.",
+  "suggestion": "Keep asking your partner what they like instead of assuming you already know. Tastes can change.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one. Which couple guesses better?",
+  "guess": "Sam and Ana guess better. In the study, couples who had been together for about two years predicted each other's preferences more accurately than couples who had been together for decades.",
+  "suggestion": "Keep asking your partner what they like. Preferences can change, and knowing someone for years doesn't mean you know what they'd pick today.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples play the same game: guess what your partner will pick, from dinners, movies and kitchens. Sam and Ana have been together two years. Rita and Bob, forty-one. Which couple guesses better?",
+  "guess": "Sam and Ana, the newer couple, guessed more accurately. The longtime couples were more confident in their guesses, even though they got more wrong.",
+  "suggestion": "Keep asking your partner what they like instead of assuming you already know. Their tastes may have changed.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks.",
+  "guess": "Ana was no better than Bea at predicting her partner’s answers. Imagining a day in his shoes didn’t make her guesses more accurate.",
+  "suggestion": "Instead of trying to read your partner’s mind, ask them directly what they like and want.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks.",
+  "guess": "Ana was no better than Bea at predicting her partner’s answers. Imagining her husband’s perspective didn’t make her guesses more accurate.",
+  "suggestion": "If you want to know what your partner likes or wants, ask them directly rather than trying to imagine their answer.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks. Who gets more right?",
+  "guess": "Ana didn’t get more right. Imagining a day in her husband’s shoes didn’t make her predictions more accurate than Bea’s guesses.",
+  "suggestion": "If you want to know what your partner likes or wants, ask them directly rather than trying to imagine their answers.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples, each together about ten years, play the same game: guess how your partner will answer twenty questions about what they like and want. Before she guesses, Ana spends five minutes imagining a full day in her husband's shoes. Bea just goes with whatever she thinks. Who gets more right?",
+  "guess": "Ana didn’t get more right. Imagining a day in her husband’s shoes didn’t make her predictions more accurate than Bea’s.",
+  "suggestion": "If you want to know what your partner likes or wants, ask them directly rather than trying to imagine their answers.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents.",
+  "guess": "Homeowners like Maria tended to spend more because they expected their homes to gain value, while renters like Dan tended to save more because they expected buying a home to get harder.",
+  "suggestion": "When forecasting consumer spending, policymakers should account for homeowners and renters separately rather than assume rising home prices affect everyone the same way.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents.",
+  "guess": "Homeowners like Maria tended to spend more after hearing the forecast, while renters like Dan who hoped to buy tended to cut back and save more for a down payment.",
+  "suggestion": "When forecasting consumer spending, policymakers should account for homeowners and renters separately rather than assuming rising home prices affect everyone the same way.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents. Whose everyday spending changes?",
+  "guess": "Dan, the renter, cuts back on everyday spending as he expects buying a home to get more expensive. Maria, the homeowner, doesn't noticeably change her spending.",
+  "suggestion": "When forecasting consumer spending, policymakers should account for renters tightening their budgets rather than assuming rising home prices will boost spending through homeowner wealth.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers on the same salary hear the same forecast: home prices will climb fast for the next ten years. Maria owns her home. Dan rents. Whose everyday spending changes?",
+  "guess": "Dan cuts back on everyday spending, while Maria's spending barely changes. Higher expected home prices make it harder for Dan to save enough to buy, while Maria already owns her home.",
+  "suggestion": "Policymakers should account for renters and homeowners separately when estimating how rising home prices will affect consumer spending.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn.",
+  "guess": "The study found that texts sent when customers went into overdraft reduced overdraft fees, while earlier low-balance warnings had little or no measurable effect.",
+  "suggestion": "Banks should automatically send an alert as soon as a customer goes into overdraft, while there’s still time to add funds and avoid or reduce fees.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn.",
+  "guess": "Low-balance texts didn’t measurably reduce overdraft fees, but texts sent as soon as customers went overdrawn did.",
+  "suggestion": "Banks should automatically send an alert when a customer goes overdrawn, while there’s still time to add money and avoid a fee.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn. Who ends up paying less in overdraft fees?",
+  "guess": "He pays less. The study likely found that alerts sent when an account went overdrawn reduced fees more than low-balance warnings, because customers could still move money in before the bank charged a fee.",
+  "suggestion": "Turn on overdraft alerts and check your bank’s deadline for topping up the account to avoid a fee.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates both run their checking accounts close to zero. Her bank texts her early, when the balance gets low. His bank texts him only once he's already overdrawn. Who ends up paying less in overdraft fees?",
+  "guess": "He does. The study found that alerts sent when customers went into overdraft reduced fees, while low-balance warnings didn't reliably help.",
+  "suggestion": "Turn on overdraft alerts and act on them promptly: if your bank offers a grace period, topping up your account in time can help you avoid the fee.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid.",
+  "guess": "Shoppers who tapped their cards were less likely to accurately recall how much they had just paid than shoppers who inserted their cards and entered a PIN.",
+  "suggestion": "If you're trying to stick to a budget, pause to read the total before you tap rather than paying on autopilot.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid.",
+  "guess": "Shoppers who tapped their cards were less likely to remember how much they’d just paid than shoppers who inserted their cards and entered a PIN.",
+  "suggestion": "If you’re trying to stick to a budget, pause to read the total before you tap, or use chip and PIN to make the payment more deliberate.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid. Who remembers the total better?",
+  "guess": "She remembers the total more accurately. The study found that shoppers who inserted their card and entered a PIN recalled what they paid better than shoppers who tapped.",
+  "suggestion": "If you're trying to keep track of your spending, pause to read the total before tapping, or use chip-and-PIN to make the payment less automatic.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates each run in for groceries at the same store. He taps his card and walks out. She puts hers in and types her PIN. In the parking lot, someone asks each of them what they just paid. Who remembers the total better?",
+  "guess": "She remembers the total more accurately. The study likely found that shoppers who inserted their card and entered a PIN recalled what they paid better than shoppers who tapped.",
+  "suggestion": "If you tap to pay, take a moment to look at the total before you walk away so it’s easier to keep track of your spending.",
+  "confidence": "medium"
+ }
+]
