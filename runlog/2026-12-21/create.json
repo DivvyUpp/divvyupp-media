@@ -1,0 +1,12 @@
+{"run": "create", "date": "2026-12-21", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-21T06:27:30-05:00", "finished_at": "2026-12-21T06:55:00-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Weekly review W51: 0 Reels posted (target 5), 39 site landings (1 Instagram), 3 sign-ups / 2 bank links all sources (on track), Instagram numbers unavailable all week; Growth Tracker updated. No Reel built: no gate1-pass study row, no artifact concept left, and #27 (year-turn) needs Srini's call after its twist was guessed yesterday.",
+  "outputs": [
+    {"label": "Card and weekly review", "path": "hypotheses/2026-12-21.md"},
+    {"label": "Weekly funnel", "path": "funnel/2026-W51.json"},
+    {"label": "Funnel 2026-12-20", "path": "funnel/custom-2026-12-20_2026-12-20.json"},
+    {"label": "Pre-flight", "path": "runlog/2026-12-21/preflight-create-p1.json"}
+  ]
+}]}
