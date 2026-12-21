@@ -1,0 +1,11 @@
+{"run": "research", "date": "2026-12-21", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-21T05:57:30-05:00", "finished_at": "2026-12-21T06:10:07-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Parents-and-grown-children study pass: 4 pitches (S286-S289), all guessed by the blind readers (two only on the question opening), so no gate1-pass row and no new bet. Shorts pull confirms parent-money titles (#6) and same-income contrasts still break out; new pain phrases added.",
+  "outputs": [{"label": "Research brief", "path": "research/2026-12-21.md"},
+              {"label": "Pitches", "path": "research/gate-tests/2026-12-21-pitches.md"},
+              {"label": "Guess tests", "path": "research/gate-tests/2026-12-21-guess-tests.txt"},
+              {"label": "Shorts pull", "path": "research/shorts-2026-12-21.csv"},
+              {"label": "Pre-flight", "path": "runlog/2026-12-21/preflight-research-p1.json"}]
+}]}

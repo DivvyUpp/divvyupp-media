@@ -1,0 +1,146 @@
+[
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Linda's son Jake gets laid off at 31, and she sends him $8,000 to cover rent and his car payment. Her daughter Emma, 34, has a steady job and gets nothing that year. Linda tells Emma, \"Don't worry, it'll all even out.\"",
+  "guess": "The study found that parents tend to give more money to adult children who are struggling financially, and those gifts don't necessarily even out over time.",
+  "suggestion": "Instead of promising it'll even out, explain whether the gift is help based on need or an advance on Jake's inheritance. If it's an advance, document it in the estate plan.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Linda's son Jake gets laid off at 31, and she sends him $8,000 to cover rent and his car payment. Her daughter Emma, 34, has a steady job and gets nothing that year. Linda tells Emma, \"Don't worry, it'll all even out.\"",
+  "guess": "The study found that parents tend to give more financial help to adult children who need it, but usually split inheritances equally. So the extra help Jake gets now may never be offset.",
+  "suggestion": "If Linda wants the totals to even out, she should talk with both children, keep track of major gifts, and make any intended adjustments explicit in her estate plan.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Linda's son Jake gets laid off at 31, and she sends him $8,000 to cover rent and his car payment. Her daughter Emma, 34, has a steady job and gets nothing that year. Linda tells Emma, \"Don't worry, it'll all even out.\" Looking back seventeen years later, how close are the totals each of them got from Mom?",
+  "guess": "The totals generally didn\u2019t even out. Even after 17 years, some siblings had received substantially more from their parents than others. The study wouldn\u2019t tell us Jake and Emma\u2019s exact totals.",
+  "suggestion": "If equal support is important to you, keep track of large gifts and talk openly with your children about whether you\u2019ll account for those gifts in your estate plan.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Linda's son Jake gets laid off at 31, and she sends him $8,000 to cover rent and his car payment. Her daughter Emma, 34, has a steady job and gets nothing that year. Linda tells Emma, \"Don't worry, it'll all even out.\" Looking back seventeen years later, how close are the totals each of them got from Mom?",
+  "guess": "The study found that even after 17 years, financial help to adult siblings generally didn\u2019t even out. Parents tended to give more to children who were struggling, and the gaps in cumulative support often persisted.",
+  "suggestion": "If equal lifetime gifts matter to you, keep track of substantial gifts and make an explicit plan to balance them, perhaps through your estate, rather than assuming they\u2019ll even out on their own.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Mom co-signed private student loans for both her kids. The lender's site says a co-signer can be released after 24 on-time payments. Her daughter Kayla gets a $1,200 bonus and pays two months ahead. Her son Marcus just pays the exact bill every month.",
+  "guess": "The study found that paying ahead could actually delay co-signer release. If Kayla skipped the next two payments because her bill showed $0 due, the lender might not count those months toward the 24 required payments. Marcus, who paid each month, could qualify first.",
+  "suggestion": "Ask the lender how extra payments affect the co-signer release requirement. If the lender counts only months in which you make a payment, keep paying monthly and ask whether extra money can go toward principal without advancing the due date.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Mom co-signed private student loans for both her kids. The lender's site says a co-signer can be released after 24 on-time payments. Her daughter Kayla gets a $1,200 bonus and pays two months ahead. Her son Marcus just pays the exact bill every month.",
+  "guess": "The study found that paying ahead could actually delay co-signer release. If Kayla\u2019s lender marked the next two bills as paid and she didn\u2019t make a payment in those months, the lender might not count them toward the 24 consecutive on-time payments. Marcus, who paid each month, could qualify first.",
+  "suggestion": "Ask the lender how extra payments affect the co-signer release clock. If possible, have the extra money applied to principal without advancing the due date, and keep making the scheduled monthly payments.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Mom co-signed private student loans for both her kids. The lender's site says a co-signer can be released after 24 on-time payments. Her daughter Kayla gets a $1,200 bonus and pays two months ahead. Her son Marcus just pays the exact bill every month. Two years later, which kid gets Mom off their loan?",
+  "guess": "Marcus is more likely to qualify. The study found that some lenders count consecutive monthly payments, not the number of bills covered. If Kayla\u2019s extra payment moved her due date forward and she skipped the next bill, that could break her streak. The study also found that about 90% of co-signer release applications were denied.",
+  "suggestion": "Lenders should clearly explain how paying ahead affects eligibility and notify borrowers when they qualify for co-signer release.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Mom co-signed private student loans for both her kids. The lender's site says a co-signer can be released after 24 on-time payments. Her daughter Kayla gets a $1,200 bonus and pays two months ahead. Her son Marcus just pays the exact bill every month. Two years later, which kid gets Mom off their loan?",
+  "guess": "Marcus is more likely to qualify. The study found that some private lenders don't count paying two months ahead as two consecutive on-time monthly payments. Kayla could be ahead on her loan but behind on the lender's 24-payment count. Even Marcus would still have to apply for release and meet the lender's other requirements.",
+  "suggestion": "Ask the lender in writing how it counts extra payments toward co-signer release. If paying ahead would interrupt the required streak, ask the lender to apply the extra money to principal without advancing the due date, and keep making the scheduled monthly payments.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Rob is 41, earns $95,000, and has carried a credit card for twenty years. His daughter Ava, 19, just got her first card, a $1,000 limit, and is paying her own phone bill and gas. Both use their cards every week.",
+  "guess": "The study found that younger cardholders were more likely than older cardholders to carry a balance, even when both groups used their cards regularly.",
+  "suggestion": "Use the card for expenses already in your budget, and set up automatic payment of the full statement balance if you can reliably cover it.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Rob is 41, earns $95,000, and has carried a credit card for twenty years. His daughter Ava, 19, just got her first card, a $1,000 limit, and is paying her own phone bill and gas. Both use their cards every week.",
+  "guess": "The study found that using a credit card regularly doesn't necessarily mean you understand how interest, minimum payments, or credit utilization work, even if you've had a card for years.",
+  "suggestion": "Rather than expecting Ava to learn by trial and error, Rob could walk through her first statement with her and help her set up automatic payment of the full statement balance if she can afford it.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Rob is 41, earns $95,000, and has carried a credit card for twenty years. His daughter Ava, 19, just got her first card, a $1,000 limit, and is paying her own phone bill and gas. Both use their cards every week. Who is more likely to end up with a card charged off or in bankruptcy?",
+  "guess": "Rob, if the study\u2019s group-level finding is the guide. My guess is that borrowers who got their first credit card before age 21 were less likely to have a card charged off or to file for bankruptcy than borrowers who started later. That doesn\u2019t establish which of these two individuals is more likely to default.",
+  "suggestion": "Rather than restricting credit cards based on age alone, give young adults a chance to build credit with a low-limit card and guidance on paying the balance in full.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Rob is 41, earns $95,000, and has carried a credit card for twenty years. His daughter Ava, 19, just got her first card, a $1,000 limit, and is paying her own phone bill and gas. Both use their cards every week. Who is more likely to end up with a card charged off or in bankruptcy?",
+  "guess": "Rob, on average. My guess is that the study found young adults who took out credit cards early were less likely to experience a charge-off or bankruptcy than the older borrowers they were compared with.",
+  "suggestion": "Let young adults build credit with a low-limit starter card and guidance on paying the balance in full each month, rather than assuming they\u2019re better off waiting.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, each with a 15-year-old son. One sister wins $50,000 in the state lottery and puts it in the bank. The other sister's family keeps living on two paychecks with about $4,000 saved.",
+  "guess": "The study found that teens whose families had more savings were more likely to go to college, even when their families had similar incomes.",
+  "suggestion": "Give children a savings account early in life, with starter deposits or matching contributions for families with little savings.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, each with a 15-year-old son. One sister wins $50,000 in the state lottery and puts it in the bank. The other sister's family keeps living on two paychecks with about $4,000 saved.",
+  "guess": "The study found that teens whose families had more savings were more likely to go to college, even when their families had similar incomes.",
+  "suggestion": "Help families build savings for their children\u2019s education early, for example through matched college savings accounts.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, each with a 15-year-old son. One sister wins $50,000 in the state lottery and puts it in the bank. The other sister's family keeps living on two paychecks with about $4,000 saved. Three years later, how much more likely is the lottery sister's son to start college?",
+  "guess": "My guess is that the lottery winner\u2019s son was only about 1 percentage point more likely to start college\u2014a small effect for a $50,000 windfall.",
+  "suggestion": "If the goal is to get more teenagers into college, don\u2019t rely on a late boost to family savings alone. Help students prepare for college and navigate applications and financial aid.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, each with a 15-year-old son. One sister wins $50,000 in the state lottery and puts it in the bank. The other sister's family keeps living on two paychecks with about $4,000 saved. Three years later, how much more likely is the lottery sister's son to start college?",
+  "guess": "My guess is that he was only slightly more likely to start college\u2014roughly 1 percentage point more likely after a $50,000 windfall.",
+  "suggestion": "If the goal is to get more students into college, try pairing financial aid with help applying to college and navigating enrollment rather than relying on a cash windfall alone.",
+  "confidence": "low"
+ }
+]

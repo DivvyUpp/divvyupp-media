@@ -1,0 +1,23 @@
+Blind guess tests, research 2026-12-21 pass 1 (PLAYBOOK Contrast-pair rule 9). Same method as earlier passes: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening, a blank line, then "It is about a real study and ends with a suggestion. Guess how it ends: what the study found and what the suggestion is. Answer as JSON {guess, suggestion, confidence: low|medium|high}." Two openings: (1) the scene, (2) the same scene ending in a neutral question. A right guess on either opening fails. Raw answers: 2026-12-21-guess-tests.json. Pitches: 2026-12-21-pitches.md (P1 = S286, P2 = S287, P3 = S288, P4 = S289).
+
+S286 (P1, McGarry 2016, parents' transfers to grown children). Actual: it doesn't even out; gaps between siblings grow over 17 years and wills (split equally) don't fix them.
+Opening 1: a "gifts don't necessarily even out over time" (medium): RIGHT; b "extra help may never be offset; inheritances split equally" (medium): RIGHT.
+Opening 2: a "totals generally didn't even out" (medium): RIGHT; b same (medium): RIGHT.
+Verdict: 4 of 4 RIGHT -> gate1-fail (guessable).
+
+S287 (P2, CFPB 2015, co-signer release). Actual: paying ahead can break the consecutive-payment run (the $0 bill trap); ~90% of release applications denied.
+Opening 1: a, b "paying ahead could delay release; Marcus could qualify first" (medium x2): RIGHT.
+Opening 2: a "Marcus; skipped bill breaks the streak; ~90% denied" (medium): RIGHT; b "Marcus" (medium): RIGHT.
+Verdict: 4 of 4 RIGHT -> gate1-fail (guessable). A scene that names the 24-payment rule primes the reader to look for the catch.
+
+S288 (P3, Debbaut, Ghent & Kudlyak, Richmond Fed WP 13-09R). Actual: the 35-44-year-old is about 10 points more likely to have a serious card default than an 18-20-year-old.
+Opening 1: a "younger cardholders carry a balance more" (low): WRONG; b "years with a card don't mean understanding" (low): off-target.
+Opening 2: a "Rob" (medium): RIGHT; b "Rob, on average" (medium): RIGHT.
+Verdict: right on the question opening -> gate1-fail (guessable). A "who is more likely" question about a surprising pair signals the surprising answer.
+
+S289 (P4, Bulman, Fairlie, Goodman & Isen 2021, lottery wins and college). Actual: $50,000 raised college enrollment by at most 0.4 points.
+Opening 1: a "more savings, more college" (medium): WRONG; b same (low): WRONG.
+Opening 2: a "only about 1 point more likely" (low): RIGHT; b "only slightly, ~1 point" (low): RIGHT.
+Verdict: right on the question opening (low confidence still fails) -> gate1-fail (guessable). Not rescued by rewording (rule 9).
+
+Pass total: 0 of 4.
