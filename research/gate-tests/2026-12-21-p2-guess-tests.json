@@ -1,0 +1,182 @@
+[
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Marcus and his brother Dev each bet about $200 a week on the same app. Before the playoffs, Marcus opens the screen showing his real record: down $7 for every $100 he's ever bet. Dev never checks his.",
+  "guess": "Bettors who saw their actual long-term losses went on to bet less than bettors who didn\u2019t see that information.",
+  "suggestion": "Have betting apps show users how much they\u2019ve won or lost overall before they place a bet, rather than burying that information in account history.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Marcus and his brother Dev each bet about $200 a week on the same app. Before the playoffs, Marcus opens the screen showing his real record: down $7 for every $100 he's ever bet. Dev never checks his.",
+  "guess": "Bettors who saw their actual long-term losses tended to bet less afterward than bettors who didn't see their record.",
+  "suggestion": "Sports betting apps should show users their net wins or losses by default, including how much they've won or lost per $100 wagered.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Marcus and his brother Dev each bet about $200 a week on the same app. Before the playoffs, Marcus opens the screen showing his real record: down $7 for every $100 he's ever bet. Dev never checks his. Which brother expects to win more next month?",
+  "guess": "Dev expects to win more. My guess is that bettors who saw their actual loss rate were less optimistic about future winnings than bettors who didn\u2019t see it.",
+  "suggestion": "Betting apps should make each bettor\u2019s net profit or loss easy to see, for example by showing how much they\u2019ve gained or lost per $100 wagered.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Marcus and his brother Dev each bet about $200 a week on the same app. Before the playoffs, Marcus opens the screen showing his real record: down $7 for every $100 he's ever bet. Dev never checks his. Which brother expects to win more next month?",
+  "guess": "Dev expects to win more. The study likely found that bettors who saw their actual past losses were less optimistic about future winnings than bettors who didn't check their records.",
+  "suggestion": "Betting apps should show users their lifetime net results prominently and prompt them to review those results before placing another bet.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Jess and her roommate Tara each put money on Sunday's game. Jess's bet comes with a \"Cash Out\" button that lets her grab most of her stake back if it starts going wrong. Tara's bet can't be cashed out.",
+  "guess": "The study found that people bet more when a Cash Out option was available, even if they never used it. Having a way out made the bet feel less risky.",
+  "suggestion": "Regulators should consider restricting Cash Out features rather than treating them as a tool for safer gambling.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Jess and her roommate Tara each put money on Sunday's game. Jess's bet comes with a \"Cash Out\" button that lets her grab most of her stake back if it starts going wrong. Tara's bet can't be cashed out.",
+  "guess": "Bettors who had a Cash Out option were willing to stake more than those who couldn't cash out. The option made the bet feel less risky.",
+  "suggestion": "Regulators should consider restricting the Cash Out feature rather than treating it as a safety net for bettors.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Jess and her roommate Tara each put money on Sunday's game. Jess's bet comes with a \"Cash Out\" button that lets her grab most of her stake back if it starts going wrong. Tara's bet can't be cashed out. Who puts more money down?",
+  "guess": "Jess puts more money down. The study found that bettors staked more when they had a Cash Out option than when they didn\u2019t.",
+  "suggestion": "Regulators should consider restricting Cash Out or requiring warnings, because an option that feels like a safety net may encourage larger bets.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Jess and her roommate Tara each put money on Sunday's game. Jess's bet comes with a \"Cash Out\" button that lets her grab most of her stake back if it starts going wrong. Tara's bet can't be cashed out. Who puts more money down?",
+  "guess": "Jess puts more money down. The study likely found that bettors staked more when they had a Cash Out option, because being able to exit early made the bet feel less risky.",
+  "suggestion": "Regulators should scrutinize Cash Out as a feature that may encourage larger bets rather than assuming it protects bettors.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Priya and her sister Nisha follow the same skincare creator, who raves about a $68 serum. The version Priya sees is clearly tagged #ad. The one Nisha sees has no label at all.",
+  "guess": "The study likely found that viewers who saw the #ad label were more likely to recognize the serum recommendation as paid advertising. Without the label, viewers were more likely to take it as an independent recommendation.",
+  "suggestion": "Put a clear, prominent sponsorship label on every version of a paid post so all viewers can tell it's an ad.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Priya and her sister Nisha follow the same skincare creator, who raves about a $68 serum. The version Priya sees is clearly tagged #ad. The one Nisha sees has no label at all.",
+  "guess": "People who saw the #ad label were more likely to recognize the recommendation as paid and take the creator\u2019s praise with a grain of salt. People who saw no label were more likely to read it as an independent recommendation.",
+  "suggestion": "Creators should label paid posts clearly and consistently so viewers don\u2019t have to guess whether a recommendation is sponsored.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Priya and her sister Nisha follow the same skincare creator, who raves about a $68 serum. The version Priya sees is clearly tagged #ad. The one Nisha sees has no label at all. Which sister is more likely to want to buy it?",
+  "guess": "Nisha was more likely to want to buy the serum. Without the #ad label, she was more likely to take the creator\u2019s praise as an independent recommendation rather than a paid endorsement.",
+  "suggestion": "Make sponsorship labels easy to spot, and don\u2019t assume a recommendation is unpaid just because it has no label.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Priya and her sister Nisha follow the same skincare creator, who raves about a $68 serum. The version Priya sees is clearly tagged #ad. The one Nisha sees has no label at all. Which sister is more likely to want to buy it?",
+  "guess": "Nisha. My guess is that the study found people were more likely to want to buy the serum when the same endorsement appeared without an #ad label.",
+  "suggestion": "Require clear sponsorship labels so viewers can tell a paid endorsement from an independent recommendation.",
+  "confidence": "low"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Mike and his partner Ana take turns doing the weekly grocery run at the same store with the same list. On his week, Mike is on the phone with his mom the whole trip. On hers, Ana's phone stays in her pocket.",
+  "guess": "Shoppers who used their phones during the grocery trip tended to spend more and buy more items that weren't on their lists. Mike would likely come home with more extras than Ana.",
+  "suggestion": "If you want to stick to your list and budget, keep your phone in your pocket and save the call for after checkout.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Mike and his partner Ana take turns doing the weekly grocery run at the same store with the same list. On his week, Mike is on the phone with his mom the whole trip. On hers, Ana's phone stays in her pocket.",
+  "guess": "Shoppers who used their phones during a grocery trip tended to spend more. The distraction led them to stray from their usual route and make more unplanned purchases, so Mike probably spent more than Ana despite having the same list.",
+  "suggestion": "If you're trying to stick to your list and budget, keep your phone in your pocket and make the call after checkout.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Mike and his partner Ana take turns doing the weekly grocery run at the same store with the same list. On his week, Mike is on the phone with his mom the whole trip. On hers, Ana's phone stays in her pocket. Whose receipt comes out longer?",
+  "guess": "Mike\u2019s. The study found that shoppers who used their phones in the store tended to spend more time browsing and buy more unplanned items.",
+  "suggestion": "If you want to stick to your list and budget, keep your phone in your pocket and save the call for after checkout.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Mike and his partner Ana take turns doing the weekly grocery run at the same store with the same list. On his week, Mike is on the phone with his mom the whole trip. On hers, Ana's phone stays in her pocket. Whose receipt comes out longer?",
+  "guess": "Mike\u2019s receipt is likely to be longer. The study found that shoppers who used their phones in the store tended to buy more items than shoppers who kept their phones put away.",
+  "suggestion": "If you want to stick to your grocery list and avoid impulse buys, keep your phone in your pocket and save the call for after checkout.",
+  "confidence": "high"
+ },
+ {
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "a",
+  "text": "Coworkers Leah and Sam each buy about $400 of holiday gifts online, and both checkouts offer pay-in-4. Leah's checkout shows a plain box spelling out the late fees and debt collection. Sam's just shows the button.",
+  "guess": "Shoppers who saw the plain-language warning about late fees and debt collection were less likely to choose pay-in-4 than shoppers who saw only the payment button.",
+  "suggestion": "Require retailers to show a short, standardized disclosure of pay-in-4 risks next to the payment button, before shoppers commit.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "b",
+  "text": "Coworkers Leah and Sam each buy about $400 of holiday gifts online, and both checkouts offer pay-in-4. Leah's checkout shows a plain box spelling out the late fees and debt collection. Sam's just shows the button.",
+  "guess": "Shoppers who saw the plain-language warning about late fees and debt collection were less likely to choose pay-in-4 than shoppers who saw only the payment button.",
+  "suggestion": "Require retailers to show a short, standardized disclosure of pay-in-4 risks right next to the payment option at checkout.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "a",
+  "text": "Coworkers Leah and Sam each buy about $400 of holiday gifts online, and both checkouts offer pay-in-4. Leah's checkout shows a plain box spelling out the late fees and debt collection. Sam's just shows the button. Who's less likely to tap pay-in-4?",
+  "guess": "Leah is less likely to tap pay-in-4. The study likely found that clearly disclosing late fees and possible debt collection at checkout reduced shoppers\u2019 willingness to use it.",
+  "suggestion": "Show a short, plain-language disclosure next to the pay-in-4 button so shoppers see the consequences of missed payments before choosing it.",
+  "confidence": "medium"
+ },
+ {
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "b",
+  "text": "Coworkers Leah and Sam each buy about $400 of holiday gifts online, and both checkouts offer pay-in-4. Leah's checkout shows a plain box spelling out the late fees and debt collection. Sam's just shows the button. Who's less likely to tap pay-in-4?",
+  "guess": "Leah is less likely to choose pay-in-4. The study likely found that shoppers were less willing to use it when checkout clearly disclosed late fees and the possibility of debt collection.",
+  "suggestion": "Require a short, plain-language disclosure of those risks next to the pay-in-4 button, before shoppers commit.",
+  "confidence": "medium"
+ }
+]

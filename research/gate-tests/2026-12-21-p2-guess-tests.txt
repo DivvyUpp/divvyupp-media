@@ -1,0 +1,38 @@
+Blind guess tests, research 2026-12-21 pass 2 (PLAYBOOK Contrast-pair rule 9). Same method as pass 1: each reader is one fresh grader-model call (research/experience-grader grader.call, no tools, no other context); prompt = the opening + "It is about a real study and ends with a suggestion. Guess how it ends..." Two openings each: (1) scene, (2) scene + neutral question. Raw answers: 2026-12-21-p2-guess-tests.json. Pitches: 2026-12-21-p2-pitches.md.
+
+P1. Actual: no average change in what bettors expected; they already knew their past.
+  Opening 1 reader a (medium): Bettors who saw their actual long-term losses went on to bet less than bettors who didn’t see that information.
+  Opening 1 reader b (medium): Bettors who saw their actual long-term losses tended to bet less afterward than bettors who didn't see their record.
+  Opening 2 reader a (medium): Dev expects to win more. My guess is that bettors who saw their actual loss rate were less optimistic about future winnings than bettors who didn’t see it.
+  Opening 2 reader b (medium): Dev expects to win more. The study likely found that bettors who saw their actual past losses were less optimistic about future winnings than bettors who didn't check their records.
+  Verdict: 0 of 4 RIGHT -> passes the guess test (S290).
+
+P2. Actual: Cash Out bettor stakes more (34.8% / 23.6%).
+  Opening 1 reader a (medium): The study found that people bet more when a Cash Out option was available, even if they never used it. Having a way out made the bet feel less risky.
+  Opening 1 reader b (medium): Bettors who had a Cash Out option were willing to stake more than those who couldn't cash out. The option made the bet feel less risky.
+  Opening 2 reader a (medium): Jess puts more money down. The study found that bettors staked more when they had a Cash Out option than when they didn’t.
+  Opening 2 reader b (medium): Jess puts more money down. The study likely found that bettors staked more when they had a Cash Out option, because being able to exit early made the bet feel less risky.
+  Verdict: 4 of 4 RIGHT -> gate1-fail guessable (S291).
+
+P3. Actual: no reliable difference in wanting to buy.
+  Opening 1 reader a (low): The study likely found that viewers who saw the #ad label were more likely to recognize the serum recommendation as paid advertising. Without the label, viewers were more likely to take it as an independent recommendation.
+  Opening 1 reader b (low): People who saw the #ad label were more likely to recognize the recommendation as paid and take the creator’s praise with a grain of salt. People who saw no label were more likely to read it as an independent recommendation.
+  Opening 2 reader a (medium): Nisha was more likely to want to buy the serum. Without the #ad label, she was more likely to take the creator’s praise as an independent recommendation rather than a paid endorsement.
+  Opening 2 reader b (low): Nisha. My guess is that the study found people were more likely to want to buy the serum when the same endorsement appeared without an #ad label.
+  Verdict: 0 of 4 RIGHT -> passes the guess test; failed Gate 1 on the move and evidence (S292).
+
+P4. Actual: phone shopper buys more.
+  Opening 1 reader a (medium): Shoppers who used their phones during the grocery trip tended to spend more and buy more items that weren't on their lists. Mike would likely come home with more extras than Ana.
+  Opening 1 reader b (medium): Shoppers who used their phones during a grocery trip tended to spend more. The distraction led them to stray from their usual route and make more unplanned purchases, so Mike probably spent more than Ana despite having the same list.
+  Opening 2 reader a (medium): Mike’s. The study found that shoppers who used their phones in the store tended to spend more time browsing and buy more unplanned items.
+  Opening 2 reader b (high): Mike’s receipt is likely to be longer. The study found that shoppers who used their phones in the store tended to buy more items than shoppers who kept their phones put away.
+  Verdict: 4 of 4 RIGHT -> gate1-fail guessable (S293).
+
+P5. Actual: no measurable difference in pay-in-4 use.
+  Opening 1 reader a (medium): Shoppers who saw the plain-language warning about late fees and debt collection were less likely to choose pay-in-4 than shoppers who saw only the payment button.
+  Opening 1 reader b (medium): Shoppers who saw the plain-language warning about late fees and debt collection were less likely to choose pay-in-4 than shoppers who saw only the payment button.
+  Opening 2 reader a (medium): Leah is less likely to tap pay-in-4. The study likely found that clearly disclosing late fees and possible debt collection at checkout reduced shoppers’ willingness to use it.
+  Opening 2 reader b (medium): Leah is less likely to choose pay-in-4. The study likely found that shoppers were less willing to use it when checkout clearly disclosed late fees and the possibility of debt collection.
+  Verdict: 0 of 4 RIGHT -> passes the guess test; failed Gate 1 on evidence strength (S294).
+
+Pass total: 3 of 5 beat the readers; 1 of 5 passes Gate 1 (S290).
