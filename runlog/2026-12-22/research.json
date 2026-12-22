@@ -39,6 +39,36 @@
           "path": "runlog/2026-12-22/preflight-research-p1.json"
         }
       ]
+    },
+    {
+      "pass": 2,
+      "started_at": "2026-12-22T11:27:50-05:00",
+      "finished_at": "2026-12-22T11:31:04-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for a tested, two-person move that goes against a popular belief: 2 pitches, 1 Gate 1 pass. S303 (people asked to tell someone their goal reported more support and slightly more effort; 784 people, small effect, no difference in progress) fooled all 4 blind reads. S304 also fooled them but fails on relevance.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-22-p2.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-22-p2-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-22-p2-guess-tests.json"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-22/preflight-research-p2.json"
+        }
+      ]
     }
   ]
 }

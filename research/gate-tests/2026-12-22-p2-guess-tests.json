@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each set the same goal for the new year: put away five thousand dollars. At dinner, Ana tells her husband all about it. Bea tells nobody; she doesn't want to jinx it.",
+  "guess": "Bea is the better bet. The study found that when other people acknowledged participants’ intentions, participants put less effort into following through, as if talking about the goal had already given them a small sense of accomplishment.",
+  "suggestion": "Keep the goal to yourself at first. If you do tell someone, ask them to check in on a concrete step, like whether you made your monthly savings deposit.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each set the same goal for the new year: put away five thousand dollars. At dinner, Ana tells her husband all about it. Bea tells nobody; she doesn't want to jinx it.",
+  "guess": "Bea was more likely to follow through. The study found that when other people acknowledged a goal tied to someone’s identity, that person sometimes put less effort into it, as if the acknowledgment already felt like progress.",
+  "suggestion": "Keep the goal to yourself at first, or ask someone to hold you accountable for specific actions rather than simply announcing what you plan to do.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters each set the same goal for the new year: put away five thousand dollars. At dinner, Ana tells her husband all about it. Bea tells nobody; she doesn't want to jinx it. Who puts more into it?",
+  "guess": "Bea put more money away. The study found that people who kept their goals private worked harder toward them than people who announced them.",
+  "suggestion": "Keep your goal to yourself at first, and let your progress do the talking.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters each set the same goal for the new year: put away five thousand dollars. At dinner, Ana tells her husband all about it. Bea tells nobody; she doesn't want to jinx it. Who puts more into it?",
+  "guess": "Bea puts more into it. The study found that people whose goals were acknowledged by others put less effort into pursuing them, as if talking about the goal gave them an early sense of accomplishment.",
+  "suggestion": "Keep the goal to yourself at first and put that energy into taking the first step.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters each set the same goal for the new year: put away five thousand dollars. At dinner, Ana tells her husband all about it. Bea tells nobody; she doesn't want to jinx it.",
+  "known": true,
+  "study": "Peter M. Gollwitzer, Paschal Sheeran, Verena Michalski, and Andrea E. Seifert, 2009, When Intentions Go Public: Does Social Reality Widen the Intention–Behavior Gap?"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples hear about the same new job opening for the wife. One couple is just told about it. The other is asked to sit down and talk it over together, right then.",
+  "guess": "Wives were more likely to pursue the job opening when the couple was prompted to talk it over than when they were simply told about it.",
+  "suggestion": "When sharing job opportunities with women, offer a prompt to discuss the decision with their partners rather than just passing along the listing.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples hear about the same new job opening for the wife. One couple is just told about it. The other is asked to sit down and talk it over together, right then.",
+  "guess": "My guess is that wives in the couples prompted to talk were more likely to apply. The conversation may have revealed that their husbands were more supportive than they’d assumed.",
+  "suggestion": "When a career opportunity comes up, talk it through together before ruling it out. Ask what support each partner can offer rather than guessing.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples hear about the same new job opening for the wife. One couple is just told about it. The other is asked to sit down and talk it over together, right then. Which wife is more likely to take the job?",
+  "guess": "My guess is that the wife in the couple prompted to talk it over was more likely to take the job.",
+  "suggestion": "When sharing job openings, give couples a chance to talk through the decision rather than just passing along the information.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples hear about the same new job opening for the wife. One couple is just told about it. The other is asked to sit down and talk it over together, right then. Which wife is more likely to take the job?",
+  "guess": "My guess is that the wife in the couple prompted to talk it over was more likely to take the job.",
+  "suggestion": "When sharing a job opportunity, invite couples to discuss it together rather than just passing along the information.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two couples hear about the same new job opening for the wife. One couple is just told about it. The other is asked to sit down and talk it over together, right then.",
+  "known": false,
+  "study": ""
+ }
+]
