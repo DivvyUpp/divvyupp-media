@@ -1,0 +1,38 @@
+[
+ {
+  "script": "F",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "It gives me a funny, low-pressure way to pay my friend back for lunch.",
+  "dm": "Okay, this called me out 😂 Just sent you the $20 for lunch. Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "F",
+  "order": "new-first",
+  "won": false,
+  "pick": 2,
+  "why": "It gives me a low-pressure way to bring up something we could try together.",
+  "dm": "What do you think about opening a shared account just for rent and groceries? We could keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "F",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me a funny, low-pressure way to pay my friend back and make dinner plans.",
+  "dm": "Okay, this is me 😂 Just sent you the $20 for lunch. Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "F",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me a funny, low-pressure way to pay my friend back and ask them to dinner.",
+  "dm": "Okay, this called me out 😂 Just sent you the $20 for lunch. Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ }
+]

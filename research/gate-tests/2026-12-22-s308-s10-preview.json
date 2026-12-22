@@ -1,0 +1,74 @@
+[
+ {
+  "script": "A",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I'd rather use the video as a nudge to pay a friend back than send my partner a suggestion about combining finances.",
+  "dm": "This reminded me I still owe you $20 for lunch. Just sent it—thanks for covering me!",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "A",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "It gives me an easy way to clear up a small debt without making it awkward.",
+  "dm": "Hey, I just remembered I never paid you back for lunch. Sending you the $20 now—thanks for covering me!",
+  "to": "a friend who covered my lunch"
+ },
+ {
+  "script": "A",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me a funny, low-pressure way to bring up the lunch I still owe my friend for.",
+  "dm": "Okay, the cake part got me 😂 I still owe you for lunch. Can I Venmo you?",
+  "to": "the friend who covered my lunch"
+ },
+ {
+  "script": "A",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "The wallet story made me laugh and gave me an easy way to bring up a small debt without making it awkward.",
+  "dm": "Sam hiding behind the cake is me 😂 I still owe you for lunch—can I Venmo you?",
+  "to": "a friend who covered my lunch"
+ },
+ {
+  "script": "B",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "The lunch story gives me a funny, low-pressure way to pay my friend back and make dinner plans.",
+  "dm": "This is literally me 😂 Just sent you the $20. Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "B",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I'd send the lunch video because it gives me an easy way to pay my friend back without making it awkward.",
+  "dm": "Lol this reminded me I still owe you $20 for lunch. Just sent it. Dinner Friday?",
+  "to": "a friend who covered my lunch"
+ },
+ {
+  "script": "B",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me an easy way to pay my friend back and make plans without making it awkward.",
+  "dm": "This reminded me I still owe you $20 for lunch. Just sent it! Dinner Friday?",
+  "to": "a friend who covered my lunch"
+ },
+ {
+  "script": "B",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "It gives us a practical idea to talk about without making it feel like a callout.",
+  "dm": "What do you think about trying one joint account just for rent and groceries? We could keep everything else separate.",
+  "to": "my partner"
+ }
+]

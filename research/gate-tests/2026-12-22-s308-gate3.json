@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "The friend who covered my lunch",
+    "message": "Lol this is me. Just sent you the lunch money 😅"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who covered my lunch",
+    "message": "Okay, this is me 😂 Just sent you my half. Dinner Friday?"
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.5,
+ "combined": 62.8,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "The friend who covered my lunch",
+   "message": "Lol this is me. Just sent you the lunch money 😅"
+  },
+  {
+   "to": "The friend who covered my lunch",
+   "message": "Okay, this is me 😂 Just sent you my half. Dinner Friday?"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

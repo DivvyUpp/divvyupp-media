@@ -1,0 +1,136 @@
+{
+ "hooks": [
+  "Priya covers Sam's lunch. Twenty dollars. Three months later, nobody's said a word. Who's still bothered?",
+  "Sam forgot his wallet. Priya paid. Three months later, one of them still feels weird about it.",
+  "She paid for his lunch. $20. He never paid her back. She just texted: \"Dinner Friday?\"",
+  "Two friends. One unpaid lunch. Only one of them is losing sleep.",
+  "\"I'll get you back.\" That was three months ago. He owes her $20.",
+  "He owes her $20. Neither of them has brought it up. One of them can't stop thinking about it.",
+  "She covered his lunch in September. It's December. Who remembers?",
+  "He sees her name on his phone and thinks: the twenty dollars."
+ ],
+ "reviews": [
+  {
+   "persona": "a 29-year-old renter earning about $95K",
+   "items": [
+    {
+     "n": 1,
+     "verdict": "STOP",
+     "question": "Is Priya annoyed, or has Sam been quietly feeling guilty this whole time?",
+     "about_at_2s": "Priya spots Sam $20 for lunch.",
+     "send_to": "My friend who always says $20 isn't worth a Venmo request"
+    },
+    {
+     "n": 2,
+     "verdict": "SCROLL",
+     "question": "Which one still feels weird, and why?",
+     "about_at_2s": "Sam forgot his wallet, so Priya bought him lunch.",
+     "send_to": ""
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "Is dinner just dinner, or is she giving him a chance to get the next one?",
+     "about_at_2s": "She paid for his $20 lunch and he hasn't paid her back.",
+     "send_to": "My group chat that reads way too much into texts"
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Who's losing sleep over lunch?",
+     "about_at_2s": "Two friends have an unsettled lunch bill.",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "Did he forget, or is he hoping she did?",
+     "about_at_2s": "Someone said he'd pay her back three months ago and still hasn't.",
+     "send_to": ""
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Is she waiting for him to pay, or is he embarrassed to bring it up?",
+     "about_at_2s": "He owes her $20 and neither wants to be the first to mention it.",
+     "send_to": ""
+    },
+    {
+     "n": 7,
+     "verdict": "SCROLL",
+     "question": "Does either of them still remember who paid?",
+     "about_at_2s": "She bought him lunch a few months ago.",
+     "send_to": ""
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "Is she actually texting about the money, or is that just where his brain goes?",
+     "about_at_2s": "Her name pops up on his phone and he immediately thinks about $20.",
+     "send_to": "My friend who sends a Venmo three months late with no explanation"
+    }
+   ]
+  },
+  {
+   "persona": "a 41-year-old parent with a mortgage",
+   "items": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Which friend is still bothered by it?",
+     "about_at_2s": "Priya spots Sam $20 for lunch.",
+     "send_to": ""
+    },
+    {
+     "n": 2,
+     "verdict": "SCROLL",
+     "question": "Is Sam embarrassed, or is Priya annoyed?",
+     "about_at_2s": "Sam forgot his wallet, so Priya covered lunch.",
+     "send_to": ""
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "Is he going to offer to pay for dinner, or pretend he forgot?",
+     "about_at_2s": "She paid for his lunch and he never paid her back.",
+     "send_to": "My partner, who'd read that dinner text as his chance to pick up the check."
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Who's actually losing sleep over lunch?",
+     "about_at_2s": "An unpaid lunch between friends.",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "Did he forget, or is he hoping she did?",
+     "about_at_2s": "A promise to pay someone back that was made months ago.",
+     "send_to": ""
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Is she waiting for him to ask, or is he too embarrassed to bring it up?",
+     "about_at_2s": "He owes her $20 and neither of them will say anything.",
+     "send_to": ""
+    },
+    {
+     "n": 7,
+     "verdict": "SCROLL",
+     "question": "Does either of them still remember who paid?",
+     "about_at_2s": "She picked up his lunch tab back in September.",
+     "send_to": ""
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "What's her text actually about, and why does he immediately think of the $20?",
+     "about_at_2s": "Her name pops up on his phone and he immediately thinks about money.",
+     "send_to": "My friend who apologizes for forgetting to Venmo before I've even asked."
+    }
+   ]
+  }
+ ]
+}

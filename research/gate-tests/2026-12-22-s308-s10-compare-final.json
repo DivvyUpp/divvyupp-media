@@ -1,0 +1,38 @@
+[
+ {
+  "script": "R",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I'd rather send a funny video with the money I owe than drop a hint about opening a joint account.",
+  "dm": "Okay, this is me 😂 Just sent you the $20 for lunch. Sorry it took so long!",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "R",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "Sending it with the money lets me clear the air without making it a whole thing.",
+  "dm": "Just sent you the $20 I owed you for lunch. Sorry it took me so long!",
+  "to": "the friend who covered my lunch"
+ },
+ {
+  "script": "R",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me an easy way to pay my friend back without making it a big deal.",
+  "dm": "This reminded me I still owed you for lunch 😅 Just sent it. Lunch again Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "R",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me an easy way to pay my friend back without making it a whole thing.",
+  "dm": "This reminded me I still owe you for lunch 😅 Just sent it!",
+  "to": "A friend who covered my lunch"
+ }
+]

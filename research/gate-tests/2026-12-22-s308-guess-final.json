@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "voiced",
+  "opening": 1,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "The study found that people were more likely to remember money they’d lent than money they’d borrowed. She’s still thinking about the $20; he’s probably forgotten.",
+  "suggestion": "If someone owes you money, send a friendly reminder instead of assuming they’re ignoring the debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "voiced",
+  "opening": 1,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "The study found that the person who lent the money kept thinking about the unpaid debt long after the borrower had stopped thinking about it.",
+  "suggestion": "If a friend owes you money, send a friendly reminder instead of assuming they remember.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "voiced",
+  "opening": 1,
+  "reader": "r",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "voiced",
+  "opening": 2,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. Which one?",
+  "guess": "She is. The study found that people dwell more on money they’re owed than on money they owe.",
+  "suggestion": "If a friend owes you money, send a friendly, direct reminder instead of waiting for them to bring it up.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "voiced",
+  "opening": 2,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. Which one?",
+  "guess": "She’s the one still thinking about it. The study found that people who lend money tend to remember the unpaid debt more than the people who borrowed it.",
+  "suggestion": "If someone owes you money, send a friendly reminder instead of assuming they’re deliberately avoiding repayment.",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "judge": "half of a two-income couple who earn well and still argue about where the money went",
+  "understood_at_2s": "Priya paid for Sam's lunch. I don't know yet why I should care.",
+  "changed_by_5s": "Three months of silence turns a $20 lunch into a grudge story. I assume Priya's the one still stewing.",
+  "scroll_away": "At 'In an experiment.' The dinner mix-up had me; now I'm being asked to read a stat card about a different dollar amount.",
+  "unexplained": "I have to catch the card to know the 399 people imagined a $5 loan, not Priya's $20 lunch. I also can't tell whether people imagined both sides or were split into groups.",
+  "would_send": true,
+  "to": "My partner, not a friend who owes me money.",
+  "dm": "Me dodging the credit card app because I'm convinced it's mad at me.",
+  "ending_emotion": "A laugh, then a little wince. The last line makes a dinner invite feel like a collection notice again.",
+  "sender_look": "Self-roasting if I send it to my partner. Passive-aggressive if I send it to someone who owes me $20.",
+  "one_fix": "Replace the share prompt with Sam's actual text: 'Friday works. Also, I just sent you the twenty.'"
+ },
+ {
+  "judge": "a high earner who should have more saved at their age",
+  "understood_at_2s": "Priya paid for Sam's lunch. I'm not sure yet why I should care.",
+  "changed_by_5s": "Three months of silence makes me wonder which friend is still thinking about the $20.",
+  "scroll_away": "At 'In an experiment,' if the stat doesn't land fast. I already got the awkward part from Sam deleting the text.",
+  "unexplained": "The story is about $20, but the card says $5. I can tell they're separate, but the voiceover never says what people in the study actually imagined borrowing.",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "Recognized, then a little called out. I can earn good money and still put off an awkward $20 text.",
+  "sender_look": "Like I'm hinting that they owe me money instead of just asking.",
+  "one_fix": "Replace the share prompt with a text Sam could actually send: 'Friday works. Just sent you the $20—sorry I took so long.'"
+ },
+ {
+  "judge": "in a single-income family with one good salary that leaves little saved",
+  "understood_at_2s": "Priya paid for Sam’s lunch. I don’t know yet why I should care.",
+  "changed_by_5s": "Three months without a word makes it feel like a real friendship problem, but I’m still waiting for the hook.",
+  "scroll_away": "Maybe right before the dinner text. An unpaid lunch sounds familiar, not surprising.",
+  "unexplained": "The story is about a real $20 lunch, but the card is about an imagined $5 loan. I’m not sure how much that result tells me about Priya and Sam.",
+  "would_send": false,
+  "to": "Nobody. I did think of a friend who owes me for lunch.",
+  "dm": "I’d text them directly: ‘Hey, could you send me the $20 from lunch when you get a chance? Also, dinner Friday?’",
+  "ending_emotion": "Relief that Priya just wanted dinner, then a little irritation. Twenty dollars matters to me, and the last line makes it a punch line.",
+  "sender_look": "Like I’m trying to collect without having to ask directly.",
+  "one_fix": "Replace the share prompt with something Sam could actually text: ‘Friday sounds great. Can I send you the lunch money on payday?’"
+ },
+ {
+  "judge": "a parent juggling childcare and household bills",
+  "understood_at_2s": "Priya paid for Sam’s lunch. I don’t know yet why I should care.",
+  "changed_by_5s": "Three months of silence makes me wonder which friend is actually losing sleep over it.",
+  "scroll_away": "At “In an experiment,” if the card looks like homework. I already got the awkward part from Sam typing and deleting.",
+  "unexplained": "The story is about $20, but the study card says $5. Did people actually lend money or just imagine it? I’m not pausing to read.",
+  "would_send": false,
+  "to": "The friend who covered lunch last time, if anyone.",
+  "dm": "Wait, did I ever pay you back for lunch? Also, dinner Friday?",
+  "ending_emotion": "Relief that Priya just wanted dinner, then a little guilt when the video tells me to send money.",
+  "sender_look": "Like I’m using a Reel to ask for my money back instead of just asking.",
+  "one_fix": "Cut the share command. End with Sam texting, “Friday works. Also, I still owe you $20.”"
+ },
+ {
+  "judge": "an early-career professional earning over $100K",
+  "understood_at_2s": "Priya paid for Sam's lunch. Pretty ordinary so far.",
+  "changed_by_5s": "Three months of silence made me wonder which one was still thinking about the $20. I'd stick around for the reveal.",
+  "scroll_away": "At ‘In an experiment,’ my thumb is moving again. I already got the joke, and now I'm being asked to read a study card.",
+  "unexplained": "The scene is about a real-feeling $20 lunch, but the card says people imagined a $5 loan. I don't know how much to read into that comparison.",
+  "would_send": false,
+  "to": "No one. If I owed a friend $20, I'd just send the money.",
+  "dm": "",
+  "ending_emotion": "A little called out, then annoyed at being told to share it.",
+  "sender_look": "Like I'm using a reel to hint that someone owes me money.",
+  "one_fix": "End with Sam sending the $20 and texting ‘Friday works.’ Let him do it instead of telling me to share."
+ }
+]

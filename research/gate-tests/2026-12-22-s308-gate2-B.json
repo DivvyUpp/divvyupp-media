@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 65.7,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "the friend who covered my lunch",
+    "message": "lol this is me overthinking your dinner text. Just sent the $20. Friday still on?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who covered my lunch",
+    "message": "Okay, this is me 😂 Just sent you the $20. Dinner Friday?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend who covered my lunch",
+   "message": "lol this is me overthinking your dinner text. Just sent the $20. Friday still on?"
+  },
+  {
+   "to": "The friend who covered my lunch",
+   "message": "Okay, this is me 😂 Just sent you the $20. Dinner Friday?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

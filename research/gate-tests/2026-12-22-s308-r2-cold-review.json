@@ -1,0 +1,67 @@
+[
+ {
+  "judge": "half of a two-income couple who earn well and still argue about where the money went",
+  "understood_at_2s": "He owes her $20. I get it without needing the setup.",
+  "changed_by_5s": "Three months of silence makes it awkward. I start wondering which friend is more bothered.",
+  "scroll_away": "Maybe at “In a study.” I’m watching him dodge dinner over $20, and suddenly I’m being asked to process percentages.",
+  "unexplained": "Does “more than three in four” also mean “really uneasy,” or just uneasy? The comparison goes by too fast for me to tell.",
+  "would_send": true,
+  "to": "The friend who covered lunch last month, but only after I’d paid them back.",
+  "dm": "Just sent you the $20 for lunch. I did the whole overthinking part for free.",
+  "ending_emotion": "Relief with a little wince. I’ve absolutely made a small money thing weirder by not mentioning it.",
+  "sender_look": "Self-aware if the money’s already there. If it isn’t, I look like I’m sending a reel instead of paying.",
+  "one_fix": "End with “Send the money. Then, if you both can laugh about it, send this.”"
+ },
+ {
+  "judge": "a high earner who should have more saved at their age",
+  "understood_at_2s": "He owes her $20. That's it.",
+  "changed_by_5s": "It's been three months, and now I'm curious which one is still thinking about it.",
+  "scroll_away": "Maybe at 'In a study.' I want to see if he goes to dinner, not read a stats card.",
+  "unexplained": "Did 399 people answer as borrowers, lenders, or both? I probably wouldn't pause to figure it out.",
+  "would_send": false,
+  "to": "A friend who covered lunch last month.",
+  "dm": "Just sent you for lunch. Sorry I spaced on it—free Friday?",
+  "ending_emotion": "Relief, then a little embarrassment that I've put off something this small.",
+  "sender_look": "Paying looks considerate. Sending the reel too makes it look like I'm explaining why I took so long.",
+  "one_fix": "Cut 'Send this with the money.' End on 'Friday works. Twenty, sent.' The text already shows me what to do."
+ },
+ {
+  "judge": "in a single-income family with one good salary that leaves little saved",
+  "understood_at_2s": "He owes her $20. I get the setup, but I don't yet know why I should keep watching.",
+  "changed_by_5s": "Three months of silence makes it feel awkward. I assume she's the one stewing over it.",
+  "scroll_away": "Around 'Types. Deletes.' If the drawings don't make his panic funny, I'd probably swipe before the reveal.",
+  "unexplained": "The card says the $5 loan was imagined, but on a quick watch I might hear the percentages as what people felt about real debts. And I still don't know if she wanted the $20 back as well as dinner.",
+  "would_send": false,
+  "to": "Nobody. If I owed a friend for lunch, I'd send the money directly.",
+  "dm": "Just sent you my share for lunch. Sorry I took so long!",
+  "ending_emotion": "A little relief at 'Friday works,' then a cringe at being told to send the reel.",
+  "sender_look": "Even with the money attached, I'd look like I was asking a reel to explain why I paid late.",
+  "one_fix": "Cut 'Send this with the money.' End on 'Friday works. Just sent the $20—sorry it took me so long.'"
+ },
+ {
+  "judge": "a parent juggling childcare and household bills",
+  "understood_at_2s": "He owes his friend $20. I got that before I looked away.",
+  "changed_by_5s": "Three months of silence made it feel less like a money problem and more like an awkward friendship thing.",
+  "scroll_away": "At “In a study.” I’m half-listening while getting the kids fed, and the switch from $20 to $5 makes me think I missed something.",
+  "unexplained": "I can’t tell on first listen whether “owed it” means you lent the money or you owe it.",
+  "would_send": true,
+  "to": "The friend who covered my lunch last week.",
+  "dm": "Just sent you my lunch money. Sorry I left it hanging ❤️",
+  "ending_emotion": "Relief. I can pay her back without turning it into a big apology.",
+  "sender_look": "If the money comes with it, I look like I remembered. If I send the reel alone, I look like I’m making an excuse.",
+  "one_fix": "Say “Only 15% of the friends who lent the money felt really uneasy, versus more than three in four who borrowed it.”"
+ },
+ {
+  "judge": "an early-career professional earning over $100K",
+  "understood_at_2s": "He owes his friend $20. I get it before I know why I should care.",
+  "changed_by_5s": "Three months makes it awkward. 'One of them can't stop thinking about it' makes me guess it's her.",
+  "scroll_away": "At 'In a study.' I was watching a painfully familiar text exchange; now I feel like I'm being shown a slide.",
+  "unexplained": "I had to replay 'Owed it? Owing it?' to work out which friend each number was about.",
+  "would_send": true,
+  "to": "A friend who covered lunch a few weeks ago, right after I pay them back.",
+  "dm": "Just sent you lunch money. Somehow made that a much bigger thing in my head than it needed to be lol.",
+  "ending_emotion": "Relief, with a little secondhand embarrassment. I've absolutely let a tiny payment get this weird.",
+  "sender_look": "With the payment, I look sheepish but accountable. Without it, I look like I'm sending a Reel instead of paying.",
+  "one_fix": "Let the card carry the sample size and setup. Say: 'When friends imagined a $5 loan, 15% of the lenders felt really uneasy. More than 75% of the borrowers did.'"
+ }
+]

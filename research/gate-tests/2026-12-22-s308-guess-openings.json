@@ -1,0 +1,60 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "A",
+  "opening": 1,
+  "reader": "a",
+  "text": "Sam forgot his wallet. Priya paid for his lunch: twenty dollars. Three months later, one of them still feels weird about it. Guess who.",
+  "guess": "Priya. The study found that favors tend to feel more valuable to the person who did them as time passes, but less valuable to the person who received them.",
+  "suggestion": "Pay back small debts promptly instead of assuming the other person has forgotten.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "A",
+  "opening": 1,
+  "reader": "b",
+  "text": "Sam forgot his wallet. Priya paid for his lunch: twenty dollars. Three months later, one of them still feels weird about it. Guess who.",
+  "guess": "Priya, the one who paid. The study found that as time passed, people who did a favor valued it more, while the people who received it valued it less.",
+  "suggestion": "Pay friends back promptly, even for small amounts, rather than assuming they’ve forgotten.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "A",
+  "opening": 1,
+  "reader": "r",
+  "text": "Sam forgot his wallet. Priya paid for his lunch: twenty dollars. Three months later, one of them still feels weird about it. Guess who.",
+  "known": true,
+  "study": "Francis J. Flynn, 2003, What Have You Done for Me Lately? Temporal Changes in Subjective Favor Evaluations"
+ },
+ {
+  "kind": "guess",
+  "pitch": "B",
+  "opening": 1,
+  "reader": "a",
+  "text": "Priya covers Sam's lunch. Twenty dollars. Three months later, nobody's said a word. Who's still bothered?",
+  "guess": "Priya, the lender, is more likely to still be bothered. The study found that lenders dwell on an unpaid loan more than borrowers realize.",
+  "suggestion": "If a friend owes you money, send a friendly reminder rather than waiting for them to bring it up.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "B",
+  "opening": 1,
+  "reader": "b",
+  "text": "Priya covers Sam's lunch. Twenty dollars. Three months later, nobody's said a word. Who's still bothered?",
+  "guess": "The study found that the person who lent the money was more likely to still be bothered by the unpaid debt than the person who borrowed it realized.",
+  "suggestion": "If someone covers your lunch, pay them back promptly instead of assuming their silence means they’ve forgotten.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "B",
+  "opening": 1,
+  "reader": "r",
+  "text": "Priya covers Sam's lunch. Twenty dollars. Three months later, nobody's said a word. Who's still bothered?",
+  "known": true,
+  "study": "Francis J. Flynn, 2003, What Have You Done for Me Lately? Temporal Changes in Subjective Favor Evaluations"
+ }
+]

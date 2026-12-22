@@ -1,0 +1,50 @@
+[
+ {
+  "image": "frame0",
+  "guess": "The study found that lenders think about unpaid debts more often than borrowers do. She’s still thinking about the $20, while he’s probably forgotten.",
+  "suggestion": "Send a friendly, direct reminder instead of assuming he’s avoiding repayment.",
+  "confidence": "low"
+ },
+ {
+  "image": "frame0",
+  "guess": "She’s the one still thinking about it: the study found that people who lend money dwell on unpaid debts more than the people who owe them.",
+  "suggestion": "If someone owes you for lunch, send a friendly payment request instead of waiting for them to remember.",
+  "confidence": "low"
+ },
+ {
+  "image": "cover v1 (replaced)",
+  "guess": "He’s the one still thinking about it. The study found that borrowers dwell on unpaid debts to friends more than the friends who lent them the money do.",
+  "suggestion": "If you owe a friend money, bring it up and pay them back rather than letting the awkwardness keep you from reaching out.",
+  "confidence": "low"
+ },
+ {
+  "image": "cover v1 (replaced)",
+  "guess": "He’s the one still thinking about it. The study found that borrowers dwelled on small unpaid debts to friends more than lenders did.",
+  "suggestion": "If you owe a friend money, send it back with a quick note instead of waiting for them to ask.",
+  "confidence": "medium"
+ },
+ {
+  "image": "cover v2",
+  "guess": "She’s the one still thinking about it. The study found that small unpaid debts stay on lenders’ minds longer than on borrowers’.",
+  "suggestion": "Send a friendly payment request for the $20 instead of waiting for him to remember.",
+  "confidence": "medium"
+ },
+ {
+  "image": "cover v2",
+  "guess": "She's the one still thinking about it. The study found that people who lend money tend to keep unpaid debts in mind longer than the people who borrow it.",
+  "suggestion": "Send a friendly payment request instead of waiting for him to remember: 'Hey, could you send me the $20 from lunch?'",
+  "confidence": "medium"
+ },
+ {
+  "image": "cover v2",
+  "guess": "She’s the one still thinking about it. The study found that people who lend small amounts tend to remember the unpaid debt more than the people who borrowed the money.",
+  "suggestion": "Send a friendly, specific reminder instead of waiting for him to remember: “Hey, could you send me the $20 from lunch?”",
+  "confidence": "medium"
+ },
+ {
+  "image": "cover v2",
+  "guess": "She’s the one still thinking about it. The study found that small unpaid debts stay on lenders’ minds longer than on borrowers’.",
+  "suggestion": "Send a friendly payment request instead of waiting for the borrower to remember: “Hey, could you send me the $20 from lunch?”",
+  "confidence": "low"
+ }
+]

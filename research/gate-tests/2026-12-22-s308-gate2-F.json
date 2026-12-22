@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.6,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who paid for my lunch",
+    "message": "Lol this reminded me I still owe you for lunch. Just sent it. Dinner Friday?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "The friend who covered my lunch",
+    "message": "Lol this is me. Just sent you the $20. Dinner Friday?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "The friend who paid for my lunch",
+   "message": "Lol this reminded me I still owe you for lunch. Just sent it. Dinner Friday?"
+  },
+  {
+   "to": "The friend who covered my lunch",
+   "message": "Lol this is me. Just sent you the $20. Dinner Friday?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

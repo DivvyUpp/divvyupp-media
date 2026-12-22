@@ -1,0 +1,74 @@
+[
+ {
+  "script": "W",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "It gives me an easy, low-pressure way to pay my friend back and make plans.",
+  "dm": "Just sent you the $20 I owed you for lunch—sorry it took me so long! Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I’d rather use the video to make a late repayment less awkward than drop a hint about opening a joint account.",
+  "dm": "Okay, this is me 😂 Just sent you the $20 for lunch. Sorry it took me so long!",
+  "to": "A friend who paid for my lunch"
+ },
+ {
+  "script": "W",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "It gives me a low-pressure way to pay my friend back without making it a big deal.",
+  "dm": "Just sent you the $20 for lunch—sorry I took forever 😅",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I’d rather use a funny video to pay a friend back than send my partner a hint about changing how we handle money.",
+  "dm": "This called me out 😂 Just sent you the $20 for lunch. Thanks for covering me!",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me an easy way to pay my friend back without making it awkward.",
+  "dm": "This reminded me I still owe you for lunch 😅 Just sent it!",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me a lighthearted way to pay my friend back without making it a big deal.",
+  "dm": "This reminded me I still owe you for lunch 😂 Just sent it. Dinner Friday?",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me an easy way to pay my friend back without making it awkward.",
+  "dm": "Just sent you the $20 from lunch—sorry I took forever 😅",
+  "to": "A friend who covered my lunch"
+ },
+ {
+  "script": "W",
+  "order": "s10-first",
+  "won": true,
+  "pick": 2,
+  "why": "It gives me a low-pressure way to pay my friend back without making it a big deal.",
+  "dm": "Wait, I still owe you for lunch 😂 Just sent it. Lunch again Friday?",
+  "to": "A friend who covered my lunch"
+ }
+]

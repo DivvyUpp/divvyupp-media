@@ -51,6 +51,38 @@
      "path": "runlog/2026-12-22/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-22T16:33:19-05:00",
+   "finished_at": "2026-12-22T16:48:11-05:00",
+   "status": "partial",
+   "trigger": "scheduled",
+   "summary": "Built one Study Reel (S308, who is still bothered by an unpaid $20 lunch). It passed Gates 2-3 (50.0 / 62.8) and the guess tests, and the fresh check preferred its ending to S10's. Not queued: the paper itself could not be opened, only its abstract and the authors' data. Sent to Srini as a file, his call.",
+   "blocker": "ScienceDirect returned 403, so the paper's limits section is unread (PLAYBOOK Contrast-pair rules 8 and 10). Someone needs to open https://doi.org/10.1016/j.obhdp.2022.104117 or paste the PDF into the session.",
+   "reels": [],
+   "outputs": [
+    {
+     "label": "S308 card",
+     "path": "hypotheses/2026-12-22-s308.md"
+    },
+    {
+     "label": "Day card",
+     "path": "hypotheses/2026-12-22.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-22-s308-gate3.json"
+    },
+    {
+     "label": "Caption draft",
+     "path": "research/gate-tests/2026-12-22-s308-caption.txt"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-22/preflight-create-p3.json"
+    }
+   ]
   }
  ]
 }
