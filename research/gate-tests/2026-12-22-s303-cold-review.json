@@ -1,0 +1,62 @@
+[
+ {
+  "judge": "half of a two-income couple who earn well and still argue about where the money went",
+  "understood_at_2s": "Ana wants to save $5,000 by next December and told her husband.",
+  "changed_by_5s": "Now I get the comparison: same kind of goal, but Bea keeps hers secret. I'm curious whether telling someone helps or just gets you policed.",
+  "scroll_away": "Never. The $200 boots are the first thing that feels like our actual life, and the study card is honest about what didn't change.",
+  "unexplained": "Did either sister buy the boots? The scene makes it feel like Ana saved $200, but the study card says progress didn't differ.",
+  "would_send": true,
+  "to": "My partner",
+  "dm": "Want to swap one savings goal tonight? No cross-examination about shoes.",
+  "ending_emotion": "Amused, a little called out, and willing to try it.",
+  "one_fix": "Say 'They reported trying a little harder, but didn't make more progress' out loud. I almost missed that on the card."
+ },
+ {
+  "judge": "a high earner who should have more saved at their age",
+  "understood_at_2s": "Ana has a $5,000 savings goal and her husband knows. I don't know why I'm supposed to care yet.",
+  "changed_by_5s": "I get the setup: same kind of goal, but Bea keeps hers secret. Now I'm curious whether telling someone helps or just gets you nagged.",
+  "scroll_away": "Around second 21, at the study card. I stayed for 'I hate that I told you' because I'd say that. Then I see 'progress didn't differ,' and the payoff feels smaller than the setup promised.",
+  "unexplained": "Did either sister buy the boots? The scene makes me expect a decision, but all I get is that Ana had to explain herself.",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "A little called out, then unconvinced. I make enough that I feel like I should have more saved, but I don't want my partner weighing in on every purchase.",
+  "one_fix": "Say the caveat out loud: 'They felt more supported and reported trying a little harder. They didn't make more progress.' Then ask me to tell my partner one goal and what kind of support I'd actually want."
+ },
+ {
+  "judge": "in a single-income family with one good salary that leaves little saved",
+  "understood_at_2s": "Ana told her husband she wants to save $5,000. My first thought was: from what money?",
+  "changed_by_5s": "I got that it’s about telling someone versus keeping the goal private, not how to save $5,000. That made me a little curious.",
+  "scroll_away": "Around second 14, when the study chart comes up. The boots scene felt real, but the chart says progress didn’t differ. I already know how it feels to try hard and still not have much left over.",
+  "unexplained": "What did ‘support’ actually look like? His line about the boots sounded more like a guilt trip than help.",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "A little defensive. I don’t want one more thing for us to police each other about.",
+  "one_fix": "Have him ask, ‘Want me to help you find room for the boots in our budget?’ instead of ‘Boots… or the five thousand?’ Then I can picture telling him a goal without regretting it."
+ },
+ {
+  "judge": "a parent juggling childcare and household bills",
+  "understood_at_2s": "Ana wants to save $5,000. I don't know yet why I'm looking at two sisters.",
+  "changed_by_5s": "Oh, one told her husband and one kept it secret. Now I'm curious whether telling helps or just gives him something to nag her about.",
+  "scroll_away": "Never. The boots feel like a real Friday decision, and I stick around to see whether telling actually helped.",
+  "unexplained": "Did either sister buy the boots? And if people reported trying harder but didn't make more progress, what am I supposed to expect from sharing?",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "A little amused, mostly wary. I want help with the bills, not a-hall monitor for my spending.",
+  "one_fix": "Make the last line a text I'd actually send: 'I want us to save $5,000 by December. Can we look at the bills together Sunday and see what's realistic?'"
+ },
+ {
+  "judge": "an early-career professional earning over $100K",
+  "understood_at_2s": "Ana told her husband she wants to save $5,000. I’m not sure why I should care yet.",
+  "changed_by_5s": "I get the contrast: Ana told someone, Bea kept it private. Now I’m waiting to see if telling helps or just gets you nagged.",
+  "scroll_away": "Around 23 seconds, at the study card. The boots kept me watching, but now I’m reading bars and a caveat while the voiceover is already telling me what to do.",
+  "unexplained": "If people reported trying a little harder but didn’t make more progress, why should I ask my partner to do this?",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "Amused by the boots scene, then skeptical. I’d want my partner’s support, not a running commentary on what I buy.",
+  "one_fix": "Give the progress caveat a spoken beat, then make the ask about support: ‘They felt more supported, but didn’t make more progress. If you share a goal tonight, tell your partner what kind of help you actually want.’"
+ }
+]

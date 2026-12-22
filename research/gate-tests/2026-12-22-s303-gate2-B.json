@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, $2,000 by December. You’re allowed to say ‘boots or the two grand?’ but only once 😂"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, $5k by December. You can roast me if I pull an Ana with the boots 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Okay, $2,000 by December. You’re allowed to say ‘boots or the two grand?’ but only once 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "Okay, $5k by December. You can roast me if I pull an Ana with the boots 😂"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

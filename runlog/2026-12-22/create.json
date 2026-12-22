@@ -11,9 +11,45 @@
    "summary": "No Reel built: no unbuilt gate1-pass study row (S300-S302 failed Gate 1 this morning), no artifact concept left, and #27 (year-turn) still needs Srini's call. Instagram numbers unavailable (eighth day, Windsor reads paused). Funnel 2026-12-21: 0 Instagram landings, 8 direct, 0 sign-ups.",
    "reels": [],
    "outputs": [
-    {"label": "Card", "path": "hypotheses/2026-12-22.md"},
-    {"label": "Funnel 2026-12-21", "path": "funnel/custom-2026-12-21_2026-12-21.json"},
-    {"label": "Pre-flight", "path": "runlog/2026-12-22/preflight-create-p1.json"}
+    {
+     "label": "Card",
+     "path": "hypotheses/2026-12-22.md"
+    },
+    {
+     "label": "Funnel 2026-12-21",
+     "path": "funnel/custom-2026-12-21_2026-12-21.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-22/preflight-create-p1.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-22T11:31:04-05:00",
+   "finished_at": "2026-12-22T11:46:04-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built one Study Reel (S303, telling someone your goal) but did not queue it: it passed Gates 2-3 (68.6 / 79.2) and the guess tests, then the fresh check failed it (57/100, preferred S10's ending). Sent to Srini as a file, his call. Nothing queued.",
+   "reels": [],
+   "outputs": [
+    {
+     "label": "S303 card",
+     "path": "hypotheses/2026-12-22-s303.md"
+    },
+    {
+     "label": "Day card",
+     "path": "hypotheses/2026-12-22.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-22-s303-gate3.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-22/preflight-create-p2.json"
+    }
    ]
   }
  ]

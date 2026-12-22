@@ -1,0 +1,25 @@
+{
+ "opening": "Ana told her husband: \"Five thousand, saved by next December.\" Her sister Bea told nobody. \"I'd jinx it.\" Who tries harder?",
+ "reads": [
+  {
+   "guess": "Bea. My guess is that people who kept their goals private put in more effort: getting recognition for announcing a goal made some people feel as though they’d already made progress.",
+   "suggestion": "Keep the goal private, or ask someone to check in on what you’ve actually saved rather than just announcing the target.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "Bea. The study found that people who kept their goals private worked harder toward them than people whose goals had been acknowledged by others.",
+   "suggestion": "Keep the goal to yourself, or ask someone to hold you accountable for your progress rather than just announcing it.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "Bea tries harder. The study found that when people got recognition for announcing an identity-related goal, they put less effort into pursuing it than people who kept it private.",
+   "suggestion": "Keep the goal to yourself for now. If you want accountability, ask someone to check in on what you’ve actually saved rather than just announcing your target.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "Bea tries harder. The study found that when others acknowledged an identity-related goal, people put less effort into pursuing it, as if telling someone had already made them feel a little closer to achieving it.",
+   "suggestion": "Keep the goal to yourself, or, if you tell someone, ask them to hold you accountable for a specific action, like making a monthly savings deposit.",
+   "confidence": "medium"
+  }
+ ]
+}

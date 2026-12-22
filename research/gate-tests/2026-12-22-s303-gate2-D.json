@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 64.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The boots part got me 😂 Want to try this? Mine is $1,000 by December. What's yours?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 5,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, mine is $1,000 by December. What's yours? And yes, you can use the boots line on me 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "The boots part got me 😂 Want to try this? Mine is $1,000 by December. What's yours?"
+  },
+  {
+   "to": "my partner",
+   "message": "Okay, mine is $1,000 by December. What's yours? And yes, you can use the boots line on me 😂"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 2.0
+}

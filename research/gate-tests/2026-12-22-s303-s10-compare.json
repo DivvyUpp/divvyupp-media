@@ -1,0 +1,74 @@
+[
+ {
+  "script": "C",
+  "order": "new-first",
+  "won": false,
+  "pick": 2,
+  "why": "One account just for shared bills feels worth talking about without having to merge everything.",
+  "dm": "Would you be up for one joint account just for rent and groceries? We'd keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "C",
+  "order": "new-first",
+  "won": false,
+  "pick": 2,
+  "why": "One account just for shared bills feels useful. I don't have to buy the claim that it'll make us happier.",
+  "dm": "What do you think about opening a joint account just for rent and groceries? We'd keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "C",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One account just for bills feels worth trying. The second video shows a better story than the study actually found: people said they tried harder, but they didn’t make more progress.",
+  "dm": "Would you be up for one joint account just for rent and groceries? We’d keep everything else separate. Feels easier than Venmo math every month.",
+  "to": "my partner"
+ },
+ {
+  "script": "C",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One account just for bills feels worth a conversation. I’d scroll past the boots skit.",
+  "dm": "What do you think about a joint account just for rent and bills? We could keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "D",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "Trading one goal feels like a conversation. Sending the joint-account video would feel like dropping a hint.",
+  "dm": "Want to swap one savings goal tonight? Mine’s $500 for a weekend away. You’re allowed to bring it up if I start eyeing new boots.",
+  "to": "my partner"
+ },
+ {
+  "script": "D",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "Trading one goal feels easy and a little fun. Opening a joint account is a much bigger ask.",
+  "dm": "Want to trade savings goals? Mine is $500 for a weekend away. What's yours?",
+  "to": "my partner"
+ },
+ {
+  "script": "D",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "A shared bills account feels worth trying without merging everything. The second video had a good hook, but nobody made more progress.",
+  "dm": "What do you think about a joint account just for rent and groceries? We’d keep our own accounts for everything else.",
+  "to": "my partner"
+ },
+ {
+  "script": "D",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "A shared account just for bills feels like something we could actually try without merging all our money.",
+  "dm": "What do you think about opening a joint account just for rent and groceries? We'd keep the rest separate.",
+  "to": "my partner"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "judge": "half of a two-income couple who earn well and still argue about where the money went",
+  "understood_at_2s": "Two sisters are trying to save $5,000. One told her husband; the other kept it to herself. I got that from the drawing before the voiceover finished.",
+  "changed_by_5s": "I went from 'another savings reel' to wondering if telling my spouse would help or just give us one more thing to fight about.",
+  "scroll_away": "Never. I wanted to see who bought the boots, and the 'more effort, not more progress' line was honest enough to keep me through the end.",
+  "unexplained": "Did Bea buy the boots? The split screen made me expect an answer. Also, Ana putting hers back felt more like being policed than being supported.",
+  "would_send": true,
+  "to": "My spouse",
+  "dm": "Want to try one savings goal each? No surprise commentary at checkout though 😂",
+  "ending_emotion": "Cautiously hopeful. I'd try it if we got to say what kind of help we actually want.",
+  "one_fix": "Have Ana ask for the reminder up front: 'If I’m about to drop $200, remind me what I’m saving for.' Then the checkout line feels like help she chose."
+ },
+ {
+  "judge": "a high earner who should have more saved at their age",
+  "understood_at_2s": "Two sisters want to save $5,000. One told her husband; the other kept it secret.",
+  "changed_by_5s": "I’m guessing the husband will keep Ana honest. ‘Wait till Friday’ buys you a few more seconds, but I already think I know the answer.",
+  "scroll_away": "Second 20, at the study card. The boots made me feel called out, but now I’m reading tiny bars only to hear that sharing didn’t improve progress. Progress is the part I care about.",
+  "unexplained": "Does Bea buy the boots? The split screen makes me wait for her decision, then cuts away.",
+  "would_send": false,
+  "to": "My partner, if anyone.",
+  "dm": "",
+  "ending_emotion": "A little called out by the boots, then relieved I’m not being sold an accountability hack.",
+  "one_fix": "Replace the bar card with one big line: ‘More support. A little more effort. No extra progress.’ I can get that in one glance without losing the thread."
+ },
+ {
+  "judge": "in a single-income family with one good salary that leaves little saved",
+  "understood_at_2s": "Two sisters want $5,000. One told her husband; the other kept it private.",
+  "changed_by_5s": "I get the question: does telling someone make you try harder? But “Wait till Friday” makes me feel like I’m being stalled.",
+  "scroll_away": "12s — Ana puts the boots back, and I think I’ve already got the moral. I’m not waiting around to be told we’d save more if we bought less.",
+  "unexplained": "Does Bea buy the boots? The split screen makes me expect an answer, but I only see what Ana does.",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "A little relieved by “not more progress.” I could use the support, but I don’t want my partner policing my spending.",
+  "one_fix": "Put “More support. No more progress.” on screen over the boots scene. That’s the part I didn’t see coming, and I’d probably miss it where it is now."
+ },
+ {
+  "judge": "a parent juggling childcare and household bills",
+  "understood_at_2s": "Two women want $5,000. I don't know what for yet.",
+  "changed_by_5s": "One told her husband and the other kept it secret. Now I'm curious whether telling him helps or just gets her nagged.",
+  "scroll_away": "Never. The boots feel like a real checkout decision, and 'not more progress' makes me trust the clip more than if it promised a savings hack.",
+  "unexplained": "Did Bea buy the boots? The setup makes me wait for her choice, but the study card cuts away before I see it.",
+  "would_send": true,
+  "to": "My partner",
+  "dm": "Can we each pick one thing we're saving for and swap? Support, yes. Boot police, no 😂",
+  "ending_emotion": "A little relieved. I could use someone in my corner, not another person checking my spending.",
+  "one_fix": "Open with 'Both are trying to save $5,000.' That gives me the stakes before I have to keep track of who told whom."
+ },
+ {
+  "judge": "an early-career professional earning over $100K",
+  "understood_at_2s": "Someone has a $5,000 goal. I assume she's saving up, but I don't know for what.",
+  "changed_by_5s": "Now it's a test: same goal, but one sister told someone and the other didn't. I want to see whether it matters.",
+  "scroll_away": "Second 20, at the study card. I wanted to know whether Bea bought the boots, and instead I'm decoding bars.",
+  "unexplained": "What did Bea actually do? Ana putting the boots back makes me expect a payoff about saving more, but the study didn't find more progress.",
+  "would_send": false,
+  "to": "",
+  "dm": "",
+  "ending_emotion": "Mildly intrigued, then skeptical. The husband felt more like a spending cop than support.",
+  "one_fix": "Show Bea putting the boots back too. Same decision, but Ana had someone to talk it through with. That makes 'not more progress, but company' feel earned."
+ }
+]

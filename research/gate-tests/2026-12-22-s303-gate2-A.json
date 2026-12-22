@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 31.4,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 2,
+   "dm": {
+    "to": "my partner",
+    "message": "Can I tell you my savings goal and have you check in with me next Sunday?"
+   }
+  },
+  {
+   "story": 2,
+   "turn": 2,
+   "reaction": 0,
+   "stakes": 1,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 1,
+   "sender_look": 2,
+   "dm": {
+    "to": "nobody",
+    "message": ""
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Can I tell you my savings goal and have you check in with me next Sunday?"
+  },
+  {
+   "to": "nobody",
+   "message": ""
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

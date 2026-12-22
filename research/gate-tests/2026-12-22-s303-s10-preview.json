@@ -1,0 +1,74 @@
+[
+ {
+  "script": "A",
+  "order": "new-first",
+  "won": false,
+  "pick": 2,
+  "why": "It gives us something concrete to talk about without asking us to merge all our money.",
+  "dm": "Would you be up for trying one joint account just for rent and groceries? We'd keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "A",
+  "order": "new-first",
+  "won": false,
+  "pick": 2,
+  "why": "I'd send it because a shared account just for bills feels worth discussing without having to combine everything.",
+  "dm": "What do you think about a joint account just for rent and groceries? We'd still keep our own accounts.",
+  "to": "my partner"
+ },
+ {
+  "script": "A",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One shared account for bills feels worth talking about without having to combine all our money.",
+  "dm": "What do you think about a joint account just for rent and bills? We'd keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "A",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One shared bills account feels like something we could try without merging everything.",
+  "dm": "Would you be up for one joint account just for rent and groceries? We could keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "B",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I'd send this to a friend who already knows I'm trying to save. Asking for a check-in feels less loaded than sending my partner a video about joint accounts.",
+  "dm": "Okay, making it official: I want to save $5k by December. Ask me how it's going next month?",
+  "to": "My close friend"
+ },
+ {
+  "script": "B",
+  "order": "new-first",
+  "won": true,
+  "pick": 1,
+  "why": "I'd actually text a friend my savings goal. Sending my partner a video about joint accounts feels like dropping a hint instead of having the conversation.",
+  "dm": "I'm trying to save $5,000 by December. Can you ask me how it's going next month?",
+  "to": "A close friend"
+ },
+ {
+  "script": "B",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One account just for bills feels like something we could try without merging everything.",
+  "dm": "What do you think about opening one shared account just for rent and groceries? We’d keep everything else separate.",
+  "to": "my partner"
+ },
+ {
+  "script": "B",
+  "order": "s10-first",
+  "won": false,
+  "pick": 1,
+  "why": "One account just for bills feels worth talking about. It doesn’t ask us to combine everything.",
+  "dm": "Would you be up for trying a joint account just for rent and bills? We could keep everything else separate.",
+  "to": "my partner"
+ }
+]

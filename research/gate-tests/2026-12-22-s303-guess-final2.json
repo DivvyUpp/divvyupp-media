@@ -1,0 +1,25 @@
+{
+ "opening": "Same goal: five thousand dollars. Ana told her husband. Her sister kept it secret. Who tries harder?",
+ "reads": [
+  {
+   "guess": "The sister who kept her $5,000 goal private tried harder. Telling someone about a goal can give you a premature sense of accomplishment.",
+   "suggestion": "Keep your savings goal to yourself at first, and share your progress rather than just your intention.",
+   "confidence": "low"
+  },
+  {
+   "guess": "The sister who kept her $5,000 savings goal secret tried harder. Telling someone may have given Ana a premature sense of accomplishment.",
+   "suggestion": "Keep the goal to yourself at first. If you share it, ask the person to check in on your progress rather than just cheer you on.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "Ana’s sister tried harder. The study found that announcing a goal can give people a premature sense of accomplishment, making them less likely to follow through.",
+   "suggestion": "Keep the goal to yourself, or ask someone to hold you accountable for a specific action rather than just announcing the goal.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "The sister who kept her $5,000 savings goal secret tried harder. Telling someone about a goal may give you a premature sense of accomplishment.",
+   "suggestion": "Keep the goal to yourself at first, and share your progress rather than just your intention.",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 67.2,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "“I hate that I told you” would 100% be me 😂"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Lol if I tell you my savings goal, are you gonna bring it up every time I see cute boots?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 79.2,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "“I hate that I told you” would 100% be me 😂"
+  },
+  {
+   "to": "my partner",
+   "message": "Lol if I tell you my savings goal, are you gonna bring it up every time I see cute boots?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 68.6,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "Okay, the boots part got me 😂 Want to swap savings goals tonight?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my partner",
+    "message": "The boots part made me laugh. Want to swap savings goals tonight?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Okay, the boots part got me 😂 Want to swap savings goals tonight?"
+  },
+  {
+   "to": "my partner",
+   "message": "The boots part made me laugh. Want to swap savings goals tonight?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

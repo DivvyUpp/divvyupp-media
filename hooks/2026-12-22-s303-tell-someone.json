@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-22-s303-tell-someone",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "saving goals (telling someone)",
+ "note": "Study Reel S303. Peetz, Buehler & Wells (2025), Goals Out Loud, PSPB, doi 10.1177/01461672251382271, full text PMC13507492. Studies 2-4: three randomized experiments, 784 people in final samples (263, 427, 94), one week, self-reported personal goals (not only money). Average effect of being asked to share: support d 0.20, effort d 0.20; effort alone p .064 / .403 / .010. Progress measured in two of the three: no difference (p .920, .276). Ana, her husband, her sister and the boots are illustrative.",
+ "scenes": [
+  {
+   "text": "[quick pace] Same goal: five thousand dollars. Ana told her husband. Her sister kept it secret. Who tries harder?"
+  },
+  {
+   "text": "[quick pace] Two-hundred-dollar boots. Ana's husband: \"Boots, or the five thousand?\" \"I hate that I told you.\" Both sisters put them back. So did telling matter?"
+  },
+  {
+   "text": "[quick pace] In three experiments, people asked to share a goal reported more support and a bit more effort, but not more progress."
+  },
+  {
+   "text": "[quick pace] Tonight, trade goals with your partner. Send yours first."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ }
+}

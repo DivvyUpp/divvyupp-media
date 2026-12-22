@@ -1,0 +1,146 @@
+{
+ "hooks": [
+  "Ana told her husband: \"Five thousand, saved by next December.\" Her sister Bea told nobody. \"I'd jinx it.\" Who tries harder?",
+  "Same goal: $5,000. She told her husband. Her sister kept it secret. Who tries harder?",
+  "Two sisters want to save $5,000. One won't say it out loud. She thinks she'd jinx it.",
+  "\"I'm saving $5,000 this year.\" She said it at dinner. Her sister thought it and said nothing.",
+  "She told him her savings goal. Now he brings it up in the shoe store. Her sister shops in peace.",
+  "One sister has a witness. The other has a secret. Same $5,000.",
+  "He asks, \"Boots, or the five thousand?\" Nobody asks her sister.",
+  "Same paycheck, same goal, one difference: who knows about it."
+ ],
+ "reviews": [
+  {
+   "persona": "a 29-year-old renter earning about $95K",
+   "items": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Does telling someone actually make you save more?",
+     "about_at_2s": "Two sisters making savings plans. I'm still sorting out who's who.",
+     "send_to": ""
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Who's more likely to actually have $5,000 at the end?",
+     "about_at_2s": "Same savings goal, but only one sister tells someone.",
+     "send_to": "My friend who's saving for a deposit."
+    },
+    {
+     "n": 3,
+     "verdict": "SCROLL",
+     "question": "Is this about saving money or about jinxing things?",
+     "about_at_2s": "One sister is superstitious about her savings goal.",
+     "send_to": ""
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Did anyone at dinner actually react?",
+     "about_at_2s": "One sister announces a goal at dinner; the other doesn't.",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "STOP",
+     "question": "Does having him remind her help, or does it just make shopping annoying?",
+     "about_at_2s": "The downside of telling your partner what you're trying to save.",
+     "send_to": "My friend whose partner remembers every budget she's ever mentioned."
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Is the one with a witness more likely to save, or just more likely to feel guilty if she doesn't?",
+     "about_at_2s": "A $5,000 goal that one sister shares and the other keeps private.",
+     "send_to": "My friend who keeps her money goals private."
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "Does she put the boots back or tell him to mind his business?",
+     "about_at_2s": "Someone's getting called out mid-purchase, and her sister gets a pass.",
+     "send_to": "My group chat. They'd tell me to buy the boots."
+    },
+    {
+     "n": 8,
+     "verdict": "SCROLL",
+     "question": "What are they trying to save for?",
+     "about_at_2s": "A money tip about accountability, but I don't have a person or a scene yet.",
+     "send_to": ""
+    }
+   ],
+   "top3": [
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "persona": "a 38-year-old married parent of two, household income about $150K",
+   "items": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Does telling your spouse make you try harder to save?",
+     "about_at_2s": "Two sisters handle the same savings goal differently.",
+     "send_to": ""
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Which sister actually saves more?",
+     "about_at_2s": "Whether telling your spouse helps you reach a $5,000 goal.",
+     "send_to": "My spouse"
+    },
+    {
+     "n": 3,
+     "verdict": "SCROLL",
+     "question": "Why does she think saying it out loud will jinx it?",
+     "about_at_2s": "A woman keeps her savings goal quiet because she doesn't want to jinx it.",
+     "send_to": ""
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Does saying it at dinner change what she does the next day?",
+     "about_at_2s": "One sister announces her savings goal; the other doesn't.",
+     "send_to": ""
+    },
+    {
+     "n": 5,
+     "verdict": "STOP",
+     "question": "Is he helping her save, or making her regret telling him?",
+     "about_at_2s": "What happens when your spouse reminds you of your savings goal while you're shopping.",
+     "send_to": "My spouse, with a laughing emoji"
+    },
+    {
+     "n": 6,
+     "verdict": "SCROLL",
+     "question": "What's the $5,000 for, and why does it need a witness?",
+     "about_at_2s": "Two sisters, a secret, and $5,000. I'm not sure it's about saving yet.",
+     "send_to": ""
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "Does she put the boots back, and would I want my spouse asking me that?",
+     "about_at_2s": "A purchase bumps up against a $5,000 goal, and only one sister gets called on it.",
+     "send_to": "My spouse"
+    },
+    {
+     "n": 8,
+     "verdict": "SCROLL",
+     "question": "What's the goal, and who did they tell?",
+     "about_at_2s": "A comparison about sharing a money goal, but no scene to picture yet.",
+     "send_to": ""
+    }
+   ],
+   "top3": [
+    5,
+    7,
+    2
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "opening": "Same goal: five thousand dollars. Ana told her husband. Her sister kept it secret. Who tries harder?",
+ "image": "frame 0",
+ "reads": [
+  {
+   "guess": "Ana’s sister tried harder. The study likely found that announcing a goal can give people a premature sense of accomplishment, so they put less effort into pursuing it.",
+   "suggestion": "Keep your savings goal private at first. If you want accountability, share what you’ve actually saved rather than just announcing the target.",
+   "confidence": "medium"
+  },
+  {
+   "guess": "Her sister tries harder. The study found that getting recognition for a goal you’ve announced can make you feel like you’ve already made progress, so you put in less effort.",
+   "suggestion": "Keep the goal private at first. If you want support, share a concrete next step or report what you’ve actually saved instead of just announcing the target.",
+   "confidence": "medium"
+  }
+ ]
+}
