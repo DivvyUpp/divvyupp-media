@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, both bad at saving money. Maya gets saving tips from an expert. Jess, who has forty dollars in savings, is asked to write saving tips for somebody else.",
+  "guess": "Jess ended up more motivated to save than Maya: giving saving advice was more motivating than receiving expert advice.",
+  "suggestion": "If you're struggling to save, write down the advice you'd give a friend in the same situation, then try following it yourself.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, both bad at saving money. Maya gets saving tips from an expert. Jess, who has forty dollars in savings, is asked to write saving tips for somebody else.",
+  "guess": "Jess came away more motivated to save than Maya did: giving saving advice helped more than receiving expert advice.",
+  "suggestion": "If you’re struggling to save, try writing saving advice for someone else, then pick one of your own tips to follow.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends, both bad at saving money. Maya gets saving tips from an expert. Jess, who has forty dollars in savings, is asked to write saving tips for somebody else.",
+  "known": true,
+  "study": "Lauren Eskreis-Winkler, Ayelet Fishbach, and Angela L. Duckworth, 2018, Dear Abby: Should I Give Advice or Receive It?"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, both bad at saving money. Maya gets saving tips from an expert. Jess, who has forty dollars in savings, is asked to write saving tips for somebody else. Who ends up more motivated to save?",
+  "guess": "Jess ended up more motivated to save. In the study, people who struggled to save felt more motivated after giving saving advice than after receiving it from an expert.",
+  "suggestion": "If you're struggling to save, write down the advice you'd give a friend in the same situation, then try one of your own tips.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, both bad at saving money. Maya gets saving tips from an expert. Jess, who has forty dollars in savings, is asked to write saving tips for somebody else. Who ends up more motivated to save?",
+  "guess": "Jess ends up more motivated to save. In the study, people who struggled to save felt more motivated after giving saving advice than after receiving expert advice.",
+  "suggestion": "If you're struggling to save, write down the advice you'd give a friend in the same situation, then try one of your own tips.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers want the same used couch, listed at five hundred dollars. One offers two hundred fifty. The other offers four hundred.",
+  "guess": "The study found that a lower opening offer pulled the seller’s counteroffer down, so the brother who offered $250 was more likely to get a better price if they reached a deal.",
+  "suggestion": "When bargaining, open with a low but defensible offer instead of starting at the most you’d pay.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers want the same used couch, listed at five hundred dollars. One offers two hundred fifty. The other offers four hundred.",
+  "guess": "The study found that lower opening offers tended to pull the final sale price down, but were also more likely to make negotiations fall through.",
+  "suggestion": "Open below what you’re willing to pay, but make an offer the seller can take seriously.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two brothers want the same used couch, listed at five hundred dollars. One offers two hundred fifty. The other offers four hundred.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers want the same used couch, listed at five hundred dollars. One offers two hundred fifty. The other offers four hundred. Who made the smarter offer?",
+  "guess": "The $400 offer was smarter: the study found that offering about 80% of the asking price struck the best balance between getting a discount and avoiding a dead deal.",
+  "suggestion": "When you haggle over a used item, start around 20% below the asking price rather than offering half.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers want the same used couch, listed at five hundred dollars. One offers two hundred fifty. The other offers four hundred. Who made the smarter offer?",
+  "guess": "The brother who offered $400 made the smarter offer. The study found that lower opening bids could lead to lower prices when a deal went through, but they were also more likely to kill the deal. An offer around 80% of the asking price struck a better balance.",
+  "suggestion": "When you want a discount without risking the deal on a lowball offer, try opening at about 80% of the asking price.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates are each saving ten dollars a day. Both miss Tuesday. One is told: it's fine, just start fresh today. The other is told: make up for yesterday.",
+  "guess": "The study found that people told to start fresh were more likely to keep saving than those told to make up the missed contribution.",
+  "suggestion": "If you miss a day, save your usual $10 the next day instead of trying to save $20.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates are each saving ten dollars a day. Both miss Tuesday. One is told: it's fine, just start fresh today. The other is told: make up for yesterday.",
+  "guess": "The roommate told to start fresh was more likely to keep saving than the roommate told to make up the missed deposit.",
+  "suggestion": "If you miss a day, save your usual $10 the next day instead of feeling like you have to save $20.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two roommates are each saving ten dollars a day. Both miss Tuesday. One is told: it's fine, just start fresh today. The other is told: make up for yesterday.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates are each saving ten dollars a day. Both miss Tuesday. One is told: it's fine, just start fresh today. The other is told: make up for yesterday. Who keeps going?",
+  "guess": "The roommate told to make up the missed $10 was more likely to keep saving than the one told to start fresh.",
+  "suggestion": "Give yourself a way to catch up after a missed day: put in $20 the next day, then go back to $10 a day.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates are each saving ten dollars a day. Both miss Tuesday. One is told: it's fine, just start fresh today. The other is told: make up for yesterday. Who keeps going?",
+  "guess": "The roommate told to make up the missed $10 was more likely to keep saving.",
+  "suggestion": "If you miss a day, make up the missed deposit when you can so one slip doesn't derail the habit.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends at lunch. Sam forgot his wallet, so Priya pays his twenty dollars. Weeks go by. Neither of them brings it up.",
+  "guess": "The study found that people who are owed money feel more awkward asking for it back than their friends would feel receiving a reminder.",
+  "suggestion": "Send a friendly reminder: ‘Hey, could you send me the $20 for lunch when you get a chance?’",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends at lunch. Sam forgot his wallet, so Priya pays his twenty dollars. Weeks go by. Neither of them brings it up.",
+  "guess": "The study found that people who lend small amounts to friends feel more awkward asking to be repaid than their friends feel about being reminded.",
+  "suggestion": "Send a friendly payment request instead of waiting for your friend to bring it up.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends at lunch. Sam forgot his wallet, so Priya pays his twenty dollars. Weeks go by. Neither of them brings it up.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends at lunch. Sam forgot his wallet, so Priya pays his twenty dollars. Weeks go by. Neither of them brings it up. Which one still thinks it needs to be paid back?",
+  "guess": "Priya, the lender, is more likely to still see the $20 as an unpaid debt. As time passes, borrowers are more likely than lenders to treat a small favor as settled.",
+  "suggestion": "When you cover a friend’s bill, say upfront whether it’s a treat or a loan. If it’s a loan, send a payment request while it’s fresh.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends at lunch. Sam forgot his wallet, so Priya pays his twenty dollars. Weeks go by. Neither of them brings it up. Which one still thinks it needs to be paid back?",
+  "guess": "Priya, the friend who paid, was more likely to still see the $20 as an unpaid debt. Sam was more likely to see it as a favor that didn’t need settling.",
+  "suggestion": "When you cover a friend’s bill, say upfront whether it’s your treat or you’d like them to pay you back.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each get twenty dollars to spend on themselves. One buys a thing for the house. The other buys a night out.",
+  "guess": "The sister who spent her $20 on a night out got more lasting happiness from it than the sister who bought something for the house.",
+  "suggestion": "If you have a little money to spend on yourself, try buying an experience rather than a thing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each get twenty dollars to spend on themselves. One buys a thing for the house. The other buys a night out.",
+  "guess": "The sister who spent her $20 on a night out got more lasting happiness from it than the sister who bought something for the house.",
+  "suggestion": "If you want more happiness from your spending, put some of your spare money toward experiences rather than things.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters each get twenty dollars to spend on themselves. One buys a thing for the house. The other buys a night out.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters each get twenty dollars to spend on themselves. One buys a thing for the house. The other buys a night out. Two weeks later, whose twenty dollars has made more happy moments?",
+  "guess": "The sister who bought something for the house had more frequent happy moments over the next two weeks. The night out brought more intense happiness, but less often.",
+  "suggestion": "If you want little boosts of happiness throughout the week, spend the money on something you'll enjoy using often.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters each get twenty dollars to spend on themselves. One buys a thing for the house. The other buys a night out. Two weeks later, whose twenty dollars has made more happy moments?",
+  "guess": "The sister who bought something for the house had more frequent happy moments over the next two weeks, even though the night out brought a bigger burst of happiness.",
+  "suggestion": "If you want more small boosts of happiness, spend the money on something you'll enjoy using often.",
+  "confidence": "high"
+ }
+]

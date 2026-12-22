@@ -69,6 +69,36 @@
           "path": "runlog/2026-12-22/preflight-research-p2.json"
         }
       ]
+    },
+    {
+      "pass": 3,
+      "started_at": "2026-12-22T16:27:30-05:00",
+      "finished_at": "2026-12-22T16:33:19-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for a two-person money result that turns a sure belief round: 4 pitches, 1 Gate 1 pass. S308 (on a small unpaid loan between friends, the one who owes is bothered, 77.5% vs 15.1%, imagined scenarios) fooled all 4 blind reads. Numbers are our tallies of the authors' posted data; the article itself was blocked (403).",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-22-p3.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-22-p3-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-22-p3-guess-tests.json"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-22/preflight-research-p3.json"
+        }
+      ]
     }
   ]
 }
