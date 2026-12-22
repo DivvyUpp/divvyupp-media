@@ -1,0 +1,44 @@
+{
+  "run": "research",
+  "date": "2026-12-22",
+  "attempts": [
+    {
+      "pass": 1,
+      "started_at": "2026-12-22T05:57:30-05:00",
+      "finished_at": "2026-12-22T06:52:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for randomized studies whose own tested move works and isn't the obvious arm: 3 pitches (S300-S302), all guessed by the blind readers (none recognised the papers), so no Gate 1 pass and no new bet. Shorts pull: parent-money, two-person and year-turn titles still at 3x+; new pain phrases on the partner who doesn't see the money.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-22.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-22-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-22-guess-tests.json"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-22.csv"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pain language",
+          "path": "research/pain-language.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-22/preflight-research-p1.json"
+        }
+      ]
+    }
+  ]
+}

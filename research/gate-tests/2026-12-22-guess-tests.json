@@ -1,0 +1,149 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends use the same savings app. The same week, each gets one message. Maya's says: it's 2026, fast-forward to 2036, save for 2036 you. Leo's says: it's 2036, rewind back to 2026, save for 2036 you.",
+  "guess": "The study found that people prompted to look back from 2036 were more inclined to save than people prompted to look forward from 2026.",
+  "suggestion": "When deciding how much to save, imagine you're already in 2036 and ask what you'd wish you'd started setting aside today.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends use the same savings app. The same week, each gets one message. Maya's says: it's 2026, fast-forward to 2036, save for 2036 you. Leo's says: it's 2036, rewind back to 2026, save for 2036 you.",
+  "guess": "People were more willing to save when they imagined already being in 2036 and looking back at 2026 than when they imagined looking ahead from 2026 to 2036. Leo’s message worked better.",
+  "suggestion": "Try a rewind prompt in savings apps: imagine you’re already ten years older, then ask what you wish you’d started saving today.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends use the same savings app. The same week, each gets one message. Maya's says: it's 2026, fast-forward to 2036, save for 2036 you. Leo's says: it's 2036, rewind back to 2026, save for 2036 you. Who is more likely to start saving that week?",
+  "guess": "Leo. The study likely found that people who imagined it was already 2036 and looked back to 2026 were more likely to start saving that week than people who imagined fast-forwarding from 2026 to 2036.",
+  "suggestion": "Before deciding whether to save, imagine you're already ten years older. Then look back at today and ask what you'd wish you'd set aside.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends use the same savings app. The same week, each gets one message. Maya's says: it's 2026, fast-forward to 2036, save for 2036 you. Leo's says: it's 2036, rewind back to 2026, save for 2036 you. Who is more likely to start saving that week?",
+  "guess": "Leo. The study likely found that imagining yourself in the future and looking back to today makes you more likely to start saving than starting in the present and looking ahead.",
+  "suggestion": "Frame savings reminders from the future self’s perspective: imagine it’s 2036, then ask what you’d wish you’d started saving in 2026.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends use the same savings app. The same week, each gets one message. Maya's says: it's 2026, fast-forward to 2036, save for 2036 you. Leo's says: it's 2036, rewind back to 2026, save for 2036 you.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates fill the same online cart with the same things. Jess does it on her phone on the couch. Sam does it on his laptop at the desk.",
+  "guess": "Jess was more likely to abandon her cart than Sam, even though they’d picked the same items. Shoppers in the study were less likely to complete a purchase on a phone than on a computer.",
+  "suggestion": "Make mobile checkout simpler and let shoppers pick up their saved carts on a computer.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates fill the same online cart with the same things. Jess does it on her phone on the couch. Sam does it on his laptop at the desk.",
+  "guess": "The study found that shoppers were more likely to abandon the same cart on a phone than on a laptop.",
+  "suggestion": "If you start shopping on your phone, save the cart and finish checking out on a laptop.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates fill the same online cart with the same things. Jess does it on her phone on the couch. Sam does it on his laptop at the desk. Who actually hits buy?",
+  "guess": "Sam was more likely to hit buy. Shoppers on laptops were more likely to complete checkout than shoppers with the same items in their carts on phones.",
+  "suggestion": "Make mobile checkout easier by cutting unnecessary steps and offering autofill or express payment.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates fill the same online cart with the same things. Jess does it on her phone on the couch. Sam does it on his laptop at the desk. Who actually hits buy?",
+  "guess": "Sam. The study likely found that shoppers were more likely to complete a purchase on a laptop than on a phone, even with the same items in their cart.",
+  "suggestion": "Make mobile checkout easier and let shoppers pick up the same cart on a laptop without starting over.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two roommates fill the same online cart with the same things. Jess does it on her phone on the couch. Sam does it on his laptop at the desk.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each have ten dollars on a gift card. His is what's left of a hundred-dollar card. Hers is a brand-new ten-dollar card.",
+  "guess": "The study found that people were less likely to spend the last $10 on a $100 gift card than to spend $10 on a brand-new card. The leftover balance felt less valuable, even though it bought exactly as much.",
+  "suggestion": "Think of a leftover balance as a fresh gift card for that amount, and use it toward a purchase you already planned to make.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each have ten dollars on a gift card. His is what's left of a hundred-dollar card. Hers is a brand-new ten-dollar card.",
+  "guess": "He was more willing to spend the $10 than she was. To him it felt like leftover change; to her it felt like the whole gift.",
+  "suggestion": "Treat a gift-card balance like cash: ask whether you’d make the same purchase with a fresh $10 bill.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends each have ten dollars on a gift card. His is what's left of a hundred-dollar card. Hers is a brand-new ten-dollar card. Who spends theirs first?",
+  "guess": "She spends hers first. People were more likely to use a fresh $10 gift card than to spend the last $10 on a card that originally held $100.",
+  "suggestion": "Check your old gift cards and put the leftover balances toward purchases you already plan to make.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends each have ten dollars on a gift card. His is what's left of a hundred-dollar card. Hers is a brand-new ten-dollar card. Who spends theirs first?",
+  "guess": "She spends hers first. The study found that people were more likely to spend $10 on a fresh gift card than the same $10 left over on a card originally worth $100.",
+  "suggestion": "Treat the leftover balance like a new $10 card and put it toward a purchase you already planned to make.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends each have ten dollars on a gift card. His is what's left of a hundred-dollar card. Hers is a brand-new ten-dollar card.",
+  "known": false,
+  "study": ""
+ }
+]
