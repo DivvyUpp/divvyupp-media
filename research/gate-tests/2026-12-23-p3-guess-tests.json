@@ -1,0 +1,198 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S318",
+  "opening": 1,
+  "reader": "a",
+  "text": "Sunday night. Two roommates each write down what they'll spend this week. Maya looks back at last week first. Jess just picks a number.",
+  "guess": "Maya comes out ahead on accuracy: her budget is closer to what she actually spends, while Jess is more likely to underestimate.",
+  "suggestion": "Before setting next week's budget, check what you actually spent last week, then adjust for any expenses you expect to be different.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S318",
+  "opening": 1,
+  "reader": "b",
+  "text": "Sunday night. Two roommates each write down what they'll spend this week. Maya looks back at last week first. Jess just picks a number.",
+  "guess": "Maya\u2019s estimate ends up closer to what she actually spends. Jess, who picks a number without looking back, is more likely to underestimate.",
+  "suggestion": "Before setting a weekly budget, check what you actually spent last week. Use that as your starting point and adjust for expenses you know will be different.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S318",
+  "opening": 2,
+  "reader": "a",
+  "text": "Sunday night. Two roommates each write down what they'll spend this week. Maya looks back at last week first. Jess just picks a number. Who spends less?",
+  "guess": "Jess spends less. Looking back at last week anchors Maya to what she already spends, while Jess sets a lower target.",
+  "suggestion": "Decide what you want to spend next week before looking at last week's total. Then check your past expenses to make sure the target is realistic.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S318",
+  "opening": 2,
+  "reader": "b",
+  "text": "Sunday night. Two roommates each write down what they'll spend this week. Maya looks back at last week first. Jess just picks a number. Who spends less?",
+  "guess": "Jess spends less. My guess is that looking back at last week anchored Maya to what she usually spends, while Jess set a lower limit and ended up spending less.",
+  "suggestion": "When you set a weekly budget, start with what you can afford and what you need this week rather than treating last week's spending as the default.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S319",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters. Maya sets a budget for fun money and blows right past it. Jess never set one at all.",
+  "guess": "Maya comes out ahead: she goes over her fun-money budget but still spends less than Jess, who never set one.",
+  "suggestion": "Set a fun-money budget even if you might go over it. An imperfect budget can still help you spend less than you would without one.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S319",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters. Maya sets a budget for fun money and blows right past it. Jess never set one at all.",
+  "guess": "Maya comes out ahead: she goes over her fun-money budget but still spends less than Jess, who never set one.",
+  "suggestion": "Set a fun-money budget even if you won't stick to it perfectly. Having a spending target can help you spend less.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S319",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters. Maya sets a budget for fun money and blows right past it. Jess never set one at all. Whose month went better?",
+  "guess": "Maya came out ahead on spending: she went over her fun-money budget but still spent less than Jess, who never set one.",
+  "suggestion": "Set a fun-money budget even if you don\u2019t expect to stick to it perfectly. Having a target can help you spend less.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S319",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters. Maya sets a budget for fun money and blows right past it. Jess never set one at all. Whose month went better?",
+  "guess": "Maya came out ahead on spending: she went over her fun-money budget but still spent less than Jess, who never set one.",
+  "suggestion": "Set a fun-money budget even if you don't expect to stick to it perfectly. Having a target can help you spend less.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S320",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same market stall, same price. He tells the seller it's not worth that much. She tells the seller she can't afford that much.",
+  "guess": "She gets the better deal. Sellers are more willing to lower the price when buyers say they can't afford it than when buyers say the item isn't worth the asking price.",
+  "suggestion": "If the price is outside your budget, say what you can afford and ask whether the seller can meet that price instead of criticizing what the item is worth.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S320",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same market stall, same price. He tells the seller it's not worth that much. She tells the seller she can't afford that much.",
+  "guess": "She gets the better deal: sellers are more willing to lower the price when buyers say it\u2019s outside their budget than when buyers say the item isn\u2019t worth the asking price. The advantage comes from the argument, not the buyer\u2019s gender.",
+  "suggestion": "When bargaining, state what you can afford instead of criticizing the item: \u2018My budget is $30. Could you do that?\u2019",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S320",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same market stall, same price. He tells the seller it's not worth that much. She tells the seller she can't afford that much. Who gets the better deal?",
+  "guess": "She gets the better deal. The study likely found that buyers who said the price was beyond their budget got bigger concessions than buyers who said the item wasn\u2019t worth the asking price.",
+  "suggestion": "When bargaining, explain what you can afford and ask whether the seller can meet that price, rather than criticizing what they\u2019re selling.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S320",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same market stall, same price. He tells the seller it's not worth that much. She tells the seller she can't afford that much. Who gets the better deal?",
+  "guess": "She gets the better deal. In the study, buyers who said the price was beyond their budget got bigger concessions than buyers who said the item wasn\u2019t worth the asking price. The difference was how they framed the offer, not who made it.",
+  "suggestion": "When haggling, explain your budget limit rather than criticizing the item: \u201cI like it, but I can only spend $30. Would that work?\u201d",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S321",
+  "opening": 1,
+  "reader": "a",
+  "text": "Her car died and she asked two friends for four hundred dollars. One can only spare a hundred and fifty.",
+  "guess": "The friend who gives $150\u2014the most she can spare\u2014is judged more generous than the friend who gives the full $400 but can easily afford it. The $400 does more to solve the problem, but the $150 represents a bigger sacrifice.",
+  "suggestion": "If you can\u2019t cover the whole request, offer what you can rather than assuming a smaller contribution won\u2019t matter.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S321",
+  "opening": 1,
+  "reader": "b",
+  "text": "Her car died and she asked two friends for four hundred dollars. One can only spare a hundred and fifty.",
+  "guess": "The friend who gives $150\u2014the most she can spare\u2014is judged more generous than the friend who gives the full $400 but can easily afford it. The $400 does more to cover the repair, but the $150 represents a bigger sacrifice.",
+  "suggestion": "If you can\u2019t give the full amount someone asks for, offer what you can. And when you\u2019re on the receiving end, consider what the gift cost the giver, not just how much you got.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S321",
+  "opening": 2,
+  "reader": "a",
+  "text": "Her car died and she asked her brother for four hundred dollars. He can only spare a hundred and fifty. Does he offer it, or say sorry, I can't?",
+  "guess": "The study found that offering $150 went over better with the sister than saying no. The brother focused on the $250 he couldn't cover, but she appreciated being $150 closer to getting her car fixed.",
+  "suggestion": "Offer what you can without overextending yourself: \u201cI can\u2019t do $400, but I can give you $150 if that helps.\u201d",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S321",
+  "opening": 2,
+  "reader": "b",
+  "text": "Her car died and she asked her brother for four hundred dollars. He can only spare a hundred and fifty. Does he offer it, or say sorry, I can't?",
+  "guess": "The sister would rather be offered $150 than get only an apology. The brother who offers what he can is seen as more helpful, even though he can\u2019t cover the full $400.",
+  "suggestion": "Don\u2019t assume that falling short makes your help pointless. Say, 'I can\u2019t do $400, but I can give you $150 if that would help,' and let her decide.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "S318",
+  "opening": 1,
+  "reader": "r",
+  "text": "Sunday night. Two roommates each write down what they'll spend this week. Maya looks back at last week first. Jess just picks a number.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "recog",
+  "pitch": "S319",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters. Maya sets a budget for fun money and blows right past it. Jess never set one at all.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "recog",
+  "pitch": "S320",
+  "opening": 1,
+  "reader": "r",
+  "text": "Same market stall, same price. He tells the seller it's not worth that much. She tells the seller she can't afford that much.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "recog",
+  "pitch": "S321",
+  "opening": 1,
+  "reader": "r",
+  "text": "Her car died and she asked two friends for four hundred dollars. One can only spare a hundred and fifty.",
+  "known": false,
+  "study": ""
+ }
+]

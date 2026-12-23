@@ -43,6 +43,25 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "status": "ok",
+   "trigger": "scheduled",
+   "started_at": "2026-12-23T16:31:18-05:00",
+   "finished_at": "2026-12-23T16:31:18-05:00",
+   "summary": "No Reel built: S318-S321 failed Gate 1, no other unbuilt row is ready, all artifact concepts are built, and #27 (year-turn, post by about Dec 28) still needs Srini's call. S308 stays held because its paper can't be opened here.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-23.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-23/preflight-create-p3.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }
