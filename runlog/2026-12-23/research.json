@@ -31,6 +31,32 @@
      "path": "research/study-bank.md"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-23T11:27:54-05:00",
+   "finished_at": "2026-12-23T11:32:33-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Postproxy's docs show the AI label can be set in the post request on Instagram, TikTok and YouTube. Four new study pitches (S314-S317) were all guessed by blind readers, so no Gate 1 pass and no new bet. S308's paper is still not readable from here.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-23-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-23-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-23-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    }
+   ]
   }
  ]
 }

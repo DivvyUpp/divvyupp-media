@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S314",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, two kitchens to redo. Maya set her budget ten weeks before she bought. Jess set hers three weeks before.",
+  "guess": "The study found that people who set their budgets further in advance were more likely to overspend.",
+  "suggestion": "Revisit your budget shortly before you buy so the spending limit is fresh in your mind.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S314",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, two kitchens to redo. Maya set her budget ten weeks before she bought. Jess set hers three weeks before.",
+  "guess": "The study found that people were more likely to overspend when they set their budgets farther in advance.",
+  "suggestion": "Make a rough budget early, but revisit it and recommit to your spending limit shortly before you buy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "S314",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters, two kitchens to redo. Maya set her budget ten weeks before she bought. Jess set hers three weeks before.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S314",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, two kitchens to redo. Maya set her budget ten weeks before she bought. Jess set hers three weeks before. Who goes over budget?",
+  "guess": "Maya was more likely to go over budget because she set hers further in advance.",
+  "suggestion": "Revisit your renovation budget shortly before you start buying.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S314",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, two kitchens to redo. Maya set her budget ten weeks before she bought. Jess set hers three weeks before. Who goes over budget?",
+  "guess": "Maya was more likely to go over budget because people who set budgets further in advance tended to underestimate what they would spend.",
+  "suggestion": "Revisit your budget closer to the purchase, when you can price out the details.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S315",
+  "opening": 1,
+  "reader": "a",
+  "text": "He has four thousand dollars sitting in savings. His wife is paying interest on her credit card. The bank offers him a cheap way to free up cash.",
+  "guess": "The study found that couples often paid interest on credit card debt they could have covered with savings because they treated each partner’s money as separate.",
+  "suggestion": "Make a joint plan to pay down high-interest debt with savings while keeping enough cash for emergencies.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S315",
+  "opening": 1,
+  "reader": "b",
+  "text": "He has four thousand dollars sitting in savings. His wife is paying interest on her credit card. The bank offers him a cheap way to free up cash.",
+  "guess": "The study found that couples who treated their money as separate were more likely to leave one partner’s savings untouched while the other paid credit card interest.",
+  "suggestion": "Make a plan together to use savings above your emergency cushion to pay down the high-interest balance.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "S315",
+  "opening": 1,
+  "reader": "r",
+  "text": "He has four thousand dollars sitting in savings. His wife is paying interest on her credit card. The bank offers him a cheap way to free up cash.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S315",
+  "opening": 2,
+  "reader": "a",
+  "text": "He has four thousand dollars sitting in savings. His wife is paying interest on her credit card. The bank offers him a cheap way to free up cash. Does he use it for her debt?",
+  "guess": "The study found that husbands often passed up a cheap way to free up cash to pay down their wives’ credit card debt, even when it would save the household money.",
+  "suggestion": "Make a joint plan to pay down the highest-interest debt first, regardless of whose name is on the account.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S315",
+  "opening": 2,
+  "reader": "b",
+  "text": "He has four thousand dollars sitting in savings. His wife is paying interest on her credit card. The bank offers him a cheap way to free up cash. Does he use it for her debt?",
+  "guess": "The study found that husbands often passed up cheap financing that could have helped pay down their wives’ higher-interest credit card debt.",
+  "suggestion": "Make a joint plan to pay down the household’s highest-interest debt first, regardless of whose name is on the card.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S316",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers. Leo thinks he's good with money. Marcus just took a quiz that made him feel like he blows it on takeout.",
+  "guess": "The study found that making people feel ashamed of their spending made them more likely to avoid looking at their finances.",
+  "suggestion": "Review one week of spending without judging yourself, then pick one small change you can stick with.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S316",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers. Leo thinks he's good with money. Marcus just took a quiz that made him feel like he blows it on takeout.",
+  "guess": "The study found that making people feel ashamed about their spending led them to avoid dealing with their finances rather than manage them better.",
+  "suggestion": "Treat overspending as a habit you can change, not a character flaw, and start by setting a weekly takeout budget.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recog",
+  "pitch": "S316",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two brothers. Leo thinks he's good with money. Marcus just took a quiz that made him feel like he blows it on takeout.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S316",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers. Leo thinks he's good with money. Marcus just took a quiz that made him feel like he blows it on takeout. Who saves more this month?",
+  "guess": "Marcus saves more: the study found that people who were made to feel worse about their spending habits went on to save more than those who felt confident.",
+  "suggestion": "Review a month of spending, pick one habit you could cut back on, and put the difference into savings.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S316",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers. Leo thinks he's good with money. Marcus just took a quiz that made him feel like he blows it on takeout. Who saves more this month?",
+  "guess": "Marcus saved more: the study found that people who got feedback that made them question their spending habits saved more than people who felt confident about how they handled money.",
+  "suggestion": "Review a month of takeout spending and set up an automatic transfer for the amount you decide to cut back.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S317",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates, both up eighty dollars. She returned a jacket. He just never spent his.",
+  "guess": "The study found that people were more likely to spend $80 they got back from a return than $80 they had never spent in the first place.",
+  "suggestion": "Move refunds straight into savings instead of treating them as extra spending money.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S317",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates, both up eighty dollars. She returned a jacket. He just never spent his.",
+  "guess": "People were more likely to spend an $80 refund than to spend the same $80 if it had never left their account.",
+  "suggestion": "Put refunds back into the budget category they came from instead of treating them as extra spending money.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recog",
+  "pitch": "S317",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two roommates, both up eighty dollars. She returned a jacket. He just never spent his.",
+  "known": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S317",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates, both up eighty dollars. She returned a jacket. He just never spent his. Whose eighty dollars is gone first?",
+  "guess": "The study found that the roommate who got an $80 refund was more likely to spend it than the roommate who never spent his $80, because the refund felt like extra money.",
+  "suggestion": "When you get a refund, put it back into the budget category it came from instead of treating it as a windfall.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S317",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates, both up eighty dollars. She returned a jacket. He just never spent his. Whose eighty dollars is gone first?",
+  "guess": "The study found that people were more likely to spend a refund than an equal amount of money they had never spent.",
+  "suggestion": "Move refunds straight into savings so they feel like money you kept, not extra money to spend.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "no-row (speculative)",
+  "opening": 1,
+  "reader": "a",
+  "text": "He helps his friend move. She hands him sixty dollars. The next weekend he helps a stranger move, for the same sixty.",
+  "guess": "The study found that offering cash for a favor can make people less willing to help by turning a social gesture into a paid job.",
+  "suggestion": "When a friend helps you move, thank them with dinner rather than handing them cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "no-row (speculative)",
+  "opening": 1,
+  "reader": "b",
+  "text": "He helps his friend move. She hands him sixty dollars. The next weekend he helps a stranger move, for the same sixty.",
+  "guess": "The study found that paying cash for a favor can make people treat it like a job rather than something they do to help.",
+  "suggestion": "When a friend helps you move, thank them with dinner or return the favor instead of handing them cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "no-row (speculative)",
+  "opening": 1,
+  "reader": "r",
+  "text": "He helps his friend move. She hands him sixty dollars. The next weekend he helps a stranger move, for the same sixty.",
+  "known": true,
+  "study": "James Heyman and Dan Ariely, 2004, Effort for Payment: A Tale of Two Markets"
+ },
+ {
+  "kind": "guess",
+  "pitch": "no-row (speculative)",
+  "opening": 2,
+  "reader": "a",
+  "text": "He helps his friend move. She hands him sixty dollars. The next weekend he helps a stranger move, for the same sixty. Which sixty would he rather not take?",
+  "guess": "He’d rather not take the sixty dollars from his friend, because cash can make a favor feel like a transaction.",
+  "suggestion": "Thank a friend who helps you move with dinner or a thoughtful gift rather than cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "no-row (speculative)",
+  "opening": 2,
+  "reader": "b",
+  "text": "He helps his friend move. She hands him sixty dollars. The next weekend he helps a stranger move, for the same sixty. Which sixty would he rather not take?",
+  "guess": "People were more reluctant to take the sixty dollars from a friend than from a stranger, because payment made a favor feel like a transaction.",
+  "suggestion": "When a friend helps you move, thank them with dinner or return the favor instead of handing them cash.",
+  "confidence": "medium"
+ }
+]
