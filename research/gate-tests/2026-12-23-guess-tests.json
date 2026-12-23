@@ -1,0 +1,257 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends. Sam lends Maya $500 for rent. Maya pays back every cent, on time. A week later Sam sees concert tickets on Maya's story.",
+  "guess": "Even after being repaid in full and on time, lenders judged a friend's discretionary spending more harshly than people who hadn't lent the friend money.",
+  "suggestion": "If you lend money to a friend, agree on repayment up front. Once they've paid you back, treat the loan as closed—not as a reason to keep tabs on their spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends. Sam lends Maya $500 for rent. Maya pays back every cent, on time. A week later Sam sees concert tickets on Maya's story.",
+  "guess": "My guess is that the study found that lenders can still judge a friend's discretionary spending after the loan has been repaid in full. The financial debt is gone, but the lender's feeling of having a say can linger.",
+  "suggestion": "If you lend money to a friend, agree on the repayment terms up front. Once they've met those terms, treat the loan as closed rather than using it to judge what they buy next.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends. Sam lends Maya $500 for rent. Maya pays back every cent, on time. A week later Sam sees concert tickets on Maya's story. Is the loan over for Sam?",
+  "guess": "Not necessarily. My guess is that the study found that borrowers tend to see the loan as over once they repay it, while lenders can still feel entitled to judge what the borrower spends money on afterward.",
+  "suggestion": "Before lending to a friend, agree that full repayment closes the loan. Once they’ve paid you back, treat their spending as their business.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P1",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends. Sam lends Maya $500 for rent. Maya pays back every cent, on time. A week later Sam sees concert tickets on Maya's story. Is the loan over for Sam?",
+  "guess": "Not necessarily. My guess is that borrowers tend to see full repayment as the end of the loan, while lenders can still feel entitled to judge the borrower's spending. Sam may see the concert tickets as a reason to second-guess the loan even though Maya kept her word.",
+  "suggestion": "Agree up front that once the loan is repaid, the borrower's spending is their own business.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P1",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends. Sam lends Maya $500 for rent. Maya pays back every cent, on time. A week later Sam sees concert tickets on Maya's story.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends. Jess organises a $90 birthday dinner. Priya can't go. Priya texts one of two excuses: 'swamped this week' or 'can't afford it right now'.",
+  "guess": "Jess took the money excuse less personally. Saying 'swamped this week' was more likely to make her feel that Priya wasn't prioritising their friendship, while 'can't afford it right now' sounded like a constraint rather than a rejection.",
+  "suggestion": "If cost is the real reason, say so instead of claiming you're busy. If you'd still like to see your friend, suggest a cheaper way to celebrate together.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends. Jess organises a $90 birthday dinner. Priya can't go. Priya texts one of two excuses: 'swamped this week' or 'can't afford it right now'.",
+  "guess": "Jess would take 'can't afford it right now' less personally than 'swamped this week.' The study likely found that people see money constraints as less within a friend's control, while a time excuse can sound like 'you're not a priority.'",
+  "suggestion": "If cost is the real reason, say so rather than claiming you're busy. If you still want to celebrate together, suggest a cheaper plan.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends. Jess organises a $90 birthday dinner. Priya can't go. Priya texts one of two excuses: 'swamped this week' or 'can't afford it right now'. Which text leaves Jess feeling closer to Priya?",
+  "guess": "The study found that Jess felt closer to Priya after getting the 'can't afford it right now' text. A money constraint felt less like a personal rejection, while 'swamped this week' could sound like Jess wasn't a priority.",
+  "suggestion": "If cost is the real reason, say so rather than defaulting to 'I'm busy.' If you'd still like to celebrate together, suggest something more affordable.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P2",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends. Jess organises a $90 birthday dinner. Priya can't go. Priya texts one of two excuses: 'swamped this week' or 'can't afford it right now'. Which text leaves Jess feeling closer to Priya?",
+  "guess": "Jess feels closer to Priya after hearing 'can't afford it right now.' A money constraint feels less like a personal rejection, while 'swamped this week' can sound like Jess wasn't a priority.",
+  "suggestion": "If cost is the real reason, say so rather than claiming you're busy. If you still want to celebrate together, suggest a cheaper way to do it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P2",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends. Jess organises a $90 birthday dinner. Priya can't go. Priya texts one of two excuses: 'swamped this week' or 'can't afford it right now'.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers. Dev buys Raj a sweater for his birthday. He can't decide navy or grey, so he buys both sizes in the store's app and texts Raj: pick whichever colour you want.",
+  "guess": "The study found that gift givers see offering a choice as considerate, but recipients can find it less personal than having the giver pick something for them.",
+  "suggestion": "If you know the recipient’s tastes, pick one colour yourself and include a gift receipt so they can exchange it if they want.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers. Dev buys Raj a sweater for his birthday. He can't decide navy or grey, so he buys both sizes in the store's app and texts Raj: pick whichever colour you want.",
+  "guess": "The study found that gift givers think offering a choice is considerate, but recipients often find it more thoughtful when the giver picks something for them.",
+  "suggestion": "Dev should pick the colour he thinks Raj will like and include a gift receipt so Raj can exchange it if he wants.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers. Dev buys Raj a sweater for his birthday. He can't decide navy or grey, so he buys both sizes in the store's app and texts Raj: pick whichever colour you want. How does Raj feel about the gift?",
+  "guess": "Raj appreciates the sweater, but being asked to choose the colour makes the gift feel a little less thoughtful. My guess is that the study found that givers see offering a choice as considerate, while recipients often appreciate the giver making the choice for them.",
+  "suggestion": "Pick the colour you think Raj would like and include a gift receipt so he can swap it if he wants.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P3",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers. Dev buys Raj a sweater for his birthday. He can't decide navy or grey, so he buys both sizes in the store's app and texts Raj: pick whichever colour you want. How does Raj feel about the gift?",
+  "guess": "Raj appreciates the sweater, but the study found that asking recipients to make the final choice can make a gift feel less thoughtful, even if it helps them get the version they prefer.",
+  "suggestion": "Pick the colour you think Raj would like and include a gift receipt so he can swap it if he wants.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P3",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two brothers. Dev buys Raj a sweater for his birthday. He can't decide navy or grey, so he buys both sizes in the store's app and texts Raj: pick whichever colour you want.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters. Dana just got a $15,000 raise. Her sister has been job hunting for months, so at Sunday dinner Dana says nothing about it.",
+  "guess": "The study found that people often hide good news to spare someone’s feelings, but if that person finds out later, they may feel more hurt by being kept in the dark than by the news itself.",
+  "suggestion": "Dana should tell her sister privately and matter-of-factly, rather than announce the raise at dinner or let her hear about it from someone else.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters. Dana just got a $15,000 raise. Her sister has been job hunting for months, so at Sunday dinner Dana says nothing about it.",
+  "guess": "The study found that people often hide good news to spare someone else’s feelings, but that person may feel more hurt by being kept in the dark than by the news itself.",
+  "suggestion": "Tell her yourself, privately and without bragging. Acknowledge that the timing might be hard, but don’t assume she wouldn’t want to know.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters. Dana just got a $15,000 raise. Her sister has been job hunting for months, so at Sunday dinner Dana says nothing about it. Later her sister finds out Dana hid it. How does her sister feel?",
+  "guess": "Her sister feels hurt and a little patronized. The study likely found that people who discover a loved one hid good news from them feel less trusted and less close to that person, even when the news was withheld to spare their feelings.",
+  "suggestion": "Share the good news directly and sensitively, preferably in private, rather than assuming the other person can't handle it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P4",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters. Dana just got a $15,000 raise. Her sister has been job hunting for months, so at Sunday dinner Dana says nothing about it. Later her sister finds out Dana hid it. How does her sister feel?",
+  "guess": "Dana’s sister feels hurt and patronized. The study found that people who discover someone close to them hid a success feel less trusted and less close to that person—as if they weren’t expected to be happy for them.",
+  "suggestion": "Share good news privately and tactfully rather than hiding it and letting the other person find out later.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P4",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters. Dana just got a $15,000 raise. Her sister has been job hunting for months, so at Sunday dinner Dana says nothing about it.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers. Ana gives the whole team of eight a $20 holiday gift card. Ben gives just one $20 card, to you.",
+  "guess": "People appreciated Ben’s $20 gift card more because being singled out made it feel more personal, even though Ana spent more overall.",
+  "suggestion": "If you want a holiday gift to make someone feel appreciated, personalize it rather than simply spending more. Even a specific handwritten note can make a standard gift card feel less generic.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers. Ana gives the whole team of eight a $20 holiday gift card. Ben gives just one $20 card, to you.",
+  "guess": "The study found that people appreciated Ben’s $20 gift more because being singled out made it feel more meaningful, even though Ana spent more overall.",
+  "suggestion": "If you want someone to feel appreciated, make the gift personal rather than giving everyone the same thing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers. Ana gives the whole team of eight a $20 holiday gift card. Ben gives just one $20 card, to you. Whose gift makes you feel closer to them?",
+  "guess": "People felt closer to Ben: the same $20 gift felt more personal when they were the only recipient.",
+  "suggestion": "If you want to strengthen a particular relationship, give something chosen for that person rather than handing out identical gifts to everyone.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "P5",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers. Ana gives the whole team of eight a $20 holiday gift card. Ben gives just one $20 card, to you. Whose gift makes you feel closer to them?",
+  "guess": "Ben’s gift made recipients feel closer to him. The cards had the same dollar value, but being singled out made the gift feel more personal.",
+  "suggestion": "If you want a gift to strengthen a relationship, choose something that shows you thought specifically about the recipient rather than spending more or giving everyone the same thing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recog",
+  "pitch": "P5",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two coworkers. Ana gives the whole team of eight a $20 holiday gift card. Ben gives just one $20 card, to you.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ }
+]

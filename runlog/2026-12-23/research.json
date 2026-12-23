@@ -1,0 +1,36 @@
+{
+ "run": "research",
+ "date": "2026-12-23",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-23T05:57:30-05:00",
+   "finished_at": "2026-12-23T06:14:14-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Looked for money moments where two people in different roles judge it differently: 5 pitches (S309-S313), all guessed by the blind readers (none recognised the papers), so no Gate 1 pass and no new bet. Meta's own page now confirms that unlabelled realistic AI content can lose recommendations (2026-12-02); proposed an AI label for our AI-voiced Reels.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-23.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-23-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-23-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-23.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    }
+   ]
+  }
+ ]
+}
