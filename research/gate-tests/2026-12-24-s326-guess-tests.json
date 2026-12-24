@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S326-A",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters. Same goal: spend less this month. Maya gets six tricks that experts tested. Jo writes her own on a sticky note.",
+  "guess": "Both sisters could end up spending less. The twist was that the strategies people came up with themselves worked about as well as the six expert-tested tips.",
+  "suggestion": "Try writing down a few specific ways to spend less that fit your own habits, then pick one to use this month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-A",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters. Same goal: spend less this month. Maya gets six tricks that experts tested. Jo writes her own on a sticky note.",
+  "guess": "Both sisters ended up spending less. The surprise was that the people who came up with their own tactics did about as well as those given six research-backed strategies.",
+  "suggestion": "Start with a money-saving rule that fits your habits and that you\u2019ll actually follow. If you\u2019re stuck, use the expert list for ideas.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-A",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters. Same goal: spend less this month. Maya gets six tricks that experts tested. Jo writes her own on a sticky note. Who spends less?",
+  "guess": "Neither sister clearly wins. Both groups cut their spending, and the six expert-tested tricks didn\u2019t produce significantly greater savings than the strategies people came up with themselves.",
+  "suggestion": "Write down a few specific ways you could spend less this month and try the ones that fit your habits. Use expert tips for inspiration, not as a rulebook.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-A",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters. Same goal: spend less this month. Maya gets six tricks that experts tested. Jo writes her own on a sticky note. Who spends less?",
+  "guess": "Neither sister clearly wins. Both groups spent less, but the expert-tested tips didn\u2019t reliably beat the strategies people came up with themselves. The twist is that Jo\u2019s homemade plan worked about as well as the expert advice.",
+  "suggestion": "Pick a concrete spending rule that fits your habits, write it down, and try it for a month. Use expert tips for ideas if you\u2019re stuck.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-B",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Six tips. Tested by experts.\" He's so proud. She's got a sticky note.",
+  "guess": "My guess is that the study found people were more likely to return a survey when it came with a handwritten sticky note. The twist: a blank sticky note didn\u2019t have the same effect, so it wasn\u2019t just the bright paper getting their attention.",
+  "suggestion": "Next time you ask someone for a favor, try adding a short handwritten note.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-B",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Six tips. Tested by experts.\" He's so proud. She's got a sticky note.",
+  "guess": "Men rated their own performance more highly than women who scored just as well. The twist: the gap persisted even after participants saw their actual scores.",
+  "suggestion": "Keep a short, written record of your accomplishments so you have concrete examples handy when it\u2019s time for a performance review.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-B",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Six tips. Tested by experts.\" He's so proud. She's got a sticky note. Same goal: spend less this month. Only one of them does.",
+  "guess": "She spends less. The twist is that the expert tips weren't bad; they just didn't help him cut his spending. The plan she came up with herself was the one she actually followed.",
+  "suggestion": "Instead of collecting more tips, write down one specific spending rule of your own, like \u201cI\u2019ll bring lunch on workdays this month,\u201d and put it where you\u2019ll see it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326-B",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Six tips. Tested by experts.\" He's so proud. She's got a sticky note. Same goal: spend less this month. Only one of them does.",
+  "guess": "The twist is that she was writing a money-saving tip for someone else. Giving advice made people more motivated to rein in their own spending than reading expert advice did\u2014even though people expected the expert advice to help more.",
+  "suggestion": "Instead of looking up another list of tips, write one concrete piece of advice you\u2019d give a friend who wants to spend less this month. Then try it yourself.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S326-A",
+  "opening": null,
+  "reader": "a",
+  "text": "People who listed their own spending tricks spent about $236 less in a month than a control group; people given expert-tested tricks did not differ clearly from control.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S326-B",
+  "opening": null,
+  "reader": "a",
+  "text": "Reminders of personal strategies, not expert strategies, reduced monthly spending.",
+  "known": false,
+  "paper": ""
+ }
+]

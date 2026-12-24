@@ -24,6 +24,34 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-24T11:35:31-05:00",
+   "finished_at": "2026-12-24T11:35:31-05:00",
+   "status": "blocked",
+   "trigger": "scheduled",
+   "summary": "No Reel built. S326 (your own tricks vs expert tricks) has a script that passes Gate 2 (51.4) and beat S10's ending in 4 of 4 reads, but the study paper can't be opened from here, and the playbook requires reading it before building. Nothing queued.",
+   "blocker": "ScienceDirect returns 403 for the papers behind S326 (script ready) and S308 (already built). Srini can send the two PDFs in the session.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-24.md"
+    },
+    {
+     "label": "Script A2",
+     "path": "research/gate-tests/2026-12-24-s326-a2.txt"
+    },
+    {
+     "label": "Gate 2",
+     "path": "research/gate-tests/2026-12-24-s326-gate2-a2.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-24/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

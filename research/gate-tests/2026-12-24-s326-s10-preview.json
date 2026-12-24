@@ -1,0 +1,74 @@
+[
+ {
+  "script": "a",
+  "new_shown": "first",
+  "read": 1,
+  "picked": "new",
+  "pick": 1,
+  "why": "I can already picture texting my sister about the return hassle. It starts a funny conversation instead of sounding like a hint about how she should handle money.",
+  "would_send": true
+ },
+ {
+  "script": "a",
+  "new_shown": "first",
+  "read": 2,
+  "picked": "new",
+  "pick": 1,
+  "why": "I'd send it to my sister because we already joke about each other's spending habits. Asking for her best trick feels like a fun text, not unsolicited advice.",
+  "would_send": true
+ },
+ {
+  "script": "a",
+  "new_shown": "second",
+  "read": 1,
+  "picked": "new",
+  "pick": 2,
+  "why": "I\u2019d send it to my sister. Trading one weird trick that actually works for us sounds fun, not like I\u2019m giving her money advice.",
+  "would_send": true
+ },
+ {
+  "script": "a",
+  "new_shown": "second",
+  "read": 2,
+  "picked": "new",
+  "pick": 2,
+  "why": "I\u2019d text my sister a spending trick we can laugh about. Sending the joint-account video to my partner might feel like I\u2019m hinting at a serious money talk.",
+  "would_send": true
+ },
+ {
+  "script": "b",
+  "new_shown": "first",
+  "read": 1,
+  "picked": "new",
+  "pick": 1,
+  "why": "I\u2019d send it to hear what trick works for them. It\u2019s a fun question, not a suggestion to change how they handle their money.",
+  "would_send": true
+ },
+ {
+  "script": "b",
+  "new_shown": "first",
+  "read": 2,
+  "picked": "new",
+  "pick": 1,
+  "why": "It\u2019s a fun question I\u2019d actually ask my partner, and it doesn\u2019t feel like I\u2019m telling them what to do with their money.",
+  "would_send": true
+ },
+ {
+  "script": "b",
+  "new_shown": "second",
+  "read": 1,
+  "picked": "new",
+  "pick": 2,
+  "why": "The sticky-note joke made me laugh, and the last question feels like a conversation starter, not a hint that we need to fix our finances.",
+  "would_send": true
+ },
+ {
+  "script": "b",
+  "new_shown": "second",
+  "read": 2,
+  "picked": "new",
+  "pick": 2,
+  "why": "The sticky-note bit made me laugh, and asking what actually works for you feels less preachy than sending advice about joint accounts.",
+  "would_send": true
+ }
+]

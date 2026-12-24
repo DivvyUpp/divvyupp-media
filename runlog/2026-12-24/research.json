@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-24/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-24T11:27:49-05:00",
+   "finished_at": "2026-12-24T11:35:31-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: five new study pitches (S326-S330). S326 passed Gate 1 (0 of 4 blind reads right): people reminded of their own spending tricks spent about $230 less in a month than a control group, while expert tricks made no clear difference. The other four were guessed. S326's paper could not be opened, so its numbers rest on the abstract and the author's summary.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-24-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-24-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-24-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-24/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

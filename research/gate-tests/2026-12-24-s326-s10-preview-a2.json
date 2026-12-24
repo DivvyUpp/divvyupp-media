@@ -1,0 +1,38 @@
+[
+ {
+  "script": "a2",
+  "new_shown": "first",
+  "read": 1,
+  "picked": "new",
+  "pick": 1,
+  "why": "I'd send it to my sister because asking what actually keeps her from impulse buying feels like a fun conversation, not unsolicited money advice.",
+  "would_send": true
+ },
+ {
+  "script": "a2",
+  "new_shown": "first",
+  "read": 2,
+  "picked": "new",
+  "pick": 1,
+  "why": "I\u2019d send it to my sister because we already joke about what keeps us from impulse buying. Asking for her trick feels more fun than sending advice about joint accounts.",
+  "would_send": true
+ },
+ {
+  "script": "a2",
+  "new_shown": "second",
+  "read": 1,
+  "picked": "new",
+  "pick": 2,
+  "why": "I\u2019d send this to my sister. Asking what trick actually works for her feels like starting a conversation, not giving her money advice.",
+  "would_send": true
+ },
+ {
+  "script": "a2",
+  "new_shown": "second",
+  "read": 2,
+  "picked": "new",
+  "pick": 2,
+  "why": "It feels like a fun text to send my sister, not a hint that she needs to fix her finances. I\u2019d actually want to hear what trick works for her.",
+  "would_send": true
+ }
+]

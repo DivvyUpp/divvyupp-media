@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 64.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "“You hate returns” would work on me better than any budget app 😂 What would your sticky note say?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "“You hate returns” would work on me better than any budget app 😂 What would your sticky note say?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "“You hate returns” would work on me better than any budget app 😂 What would your sticky note say?"
+  },
+  {
+   "to": "my partner",
+   "message": "“You hate returns” would work on me better than any budget app 😂 What would your sticky note say?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

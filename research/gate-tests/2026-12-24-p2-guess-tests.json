@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S326",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, both trying to spend less this month. One gets a list of money tricks that experts have tested. The other just writes down the tricks she already uses.",
+  "guess": "Both sisters spent less. The twist was that the expert-tested tips didn\u2019t work any better than simply writing down the strategies the other sister already used.",
+  "suggestion": "Before looking for new money-saving tips, write down what already helps you spend less and pick one of those strategies to use deliberately this month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, both trying to spend less this month. One gets a list of money tricks that experts have tested. The other just writes down the tricks she already uses.",
+  "guess": "Both sisters ended up spending less. The twist was that simply writing down the tricks she already used worked about as well as getting a list of strategies tested by researchers.",
+  "suggestion": "Before your next shopping trip, write down a few things you already do to avoid overspending. The reminder itself may help.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, both trying to spend less this month. One gets a list of money tricks that experts have tested. The other just writes down the tricks she already uses. Who spends less by the end of the month?",
+  "guess": "Neither sister clearly wins. Both groups spent less over the month, and writing down the tricks they already used worked about as well as getting a list of expert-tested strategies.",
+  "suggestion": "Before looking for new money-saving tips, write down what already helps you spend less and pick a few of those strategies to use deliberately this month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S326",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, both trying to spend less this month. One gets a list of money tricks that experts have tested. The other just writes down the tricks she already uses. Who spends less by the end of the month?",
+  "guess": "Neither sister clearly wins. Both groups cut their spending over the month, and the expert-tested tips didn\u2019t produce a bigger reduction than simply writing down the tricks participants already used.",
+  "suggestion": "Write down the money-saving tricks that already work for you, and keep the list handy when you\u2019re deciding whether to buy something.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S327",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers each sell the same used couch. One asks $250. The other wants it gone, so he asks $40.",
+  "guess": "My guess is that buyers were more interested in the $250 couch, even though it was identical to the $40 one. The twist was that the bargain price made buyers suspect something was wrong with it.",
+  "suggestion": "If you price something unusually low for a quick sale, tell buyers why: 'I'm moving this weekend and need it gone.'",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S327",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers each sell the same used couch. One asks $250. The other wants it gone, so he asks $40.",
+  "guess": "The $250 couch drew more interest than the identical $40 couch. The twist was that the bargain price made buyers suspect something was wrong with it.",
+  "suggestion": "If you price something unusually low for a quick sale, say why in the listing: \u201cMoving this weekend\u2014priced for quick pickup.\u201d",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S327",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers each sell the same used couch. One asks $250. The other wants it gone, so he asks $40. What do buyers make of the $40 couch?",
+  "guess": "Buyers didn\u2019t automatically see the $40 couch as a bargain. With no explanation for the low price, they were more likely to suspect something was wrong with it, even though it was identical to the $250 couch. The twist was that a credible explanation\u2014that the seller just needed it gone\u2014made the low price less suspicious.",
+  "suggestion": "If you\u2019re pricing something unusually low for a quick sale, say why in the listing so buyers don\u2019t assume the price reflects a hidden defect.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S327",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers each sell the same used couch. One asks $250. The other wants it gone, so he asks $40. What do buyers make of the $40 couch?",
+  "guess": "Buyers saw the $40 couch as a red flag rather than a bargain: they suspected it had a hidden problem. The twist was that the same low price was more appealing when buyers knew the seller just needed it gone.",
+  "suggestion": "If you price something unusually low for a quick sale, say why in the listing so buyers don't assume something is wrong with it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S328",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates, same card balance, same payday. One types in an amount to pay. The other picks which purchases to pay off: the brunch, the concert tickets.",
+  "guess": "People who chose specific purchases to pay off put more toward their balance than people who entered a dollar amount. The twist: paying off the brunch or the concert tickets felt like crossing a purchase off the list, even though the card issuer still treated it as a payment toward the same balance.",
+  "suggestion": "Let cardholders select purchases when making a payment, while clearly showing how much of the balance will remain.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S328",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates, same card balance, same payday. One types in an amount to pay. The other picks which purchases to pay off: the brunch, the concert tickets.",
+  "guess": "My guess is that people who picked specific purchases paid down more of the same balance than people who typed in a dollar amount. The twist was that what they\u2019d bought mattered: even though every dollar reduced the same debt, some purchases felt more urgent to pay off than others.",
+  "suggestion": "Give cardholders the option to build a payment by checking off purchases, while keeping the usual dollar-amount option.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S328",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates, same card balance, same payday. One types in an amount to pay. The other picks which purchases to pay off: the brunch, the concert tickets. Who pays more?",
+  "guess": "The roommate who picks purchases pays more on average, even with the same balance and payday. My guess at the twist: people gravitate toward smaller purchases they can clear in full, rather than tackling the biggest charge first.",
+  "suggestion": "Give cardholders the option to select purchases to pay off, alongside the usual box for entering a dollar amount.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S328",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates, same card balance, same payday. One types in an amount to pay. The other picks which purchases to pay off: the brunch, the concert tickets. Who pays more?",
+  "guess": "The roommate who picks purchases to pay off tends to pay more. My guess at the twist: people don\u2019t necessarily tackle the biggest charges first. They often clear smaller purchases, but those payments add up to more than they would have entered as a single amount.",
+  "suggestion": "Give cardholders the option to select purchases when making a payment, while keeping the regular dollar-amount option.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S329",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two aunts each give their niece $100 in a card. One writes: for those boots you wanted. The other writes nothing about how to spend it, so it doesn't feel like strings.",
+  "guess": "The study found that people liked a cash gift more when it came with a specific suggestion for how to spend it. The twist was that the note felt less like a string than like permission: the niece could buy the boots without feeling she ought to save the money or spend it on something more practical.",
+  "suggestion": "When you give cash, use the card to suggest something the recipient already wants, but make clear it\u2019s their choice.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S329",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two aunts each give their niece $100 in a card. One writes: for those boots you wanted. The other writes nothing about how to spend it, so it doesn't feel like strings.",
+  "guess": "My guess is that the niece appreciated the money marked \u201cfor those boots you wanted\u201d more. The twist was that the note felt less like a string attached and more like permission to splurge: the same $100 felt like a thoughtful gift rather than money she ought to save or put toward bills.",
+  "suggestion": "When giving cash, name a treat you know the recipient wants, but make clear it\u2019s a suggestion: \u201cFor those boots you wanted\u2014or whatever would make you happy.\u201d",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S329",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two aunts each give their niece $100 in a card. One writes: for those boots you wanted. The other writes nothing about how to spend it, so it doesn't feel like strings. Which card would the niece rather get?",
+  "guess": "The niece would rather get the card that mentions the boots. The twist is that givers expect a spending suggestion to feel like strings attached, but recipients tend to read it as thoughtfulness\u2014and as permission to splurge on something they already wanted.",
+  "suggestion": "When you give cash, suggest a specific treat the recipient would enjoy, but make it clear it\u2019s their choice: \u2018For those boots you wanted\u2014or whatever makes you happy.\u2019",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S329",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two aunts each give their niece $100 in a card. One writes: for those boots you wanted. The other writes nothing about how to spend it, so it doesn't feel like strings. Which card would the niece rather get?",
+  "guess": "The niece would rather get the card that says \u201cfor those boots you wanted.\u201d The twist is that givers worry a note like that will feel like a string attached, but recipients tend to read it as thoughtfulness\u2014and as permission to splurge on something they already wanted.",
+  "suggestion": "When you give cash, write a note suggesting something the recipient would enjoy, without making it a condition: \u201cFor those boots you wanted\u2014or whatever else makes you happy.\u201d",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S330",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, both sure about the same investment. Before buying, one talks it over with a financial advisor. The other talks it over with her sister.",
+  "guess": "My guess is that getting professional advice didn\u2019t necessarily make the investor rethink her choice. The twist was that an adviser could reinforce a client\u2019s existing bias when it aligned with the adviser\u2019s incentives\u2014even steering someone away from a low-cost, diversified portfolio. That doesn\u2019t mean the sister gave better advice; it means professional advice isn\u2019t automatically an independent second opinion.",
+  "suggestion": "Ask whoever you consult to make the strongest case against buying. If it\u2019s an adviser, ask how they\u2019re paid and what lower-cost alternatives they considered.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S330",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, both sure about the same investment. Before buying, one talks it over with a financial advisor. The other talks it over with her sister.",
+  "guess": "My guess is that the friend who spoke to the financial advisor came away more confident, but wasn\u2019t necessarily more likely to make a sound investment. The twist was that the sister\u2019s questions did more to make the other friend reconsider what could go wrong.",
+  "suggestion": "Get qualified financial advice, but also talk the decision through with someone you trust who\u2019s willing to challenge you. Ask both what would make them walk away from the investment.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S330",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, both sure about the same investment. Before buying, one talks it over with a financial advisor. The other talks it over with her sister. Whose overconfidence drops more?",
+  "guess": "The friend who talks to her sister becomes less overconfident. The twist is that professional advice can make investors feel more certain without making their judgments more accurate.",
+  "suggestion": "Before buying, ask someone you trust to challenge your reasons for investing. If you consult an advisor, ask what could make the investment a bad choice, not just whether they endorse it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S330",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, both sure about the same investment. Before buying, one talks it over with a financial advisor. The other talks it over with her sister. Whose overconfidence drops more?",
+  "guess": "The friend who talked to her sister became less overconfident. The twist was that an informal conversation did more to temper her certainty than professional advice did.",
+  "suggestion": "Before buying an investment you feel sure about, ask someone you trust to challenge your reasoning. Use that conversation as a reality check, not a substitute for qualified advice.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S326",
+  "opening": null,
+  "reader": "a",
+  "text": "People who listed the self-control strategies they already use spent about $230 less in a month than a control group; people given expert-tested strategies did not spend significantly less.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S327",
+  "opening": null,
+  "reader": "a",
+  "text": "Overly generous offers, such as high wages, cheap fares and free money, are turned down more because people infer hidden 'phantom costs'.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S328",
+  "opening": null,
+  "reader": "a",
+  "text": "Credit card customers asked to pay off specific purchases repaid more than those paying toward the total balance.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S329",
+  "opening": null,
+  "reader": "a",
+  "text": "People receiving cash gifts prefer the giver to suggest what to spend it on more often than givers expect, because it reads as thoughtful.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S330",
+  "opening": null,
+  "reader": "a",
+  "text": "Investors who decide jointly are less overconfident, and talking with family or friends lowers overconfidence more than talking with a financial advisor.",
+  "known": false,
+  "paper": ""
+ }
+]
