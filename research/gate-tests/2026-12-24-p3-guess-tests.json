@@ -1,0 +1,198 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S331",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, same goal: spend less this month. Both write down three of their own tricks. One's tricks are for before she goes anywhere near a store. The other's are for the moment the thing is in her hand.",
+  "guess": "Both approaches helped people spend less. The twist was that planning ahead didn’t clearly outperform using a trick right when they were tempted to buy.",
+  "suggestion": "Pick a tactic for before you shop, like making a list, and keep a backup for the moment you’re tempted, like waiting a day before buying.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S331",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, same goal: spend less this month. Both write down three of their own tricks. One's tricks are for before she goes anywhere near a store. The other's are for the moment the thing is in her hand.",
+  "guess": "Both sisters’ approaches helped curb spending. The twist was that planning ahead didn’t clearly beat using a trick in the moment.",
+  "suggestion": "Keep a few tricks that fit your habits: one to use before you shop, like setting a spending limit, and one to use when you’re tempted, like putting the item back and waiting a day.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S331",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, same goal: spend less this month. Both write down three of their own tricks. One's tricks are for before she goes anywhere near a store. The other's are for the moment the thing is in her hand. How does each of them end the month against her goal?",
+  "guess": "Both groups made progress toward spending less. The surprise was that using tricks in the moment worked about as well as planning ahead.",
+  "suggestion": "Write down a few tactics you’ll actually use: some for before you shop and some for when you’re tempted to buy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S331",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, same goal: spend less this month. Both write down three of their own tricks. One's tricks are for before she goes anywhere near a store. The other's are for the moment the thing is in her hand. How does each of them end the month against her goal?",
+  "guess": "Both groups ended the month roughly equally close to their spending goals. The twist was that strategies used in the moment worked about as well as strategies used before shopping.",
+  "suggestion": "Write down a few tactics you’ll actually use: some to head off temptation before you shop and some to fall back on when you’re about to buy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S331",
+  "text": "Two sisters, same goal: spend less this month. Both write down three of their own tricks. One's tricks are for before she goes anywhere near a store. The other's are for the moment the thing is in her hand. How does each of them end the month against her goal?",
+  "recognised": false,
+  "paper": "",
+  "finding": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S332",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers both want to stop buying sneakers. Same store, same sale. One leaves his card at home. The other walks in with his card and just says no. Neither buys anything.",
+  "guess": "People rated the brother who brought his card and resisted the sale as having more self-control, even though neither brother bought anything. The twist is that leaving the card at home can be the more reliable strategy, precisely because it takes less willpower in the moment.",
+  "suggestion": "Make the tempting choice harder before you face it. Leave the card at home or skip the sale rather than relying on willpower at the checkout.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S332",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers both want to stop buying sneakers. Same store, same sale. One leaves his card at home. The other walks in with his card and just says no. Neither buys anything.",
+  "guess": "My guess is that the brother who brought his card and resisted got more credit for self-control, even though both brothers walked out empty-handed. The twist is that leaving the card at home may be the more reliable strategy, even if it looks less impressive.",
+  "suggestion": "If you want to stop buying sneakers, leave the card at home or skip the sale. Make it easier to stick to your goal instead of testing your willpower.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S332",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers both want to stop buying sneakers. Same store, same sale. One leaves his card at home. The other walks in with his card and just says no. Neither buys anything. Who do people say has more self-control?",
+  "guess": "People probably rated the brother who brought his card and resisted as having more self-control, even though neither brother bought anything. The twist: leaving the card at home can be the smarter strategy, but people give more credit for resisting temptation than for planning ahead to avoid it.",
+  "suggestion": "If you want to spend less, make buying harder before you’re tempted. Leave the card at home rather than relying on willpower at the checkout.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S332",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers both want to stop buying sneakers. Same store, same sale. One leaves his card at home. The other walks in with his card and just says no. Neither buys anything. Who do people say has more self-control?",
+  "guess": "People rated the brother who brought his card and resisted the sale as having more self-control. The twist: leaving the card at home could still be seen as the smarter strategy, even if it earned him less credit for self-control.",
+  "suggestion": "If you want to stop impulse buying, make it harder to buy in the first place. Leave the card at home rather than relying on willpower at the checkout.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S332",
+  "text": "Two brothers both want to stop buying sneakers. Same store, same sale. One leaves his card at home. The other walks in with his card and just says no. Neither buys anything. Who do people say has more self-control?",
+  "recognised": false,
+  "paper": "",
+  "finding": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S333",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each owe half of the same $60 dinner. In one version she pays her $30 to the restaurant. In the other, her friend covers the bill and she sends him $30 afterwards. Same dinner, same $30.",
+  "guess": "My guess is that sending the $30 to her friend felt less like spending than paying the restaurant directly. The twist is that she didn’t think the dinner cost any less; the transfer just felt like settling up rather than buying a meal.",
+  "suggestion": "When you pay a friend back, log it as part of what you spent on dinner so it doesn’t disappear from your mental budget.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S333",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each owe half of the same $60 dinner. In one version she pays her $30 to the restaurant. In the other, her friend covers the bill and she sends him $30 afterwards. Same dinner, same $30.",
+  "guess": "My guess is that sending $30 to a friend felt less like spending than paying $30 directly to the restaurant. The twist was that people mentally counted less of the dinner cost even though they knew they’d paid the same amount.",
+  "suggestion": "Split the check at the restaurant, or log the $30 you send your friend as dining out rather than as a generic transfer.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S333",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends each owe half of the same $60 dinner. In one version she pays her $30 to the restaurant. In the other, her friend covers the bill and she sends him $30 afterwards. Same dinner, same $30. When is she happier with the dinner?",
+  "guess": "My guess is that she’s happier with the dinner when she pays the restaurant directly. The twist is that paying her friend back can feel like a separate expense rather than part of buying dinner, even though she’s out the same $30.",
+  "suggestion": "Ask for separate checks so each person pays the restaurant directly.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S333",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends each owe half of the same $60 dinner. In one version she pays her $30 to the restaurant. In the other, her friend covers the bill and she sends him $30 afterwards. Same dinner, same $30. When is she happier with the dinner?",
+  "guess": "My guess is that she rated the dinner more favorably after reimbursing her friend. The twist is that the same $30 felt more like settling up with a friend than paying for the meal, so it took less away from her enjoyment.",
+  "suggestion": "When you split a meal with a friend, try having one person cover the check and settling up afterward.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S333",
+  "text": "Two friends each owe half of the same $60 dinner. In one version she pays her $30 to the restaurant. In the other, her friend covers the bill and she sends him $30 afterwards. Same dinner, same $30. When is she happier with the dinner?",
+  "recognised": false,
+  "paper": "",
+  "finding": "",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S334",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two people plan a dinner out. One is going with a best friend, the other with someone from work. Each can split the bill in half or pay for the whole thing.",
+  "guess": "My guess: people were more comfortable taking turns paying the whole bill with a best friend, but preferred splitting it 50/50 with a coworker. The twist was that a generous offer could feel warm to a friend but leave a coworker feeling like they owed you.",
+  "suggestion": "Split the bill with someone you don’t know well. With a close friend, if you’re both comfortable with it, try ‘I’ll get this one; you get the next.’",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S334",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two people plan a dinner out. One is going with a best friend, the other with someone from work. Each can split the bill in half or pay for the whole thing.",
+  "guess": "People were more inclined to pick up the whole tab for a best friend and split it with a coworker. The twist: an even split can feel fair with a coworker but oddly transactional with a close friend.",
+  "suggestion": "With close friends you dine with regularly, try taking turns treating instead of splitting every check.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S334",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two people plan a dinner out. One is going with a best friend, the other with someone from work. Each can split the bill in half or pay for the whole thing. Who looks forward to it more, and paying how?",
+  "guess": "My guess is that people looked forward to dinner with a best friend more than dinner with a coworker. The twist was that picking up the whole tab made dinner with a friend more appealing than splitting it, but didn’t give dinner with a coworker the same boost. The study measured anticipation, not how much people actually enjoyed dinner.",
+  "suggestion": "If you want to make a dinner out feel a little more special, try treating a close friend instead of splitting the bill.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S334",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two people plan a dinner out. One is going with a best friend, the other with someone from work. Each can split the bill in half or pay for the whole thing. Who looks forward to it more, and paying how?",
+  "guess": "My guess is that people looked forward to dinner with a best friend more when they were picking up the whole tab, but looked forward to dinner with a coworker more when they were splitting it. The twist is that paying more could make the same dinner more appealing, depending on who was across the table.",
+  "suggestion": "With close friends, try taking turns treating each other instead of splitting every check. With coworkers you don’t know well, stick to splitting.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S334",
+  "text": "Two people plan a dinner out. One is going with a best friend, the other with someone from work. Each can split the bill in half or pay for the whole thing. Who looks forward to it more, and paying how?",
+  "recognised": false,
+  "paper": "",
+  "finding": "",
+  "confidence": "low"
+ }
+]

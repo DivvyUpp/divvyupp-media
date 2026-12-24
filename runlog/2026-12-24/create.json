@@ -52,6 +52,45 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-24T16:32:42-05:00",
+   "finished_at": "2026-12-24T16:32:42-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built. S331 (spending tricks before the store vs in the moment) had two scripts that passed Gate 2 (58.5, 61.5), but all 8 blind readers guessed the ending from the openings, so it was dropped before the voice. Nothing queued.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-24.md"
+    },
+    {
+     "label": "Script A",
+     "path": "research/gate-tests/2026-12-24-s331-a.txt"
+    },
+    {
+     "label": "Script B",
+     "path": "research/gate-tests/2026-12-24-s331-b.txt"
+    },
+    {
+     "label": "Gate 2 A",
+     "path": "research/gate-tests/2026-12-24-s331-gate2-a.json"
+    },
+    {
+     "label": "Gate 2 B",
+     "path": "research/gate-tests/2026-12-24-s331-gate2-b.json"
+    },
+    {
+     "label": "Guess and S10 reads",
+     "path": "research/gate-tests/2026-12-24-s331-reads.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-24/preflight-create-p3.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

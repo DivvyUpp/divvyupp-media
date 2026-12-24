@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-24/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-24T16:27:00-05:00",
+   "finished_at": "2026-12-24T16:32:42-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: three new study pitches, none kept. A later study from the lab behind S326 found that people's own tricks went with less spending when used before a temptation than during one, so S326's ready script should not be built as written. That study (S331) passed the first guess test, then all 8 readers guessed it from the script openings.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-24-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-24-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-24-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-24/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

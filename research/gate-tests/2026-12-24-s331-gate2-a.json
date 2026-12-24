@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 58.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend I shop with",
+    "message": "“Will I regret this?” “Nope.” This is us in the shoe aisle 😂"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend I shop with",
+    "message": "The way I also would've said “nope” to the boots 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend I shop with",
+   "message": "“Will I regret this?” “Nope.” This is us in the shoe aisle 😂"
+  },
+  {
+   "to": "the friend I shop with",
+   "message": "The way I also would've said “nope” to the boots 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

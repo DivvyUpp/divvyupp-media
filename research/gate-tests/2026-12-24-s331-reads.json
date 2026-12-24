@@ -1,0 +1,154 @@
+[
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "a",
+  "text": "Two friends, same goal: spend less this month. Both write down their own tricks. Dana's are for before the store. Maya's are for when it's already in her hand. One of them still goes over.",
+  "guess": "Dana stays within budget and Maya goes over. The twist: that doesn't mean planning ahead always works better. The study may have found that in-the-moment strategies can be just as effective on average.",
+  "suggestion": "Pick one tactic for before you shop, like making a list, and one for when you're tempted, like pausing to ask what you'd give up to buy it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "b",
+  "text": "Two friends, same goal: spend less this month. Both write down their own tricks. Dana's are for before the store. Maya's are for when it's already in her hand. One of them still goes over.",
+  "guess": "Dana stayed under budget and Maya went over. My guess at the twist: Maya’s in-the-moment tricks weren’t useless; they just had to compete with the temptation once she already wanted the item.",
+  "suggestion": "Set a spending limit and make a list before you shop. Keep an in-store rule as a backup: if it’s not on the list, wait a day before buying it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "c",
+  "text": "Two friends, same goal: spend less this month. Both write down their own tricks. Dana's are for before the store. Maya's are for when it's already in her hand. One of them still goes over.",
+  "guess": "My guess is that Dana stays within budget and Maya goes over. The twist is that the study found both planning ahead and using tricks in the moment can curb spending, without a clear winner.",
+  "suggestion": "Make a shopping list before you leave, and have a fallback for impulse buys: pause and ask whether you'd still want the item tomorrow.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "d",
+  "text": "Two friends, same goal: spend less this month. Both write down their own tricks. Dana's are for before the store. Maya's are for when it's already in her hand. One of them still goes over.",
+  "guess": "My guess is that Dana stays within budget and Maya goes over. The twist: that doesn’t mean planning ahead always wins. In-the-moment tactics can help too.",
+  "suggestion": "Pick one tactic for before you shop, like setting a spending limit, and one for when you’re tempted, like putting the item back and waiting a day.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "first": "new",
+  "read": 1,
+  "pick": 1,
+  "why": "I'd send it to my shopping friend. Asking what they do before they hit the store feels like a fun conversation, not a hint that they need to change how they handle money.",
+  "would_send": true,
+  "picked": "new"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "first": "new",
+  "read": 2,
+  "pick": 1,
+  "why": "I’d send it to my shopping friend. Asking what they do before they hit the store feels like a fun conversation, not like I’m telling them how to handle their money.",
+  "would_send": true,
+  "picked": "new"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "first": "s10",
+  "read": 1,
+  "pick": 2,
+  "why": "I’d text it to my shopping friend because “what’s your trick before you go?” is an easy question to answer. The joint-account video feels like I’m hinting that we need to have a money talk.",
+  "would_send": true,
+  "picked": "new"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "first": "s10",
+  "read": 2,
+  "pick": 2,
+  "why": "It made me think of the friend I always shop with. I’d send it just to ask what they do before a shopping trip to keep from overspending.",
+  "would_send": true,
+  "picked": "new"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "a",
+  "text": "Dana and Maya both swore off shopping this month. Dana's trick happens at home. Maya's happens at the register. One of them ends the month over.",
+  "guess": "My guess: Dana plans her purchases at home and stays under budget. Maya waits until checkout to decide what to put back and ends up over budget. The twist is that Dana may not have more willpower—she just makes the decision before she’s tempted.",
+  "suggestion": "Before you shop, make a list and set a spending limit instead of counting on yourself to cut things at the register.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "b",
+  "text": "Dana and Maya both swore off shopping this month. Dana's trick happens at home. Maya's happens at the register. One of them ends the month over.",
+  "guess": "Dana comes in under budget; Maya goes over. Dana decides what she can buy before leaving home, while Maya waits until checkout to cut back. The twist: Maya does put things back at the register, but those small savings aren't enough to keep her under budget.",
+  "suggestion": "Set a spending cap and make a list before you shop, rather than relying on willpower at checkout.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "c",
+  "text": "Dana and Maya both swore off shopping this month. Dana's trick happens at home. Maya's happens at the register. One of them ends the month over.",
+  "guess": "Dana stayed within budget; Maya went over. My guess is that Dana decided what she could buy before leaving home, while Maya tried to talk herself out of purchases at checkout. The twist: the earlier decision mattered more than willpower at the register.",
+  "suggestion": "Before you shop, make a list of what you’ll buy and set a spending limit. If something isn’t on the list, wait a day before buying it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "d",
+  "text": "Dana and Maya both swore off shopping this month. Dana's trick happens at home. Maya's happens at the register. One of them ends the month over.",
+  "guess": "Dana stayed within budget; Maya went over. My guess is that Dana decided what she could buy before leaving home, while Maya waited until checkout to talk herself out of impulse purchases. The twist: Dana didn’t necessarily have more willpower—she just made the decision before the temptation was right in front of her.",
+  "suggestion": "Set a spending limit and make a list before you shop, rather than deciding what to put back at the register.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "first": "new",
+  "read": 1,
+  "pick": 2,
+  "why": "I’d send it to my partner. One shared account just for bills feels like something we could actually try without merging everything.",
+  "would_send": true,
+  "picked": "s10"
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "first": "new",
+  "read": 2,
+  "pick": 1,
+  "why": "The boots made me laugh and think of a friend right away. Sending it feels like an inside joke, not unsolicited money advice.",
+  "would_send": true,
+  "picked": "new"
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "first": "s10",
+  "read": 1,
+  "pick": 1,
+  "why": "It gives me an easy way to start an awkward money conversation with my partner: what if we opened one account just for shared bills?",
+  "would_send": true,
+  "picked": "s10"
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "first": "s10",
+  "read": 2,
+  "pick": 2,
+  "why": "The boots bit made me laugh, and I immediately thought of the friend I talk myself into buying stuff with. Leaving the card at home is a tip we’d actually try.",
+  "would_send": true,
+  "picked": "new"
+ }
+]
