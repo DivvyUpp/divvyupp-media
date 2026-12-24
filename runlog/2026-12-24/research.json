@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-24",
+ "attempts": [
+  {
+   "started_at": "2026-12-24T05:58:40-05:00",
+   "finished_at": "2026-12-24T06:08:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Pass 1: four new study pitches (S322-S325) on results that go against the reader's sympathy; the blind readers guessed all four, so none passed Gate 1 and no bet was added. Parent-money, two-person and year-turn titles still beat 3x on Shorts; two audience phrases added.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-24.md"
+    },
+    {
+     "label": "Pitches and guess tests",
+     "path": "research/gate-tests/2026-12-24-pitches.md"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-24.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pain language",
+     "path": "research/pain-language.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-24/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S322",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates, same grocery store, same cart. She pays with debit so she never owes a cent. He puts it all on a rewards card and pays it off every month.",
+  "guess": "The study found that stores generally charge the same prices regardless of how customers pay, so debit shoppers help cover the swipe fees that fund credit card rewards. The roommate who pays his balance in full comes out ahead on the same groceries.",
+  "suggestion": "If you can reliably pay your statement balance in full and the rewards outweigh any annual fee, use a rewards card for purchases you would make anyway.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S322",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates, same grocery store, same cart. She pays with debit so she never owes a cent. He puts it all on a rewards card and pays it off every month.",
+  "guess": "The study found that shoppers who paid by credit card tended to spend more than those who paid by debit. Paying the balance in full avoids interest, but it doesn\u2019t necessarily prevent overspending.",
+  "suggestion": "Try paying for groceries with debit for a month and compare your spending. If you spend less, the savings may be worth more than the rewards.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S322",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates, same grocery store, same cart. She pays with debit so she never owes a cent. He puts it all on a rewards card and pays it off every month. Who comes out ahead?",
+  "guess": "He comes out ahead: for the same groceries at the same price, he earns rewards and pays no interest because he pays the statement balance in full. The study likely found that this edge disappears if using credit leads to extra spending or interest charges.",
+  "suggestion": "Use a no-fee rewards card for groceries you already planned to buy if you can reliably pay the statement balance in full. Otherwise, stick with debit.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S322",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates, same grocery store, same cart. She pays with debit so she never owes a cent. He puts it all on a rewards card and pays it off every month. Who comes out ahead?",
+  "guess": "He comes out ahead on the identical cart. The study found that stores generally build card acceptance costs into prices everyone pays, but he earns rewards and avoids interest by paying in full.",
+  "suggestion": "Use a rewards card for planned purchases if you can reliably pay the full statement balance each month and the rewards outweigh any annual fee. Otherwise, stick with debit.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S322",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two roommates, same grocery store, same cart. She pays with debit so she never owes a cent. He puts it all on a rewards card and pays it off every month.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S323",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends get the same cash and a Red Cross donation box. One always gives. One usually doesn't. Once in July, and once the week before Christmas.",
+  "guess": "The regular giver donated in both July and December, but the person who usually kept the cash was more likely to donate the week before Christmas.",
+  "suggestion": "Use Christmas appeals to reach people who don't normally donate, rather than just asking regular donors to give more.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S323",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends get the same cash and a Red Cross donation box. One always gives. One usually doesn't. Once in July, and once the week before Christmas.",
+  "guess": "My guess is that giving rose just before Christmas, mainly because people who usually gave nothing were more likely to chip in. The regular givers behaved much the same as they did in July.",
+  "suggestion": "If you want to reach people who don't usually donate, try asking in the week before Christmas.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S323",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends get the same cash and a Red Cross donation box. One always gives. One usually doesn't. Once in July, and once the week before Christmas. When does each give more?",
+  "guess": "The regular donor gave more in July, while the friend who rarely donated was more likely to give in the week before Christmas.",
+  "suggestion": "Ask regular donors in the summer, and use Christmas appeals to reach people who don't usually give.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S323",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends get the same cash and a Red Cross donation box. One always gives. One usually doesn't. Once in July, and once the week before Christmas. When does each give more?",
+  "guess": "The regular donor gave more in July, while the friend who rarely donated gave more in the week before Christmas.",
+  "suggestion": "Don\u2019t save every appeal for Christmas: ask regular donors in the summer and use holiday appeals to reach people who don\u2019t usually give.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S323",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two friends get the same cash and a Red Cross donation box. One always gives. One usually doesn't. Once in July, and once the week before Christmas.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S324",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two moms leave the same maternity ward. One gets $333 a month for her baby. The other gets $20. Four years later, researchers test both kids.",
+  "guess": "At age four, children in the $333-a-month group showed no statistically significant advantages over children in the $20-a-month group on the main developmental measures.",
+  "suggestion": "Keep cash assistance as a way to help families make ends meet, but pair it with supports like affordable, high-quality child care rather than expecting cash alone to improve early development.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S324",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two moms leave the same maternity ward. One gets $333 a month for her baby. The other gets $20. Four years later, researchers test both kids.",
+  "guess": "At age four, children in the $333-a-month group showed no statistically significant advantage over those in the $20-a-month group on the study\u2019s main developmental measures.",
+  "suggestion": "Keep cash assistance as a way to help families make ends meet, but pair it with supports such as affordable, high-quality child care rather than expecting cash alone to improve developmental test scores.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S324",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two moms leave the same maternity ward. One gets $333 a month for her baby. The other gets $20. Four years later, researchers test both kids. Whose kid is ahead?",
+  "guess": "Neither group was measurably ahead at age four. In the Baby\u2019s First Years study, children whose moms received $333 a month did not score significantly better on the main developmental measures than children whose moms received $20 a month.",
+  "suggestion": "Keep cash as a tool for reducing hardship, but don\u2019t count on it alone to improve child development. Test pairing it with supports such as high-quality child care and early learning programs.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S324",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two moms leave the same maternity ward. One gets $333 a month for her baby. The other gets $20. Four years later, researchers test both kids. Whose kid is ahead?",
+  "guess": "Neither group was measurably ahead. At age four, the Baby\u2019s First Years study found no statistically significant differences in its primary child-development outcomes between children whose families received $333 a month and those whose families received $20.",
+  "suggestion": "Pair cash assistance with supports that directly target early development, such as high-quality child care, rather than counting on cash alone to improve developmental test scores.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S324",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two moms leave the same maternity ward. One gets $333 a month for her baby. The other gets $20. Four years later, researchers test both kids.",
+  "recognised": false,
+  "authors": "",
+  "year": "",
+  "title": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S325",
+  "opening": 1,
+  "reader": "a",
+  "text": "A couple, neck and neck on salary. She's about to out-earn him. Economists famously said wives quietly hold back so that never happens.",
+  "guess": "The study found that when wives earned more than their husbands, couples tended to overstate his pay and understate hers. Some of the apparent reluctance to out-earn a husband may reflect how couples report their earnings, not how much wives actually earn.",
+  "suggestion": "Check survey answers against payroll or tax records before concluding that wives hold back at work.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S325",
+  "opening": 1,
+  "reader": "b",
+  "text": "A couple, neck and neck on salary. She's about to out-earn him. Economists famously said wives quietly hold back so that never happens.",
+  "guess": "The study found that when wives earned more, couples tended to report the wife\u2019s earnings as lower and the husband\u2019s as higher than tax records showed. Some of the apparent reluctance to outearn a husband may be in the reporting, not in what wives actually earn.",
+  "suggestion": "Check survey responses against administrative earnings records before concluding that wives deliberately hold back.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S325",
+  "opening": 2,
+  "reader": "a",
+  "text": "A couple, neck and neck on salary. She's about to out-earn him. Economists famously said wives quietly hold back so that never happens. Is that what the data shows?",
+  "guess": "Not necessarily. The apparent drop just above the 50\u201350 earnings line was driven largely by a spike in couples reporting exactly equal earnings, not by clear evidence that wives cut back to avoid out-earning their husbands.",
+  "suggestion": "Treat equal earners as a separate group and check the pattern against payroll or tax records before interpreting it as evidence of a male-breadwinner norm.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S325",
+  "opening": 2,
+  "reader": "b",
+  "text": "A couple, neck and neck on salary. She's about to out-earn him. Economists famously said wives quietly hold back so that never happens. Is that what the data shows?",
+  "guess": "Not necessarily. The apparent drop just above the 50\u201350 mark was largely driven by couples who earned exactly the same amount, especially spouses who worked together. Once those couples were accounted for, there was little evidence that wives held back to avoid out-earning their husbands.",
+  "suggestion": "Track what happens to both spouses\u2019 earnings as they approach and cross the 50\u201350 mark, rather than treating a snapshot of who earns more as proof that wives are holding back.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S325",
+  "opening": 1,
+  "reader": "r",
+  "text": "A couple, neck and neck on salary. She's about to out-earn him. Economists famously said wives quietly hold back so that never happens.",
+  "recognised": true,
+  "authors": "Marianne Bertrand, Emir Kamenica, and Jessica Pan",
+  "year": "2015",
+  "title": "Gender Identity and Relative Income within Households"
+ }
+]
