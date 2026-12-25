@@ -1,0 +1,169 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 1,
+  "reader": "a",
+  "text": "She sends her mom $1,000. Then both of them, separately, say how much of it Mom should spend.",
+  "guess": "The daughter wanted Mom to spend less of the $1,000 and save more of it than Mom herself wanted to.",
+  "suggestion": "If you’re sending money to family and have a particular use in mind, talk about it before sending it rather than assuming you both have the same plan.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 1,
+  "reader": "b",
+  "text": "She sends her mom $1,000. Then both of them, separately, say how much of it Mom should spend.",
+  "guess": "The daughter wanted Mom to spend more of the $1,000 than Mom felt comfortable spending. Mom would have saved more of it.",
+  "suggestion": "If you’re giving money and hope the recipient will enjoy it now, say so explicitly rather than assuming they’ll know.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 2,
+  "reader": "a",
+  "text": "She sends her mom $1,000. Then both of them, separately, say how much of it Mom should spend. Who says the bigger number?",
+  "guess": "The daughter says the bigger number: she wants Mom to spend more of the $1,000 than Mom herself thinks she should.",
+  "suggestion": "If you’re giving cash and hope the recipient will treat herself, say so rather than assuming she’ll know.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 2,
+  "reader": "b",
+  "text": "She sends her mom $1,000. Then both of them, separately, say how much of it Mom should spend. Who says the bigger number?",
+  "guess": "Mom says the bigger number: recipients would spend more of the money than senders think they should.",
+  "suggestion": "Talk about what the money is for before sending it, especially if you hope some of it will go into savings.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 3,
+  "reader": "a",
+  "text": "She sent her mom $1,000. One of them wants it spent. The other one is quietly holding on to it.",
+  "guess": "The study found that adult children often send money hoping their parents will spend it on something they’ll enjoy, while parents are more likely to tuck it away for a rainy day.",
+  "suggestion": "If you mean the money as a treat, say so when you send it—or give them a meal or an outing instead.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S345",
+  "opening": 3,
+  "reader": "b",
+  "text": "She sent her mom $1,000. One of them wants it spent. The other one is quietly holding on to it.",
+  "guess": "The daughter wanted her mom to use the $1,000 to treat herself, but her mom quietly set it aside. The study found that people who give cash often picture the recipient spending it, while recipients are more inclined to save it.",
+  "suggestion": "If you’re giving someone cash as a treat, say so and suggest something they might enjoy, without making it a condition.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S345",
+  "opening": 0,
+  "reader": "a",
+  "text": "A grown child gives a parent $1,000 (or the reverse); giver and receiver each say how much of it should be spent.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S346",
+  "opening": 1,
+  "reader": "a",
+  "text": "He lent his friend $600 last year. Today, separately, each of them says how much has been paid back.",
+  "guess": "Borrowers tended to report having paid back more than lenders reported receiving.",
+  "suggestion": "If you lend money to a friend, keep a shared written record of the loan and each repayment.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S346",
+  "opening": 1,
+  "reader": "b",
+  "text": "He lent his friend $600 last year. Today, separately, each of them says how much has been paid back.",
+  "guess": "Borrowers tended to remember having paid back more than lenders remembered receiving.",
+  "suggestion": "When lending money to a friend, put the terms in writing and keep a shared record of repayments rather than relying on memory.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S346",
+  "opening": 2,
+  "reader": "a",
+  "text": "He lent his friend $600 last year. Today, separately, each of them says how much has been paid back. Whose number is bigger?",
+  "guess": "The borrower’s number was bigger: borrowers tended to report having paid back more than lenders remembered receiving.",
+  "suggestion": "Put the loan terms in writing and keep a shared record of repayments.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S346",
+  "opening": 2,
+  "reader": "b",
+  "text": "He lent his friend $600 last year. Today, separately, each of them says how much has been paid back. Whose number is bigger?",
+  "guess": "The borrower reports having paid back more than the lender reports receiving.",
+  "suggestion": "Put the loan terms in writing and keep a shared record of repayments.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S346",
+  "opening": 0,
+  "reader": "a",
+  "text": "Survey of people who lent to or borrowed from friends and family, comparing what each side remembers about the loan.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S347",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers each get $500 they didn't expect. One got it from Mom. One got it as a tax refund. That night, both go out to dinner.",
+  "guess": "The brother who got the money from Mom was more willing to splurge at dinner. The study found that people spend identical windfalls differently depending on where the money came from: a gift feels like fun money, while a tax refund feels like getting your own money back.",
+  "suggestion": "Decide what to do with a windfall based on your budget and goals, not where it came from.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S347",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers each get $500 they didn't expect. One got it from Mom. One got it as a tax refund. That night, both go out to dinner.",
+  "guess": "The brother who got $500 from Mom was more likely to splurge at dinner. The study found that people are more inclined to spend gift money on a treat, while they tend to treat a tax refund as their own money coming back.",
+  "suggestion": "Decide how much of any windfall to save or spend before its source nudges you one way or the other.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S347",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers each get $500 they didn't expect. One got it from Mom. One got it as a tax refund. That night, both go out to dinner. Who orders the pricier dinner?",
+  "guess": "The brother who got $500 from Mom orders the pricier dinner. The study found that people are more willing to spend a windfall framed as a bonus than the same amount framed as a refund of their own money.",
+  "suggestion": "If the goal is to encourage spending, present a government payment as a bonus rather than a refund.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S347",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers each get $500 they didn't expect. One got it from Mom. One got it as a tax refund. That night, both go out to dinner. Who orders the pricier dinner?",
+  "guess": "The brother who got $500 from Mom orders the pricier dinner. The study found that people were more willing to splurge with gift money than with an equally unexpected tax refund.",
+  "suggestion": "Decide how to use unexpected money based on your budget and goals, not on where it came from.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S347",
+  "opening": 0,
+  "reader": "a",
+  "text": "Spending on a dinner out when the money came from family versus from a tax refund.",
+  "known": false,
+  "paper": ""
+ }
+]

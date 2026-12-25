@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-25/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-25T16:27:48-05:00",
+   "finished_at": "2026-12-25T16:31:04-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: one of three new study pitches passed Gate 1. S347: people short on money hold back with a parent's $5,000 but not with a tax refund, and saying it's a gift closes the gap; no blind reader guessed it. S345 and S346 were guessed.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-25-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-25-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-25-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
