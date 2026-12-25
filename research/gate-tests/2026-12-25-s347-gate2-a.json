@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 62.9,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My brother, who still talks about paying me back for his Christmas gift",
+    "message": "lol you’re Sam. You really don’t owe me anything ❤️"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My brother, who I gave money to for Christmas",
+    "message": "Hey, just in case I wasn't clear: that money was a gift. You don't owe me anything ❤️"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My brother, who still talks about paying me back for his Christmas gift",
+   "message": "lol you’re Sam. You really don’t owe me anything ❤️"
+  },
+  {
+   "to": "My brother, who I gave money to for Christmas",
+   "message": "Hey, just in case I wasn't clear: that money was a gift. You don't owe me anything ❤️"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "turn",
+  "reaction"
+ ],
+ "instruction": 1.0
+}

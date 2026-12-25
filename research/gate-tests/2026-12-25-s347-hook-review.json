@@ -1,0 +1,106 @@
+{
+ "hooks": [
+  "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store.",
+  "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store. Not who you'd think.",
+  "Mom gives Sam $5,000. Same week, his brother Leo gets $5,000 back on his taxes. Both are broke. Both need a couch. One walks out with the cheapest one in the store.",
+  "Same $5,000. One brother got it from Mom. One got it as a tax refund. Who buys the cheap couch?",
+  "He got $5,000 from Mom. His brother got $5,000 back in taxes. One of them feels guilty spending it.",
+  "Two brothers, same $5,000 surprise. One buys the good couch. One buys the worst couch in the store.",
+  "Mom hands Sam a $5,000 check. His brother gets the same from the IRS. Only one of them enjoys it.",
+  "Same $5,000, same empty living room. One brother buys the cheap couch, and Mom is the reason."
+ ],
+ "personas": [
+  "a 41-year-old parent of two, dual income, who earns well and wonders where the money goes",
+  "a 29-year-old earning $110K who sometimes still gets help from family"
+ ],
+ "reads": [
+  {
+   "lines": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Which brother bought the cheap couch?"
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Wait, was it the brother who got the refund? Why?"
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "If they're both broke and need a couch, why would where the money came from change what they'd spend?"
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Am I just supposed to guess which brother bought it?"
+    },
+    {
+     "n": 5,
+     "verdict": "STOP",
+     "question": "Why does one of them feel guilty spending it, and do I do that too?"
+    },
+    {
+     "n": 6,
+     "verdict": "SCROLL",
+     "question": "Why did one buy the worst couch if he had the same money?"
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "Why does money from Mom feel different from money back from the IRS?"
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "What did Mom do that made him buy the cheap couch?"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Which brother bought the cheapest couch?"
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Wait, is it the tax-refund brother who cheaped out? Why?"
+    },
+    {
+     "n": 3,
+     "verdict": "SCROLL",
+     "question": "If they're both broke, why wouldn't either of them buy the cheapest couch?"
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Which one buys the cheap couch, and why should I care?"
+    },
+    {
+     "n": 5,
+     "verdict": "STOP",
+     "question": "Is it the guy who got money from Mom? Because I feel weird spending that money too."
+    },
+    {
+     "n": 6,
+     "verdict": "SCROLL",
+     "question": "Why did one of them settle for the worst couch?"
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "Does money from Mom feel less like mine than a tax refund does?"
+    },
+    {
+     "n": 8,
+     "verdict": "STOP",
+     "question": "Did Mom actually say something, or did taking her money make him feel like he had to buy the cheap one?"
+    }
+   ]
+  }
+ ]
+}

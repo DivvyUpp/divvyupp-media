@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Five thousand dollars each. Sam's came from Mom. His brother's came from the IRS. Only one buys the good couch.",
+  "guess": "My guess is that the brother buys the good couch with his tax refund. The study found that people treat equal sums differently depending on where the money came from: money from Mom feels more like something to save or use for a meaningful purpose.",
+  "suggestion": "Before spending a windfall, ask what you’d do with the same amount if it had come from a different source. That can help you separate your priorities from the label you’ve put on the money.",
+  "confidence": "low"
+ },
+ {
+  "text": "Five thousand dollars each. Sam's came from Mom. His brother's came from the IRS. Only one buys the good couch.",
+  "guess": "People were more willing to splurge on the good couch with a gift from Mom than with an identical tax refund. Where the money came from changed what it felt OK to spend it on.",
+  "suggestion": "When a lump sum arrives, decide what to do with it based on your budget and priorities, not on who sent the check.",
+  "confidence": "medium"
+ },
+ {
+  "text": "Five thousand dollars each. Sam's came from Mom. His brother's came from the IRS. Only one buys the good couch.",
+  "guess": "My guess is that Sam buys the good couch. The study found that people don’t treat equal sums as interchangeable: they’re more willing to spend a gift on a special purchase than to spend a tax refund the same way.",
+  "suggestion": "Before earmarking a windfall, ask whether you’d spend it differently if it had come from somewhere else.",
+  "confidence": "low"
+ },
+ {
+  "text": "Five thousand dollars each. Sam's came from Mom. His brother's came from the IRS. Only one buys the good couch.",
+  "guess": "Sam buys the good couch. The study found that people don’t treat identical sums as interchangeable: money from someone close is more likely to go toward a lasting purchase, while a tax refund is easier to fold into everyday spending.",
+  "suggestion": "Decide what you want the $5,000 to accomplish before its source decides for you.",
+  "confidence": "low"
+ }
+]

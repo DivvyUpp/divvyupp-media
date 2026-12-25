@@ -1,0 +1,34 @@
+[
+ {
+  "script": "A",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "The payoff feels like a hug: the reveal gives you a warm way to tell someone they don’t owe you anything.",
+  "send_to": "A family member I recently gave money to",
+  "dm": "This made me think of you. Just in case I didn’t say it clearly: it was a gift. You don’t owe me a thing ❤️"
+ },
+ {
+  "script": "A",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The video gives me a warm way to say something that might feel awkward out of the blue: the money was a gift, not a loan.",
+  "send_to": "A sibling I gave money to over the holidays",
+  "dm": "This made me think of you. Just in case I didn’t say it clearly: that money was a gift. You don’t owe me a thing. ❤️"
+ },
+ {
+  "script": "B",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "The payoff is personal: one text can clear up whether the money was a gift or a loan.",
+  "send_to": "A family member I recently gave money to",
+  "dm": "This made me realize I never said it outright: that money was a gift. You don't owe me anything back."
+ },
+ {
+  "script": "B",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The twist gives me a reason to send it: one sentence could spare someone weeks of wondering whether they owe me money.",
+  "send_to": "A family member I gave money to over the holidays",
+  "dm": "This made me realize I never said it outright: that money was a gift. You don’t owe me anything back."
+ }
+]

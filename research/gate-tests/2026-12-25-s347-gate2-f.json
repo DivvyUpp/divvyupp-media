@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 77.1,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "A family member I gave money to at Christmas",
+    "message": "Just in case I never actually said it: the Christmas money was a gift. You don't owe me anything ❤️"
+   }
+  },
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "a family member I gave money to for Christmas",
+    "message": "Wait, did I ever actually say the Christmas money was a gift? It was. No paying me back ❤️"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "A family member I gave money to at Christmas",
+   "message": "Just in case I never actually said it: the Christmas money was a gift. You don't owe me anything ❤️"
+  },
+  {
+   "to": "a family member I gave money to for Christmas",
+   "message": "Wait, did I ever actually say the Christmas money was a gift? It was. No paying me back ❤️"
+  }
+ ],
+ "weakest": [
+  "tell_someone",
+  "turn",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

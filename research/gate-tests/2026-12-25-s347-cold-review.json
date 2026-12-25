@@ -1,0 +1,57 @@
+[
+ {
+  "persona": "one half of a two-income couple who earn well together and still argue about where the money went",
+  "understood_at_2s": "Two brothers got the same $5,000, one from Mom and one from the IRS. I see the couch, but I don't yet know what it has to do with the checks.",
+  "changed_by_5s": "I've heard where both checks came from, but that's already on screen. The thing I'd stick around to find out—why one brother buys the good couch and the other won't—hasn't landed yet.",
+  "scroll_away_at": "Around 5 seconds if I'm distracted. If I hear 'Only one buys the good couch,' I'll stay to find out why.",
+  "send_to": "My spouse, if we're still arguing about whether to spend the check my mom gave us",
+  "dm": "This is what I meant about Mom's check. You're counting it as couch money; I'm still not sure she meant for us to keep it. Can we just ask her?",
+  "ending_emotion": "Relief. 'Was this a gift?' is a much easier conversation than another fight about the couch.",
+  "unclear": "At first I can't tell whether the brothers are each shopping for a couch or deciding together what to buy.",
+  "fix": "Put 'Same $5,000. Why does only one brother buy the good couch?' on screen at 0 seconds."
+ },
+ {
+  "persona": "a high earner who should have more saved at your income and age",
+  "understood_at_2s": "Two brothers got $5,000 each, one from Mom and one from the IRS. I can see the couch is the decision, but I don't yet know why the source of the money would change it.",
+  "changed_by_5s": "Now I know the brother with the refund buys the good couch. I'd stick around to find out why Sam treats his check differently.",
+  "scroll_away_at": "Right after Mom says it was a gift. That's the answer I stayed for, and the study starts by talking about people low on cash. My problem is that I earn plenty and still haven't saved enough.",
+  "send_to": "nobody",
+  "dm": "",
+  "ending_emotion": "A little secondhand relief for Sam, then indifference. I wouldn't save it; 'say it's a gift' is easy to remember.",
+  "unclear": "Did Mom say anything that made Sam think it was a loan, or did he assume he owed her just because she never called it a gift?",
+  "fix": "Open with the question 'Why does $5,000 from Mom feel harder to spend than $5,000 from the IRS?' instead of narrating the checks I can already see."
+ },
+ {
+  "persona": "the earner in a single-income family with one good salary that doesn't leave much saved",
+  "understood_at_2s": "Two brothers each got $5,000, one from Mom and one from the IRS. The question mark over the couch makes me wonder which check feels safe to spend. On one salary, I'd stop for that.",
+  "changed_by_5s": "I've heard where the checks came from, but I'm still waiting to find out who buys the good couch. That's the part I'd give it another few seconds for.",
+  "scroll_away_at": "At 'Gave someone money this Christmas?' I've got the reveal, and the ending is suddenly talking to the person with money to give, not me.",
+  "send_to": "My spouse, the next time one of our parents offers us money",
+  "dm": "Before we count that money in our budget, can we ask if it's a gift or a loan?",
+  "ending_emotion": "Relief for Sam, then a little annoyance that he had to guess.",
+  "unclear": "I know Mom never said it was a gift. I don't know whether she said anything that made Sam think it was a loan.",
+  "fix": "Replace the Christmas call to action with: 'Before you budget money from family, ask: Is this a gift, or should we plan to pay it back?'"
+ },
+ {
+  "persona": "a parent juggling childcare and household bills",
+  "understood_at_2s": "Two brothers got $5,000 each, one from Mom and one from the IRS. The couch with the question mark makes me wonder why it matters where the money came from.",
+  "changed_by_5s": "Now I’m waiting to see which brother buys the nicer couch and why two checks for the same amount would lead to different choices.",
+  "scroll_away_at": "I’d stay for 'It was a gift!' My first urge to swipe is at 'In one study'—I already got the point from Sam.",
+  "send_to": "My sister, whose daycare bill I helped cover this month",
+  "dm": "Just realized I never said this: the daycare money was a gift. You don’t owe me anything.",
+  "ending_emotion": "A little sheepish that I might have left my sister wondering whether she owed me.",
+  "unclear": "I can’t tell whether the brothers both need a couch or whether it’s just there to show who feels comfortable spending.",
+  "fix": "Put 'Same $5,000. Only one buys the good couch.' on the opening frame instead of the question mark."
+ },
+ {
+  "persona": "someone earning over $100K within a few years of starting work",
+  "understood_at_2s": "Two brothers got $5,000 each—one from Mom, one from the IRS. I’d pause to see why the source of the money changes which couch they buy.",
+  "changed_by_5s": "Now I know Sam is the one who won’t spring for the good couch. I want to know what makes Mom’s money harder to spend.",
+  "scroll_away_at": "After “She just never said it.” I’ve got the answer, and the study about people low on cash feels like a detour before the takeaway.",
+  "send_to": "My younger brother, if I’d just sent him money to help with his move.",
+  "dm": "Hey, the money I sent for the move was a gift. You don’t owe me anything.",
+  "ending_emotion": "A little uneasy that my brother might be quietly budgeting to pay me back.",
+  "unclear": "The study shows that people spent differently depending on where the money came from, but the Reel doesn’t say whether they actually thought they owed their parents back.",
+  "fix": "Cut the study line and go straight from “She just never said it” to the send prompt, while I’m still thinking about who might need to hear those words."
+ }
+]

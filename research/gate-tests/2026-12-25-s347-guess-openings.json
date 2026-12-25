@@ -1,0 +1,66 @@
+[
+ {
+  "opening": "A",
+  "reader": "a",
+  "text": "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store.",
+  "guess": "Sam bought the cheapest couch. My guess is that the study found people spend more cautiously when money comes from a family member than when the same amount comes from a tax refund.",
+  "suggestion": "Decide what you can afford before you shop, so the source of the money doesn't dictate how much you spend.",
+  "confidence": "low"
+ },
+ {
+  "opening": "A",
+  "reader": "b",
+  "text": "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store.",
+  "guess": "Sam buys the cheapest couch. The study found that people mentally label money by where it came from: $5,000 from Mom can feel like help you ought to spend carefully, while a $5,000 tax refund can feel like money you’re free to spend.",
+  "suggestion": "Before spending a gift or a refund, ask what you’d do with the same amount if it came from your paycheck.",
+  "confidence": "low"
+ },
+ {
+  "opening": "A+rehook",
+  "reader": "a",
+  "text": "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store. Not who you'd think.",
+  "guess": "Sam bought the cheapest couch. The study found that people spent more cautiously when the money came from family than when it came from a tax refund, even when the amounts were identical.",
+  "suggestion": "Before spending a windfall, decide what you want the money to do for you so that where it came from doesn't make the decision for you.",
+  "confidence": "low"
+ },
+ {
+  "opening": "A+rehook",
+  "reader": "b",
+  "text": "Two brothers, both short on money. Each one gets $5,000. Sam's is from Mom. Leo's is a tax refund. One buys the cheapest couch in the store. Not who you'd think.",
+  "guess": "Sam bought the cheapest couch. The study found that people spent more cautiously when the money came from family than when the same amount came from a tax refund.",
+  "suggestion": "Before spending a windfall, decide what you can afford based on your budget, not on where the money came from.",
+  "confidence": "low"
+ },
+ {
+  "opening": "B",
+  "reader": "a",
+  "text": "Mom gives Sam $5,000. Same week, his brother Leo gets $5,000 back on his taxes. Both are broke. Both need a couch. One walks out with the cheapest one in the store.",
+  "guess": "Leo bought the cheapest couch. The study found that people were more willing to splurge with gift money than with a tax refund they saw as their own money coming back.",
+  "suggestion": "Before spending a windfall, ask what you’d buy if the same money had come out of your paycheck.",
+  "confidence": "low"
+ },
+ {
+  "opening": "B",
+  "reader": "b",
+  "text": "Mom gives Sam $5,000. Same week, his brother Leo gets $5,000 back on his taxes. Both are broke. Both need a couch. One walks out with the cheapest one in the store.",
+  "guess": "Leo bought the cheapest couch. My guess is that the study found people were more careful with a tax refund they saw as their own money coming back than with an equally large gift.",
+  "suggestion": "Decide what you can afford to spend on the couch before the money arrives, regardless of where it comes from.",
+  "confidence": "low"
+ },
+ {
+  "opening": "C",
+  "reader": "a",
+  "text": "Same $5,000. One brother got it from Mom. One got it as a tax refund. Who buys the cheap couch?",
+  "guess": "The brother who got the tax refund buys the cheaper couch. The study found that people were more willing to splurge with gift money than with the same amount from a refund.",
+  "suggestion": "Before spending a windfall, ask whether you'd make the same purchase if the money had come from your paycheck.",
+  "confidence": "low"
+ },
+ {
+  "opening": "C",
+  "reader": "b",
+  "text": "Same $5,000. One brother got it from Mom. One got it as a tax refund. Who buys the cheap couch?",
+  "guess": "My guess is that the brother who got the tax refund buys the cheaper couch. The study found that people treat identical sums differently depending on where the money came from: money from Mom felt more like a gift to spend on something special.",
+  "suggestion": "When deciding what to spend, ask whether you'd make the same purchase if the money had come from your regular paycheck.",
+  "confidence": "low"
+ }
+]

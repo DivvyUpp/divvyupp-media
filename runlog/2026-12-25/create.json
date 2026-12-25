@@ -43,6 +43,37 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-25T16:27:48-05:00",
+   "finished_at": "2026-12-25T16:34:44-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: no Reel built. S347 (Mom's $5,000 vs a tax refund) scored 77.1 at Gate 2 (bar 40) and its payoff beat our best Reel's in 4 of 4 reads, but 1 of 4 blind readers guessed the result on the final opening, which the playbook makes a hard fail. Dropped before the voice. Whether that rule stays for Study Reels is Srini's call.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-25.md"
+    },
+    {
+     "label": "Final script",
+     "path": "research/gate-tests/2026-12-25-s347-f.txt"
+    },
+    {
+     "label": "Gate 2",
+     "path": "research/gate-tests/2026-12-25-s347-gate2-f.json"
+    },
+    {
+     "label": "Final guess test",
+     "path": "research/gate-tests/2026-12-25-s347-guess-final.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-create-p3.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 77.1,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my younger brother",
+    "message": "This made me think of the Christmas money. Just so we're clear: it's a gift. You don't owe me anything."
+   }
+  },
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My brother, whom I gave money to for Christmas",
+    "message": "This made me realize I never actually said it: that Christmas money was a gift. You don’t owe me anything."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my younger brother",
+   "message": "This made me think of the Christmas money. Just so we're clear: it's a gift. You don't owe me anything."
+  },
+  {
+   "to": "My brother, whom I gave money to for Christmas",
+   "message": "This made me realize I never actually said it: that Christmas money was a gift. You don’t owe me anything."
+  }
+ ],
+ "weakest": [
+  "tell_someone",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}
