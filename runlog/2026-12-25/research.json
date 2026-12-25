@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-25/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-25T11:28:03-05:00",
+   "finished_at": "2026-12-25T11:32:20-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: the year-end checklist bet (#27) looks weaker than its row says: 3 of 21 year-turn titles at 3x+, and the closest checklist matches ran 0.7-1.9x. Five new study pitches (S340-S344); blind readers guessed all five, so none passed Gate 1.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-25-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-25-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-25-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

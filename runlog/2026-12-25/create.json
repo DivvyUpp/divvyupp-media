@@ -24,6 +24,25 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-25T11:31:12-05:00",
+   "finished_at": "2026-12-25T11:32:20-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: no Reel built. No unbuilt study row passed Gate 1, all 25 artifact concepts are built, S308 and S326 wait on papers we can't open, and #27 still needs Srini's call (suggestion: let it go). Srini notified of the decisions holding up the loop.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-25.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

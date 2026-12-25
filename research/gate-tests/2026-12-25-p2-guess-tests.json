@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S340",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each get a choice: keep 100 euros, or give it up and have 350 euros sent to treat people for a deadly disease, enough to save about one life. One keeps the cash. One saves the life. A month later, someone asks both how happy they are.",
+  "guess": "Saving a life gave people a short-term happiness boost, but a month later those who got the €100 reported being happier than those whose choice saved a life.",
+  "suggestion": "Give because it helps someone else, not because you expect it to make you happier in the long run.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S340",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each get a choice: keep 100 euros, or give it up and have 350 euros sent to treat people for a deadly disease, enough to save about one life. One keeps the cash. One saves the life. A month later, someone asks both how happy they are.",
+  "guess": "Saving a life gave people a short-term happiness boost, but a month later they were less happy than those who got the €100.",
+  "suggestion": "Give because it helps someone, not because you expect it to make you happier in the long run.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S340",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends each get a choice: keep 100 euros, or give it up and have 350 euros sent to treat people for a deadly disease, enough to save about one life. One keeps the cash. One saves the life. A month later, who's happier?",
+  "guess": "The person who donated got a short-term happiness boost, but a month later, the person who kept the €100 was happier.",
+  "suggestion": "Give because it helps someone, not because you expect the warm glow to last.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S340",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends each get a choice: keep 100 euros, or give it up and have 350 euros sent to treat people for a deadly disease, enough to save about one life. One keeps the cash. One saves the life. A month later, who's happier?",
+  "guess": "A month later, the person who kept the €100 was happier. Saving a life gave people a short-term happiness boost, but the effect had reversed by the one-month follow-up.",
+  "suggestion": "Give because of the good it does, not because you expect it to make you happier in the long run.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S340",
+  "opening": 0,
+  "reader": "a",
+  "text": "One person keeps 100 euros, another gives it up to save a life; happiness is measured again a month later.",
+  "known": true,
+  "paper": "Falk, A., & Graeber, T. (2020). Delayed negative effects of prosocial spending on happiness. Proceedings of the National Academy of Sciences, 117(12), 6463–6468."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S341",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each bought a $120 jacket. One wears hers every week. The other's still has the tag on it. This weekend they both go shopping.",
+  "guess": "The study found that reminding shoppers of things they bought but rarely used made them less likely to buy something new. The sister whose jacket still has its tag is more likely to think twice.",
+  "suggestion": "Before you go shopping, take a quick look at what you already own but rarely wear.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S341",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each bought a $120 jacket. One wears hers every week. The other's still has the tag on it. This weekend they both go shopping.",
+  "guess": "The study found that reminding shoppers of things they bought but rarely use made them less willing to spend on something new.",
+  "suggestion": "Before you go shopping, look through your closet and notice what you already own but hardly ever wear.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S341",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters each bought a $120 jacket. One wears hers every week. The other's still has the tag on it. This weekend they both go shopping. Who spends more?",
+  "guess": "The sister who wears her jacket every week spends more. The study likely found that remembering a purchase you’ve put to good use makes it easier to justify buying something new, while remembering an unused purchase makes you more reluctant to spend.",
+  "suggestion": "If you’re trying to spend less, take a look at the clothes you bought but rarely wear before you go shopping.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S341",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters each bought a $120 jacket. One wears hers every week. The other's still has the tag on it. This weekend they both go shopping. Who spends more?",
+  "guess": "The sister who wears her jacket every week spends more. My guess is that the study found that being reminded of an unused purchase makes shoppers less willing to spend again.",
+  "suggestion": "Before you go shopping, take a quick look at what you already own but rarely use.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S341",
+  "opening": 0,
+  "reader": "a",
+  "text": "How failing to use something you bought affects how much you spend on the next shopping trip.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S342",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates, same store, same 20% off. His comes off by itself at checkout. She has to type in a code to get hers.",
+  "guess": "The study found that typing in the code made shoppers feel like they’d earned the discount, so the same 20% off felt more rewarding than when it was applied automatically.",
+  "suggestion": "Retailers could let shoppers claim the discount with a simple code rather than applying it automatically, as long as it’s easy to find and use.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S342",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates, same store, same 20% off. His comes off by itself at checkout. She has to type in a code to get hers.",
+  "guess": "Shoppers who typed in the code felt like they’d gotten a better deal than shoppers who received the same 20% off automatically.",
+  "suggestion": "Retailers could use a short, easy-to-enter code when they want the discount to feel more rewarding.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S342",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates, same store, same 20% off. His comes off by itself at checkout. She has to type in a code to get hers. Who's more likely to buy?",
+  "guess": "She was more likely to buy. Entering the code made the same 20% discount feel like a deal she’d secured herself.",
+  "suggestion": "Retailers should try giving shoppers an easy-to-enter promo code instead of applying the same discount automatically.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S342",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates, same store, same 20% off. His comes off by itself at checkout. She has to type in a code to get hers. Who's more likely to buy?",
+  "guess": "She was more likely to buy. Entering the code made the same 20% discount feel like a deal she’d actively claimed.",
+  "suggestion": "Retailers could give shoppers a visible, easy-to-enter promo code instead of applying the discount automatically.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S342",
+  "opening": 0,
+  "reader": "a",
+  "text": "The same discount applied automatically or only after typing in a promo code; which sells more.",
+  "known": false,
+  "paper": "Closest study I know: Oliver & Shor (2003), “Digital redemption of coupons: Satisfying and dissatisfying effects of promotion codes.” It examines promo-code prompts at checkout, but I can’t verify that it compares actual sales for the same discount applied automatically versus entered manually."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S343",
+  "opening": 1,
+  "reader": "a",
+  "text": "Dad offers both kids the same deal: a little money today, or double if they wait three months. For one, today's money is cash on the table. For the other, it's a transfer to her account.",
+  "guess": "The kids offered cash on the table were more likely to take the smaller amount right away. Those offered a bank transfer were more likely to wait three months for double.",
+  "suggestion": "If you want to encourage kids to save, try depositing their allowance into an account instead of handing them cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S343",
+  "opening": 1,
+  "reader": "b",
+  "text": "Dad offers both kids the same deal: a little money today, or double if they wait three months. For one, today's money is cash on the table. For the other, it's a transfer to her account.",
+  "guess": "The child offered cash up front was more likely to take the smaller amount immediately, while the child offered a bank transfer was more willing to wait three months for double.",
+  "suggestion": "If you want to encourage kids to save, try paying their allowance into a bank account rather than handing them cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S343",
+  "opening": 2,
+  "reader": "a",
+  "text": "Dad offers both kids the same deal: a little money today, or double if they wait three months. For one, today's money is cash on the table. For the other, it's a transfer to her account. Who waits?",
+  "guess": "The child offered a bank transfer was more likely to wait for double. Cash sitting on the table made the immediate reward harder to resist.",
+  "suggestion": "If you want to encourage kids to save their allowance, try transferring it to their account instead of handing them cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S343",
+  "opening": 2,
+  "reader": "b",
+  "text": "Dad offers both kids the same deal: a little money today, or double if they wait three months. For one, today's money is cash on the table. For the other, it's a transfer to her account. Who waits?",
+  "guess": "The child offered a bank transfer was more likely to wait for double. Cash on the table made the immediate reward more tempting.",
+  "suggestion": "Try paying kids' allowance into a savings account rather than handing them cash if you want to encourage them to save.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S343",
+  "opening": 0,
+  "reader": "a",
+  "text": "Whether people are more patient about waiting for a larger sum when the money on offer is cash or an electronic transfer.",
+  "known": false,
+  "paper": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S344",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers each get a surprise $1,000. One of them spent Saturday volunteering at the food bank, and it's still on his mind. Both have to decide how much to keep safe and how much to bet on a risky investment.",
+  "guess": "The brother who had his good deed fresh in mind put more of the $1,000 into the risky investment. The study suggested that doing good can make people feel as though good luck is coming their way.",
+  "suggestion": "Before making a risky financial decision, ask whether your confidence comes from the odds or just from feeling like you're due for good luck.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S344",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers each get a surprise $1,000. One of them spent Saturday volunteering at the food bank, and it's still on his mind. Both have to decide how much to keep safe and how much to bet on a risky investment.",
+  "guess": "The brother who had just volunteered would put more of his $1,000 into the risky investment. The study found that recalling a good deed made people more willing to take financial risks.",
+  "suggestion": "Before making a risky investment, ask whether you'd make the same choice if that good deed weren't fresh in your mind.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S344",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers each get a surprise $1,000. One of them spent Saturday volunteering at the food bank, and it's still on his mind. Both have to decide how much to keep safe and how much to bet on a risky investment. Who bets more?",
+  "guess": "The brother who volunteered bets more. The study found that recalling a good deed made people more willing to take a financial risk, as if doing good had earned them a little good luck.",
+  "suggestion": "Before making a risky investment, check whether the odds justify the bet or whether you're just feeling lucky after doing something good.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S344",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers each get a surprise $1,000. One of them spent Saturday volunteering at the food bank, and it's still on his mind. Both have to decide how much to keep safe and how much to bet on a risky investment. Who bets more?",
+  "guess": "The brother who volunteered bets more. My guess is that the study found that recalling a good deed made people more willing to take financial risks, perhaps because they felt good fortune was more likely to come their way.",
+  "suggestion": "Before making a risky investment, pause and ask whether the odds justify the bet or whether you're just feeling lucky after doing something good.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S344",
+  "opening": 0,
+  "reader": "a",
+  "text": "How thinking about your own volunteering changes how much financial risk you take.",
+  "known": false,
+  "paper": ""
+ }
+]
