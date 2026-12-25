@@ -1,0 +1,342 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind.",
+  "guess": "In a large blind-tasting study, everyday drinkers didn't enjoy pricier wines more. If anything, they rated them slightly lower on average.",
+  "suggestion": "Buy the wine you like, not the price tag. If you prefer the $12 bottle, save the $48.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind.",
+  "guess": "In blind tastings, people without wine training didn\u2019t enjoy more expensive wines more. If anything, they rated them slightly lower on average.",
+  "suggestion": "Buy the $12 bottle if you like it. Let your palate, not the price tag, decide what\u2019s worth buying.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind. Which one do they like more?",
+  "guess": "The $12 wine has the edge: in the blind-tasting study, non-experts tended to enjoy cheaper wines slightly more than pricier ones.",
+  "suggestion": "Don't assume a higher price means you'll like the wine more. Try tasting wines without seeing the price and buy what you enjoy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind. Which one do they like more?",
+  "guess": "The $12 wine, if the diners were typical non-experts. In the blind-tasting study, non-experts rated pricier wines slightly lower on average.",
+  "suggestion": "Don\u2019t assume a higher price means you\u2019ll like a wine more. Try wines blind and buy what you enjoy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 3,
+  "reader": "a",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind. And the answer isn't the one he paid for.",
+  "guess": "In blind tastings, people without wine training enjoyed more expensive wines slightly less on average. Trained tasters showed some evidence of the opposite.",
+  "suggestion": "Next time you buy wine, trust your palate rather than the price tag. Try a few affordable bottles blind and buy the one you like best.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S335",
+  "opening": 3,
+  "reader": "b",
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind. And the answer isn't the one he paid for.",
+  "guess": "In blind tastings, people without wine training didn\u2019t enjoy pricier wines more. On average, they actually rated cheaper wines slightly higher.",
+  "suggestion": "Next time you buy wine, trust your palate rather than the price tag. Try tasting a few affordable bottles blind to find what you like.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S335",
+  "opening": 1,
+  "text": "Two roommates bring wine to the same dinner. Hers cost $12. His cost $60. Everyone tastes both blind.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 1,
+  "reader": "a",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup.",
+  "guess": "The sister chose the index fund and the brother backed the startup. The study found that men were more willing than women, on average, to make high-risk investments.",
+  "suggestion": "Encourage girls and young women to get hands-on experience with investing so they can learn when a financial risk is worth taking.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 1,
+  "reader": "b",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup.",
+  "guess": "My guess is that the study looked at birth order and found that younger siblings weren\u2019t consistently more willing to take risks than older siblings. You couldn\u2019t reliably tell who backed the startup just from who was born first.",
+  "suggestion": "Choose investments based on your goals and how much you can afford to lose, not on stereotypes about birth order.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 2,
+  "reader": "a",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup. Which one gambled?",
+  "guess": "The study found that birth order didn\u2019t reliably predict who took financial risks. The sibling who put the whole bonus into one startup made the riskier bet, but the setup doesn\u2019t tell us which sibling that was.",
+  "suggestion": "Judge the risk by the investment, not by which sibling made it. If you can\u2019t afford to lose the bonus, diversify rather than putting it all into one company.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 2,
+  "reader": "b",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup. Which one gambled?",
+  "guess": "My guess is that the study found little evidence that birth order predicts who takes more financial risk. The startup was the bigger gamble, whether it was the older sister or the younger brother who invested in it.",
+  "suggestion": "Judge the investment, not the sibling: use a diversified index fund for the bulk of your savings and only put money you can afford to lose into a friend's startup.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 3,
+  "reader": "a",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup. Their family thinks they know which one. They're about to be wrong.",
+  "guess": "The sister backed the startup, and her brother picked the index fund. My guess is that the study found people overestimate how much gender predicts who will take a financial risk.",
+  "suggestion": "When giving investment advice, ask how much the person can afford and is willing to lose rather than assuming their risk tolerance from their gender.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S336",
+  "opening": 3,
+  "reader": "b",
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup. Their family thinks they know which one. They're about to be wrong.",
+  "guess": "The sister backs her friend's startup, and her brother buys the index fund. My guess is that the study found gender was a poor predictor of how much financial risk any one person would take.",
+  "suggestion": "Ask people about their goals and how much they can afford to lose rather than assuming their risk tolerance based on gender.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S336",
+  "opening": 1,
+  "text": "An older sister and her little brother each get a $10,000 bonus. One puts it in an index fund. One puts it in a friend's startup.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less.",
+  "guess": "The study found that shoppers put a lot of weight on average star ratings, even though those ratings were only weakly related to how products performed in independent tests.",
+  "suggestion": "Check an independent product test before paying $40 more for an extra 0.6 stars. If the two blenders perform similarly on what you need, buy the cheaper one.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less.",
+  "guess": "The study found that average customer ratings were only weakly related to how products performed in independent tests. The 4.7-star blender wasn\u2019t necessarily better than the 4.1-star one.",
+  "suggestion": "Before paying $40 more for a higher rating, check independent tests and read reviews that describe how the blender handles what you\u2019ll actually use it for.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less. Whose blender is better?",
+  "guess": "You can\u2019t tell from the stars alone. The study found that average customer ratings were only weakly related to how products performed in independent tests. The 4.7-star blender isn\u2019t necessarily better than the 4.1-star one.",
+  "suggestion": "Before paying $40 more for a higher rating, check independent tests for the things you care about, like crushing ice or making smooth pur\u00e9es.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less. Whose blender is better?",
+  "guess": "The study found that online star ratings were weakly related to quality as measured by independent product tests. So the 4.7-star blender isn't necessarily better, and the ratings alone can't tell us who got the better deal.",
+  "suggestion": "Check independent, side-by-side blender tests before paying $40 more for a higher star rating.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 3,
+  "reader": "a",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less. One of them overpaid for a number.",
+  "guess": "The study found that shoppers put a lot of weight on average star ratings, even though those ratings were only weakly related to product quality as measured by independent tests. The 4.7-star blender might be better, but the stars alone don't show it's worth $40 more.",
+  "suggestion": "Before paying extra for a higher rating, check how many reviews it reflects and look for independent tests of what matters to you, such as how well the blender crushes ice or how easy it is to clean.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S337",
+  "opening": 3,
+  "reader": "b",
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less. One of them overpaid for a number.",
+  "guess": "The study found that average online star ratings were weak predictors of product quality as measured by independent testing, but shoppers still gave those ratings a lot of weight. The 4.7 alone wasn't a good reason to pay $40 more.",
+  "suggestion": "Before paying extra for a higher rating, check how many reviews it\u2019s based on and look for independent tests of the features you care about.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S337",
+  "opening": 1,
+  "text": "Two roommates buy a blender the same week. She picks the 4.7-star one. He picks the 4.1-star one, for $40 less.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another.",
+  "guess": "The pharmacist reaches for the store brand. The study found that pharmacists bought name-brand headache remedies only 9% of the time, compared with 26% for the average shopper.",
+  "suggestion": "Save money by choosing the generic or store-brand pain reliever when it has the same active ingredient, strength, and dosage form.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another.",
+  "guess": "The study found that pharmacists chose name-brand headache medicine about 9% of the time, compared with 26% for the average shopper.",
+  "suggestion": "Save money by choosing the generic or store-brand version with the same active ingredient, strength, and dosage form.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another. Who paid more?",
+  "guess": "The brother probably paid more. The study found that pharmacists bought store-brand headache medicine more often than other shoppers, who were more likely to pay extra for a name brand.",
+  "suggestion": "Compare the active ingredient and dose on the two boxes. If they match, consider buying the cheaper store brand.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another. Who paid more?",
+  "guess": "Her brother probably paid more. The study found that pharmacists bought store-brand headache remedies more often than other shoppers, who were more likely to pay extra for a name brand.",
+  "suggestion": "Ask the pharmacist whether a lower-cost store brand has the same active ingredient, strength, and dosage form as the name brand.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 3,
+  "reader": "a",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another. Only one of them knows what's inside.",
+  "guess": "The study found that pharmacists chose name-brand headache medicine only 9% of the time, compared with 26% for the average shopper.",
+  "suggestion": "Check the active ingredient, strength, and formulation on both boxes. If they match, consider saving money by buying the store brand.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S338",
+  "opening": 3,
+  "reader": "b",
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another. Only one of them knows what's inside.",
+  "guess": "The study found that pharmacists bought brand-name headache remedies only 9% of the time, compared with 26% for the average shopper.",
+  "suggestion": "Save money by choosing the store brand when it has the same active ingredient, strength, and dosage form as the name brand.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S338",
+  "opening": 1,
+  "text": "Same pharmacy aisle, same headache. A pharmacist reaches for one box. Her brother reaches for another.",
+  "recognised": true,
+  "study": "Bronnenberg, Dub\u00e9, Gentzkow, and Shapiro, 2015, The Quarterly Journal of Economics"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank.",
+  "guess": "The study found that borrowers who consolidated their credit card debt through a fintech app were more likely than comparable bank borrowers to build up debt again and fall behind on payments.",
+  "suggestion": "Compare the app\u2019s offer with a bank or credit union loan, and make a plan to keep the cleared credit cards from running up new balances.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank.",
+  "guess": "The study found that borrowers who consolidated credit card debt through a fintech app were more likely than comparable bank borrowers to build up debt again and fall behind on payments.",
+  "suggestion": "Compare rates and fees with a bank or credit union before taking an app loan, and make a plan to keep the paid-off cards from running up new balances.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank. A year later, who owes more?",
+  "guess": "The friend who borrowed through the app owed more a year later. The study found that fintech borrowers tended to build up more debt after consolidation than borrowers who got their loans from traditional banks.",
+  "suggestion": "Compare offers from your bank or credit union before taking an app loan, and make a plan to keep the paid-off cards from building up balances again.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank. A year later, who owes more?",
+  "guess": "The friend who borrowed through the app. The study found that fintech borrowers tended to take on more new debt after consolidating than comparable bank borrowers, leaving them owing more a year later.",
+  "suggestion": "If you consolidate, make a plan to keep the paid-off cards from running up new balances. Otherwise, you can end up with both the loan and fresh credit-card debt.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 3,
+  "reader": "a",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank. One of them is about to owe more than she started with.",
+  "guess": "The app borrower is the one more likely to end up owing more than she started with. The study found that fintech borrowers tended to build up more debt after taking out a loan than comparable bank borrowers, in part by running up credit card balances again.",
+  "suggestion": "If you consolidate credit card debt, make a plan to keep those balances from coming back. For example, lock the paid-off cards and set a budget you can stick to while repaying the loan.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S339",
+  "opening": 3,
+  "reader": "b",
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank. One of them is about to owe more than she started with.",
+  "guess": "The study found that borrowers who consolidated through a lending app were more likely than bank borrowers to run their credit card balances back up. The friend who used the app could end up owing more than $9,000 between the loan and the new card debt.",
+  "suggestion": "If you consolidate, make a plan to keep the paid-off cards from building new balances. For example, lock the cards and set a budget you can stick to while repaying the loan.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S339",
+  "opening": 1,
+  "text": "Two friends, $9,000 each on credit cards. Both take a loan to wipe the cards clean. One gets it from an app, one from her bank.",
+  "recognised": true,
+  "study": "Marco Di Maggio and Vincent Yao, 2021, Review of Financial Studies"
+ }
+]

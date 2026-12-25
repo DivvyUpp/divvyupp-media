@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-25",
+ "attempts": [
+  {
+   "started_at": "2026-12-25T05:58:07-05:00",
+   "finished_at": "2026-12-25T06:13:08-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "Pass 1: five new study pitches (S335-S339) where the familiar signal (price, stars, brand, birth order, an app loan) made no difference; the blind readers guessed all five, so none passed Gate 1 and no bet was added. Two-person, parent-money and year-turn titles still beat 3x on Shorts.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-25.md"
+    },
+    {
+     "label": "Pitches and guess tests",
+     "path": "research/gate-tests/2026-12-25-pitches.md"
+    },
+    {
+     "label": "Guess reads",
+     "path": "research/gate-tests/2026-12-25-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-25.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
