@@ -1,0 +1,29 @@
+{
+ "run": "create",
+ "date": "2026-12-25",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-25T06:27:30-05:00",
+   "finished_at": "2026-12-25T06:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built: no unbuilt gate1-pass study row (S335-S339 failed Gate 1 this morning; S326 and S308 papers still 403 on ScienceDirect), no artifact concept left, and #27 (year-turn) still needs Srini's call. Instagram numbers unavailable (eleventh day, Windsor reads paused). Funnel 2026-12-24: 0 Instagram landings, 25 in all (17 Reddit, 7 direct, 1 chatgpt.com), 0 sign-ups.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-25.md"
+    },
+    {
+     "label": "Funnel 2026-12-24",
+     "path": "funnel/custom-2026-12-24_2026-12-24.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-25/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}
