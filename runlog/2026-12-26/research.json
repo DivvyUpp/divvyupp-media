@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-26/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-26T16:27:39-05:00",
+   "finished_at": "2026-12-26T16:42:47-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: five pitches on homes, mortgages and wealth (S357-S361). One passed Gate 1: in Norway's tax records, richer households don't save a bigger share of income once price gains are left out (S357). US evidence is mixed. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-26-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-26-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-26-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

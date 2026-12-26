@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 61.5,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "The waiter coming over 😂 Now I’m curious—do you know what percent you save?"
+   }
+  },
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol, I guessed the richer sister too. Did you?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "The waiter coming over 😂 Now I’m curious—do you know what percent you save?"
+  },
+  {
+   "to": "my sister",
+   "message": "Lol, I guessed the richer sister too. Did you?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "tell_someone"
+ ],
+ "instruction": 1.0
+}

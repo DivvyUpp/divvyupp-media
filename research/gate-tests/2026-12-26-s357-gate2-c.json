@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 71.4,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Okay, I did not see the double seven coming 😂 Do you know what percent you save? I'd have to check mine."
+   }
+  },
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "I guessed wrong lol. What percent do you save? I’ll tell you mine."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Okay, I did not see the double seven coming 😂 Do you know what percent you save? I'd have to check mine."
+  },
+  {
+   "to": "my sister",
+   "message": "I guessed wrong lol. What percent do you save? I’ll tell you mine."
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "stakes",
+  "turn"
+ ],
+ "instruction": 1.0
+}

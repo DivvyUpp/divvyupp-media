@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "a",
+  "text": "Two brothers. Same income. Mike's worth a million. Danny's worth fifty thousand. Which one saves more of it?",
+  "guess": "The study found that, even at the same income, the wealthier brother saved a larger share of his paycheck.",
+  "suggestion": "Set up an automatic transfer to savings on payday instead of waiting to see what’s left.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "b",
+  "text": "Two brothers. Same income. Mike's worth a million. Danny's worth fifty thousand. Which one saves more of it?",
+  "guess": "Mike. The study found that people with more wealth saved a larger share of their income than people earning the same amount but with less wealth.",
+  "suggestion": "Set up an automatic transfer on payday so you save a fixed share of each paycheck before you spend it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "c",
+  "text": "Two brothers. Same income. Mike's worth a million. Danny's worth fifty thousand. Which one saves more of it?",
+  "guess": "Mike saves a larger share of his income, even though the brothers earn the same amount.",
+  "suggestion": "Set up an automatic transfer to savings on payday instead of waiting to see what's left at the end of the month.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "a",
+  "reader": "d",
+  "text": "Two brothers. Same income. Mike's worth a million. Danny's worth fifty thousand. Which one saves more of it?",
+  "guess": "The study found that Mike, the wealthier brother, saves a larger share of his income even though the two earn the same amount.",
+  "suggestion": "Set up an automatic transfer on payday so you save a fixed percentage before you spend.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives us something specific to try together. Asking my brother for his savings rate feels more like a quiz than a conversation.",
+  "send_to": "My partner",
+  "dm": "What do you think about trying one shared account just for bills and keeping everything else separate?"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "ours_is": 2,
+  "pick": 1,
+  "why": "The ending gives us one small thing to try together. Video 2 has the better twist, but asking my brother his savings rate would feel like prying.",
+  "send_to": "My partner",
+  "dm": "What do you think about trying one shared account just for bills and keeping everything else separate?"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives us something concrete to try. It feels more like an invitation than asking my brother to reveal his savings rate.",
+  "send_to": "My partner",
+  "dm": "Want to try one shared account for bills and keep everything else separate?"
+ },
+ {
+  "kind": "s10",
+  "script": "a",
+  "ours_is": 2,
+  "pick": 1,
+  "why": "The ending gives us something specific to try without asking us to merge all our money. I'd rather send that than a video that nudges my brother to share his savings rate.",
+  "send_to": "My partner",
+  "dm": "Want to try one joint account just for rent and groceries and keep everything else separate?"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "a",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The millionaire sister saves a larger share of her income than the sister worth $50,000, even though they earn the same amount.",
+  "suggestion": "Set up an automatic transfer so you save a fixed percentage of every paycheck.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "b",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The study found that the millionaire sister saved a larger share of her income than the sister worth $50,000, even though they earned the same amount.",
+  "suggestion": "Automate a transfer to savings every payday, even if you start with a small percentage.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "c",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The study found that the wealthier sister saves a larger share of her income, even though both sisters earn the same amount.",
+  "suggestion": "Set up an automatic transfer to savings on payday instead of waiting to see what’s left at the end of the month.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "b",
+  "reader": "d",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The study found that, even at the same income, the millionaire sister saved a larger share of what she earned.",
+  "suggestion": "Set up an automatic transfer on payday so you save before you spend.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "The matching sevens turn a decade of guilt into a laugh. And “what’s your percent?” feels like a conversation starter, not financial homework.",
+  "send_to": "My sister",
+  "dm": "This made me think of us. Do you know what percent you save? I’ll tell you mine."
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The sisters both saying ‘seven’ pays off ten years of comparison in one beat. I’d send that moment before I’d send my partner a suggestion to open a joint account.",
+  "send_to": "My sister",
+  "dm": "The waiter coming over killed me. Also, I feel like we’ve never actually talked about how much we save."
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives us something concrete to try together without asking us to combine all our finances. It feels easier to send than a question that might put my sister on the spot.",
+  "send_to": "my partner",
+  "dm": "Want to try one shared account just for rent and groceries? We can keep everything else separate."
+ },
+ {
+  "kind": "s10",
+  "script": "b",
+  "ours_is": 2,
+  "pick": 1,
+  "why": "The ending gives you a concrete idea to try together without asking either person to give up their own account.",
+  "send_to": "My partner",
+  "dm": "Want to try one shared account just for rent and groceries? We could keep everything else separate."
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "guess",
+  "script": "e",
+  "reader": "a",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand.",
+  "guess": "The study found that, at similar income levels, people who consistently saved and invested a larger share of their pay built substantially more wealth.",
+  "suggestion": "Set up an automatic investment contribution each payday.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "e",
+  "reader": "b",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand.",
+  "guess": "The study found that people with similar incomes built very different amounts of wealth because some consistently saved a larger share of what they earned.",
+  "suggestion": "Set up an automatic transfer to savings every payday.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "e",
+  "reader": "c",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand.",
+  "guess": "The study found that even among people with similar incomes, those who consistently saved and invested a larger share of their pay built substantially more wealth.",
+  "suggestion": "Set up an automatic transfer to an investment account every payday.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "e",
+  "reader": "d",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand.",
+  "guess": "The study found that people with similar incomes ended up with very different net worths depending on how much of each paycheck they saved and invested.",
+  "suggestion": "Set up an automatic transfer on payday so you save and invest before you spend.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives us something concrete to try without asking us to merge all our money. Video 1 has the sharper last line, but Video 2 is easier to send because it starts a conversation.",
+  "send_to": "My partner",
+  "dm": "What do you think about one shared account just for bills, and keeping everything else separate?"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "“Ask what she never sold” pays off the sisters’ story and gives you a better question to ask. The shared-account ending is useful, but it feels more like a tip than a reveal.",
+  "send_to": "My sister",
+  "dm": "This got me thinking: what's one thing you're glad you bought and held onto?"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "“Ask what she never sold” pays off Ana’s opening question with a line that’s easy to remember. Video 2 gives useful advice, but “Send this to your partner” feels more like a prompt than a payoff.",
+  "send_to": "My sister",
+  "dm": "This made me think of you. What’s one thing you’re glad you never sold?"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "“Ask what she never sold” pays off the sisters’ story and gives you a better question than “How much do you save?” Video 1 is more actionable, but its ending feels like a standard call to share.",
+  "send_to": "A sibling who's good at saving but wonders how other people built wealth on a similar salary.",
+  "dm": "This made me think of our conversation about saving. What’s something you’re glad you held on to?"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "“Ask what she never sold” flips the opening question and gives you a line worth repeating. Video 2 offers a practical tip, but “Send this to your partner” feels more like a prompt than a payoff.",
+  "send_to": "A friend who’s good at saving but wonders why their net worth isn’t growing faster.",
+  "dm": "The last line got me: “Don’t ask your sister what she saves. Ask what she never sold.”"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The last line turns Ana’s surprise into a question I’d actually want to ask. Video 1 gives useful advice, but “send this to your partner” feels more like a prompt than a payoff.",
+  "send_to": "My sister",
+  "dm": "This made me curious: what’s one thing you’re glad you never sold?"
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "“Ask what she never sold” answers the opening mystery and gives you a question worth passing on. Video 2 is more actionable, but “Send this to your partner” feels like a prompt rather than a payoff.",
+  "send_to": "A friend who saves diligently but wonders why people with similar incomes end up with very different wealth.",
+  "dm": "The last line got me. I usually ask people how much they save, not what they’ve held onto."
+ },
+ {
+  "kind": "s10",
+  "script": "e",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The ending turns Ana’s surprise into a question you’d actually want to ask. Video 1 gives useful advice, but “send this to your partner” feels more like a call to share than a payoff.",
+  "send_to": "My sister",
+  "dm": "Now I’m curious: what’s one thing you’re glad you never sold?"
+ }
+]

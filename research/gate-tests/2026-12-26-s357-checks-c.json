@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "guess",
+  "script": "c",
+  "reader": "a",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The millionaire sister saved a larger share of her income. The study found that households with more wealth tended to save a higher percentage of what they earned, even at the same income level.",
+  "suggestion": "Automate saving a percentage of each paycheck, then gradually raise that percentage.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "script": "c",
+  "reader": "b",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The millionaire sister saves a larger share of her income, even though both sisters earn the same amount.",
+  "suggestion": "Automatically save a fixed percentage of each paycheck instead of waiting to see what’s left.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "script": "c",
+  "reader": "c",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The sister worth a million saved a larger share of her income than the sister worth fifty thousand, even though they earned the same amount.",
+  "suggestion": "Automate saving a percentage of each paycheck instead of waiting to see what's left at the end of the month.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "c",
+  "reader": "d",
+  "text": "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of what she makes?",
+  "guess": "The study found that, even at the same income, the sister worth a million saves a larger share of what she earns.",
+  "suggestion": "Set up an automatic transfer on payday so you save a fixed percentage of every paycheck.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives couples one small thing to try without merging all their money. Video 1 raises a more surprising question, but ‘both go up one’ feels disconnected from the reveal about the house.",
+  "send_to": "My partner",
+  "dm": "What do you think about a shared account just for bills? We could keep everything else separate."
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 2,
+  "pick": 1,
+  "why": "The ending gives couples a concrete, low-pressure way to try the idea without merging all their money. Video 2 has the better reveal, but its final savings challenge feels tacked on.",
+  "send_to": "My partner",
+  "dm": "Want to try one shared account just for rent and groceries? We can keep everything else separate."
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "The reveal changes what the sisters think of each other, and the last line gives them a small next step they can take together. Video 2 has useful advice, but “send this to your partner” feels more like a prompt to share than a payoff.",
+  "send_to": "My sister",
+  "dm": "This made me want to compare savings percentages with you. Want to trade numbers and see if we can each go up one point?"
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The matching seven percent is a satisfying reveal: Ana gets to stop blaming herself, and the last line turns that relief into something the sisters can do together.",
+  "send_to": "My sister",
+  "dm": "Okay, I’ll go first: want to trade savings percentages and see if we can each bump ours up a point?"
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "The ending gives couples a specific, low-stakes next step: share one account for bills without merging everything. Video 1 lands the surprise, but “both go up one” feels tacked on after a story about home appreciation.",
+  "send_to": "A friend who just moved in with their partner and is figuring out how to split bills.",
+  "dm": "This made me think of your rent-and-groceries setup. One shared account just for bills sounds worth talking about."
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 2,
+  "pick": 1,
+  "why": "The shared-bills account gives us one concrete thing to try without merging everything. Video 2 has the better reveal, but its final savings challenge feels tacked on.",
+  "send_to": "My partner",
+  "dm": "Want to try one shared account just for rent and groceries and keep the rest separate?"
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "The two sevens pay off ten years of quiet shame, and the ending gives the sisters a small goal they can work on together.",
+  "send_to": "My sister",
+  "dm": "Okay, I'll go first: here's what percent I save. Want to trade numbers and see if we can each bump ours up a point?"
+ },
+ {
+  "kind": "s10",
+  "script": "c",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The matching sevens pay off Ana’s fear: the wealth gap wasn’t proof she was worse at saving. That makes the ask at the end feel like an invitation, not a lecture.",
+  "send_to": "My sister",
+  "dm": "This made me think of us. Want to swap savings percentages? I’ll go first."
+ }
+]

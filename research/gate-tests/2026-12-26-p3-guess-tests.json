@@ -1,0 +1,327 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers. One has a paid-off house and a big portfolio. The other has almost nothing to his name. Same question for both: how much of your paycheck do you put away?",
+  "guess": "The study found that the wealthier brother saved a larger share of each paycheck, not just a larger dollar amount.",
+  "suggestion": "Set up an automatic transfer for a percentage of every paycheck, and raise that percentage when you get a raise.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers. One has a paid-off house and a big portfolio. The other has almost nothing to his name. Same question for both: how much of your paycheck do you put away?",
+  "guess": "The study found that people who saved a larger share of each paycheck built more wealth, even when they earned about the same as their peers.",
+  "suggestion": "Set up an automatic transfer on payday so you save a fixed percentage before you spend.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers. One has a paid-off house and a big portfolio. The other has almost nothing to his name. Who puts away a bigger share of his income?",
+  "guess": "The brother with the paid-off house and big portfolio saves a larger percentage of his income, not just more dollars.",
+  "suggestion": "When you get a raise, automatically send part of it to savings before you get used to spending it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers. One has a paid-off house and a big portfolio. The other has almost nothing to his name. Who puts away a bigger share of his income?",
+  "guess": "The study found that the wealthier brother saved a larger percentage of his income, not just more dollars.",
+  "suggestion": "Set up an automatic transfer on payday and raise the percentage you save whenever you get a raise.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S357",
+  "text": "Leaving out gains on what they already own, wealthy and less wealthy households save about the same share of their income.",
+  "recognised": true,
+  "study": "“Saving Behavior Across the Wealth Distribution: The Importance of Capital Gains” (2021), by Andreas Fagereng, Martin B. Holm, Benjamin Moll, and Gisle Natvik."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S358",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters buy the same house, a year apart. Her loan makes her pay down the balance every month. Her sister's loan only asks for the interest.",
+  "guess": "The sister required to pay down principal ended up with more net wealth: each dollar of required repayment added nearly a dollar to her wealth because she didn’t offset it by saving less elsewhere.",
+  "suggestion": "If you can comfortably afford the payments, choose a mortgage that pays down principal each month rather than an interest-only loan.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S358",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters buy the same house, a year apart. Her loan makes her pay down the balance every month. Her sister's loan only asks for the interest.",
+  "guess": "The study found that borrowers required to pay down their mortgage built more net wealth than interest-only borrowers. They cut spending rather than saving less elsewhere.",
+  "suggestion": "If you can comfortably afford the payments, choose a mortgage that pays down principal each month to build equity automatically.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S358",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters buy the same house, a year apart. Her loan makes her pay down the balance every month. Her sister's loan only asks for the interest. Five years later, who has more money put away outside the house?",
+  "guess": "Five years later, both sisters had about the same amount saved outside the house. The sister who paid down her mortgage had more total wealth because she built more home equity without cutting her other savings.",
+  "suggestion": "If you want to build equity automatically, consider a mortgage that pays down principal each month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S358",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters buy the same house, a year apart. Her loan makes her pay down the balance every month. Her sister's loan only asks for the interest. Five years later, who has more money put away outside the house?",
+  "guess": "Five years later, the sisters had about the same savings outside the house. The sister who paid down her mortgage had more home equity without saving less elsewhere.",
+  "suggestion": "If you can comfortably afford the payments, choose a mortgage that pays down principal so you build equity automatically.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S358",
+  "text": "Home buyers forced to pay down their mortgage each month left their other savings almost untouched; they spent less and worked more instead, so net worth rose nearly one for one.",
+  "recognised": true,
+  "study": "Mortgage Amortization and Wealth Accumulation, by Asaf Bernstein and Peter Koudijs"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S359",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers, same pay. In June, one buys a house. The other keeps renting. For the next two years, you can see both of their card statements.",
+  "guess": "The coworker who bought a house spent more over the next two years than the coworker who kept renting, even before counting mortgage payments. Much of the extra spending went to furniture, appliances, and home improvement.",
+  "suggestion": "When deciding how much house you can afford, set aside money for furnishing and fixing it up, not just for the down payment and mortgage.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S359",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers, same pay. In June, one buys a house. The other keeps renting. For the next two years, you can see both of their card statements.",
+  "guess": "The study found that the coworker who bought a home spent more on their cards than the renter, with most of the extra spending going toward furniture, appliances, and home improvements.",
+  "suggestion": "When budgeting to buy a home, set aside money for furnishing it and making repairs, not just for the down payment and mortgage.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S359",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers, same pay. In June, one buys a house. The other keeps renting. Two years of card statements later, what happened to the homeowner's spending on everything that isn't the house?",
+  "guess": "The buyer spent more on nonhousing purchases than the coworker who kept renting, even after the initial move-in period.",
+  "suggestion": "When deciding how much house you can afford, leave room in your budget for everyday spending to rise, not just for the mortgage and closing costs.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S359",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers, same pay. In June, one buys a house. The other keeps renting. Two years of card statements later, what happened to the homeowner's spending on everything that isn't the house?",
+  "guess": "After buying the house, the homeowner spent less on non-housing purchases than the coworker who kept renting.",
+  "suggestion": "Before buying, make a mock homeowner budget and see what everyday spending you’d have to cut.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S359",
+  "text": "After buying a home, households spend about $8,000 more on the home over two years, while other spending stays the same or falls only modestly.",
+  "recognised": true,
+  "study": "Making the House a Home: The Stimulative Effect of Home Purchases on Consumption and Investment, by Efraim Benmelech, Adam Guren, and Brian T. Melzer"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S360",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors, same house, same mortgage. She refinances and her payment drops. He keeps the old rate.",
+  "guess": "About one in five homeowners who could have saved money by refinancing didn't, and the typical household that missed out gave up roughly $11,500 in savings.",
+  "suggestion": "Get a few refinance quotes and divide the closing costs by the monthly savings to see how long it would take to break even.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S360",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors, same house, same mortgage. She refinances and her payment drops. He keeps the old rate.",
+  "guess": "The study found that about one in five homeowners who could have saved money by refinancing didn't do it.",
+  "suggestion": "Get a few refinance quotes and divide the closing costs by the monthly savings to see how long it would take to break even.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S360",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors, same house, same mortgage. She refinances and her payment drops. He keeps the old rate. A few years on, who owes more in total?",
+  "guess": "The neighbor who refinanced owed more after a few years: restarting the mortgage with a longer term lowered her monthly payment but slowed how fast she paid down the principal.",
+  "suggestion": "If you refinance, compare the projected loan balances after a few years, not just the monthly payments.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S360",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors, same house, same mortgage. She refinances and her payment drops. He keeps the old rate. A few years on, who owes more in total?",
+  "guess": "The neighbor who refinanced owed more on her mortgage a few years later: restarting the loan term lowered her monthly payment but slowed her principal payoff.",
+  "suggestion": "Before refinancing, compare what you’d owe on both loans at the same future date, not just the monthly payments.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S360",
+  "text": "Refinancing to a lower mortgage payment led borrowers to take on more total debt, about 20 percent of what they saved on payments, even as they paid down card balances.",
+  "recognised": true,
+  "study": "How Do Mortgage Refinances Affect Debt, Default, and Spending? Evidence from HARP, by Joshua Abel and Andreas Fuster."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S361",
+  "opening": 1,
+  "reader": "a",
+  "text": "Mom retires in March. Dad keeps working. They share a kitchen table and two separate bank accounts.",
+  "guess": "The study found that when one spouse retired and the other kept working, couples with separate bank accounts were more likely to disagree about how much they could afford to spend.",
+  "suggestion": "Before either of you retires, agree on a shared household budget, even if you keep separate accounts.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S361",
+  "opening": 1,
+  "reader": "b",
+  "text": "Mom retires in March. Dad keeps working. They share a kitchen table and two separate bank accounts.",
+  "guess": "The study found that when one spouse retired while the other kept working, the retired spouse took on a larger share of the household expenses relative to their income when the couple kept separate accounts.",
+  "suggestion": "Revisit how you split shared bills when one of you retires, and consider splitting them in proportion to your new incomes.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S361",
+  "opening": 2,
+  "reader": "a",
+  "text": "Mom retires in March. Dad keeps working. They have two separate bank accounts. A year later, what happened to the savings in hers?",
+  "guess": "Her savings fell in the first year after she retired, while Dad’s savings kept growing.",
+  "suggestion": "Before either of you retires, agree on how to cover shared expenses so the first person to retire isn’t the only one drawing down savings.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S361",
+  "opening": 2,
+  "reader": "b",
+  "text": "Mom retires in March. Dad keeps working. They have two separate bank accounts. A year later, what happened to the savings in hers?",
+  "guess": "Her savings fell after she retired, even though her husband was still earning, because she drew on her own account to cover expenses.",
+  "suggestion": "Before either spouse retires, agree on how you'll share income and expenses so the first to retire doesn't have to draw down their savings alone.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S361",
+  "text": "After retiring, people cut spending, paid down consumer debt and increased their liquid savings instead of drawing them down.",
+  "recognised": true,
+  "study": "The Retirement-Consumption Puzzle: New Evidence from Personal Finances, by Arna Olafsson and Michaela Pagel"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 3,
+  "reader": "a",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account.",
+  "guess": "The study found that, among people with similar incomes, those who consistently saved a larger share of their pay built more wealth over time.",
+  "suggestion": "Set up an automatic transfer on payday so you save before you spend.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 3,
+  "reader": "b",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account.",
+  "guess": "The study found that among households with similar incomes, those that consistently saved and invested a larger share of each paycheck ended up with substantially more wealth.",
+  "suggestion": "Automate an investment contribution on payday, and increase it when you get a raise.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 3,
+  "reader": "c",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account.",
+  "guess": "The study found that, at the same income, people who consistently saved and invested a larger share of each paycheck built more wealth over time.",
+  "suggestion": "Set up an automatic transfer to savings or investments on payday, before you have a chance to spend the money.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 4,
+  "reader": "a",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account. Which one saves more of his paycheck?",
+  "guess": "The study found that the brother with the paid-off house and bigger portfolio saved a larger share of his paycheck.",
+  "suggestion": "Automate a transfer to savings on payday instead of waiting to see what’s left at the end of the month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 4,
+  "reader": "b",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account. Which one saves more of his paycheck?",
+  "guess": "The study found that the brother with the paid-off house and the big portfolio saved a larger share of his paycheck, even though both brothers earned the same amount.",
+  "suggestion": "Automate a transfer to savings on payday instead of waiting to see what’s left at the end of the month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 4,
+  "reader": "c",
+  "text": "Two brothers in their forties. Same paycheck. One has a paid-off house and a big portfolio. The other has a mortgage and a small savings account. Which one saves more of his paycheck?",
+  "guess": "The brother with the paid-off house and the bigger portfolio saved a larger share of his paycheck, even though both brothers earned the same amount.",
+  "suggestion": "Automate a percentage of each paycheck into savings, and raise that percentage when a major expense goes away.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 5,
+  "reader": "a",
+  "text": "Two brothers in their forties. Same paycheck. One is worth a million dollars. The other is worth fifty thousand. Everyone thinks they know which one is the saver.",
+  "guess": "The millionaire wasn’t the brother who saved more. Both set aside the same share of their paycheck, but one invested it in stocks while the other kept it in cash.",
+  "suggestion": "Keep your emergency fund in cash, but consider investing money you won’t need for years in a low-cost, diversified index fund.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 5,
+  "reader": "b",
+  "text": "Two brothers in their forties. Same paycheck. One is worth a million dollars. The other is worth fifty thousand. Everyone thinks they know which one is the saver.",
+  "guess": "The brother with $50,000 was the bigger saver, but he kept his money in cash. His millionaire brother saved less from each paycheck but invested it consistently and compounded his returns over time.",
+  "suggestion": "Keep your emergency fund in cash, then automate long-term contributions to a low-cost, diversified index fund.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S357",
+  "opening": 5,
+  "reader": "c",
+  "text": "Two brothers in their forties. Same paycheck. One is worth a million dollars. The other is worth fifty thousand. Everyone thinks they know which one is the saver.",
+  "guess": "The study found that people who consistently invested part of their paycheck built more wealth over time than people who kept their savings in cash. The million-dollar brother was the investor, not the one everyone called the saver.",
+  "suggestion": "Keep an emergency fund in cash, then automate a monthly contribution to a low-cost, diversified index fund for long-term goals.",
+  "confidence": "low"
+ }
+]

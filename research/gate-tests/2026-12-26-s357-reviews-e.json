@@ -1,0 +1,155 @@
+{
+ "hooks": [
+  "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of it?",
+  "She makes what her sister makes. Her sister has a million dollars. She has fifty thousand.",
+  "Two brothers, same income. One's a millionaire. Which one saves more of his paycheck?",
+  "Same job. Same income. One coworker is worth a million. Who's the better saver?",
+  "She's scared to ask her rich sister one question: what percent do you save?",
+  "Her sister's a millionaire on the same income. She thinks she knows why.",
+  "Two friends make the same money. One's worth twenty times more. Who saves more of it?"
+ ],
+ "reads": [
+  {
+   "kind": "hook",
+   "persona": "a high earner who should have more saved at your income and age",
+   "r": [
+    {
+     "n": 1,
+     "v": "SCROLL",
+     "q": "Is this just going to tell me the richer sister saves more?"
+    },
+    {
+     "n": 2,
+     "v": "STOP",
+     "q": "How did one sister end up with twenty times more on the same income?"
+    },
+    {
+     "n": 3,
+     "v": "SCROLL",
+     "q": "Isn't the answer supposed to be the millionaire?"
+    },
+    {
+     "n": 4,
+     "v": "SCROLL",
+     "q": "Does a higher net worth actually mean you're a better saver?"
+    },
+    {
+     "n": 5,
+     "v": "STOP",
+     "q": "What percent does her sister save, and how far off am I?"
+    },
+    {
+     "n": 6,
+     "v": "STOP",
+     "q": "What does she think explains the gap, and is she wrong?"
+    },
+    {
+     "n": 7,
+     "v": "SCROLL",
+     "q": "Is there a twist, or is the answer just the friend with more money?"
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "persona": "a parent juggling childcare and household bills",
+   "r": [
+    {
+     "n": 1,
+     "v": "STOP",
+     "q": "Did the millionaire actually save more, or did she get a head start?"
+    },
+    {
+     "n": 2,
+     "v": "STOP",
+     "q": "How did they end up so far apart on the same pay?"
+    },
+    {
+     "n": 3,
+     "v": "SCROLL",
+     "q": "Isn't the obvious answer supposed to be the millionaire?"
+    },
+    {
+     "n": 4,
+     "v": "SCROLL",
+     "q": "What does the other coworker have saved?"
+    },
+    {
+     "n": 5,
+     "v": "STOP",
+     "q": "What percent does her sister save, and could I do that with daycare bills?"
+    },
+    {
+     "n": 6,
+     "v": "STOP",
+     "q": "What does she think her sister did differently, and is she right?"
+    },
+    {
+     "n": 7,
+     "v": "STOP",
+     "q": "Can saving more really explain a twentyfold gap?"
+    }
+   ]
+  },
+  {
+   "kind": "cold",
+   "persona": "a two-income couple who earn well together and still argue about where the money went",
+   "understood_at_2s": "Ana and her sister make the same money.",
+   "changed_by_5s": "One has a million and the other has $50k. Now I want to know where the gap came from.",
+   "scroll_away_at": "never",
+   "payoff_strength": "4/5 — The matching sevens got me. We always argue about spending, so the house was a good twist. But one house doesn't quite explain a $950k gap.",
+   "unexplained": "When did her sister buy, and how much of the gap was just buying at the right time?",
+   "send_to": "My spouse",
+   "dm": "Both saving 7% got me. Can we look at what we actually own before we fight about takeout again?",
+   "last_3s_emotion": "A little vindicated about the spending fights, then annoyed we didn't buy sooner."
+  },
+  {
+   "kind": "cold",
+   "persona": "a high earner who should have more saved at your income and age",
+   "understood_at_2s": "Two sisters make the same money.",
+   "changed_by_5s": "One's worth a million and the other's worth fifty grand. Now I'm wondering which one I'm closer to.",
+   "scroll_away_at": "In Norway's tax records, rich and middle households saved about the same share.",
+   "payoff_strength": "3/5 — The matching 7% got me. Then it sounded like the answer was just 'she bought a house before prices went up.'",
+   "unexplained": "Did they start with the same money? One house going up doesn't tell me whether saving more would help me catch up.",
+   "send_to": "nobody",
+   "dm": "",
+   "last_3s_emotion": "Didn't hear them; I scrolled at Norway."
+  },
+  {
+   "kind": "cold",
+   "persona": "a single-income family with one good salary and not much saved",
+   "understood_at_2s": "Ana and her sister earn the same. Not sure yet why I should care.",
+   "changed_by_5s": "Wait, a million versus fifty grand on the same pay? Now I want to know what happened.",
+   "scroll_away_at": "never",
+   "payoff_strength": "3/5 — The matching sevens got me. Then the answer was basically 'I bought a house before it got expensive.' That explains her sister's money, but it doesn't tell me much about what we can do.",
+   "unexplained": "How did her sister afford the down payment in the first place? And does Ana's fifty grand count the same things as her sister's million?",
+   "send_to": "my spouse",
+   "dm": "The part where they both save 7% got me. But how did the sister get the down payment?",
+   "last_3s_emotion": "A little defensive. We haven't been selling things too early; we've been trying to afford the first thing."
+  },
+  {
+   "kind": "cold",
+   "persona": "a parent juggling childcare and household bills",
+   "understood_at_2s": "Ana and her sister earn the same. I'm waiting to hear why that matters.",
+   "changed_by_5s": "One's worth a million and the other's worth fifty grand. Now I want to know what happened.",
+   "scroll_away_at": "never",
+   "payoff_strength": "4/5. The two sevens made me lean in, and the house answer clicked. But if I'm struggling to make rent, 'I bought a house' leaves out the part I'd actually ask her about.",
+   "unexplained": "Could Ana have afforded a house when her sister bought hers? And did the house really explain most of that gap?",
+   "send_to": "my partner",
+   "dm": "Both saved 7%. One bought a house before prices went nuts. Sound familiar?",
+   "last_3s_emotion": "That last line sticks, but I'm a little annoyed. You have to be able to buy something before you can hold on to it."
+  },
+  {
+   "kind": "cold",
+   "persona": "an early-career professional earning over $100K a year",
+   "understood_at_2s": "Ana and her sister make the same money.",
+   "changed_by_5s": "Wait, same pay and one has 20 times the net worth? Now I want to know how.",
+   "scroll_away_at": "never",
+   "payoff_strength": "3/5 — The seven-versus-seven reveal got me. Then it felt like the takeaway was just 'she bought a house before prices went up.'",
+   "unexplained": "How did her sister afford the down payment, and how much of the gap was just buying at the right time?",
+   "send_to": "My coworker who's been debating whether to buy a condo.",
+   "dm": "Same salary, same savings rate, wildly different net worth. But where'd the down payment come from?",
+   "last_3s_emotion": "A little called out for obsessing over my savings rate, but skeptical that 'never sell' is the lesson."
+  }
+ ]
+}

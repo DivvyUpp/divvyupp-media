@@ -43,6 +43,39 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-26T16:33:00-05:00",
+   "finished_at": "2026-12-26T16:42:47-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: built one Reel (S357, two sisters, same income, both save 7%). It passed Gates 2 and 3 (60.0 / 76.0) and the guess tests, but the fresh checker preferred the couples Reel's payoff, so it is not queued: Srini's call. Sent to him as a file.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-26.md"
+    },
+    {
+     "label": "Caption draft",
+     "path": "research/gate-tests/2026-12-26-s357-caption.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-26-s357-gate3.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-create-p3.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-26-s357-never-sold",
+     "hook": "Ana makes what her sister makes. Her sister's worth a million.",
+     "status": "your_call"
+    }
+   ]
   }
  ]
 }

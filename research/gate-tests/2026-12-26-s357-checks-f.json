@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "guess",
+  "script": "f",
+  "reader": "a",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand. She's scared to ask how.",
+  "guess": "The study found that about one in three millionaires never earned a six-figure salary in a single working year.",
+  "suggestion": "Ask your sister what she did with her paycheck to build wealth.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "f",
+  "reader": "b",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand. She's scared to ask how.",
+  "guess": "The study found that people who asked for advice were seen as more competent, not less.",
+  "suggestion": "Ask your sister what she did to build wealth on the same income.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "f",
+  "reader": "c",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand. She's scared to ask how.",
+  "guess": "In a survey of millionaires, 8 in 10 said they had invested in their employer’s 401(k).",
+  "suggestion": "Ask your sister how she started investing and what she does every payday.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "script": "f",
+  "reader": "d",
+  "text": "Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand. She's scared to ask how.",
+  "guess": "The study found that people who regularly talked about money with family or friends saved a larger share of their income than people who avoided those conversations.",
+  "suggestion": "Ask your sister what she did with each paycheck when she was starting out.",
+  "confidence": "low"
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "“Ask what she never sold” flips Ana’s opening question and gives the story a line worth repeating. Video 2 offers a useful next step, but “Send this to your partner” feels tacked on.",
+  "send_to": "A sibling I talk about money with",
+  "dm": "This made me think of our money chats. What’s one thing you’re glad you held on to?"
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The last line pays off the sisters’ conversation: they save the same percentage, but they haven’t owned the same things. It’s a sharper, more memorable ending than a direct request to share.",
+  "send_to": "A friend who saves diligently but wonders why people on similar salaries build more wealth.",
+  "dm": "That last line got me. I always think to ask how much someone saves, not what they’ve owned for years."
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "Video 1 has the sharper last line, but Video 2 gives me a better reason to hit send: it suggests something we could try without merging all our money.",
+  "send_to": "My partner",
+  "dm": "What do you think about trying one shared account just for bills? We’d keep everything else separate."
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The last line flips the question Ana started with. It’s more memorable than a direct call to share, and it gives you a question you might actually ask.",
+  "send_to": "A friend I already talk about money with",
+  "dm": "This made me curious: what’s one thing you’re glad you never sold?"
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 1,
+  "pick": 1,
+  "why": "“Ask what she never sold” turns the sisters’ equal savings rates into a memorable payoff. The second ending is practical, but “Send this to your partner” feels more like a prompt than a payoff.",
+  "send_to": "A friend who saves consistently and is starting to invest.",
+  "dm": "This made me think of our investing chat. I didn’t see that last line coming."
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "The last line pays off the seven-percent reveal: Ana was asking how much her sister saved when the more revealing question was what she’d held onto.",
+  "send_to": "A friend who’s good at saving but hasn’t started investing",
+  "dm": "The part where they both say seven percent got me. Made me think about what I’m saving for versus what I’m building over time."
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 1,
+  "pick": 2,
+  "why": "Video 1 has the sharper last line, but Video 2 gives someone a concrete idea they can try without merging all their finances.",
+  "send_to": "A friend who just moved in with their partner",
+  "dm": "Made me think of you two: one shared account for bills, while keeping the rest separate. Would that make rent and groceries easier?"
+ },
+ {
+  "kind": "s10",
+  "script": "f",
+  "ours_is": 2,
+  "pick": 2,
+  "why": "Video 1 ends with a useful tip, but Video 2 pays off the sisters’ story with a line that makes me rethink the question I’d ask about building wealth.",
+  "send_to": "My sister, who’s saving steadily and just started investing.",
+  "dm": "The last line got me. We always talk about how much we save, but never about what we’d want to own for ten years."
+ }
+]

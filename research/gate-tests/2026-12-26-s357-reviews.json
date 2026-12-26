@@ -1,0 +1,155 @@
+{
+ "hooks": [
+  "Two sisters. Same income. One's worth a million. One's worth fifty thousand. Who saves more of it?",
+  "She makes what her sister makes. Her sister has a million dollars. She has fifty thousand.",
+  "Two brothers, same income. One's a millionaire. Which one saves more of his paycheck?",
+  "Same job. Same income. One coworker is worth a million. Who's the better saver?",
+  "She's scared to ask her rich sister one question: what percent do you save?",
+  "Her sister's a millionaire on the same income. She thinks she knows why.",
+  "Two friends make the same money. One's worth twenty times more. Who saves more of it?"
+ ],
+ "reads": [
+  {
+   "kind": "hook",
+   "persona": "a high earner who should have more saved at your income and age",
+   "r": [
+    {
+     "n": 1,
+     "v": "SCROLL",
+     "q": "Is this a trick question?"
+    },
+    {
+     "n": 2,
+     "v": "STOP",
+     "q": "How did her sister get so far ahead on the same pay?"
+    },
+    {
+     "n": 3,
+     "v": "SCROLL",
+     "q": "Isn't the answer supposed to be the millionaire?"
+    },
+    {
+     "n": 4,
+     "v": "SCROLL",
+     "q": "Does net worth actually tell you who's the better saver?"
+    },
+    {
+     "n": 5,
+     "v": "STOP",
+     "q": "What percent does her sister save, and how far off am I?"
+    },
+    {
+     "n": 6,
+     "v": "STOP",
+     "q": "What does she think explains the gap, and is she right?"
+    },
+    {
+     "n": 7,
+     "v": "SCROLL",
+     "q": "Did the richer friend save more, or just start with more?"
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "persona": "a parent juggling childcare and household bills",
+   "r": [
+    {
+     "n": 1,
+     "v": "STOP",
+     "q": "How did one sister end up with twenty times as much on the same income?"
+    },
+    {
+     "n": 2,
+     "v": "STOP",
+     "q": "What did the sister with a million dollars do differently?"
+    },
+    {
+     "n": 3,
+     "v": "SCROLL",
+     "q": "Isn't the answer supposed to be the millionaire?"
+    },
+    {
+     "n": 4,
+     "v": "SCROLL",
+     "q": "What’s the other coworker worth?"
+    },
+    {
+     "n": 5,
+     "v": "STOP",
+     "q": "What percentage does her sister actually save, and could I manage that with childcare bills?"
+    },
+    {
+     "n": 6,
+     "v": "STOP",
+     "q": "What does she think made her sister a millionaire, and is she right?"
+    },
+    {
+     "n": 7,
+     "v": "SCROLL",
+     "q": "Does being worth more actually mean they save more?"
+    }
+   ]
+  },
+  {
+   "kind": "cold",
+   "persona": "a two-income couple who earn well together and still argue about where the money went",
+   "understood_at_2s": "Two sisters. No idea yet why I should care.",
+   "changed_by_5s": "Same income, wildly different net worth. Okay, I want to know what the millionaire did differently.",
+   "scroll_away_at": "Swap percents with your sister.",
+   "payoff_strength": "3/5 — Both saving 7% surprised me. The house going up explains how one got richer, but it doesn't tell us where our paychecks keep going.",
+   "unexplained": "Did the house actually account for most of the $950k gap? And if saving the same percentage wasn't the issue, why is saving one point more the takeaway?",
+   "send_to": "my spouse",
+   "dm": "Do either of us actually know what percent we save? I feel like we're both guessing.",
+   "last_3s_emotion": "A little eye-roll. I was curious, and now I'm getting homework that doesn't follow from the story."
+  },
+  {
+   "kind": "cold",
+   "persona": "a high earner who should have more saved at your income and age",
+   "understood_at_2s": "Two sisters earn the same. I don't know why I should care yet.",
+   "changed_by_5s": "The million versus fifty grand gets me. I'm guessing one of them is way better at saving, which hits a nerve.",
+   "scroll_away_at": "In Norway's tax records, rich and middle households saved about the same share.",
+   "payoff_strength": "3/5. Both saying seven is a good reveal. The house explains the gap, but it doesn't tell me whether seven is enough for someone like me.",
+   "unexplained": "If the house did the heavy lifting, why is the takeaway to save one more percentage point? And seven percent of gross or take-home?",
+   "send_to": "nobody",
+   "dm": "",
+   "last_3s_emotion": "A little defensive. I'm not asking my sister what she saves."
+  },
+  {
+   "kind": "cold",
+   "persona": "a single-income family with one good salary and not much saved",
+   "understood_at_2s": "Two sisters make the same money, but one is way richer. I assume she saves more.",
+   "changed_by_5s": "I hear that the gap is a million versus fifty grand. Now I want to know if the richer one just bought a house at the right time.",
+   "scroll_away_at": "In Norway's tax records, rich and middle households saved about the same share.",
+   "payoff_strength": "3/5 — The matching sevens got me, and the house explains the gap. But with one paycheck and not much saved, I wanted something I could actually do.",
+   "unexplained": "Did the house account for the whole gap? And does seven percent mean before or after taxes?",
+   "send_to": "nobody",
+   "dm": "",
+   "last_3s_emotion": "A little defensive. I already know I should save more; I don't want to compare numbers with my sister."
+  },
+  {
+   "kind": "cold",
+   "persona": "a parent juggling childcare and household bills",
+   "understood_at_2s": "Two sisters. I don't know why I should care yet.",
+   "changed_by_5s": "Same pay, but one has a million and the other has fifty grand. Okay, how?",
+   "scroll_away_at": "In Norway's tax records, rich and middle households saved about the same share.",
+   "payoff_strength": "3/5 — Both saying seven got me. The house explains how one got richer without saving more, but I wanted to know how she got the house in the first place.",
+   "unexplained": "Did the other sister rent? And if the house is the reason for the gap, why is the takeaway to save another percent?",
+   "send_to": "nobody",
+   "dm": "",
+   "last_3s_emotion": "A little annoyed. Another percent sounds small until daycare is due."
+  },
+  {
+   "kind": "cold",
+   "persona": "an early-career professional earning over $100K a year",
+   "understood_at_2s": "Two sisters make the same money. I don't know why I should care yet.",
+   "changed_by_5s": "A million versus fifty grand gets my attention. Now I want to know what the richer sister did differently.",
+   "scroll_away_at": "In Norway's tax records, rich and middle households saved about the same share.",
+   "payoff_strength": "3/5. Same savings rate, wildly different net worth is a good reveal. But 'her house went up' makes me wonder how she got the house in the first place.",
+   "unexplained": "How much of the gap was home appreciation? And if saving the same percentage wasn't what made the difference, why is the takeaway to save one point more?",
+   "send_to": "nobody",
+   "dm": "",
+   "last_3s_emotion": "Mildly annoyed. I came for the million-dollar mystery and got savings homework."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-26-s357-never-sold",
+ "study": "S357",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "note": "Study Reel, study-bank S357 (Fagereng, Holm, Moll & Natvik 2025). Two sisters, same income, very different net worth: same saving rate. Sisters are an illustrative example.",
+ "scenes": [
+  {
+   "text": "[quick pace] Ana makes what her sister makes. Her sister's worth a million. Ana's worth fifty thousand. She's scared to ask how. Tonight: \"What percent do you save?\" \"Seven. You?\""
+  },
+  {
+   "text": "[quick pace] Ana checks. Seven. \"Then how?!\" \"A house. Some stocks. They went up. I never sold.\""
+  },
+  {
+   "text": "[quick pace] In Norway's tax records, rich and middle households saved about the same share."
+  },
+  {
+   "text": "[quick pace] Don't ask what she saves. Ask what she never sold."
+  }
+ ],
+ "max_gap": 0.4,
+ "format": "remotion",
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.88
+ }
+}
