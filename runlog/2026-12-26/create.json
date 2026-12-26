@@ -10,9 +10,37 @@
    "trigger": "scheduled",
    "summary": "No Reel built: no unbuilt gate1-pass study row (S348-S352 failed Gate 1 this morning; S308 and S326 papers unread), no artifact concept left, and #27 (year-turn, window opens today) still needs Srini's call. Instagram numbers unavailable (twelfth day, Windsor reads paused). Funnel 2026-12-25: 0 Instagram landings, 12 in all (8 Reddit, 4 direct), 0 sign-ups.",
    "outputs": [
-    {"label": "Create card", "path": "hypotheses/2026-12-26.md"},
-    {"label": "Funnel 2026-12-25", "path": "funnel/custom-2026-12-25_2026-12-25.json"},
-    {"label": "Pre-flight", "path": "runlog/2026-12-26/preflight-create-p1.json"}
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-26.md"
+    },
+    {
+     "label": "Funnel 2026-12-25",
+     "path": "funnel/custom-2026-12-25_2026-12-25.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-26T11:30:31-05:00",
+   "finished_at": "2026-12-26T11:31:16-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: no Reel built. S353-S356 failed Gate 1, all 25 artifact concepts are built, S308 and S326 wait on papers that are still unread, and #27 (year-turn, post by about Dec 28) still needs Srini's call.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-26.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-create-p2.json"
+    }
    ],
    "reels": []
   }

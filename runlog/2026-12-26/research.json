@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-26/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-26T11:27:42-05:00",
+   "finished_at": "2026-12-26T11:31:16-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: four new study pitches (S353-S356) on money habits that are easy to misread; blind readers guessed all four, so none passed Gate 1. Closest: people who blow their budget by more may just have set a smaller one. No confirmed Instagram ranking change this month. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-26-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-26-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-26-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

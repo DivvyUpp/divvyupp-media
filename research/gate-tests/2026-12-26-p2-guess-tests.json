@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S353",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each set a spending budget. One calls herself impulsive, the other never is. By the end of the month, the impulsive one has blown her budget by far more.",
+  "guess": "People who described themselves as impulsive went further over their budgets than people who didn\u2019t.",
+  "suggestion": "Don\u2019t rely on a monthly budget alone. Set a weekly spending limit and turn on alerts so you can catch overspending early.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S353",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each set a spending budget. One calls herself impulsive, the other never is. By the end of the month, the impulsive one has blown her budget by far more.",
+  "guess": "People who described themselves as impulsive exceeded their budgets by more, but they still spent less than they would have without a budget.",
+  "suggestion": "Keep setting a budget, but base it on what you actually spend rather than what you hope to spend.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S353",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends each set a spending budget. One calls herself impulsive, the other never is. By the end of the month, the impulsive one has blown her budget by far more. So what did she do differently? It's not what it looks like.",
+  "guess": "The impulsive spenders didn\u2019t actually spend more. They set lower budgets, so they went over budget by more even though they spent about the same amount.",
+  "suggestion": "Use what you actually spent in recent months as the starting point for your next budget.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S353",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends each set a spending budget. One calls herself impulsive, the other never is. By the end of the month, the impulsive one has blown her budget by far more. So what did she do differently? It's not what it looks like.",
+  "guess": "The impulsive participants didn\u2019t spend more overall. They set lower budgets, so roughly the same spending put them further over budget.",
+  "suggestion": "Use what you actually spent in recent months as your starting point for next month\u2019s budget.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S353",
+  "text": "More impulsive consumers go over budget more, not because they spend more but because they set lower budgets than less impulsive consumers.",
+  "recognised": true,
+  "study": "Karen M. Stilley, J. Jeffrey Inman, and Kirk L. Wakefield, 2010, Journal of Consumer Research"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S354",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers get the same tax refund. She has thousands sitting in the bank. He's nearly at zero. They both know the refund is coming.",
+  "guess": "Both coworkers spent more when the refund hit. Even people with thousands in the bank waited until the expected money arrived to spend more.",
+  "suggestion": "Decide how much of your refund to save before it lands, then set up an automatic transfer for that amount.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S354",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers get the same tax refund. She has thousands sitting in the bank. He's nearly at zero. They both know the refund is coming.",
+  "guess": "The coworker with almost no cash spent more of the refund soon after it arrived, even though both knew it was coming.",
+  "suggestion": "If you can, set aside part of your refund as an emergency cash buffer.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S354",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers get the same tax refund. She has thousands sitting in the bank. He's nearly at zero. They both know the refund is coming. Who starts spending it before it lands?",
+  "guess": "She starts spending before the refund lands. He waits until the money actually hits his account, even though he knows it\u2019s coming.",
+  "suggestion": "Build a small cash buffer so the timing of a deposit doesn\u2019t dictate when you can cover expenses.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S354",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers get the same tax refund. She has thousands sitting in the bank. He's nearly at zero. They both know the refund is coming. Who starts spending it before it lands?",
+  "guess": "Neither. Even the coworker with thousands in savings waited until the refund hit her account before increasing her spending.",
+  "suggestion": "Decide how much of your refund to save before it arrives, so it doesn't all feel like extra spending money.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S354",
+  "text": "Even households with large bank balances do not spend ahead of an expected tax refund, then spend most of what they will spend in the first month after it lands.",
+  "recognised": true,
+  "study": "Brian Baugh, Itzhak Ben-David, Hoonsuk Park, and Jonathan A. Parker, 2021, American Economic Review"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S355",
+  "opening": 1,
+  "reader": "a",
+  "text": "Dinner with friends. Two of them owe the same on their cards. One jokes about it. The other has never told anyone.",
+  "guess": "People who kept their credit card debt secret reported more financial stress than people who were open about it, even when they owed similar amounts.",
+  "suggestion": "If you\u2019ve been carrying the worry alone, start by telling one person you trust.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S355",
+  "opening": 1,
+  "reader": "b",
+  "text": "Dinner with friends. Two of them owe the same on their cards. One jokes about it. The other has never told anyone.",
+  "guess": "People who kept their credit card debt secret were more likely to spend money on social plans they couldn\u2019t afford to keep friends from finding out.",
+  "suggestion": "Tell one trusted friend and suggest a cheaper way to get together.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S355",
+  "opening": 2,
+  "reader": "a",
+  "text": "Dinner with friends. Two of them owe the same on their cards. One jokes about it. The other has never told anyone. Then the check comes.",
+  "guess": "People who kept their credit card debt secret were more likely to spend beyond their budget with friends to avoid revealing they were struggling, even when they owed the same amount as people who were open about it.",
+  "suggestion": "Tell one trusted friend what you\u2019re comfortable spending before you go out, so you don\u2019t have to explain yourself when the check arrives.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S355",
+  "opening": 2,
+  "reader": "b",
+  "text": "Dinner with friends. Two of them owe the same on their cards. One jokes about it. The other has never told anyone. Then the check comes.",
+  "guess": "People who kept their credit card debt secret were more likely to spend money they couldn't afford in social situations to avoid giving themselves away, even when they owed the same amount as people who were open about it.",
+  "suggestion": "Tell one trusted friend and suggest a cheaper plan before the next dinner.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S355",
+  "text": "Debtors who expect to be judged for their debt hide it with secrecy, social spending and avoiding help, which slows paying it down.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S356",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters get the same bag from their brother. One he picked himself. The other he told, 'You choose the color.'",
+  "guess": "The sister whose brother picked the color felt the gift was more thoughtful than the sister who got to choose it herself.",
+  "suggestion": "When you know someone\u2019s taste, pick the color yourself and tell them why it made you think of them.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S356",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters get the same bag from their brother. One he picked himself. The other he told, 'You choose the color.'",
+  "guess": "The sister whose brother chose the color appreciated the gift more because it felt more thoughtful.",
+  "suggestion": "If you know the recipient\u2019s taste, pick the color yourself rather than asking them to choose.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S356",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters get the same bag from their brother. One he picked himself. The other he told, 'You choose the color.' One of them thinks he tried harder, and he has no idea.",
+  "guess": "The sister who got to choose the color saw the gift as more thoughtful, even though her brother didn\u2019t expect asking her to make a difference.",
+  "suggestion": "Ask what they\u2019d like instead of assuming a surprise will feel more thoughtful.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S356",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters get the same bag from their brother. One he picked himself. The other he told, 'You choose the color.' One of them thinks he tried harder, and he has no idea.",
+  "guess": "The sister whose brother picked the color himself thought he\u2019d put more effort into her gift. He didn\u2019t expect that difference.",
+  "suggestion": "If you want the gift to feel personal, pick the color yourself based on what you know she likes.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S356",
+  "text": "Recipients appreciate a gift less when the giver lets them choose its attributes, and givers underestimate this.",
+  "recognised": false,
+  "study": ""
+ }
+]
