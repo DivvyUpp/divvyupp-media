@@ -279,7 +279,8 @@ goal is people who go to divvyupp.com and sign up: **free beta users now, paying
 |---|---|---|
 | Goal (now) | Free beta sign-ups, then bank linked (active household) | funnel export: `signed_up`, `bank_linked` |
 | Goal (later) | Paying subscribers | funnel export, once billing is live |
-| Bridge | Instagram visits to divvyupp.com, Get started clicks | funnel export: `instagram.days[]` |
+| Bridge | Instagram visits to divvyupp.com, Get started clicks | funnel export: `instagram.days[]` + `instagram_dm.days[]` (DM links, since 2026-11-30) |
+| Engagement funnel | Comments → DMs → link clicks → sign-ups | `engage/scorecard.csv` (weekly; plan in `engage/PLAN.md`) |
 | Top of funnel | Views per Reel, 3-second hold, watch time, shares, saves, followers | Windsor |
 
 Engagement milestones (agreed 2026-11-20): **200 followers (current) → first Reel past 1,000 views → 1,000 views every
