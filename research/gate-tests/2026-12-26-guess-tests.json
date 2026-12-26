@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S348",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same goal for 2027: pay off the card. She makes it a New Year's resolution. He says resolutions never work, so he'll start when he's ready. Six months later, who's still at it?",
+  "guess": "She\u2019s more likely to still be at it. After six months, 46% of people who made a New Year\u2019s resolution reported sticking with their change, compared with 4% of people who wanted to make a similar change but didn\u2019t make a resolution.",
+  "suggestion": "Don\u2019t wait until you feel ready. Make the resolution and give it a concrete first step, like setting up a recurring payment toward the card.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S348",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same goal for 2027: pay off the card. She makes it a New Year's resolution. He says resolutions never work, so he'll start when he's ready. Six months later, who's still at it?",
+  "guess": "She was more likely to stick with it. Six months later, 46% of people who made New Year's resolutions reported sticking to their goal, compared with 4% of people who wanted to make a similar change but didn't make a resolution.",
+  "suggestion": "Don't wait until you feel ready. Make a specific resolution, like putting a set amount toward the card every payday.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S348",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same goal for 2027: pay off the card. She makes it a New Year's resolution. He says resolutions never work, so he'll start when he's ready. Six months later, who's still at it? The gap isn't small.",
+  "guess": "Six months later, 46% of people who made a New Year's resolution were still sticking with it, compared with just 4% of people who wanted to make a change but hadn't made a resolution.",
+  "suggestion": "Don't wait until you feel ready. Make a specific resolution now, such as committing to a set monthly payment on the card.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S348",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same goal for 2027: pay off the card. She makes it a New Year's resolution. He says resolutions never work, so he'll start when he's ready. Six months later, who's still at it? The gap isn't small.",
+  "guess": "Six months later, 46% of people who made a New Year's resolution were still sticking with it, compared with just 4% of people who wanted to make a similar change but hadn't made a resolution.",
+  "suggestion": "Don't wait until you feel ready. Make a specific New Year's resolution, such as committing to pay a set amount toward the card each month.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S348",
+  "text": "People who made a New Year's resolution were far more likely to still be succeeding six months later (46%) than comparable people who wanted to change but did not make a resolution (4%).",
+  "recognised": true,
+  "study": "John C. Norcross, Marci S. Mrykalo, and Matthew D. Blagys, 2002, Journal of Clinical Psychology"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S349",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same resolution: stop eating out so much. Two coworkers join the same New Year's program. One gets a few check-in emails. The other gets the full package: weekly check-ins, mini-goals, coping tips. In December, who kept it?",
+  "guess": "The coworker who got just a little support was more likely to report sticking with the resolution by December than the one who got the full package.",
+  "suggestion": "Keep the support simple: try a few check-ins and set a goal you can act on, like \u201ccook dinner at home three nights a week\u201d instead of \u201cstop eating out so much.\u201d",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S349",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same resolution: stop eating out so much. Two coworkers join the same New Year's program. One gets a few check-in emails. The other gets the full package: weekly check-ins, mini-goals, coping tips. In December, who kept it?",
+  "guess": "The coworker who got just a few check-in emails was more likely to report sticking with the resolution in December than the one who got the full support package.",
+  "suggestion": "Keep the plan simple: schedule a few check-ins to stay on track rather than piling on weekly tasks and tips.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S349",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same resolution: stop eating out so much. Two coworkers join the same New Year's program. One gets a few check-in emails. The other gets the full package: weekly check-ins, mini-goals, coping tips. In December, who kept it? It's not the one you'd pay for.",
+  "guess": "At the end of the year, the group that got just a few check-in emails was more likely to have kept its resolutions than the group that got the full support package.",
+  "suggestion": "Keep it simple: pick a clear resolution and set up a few check-ins instead of paying for an elaborate program.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S349",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same resolution: stop eating out so much. Two coworkers join the same New Year's program. One gets a few check-in emails. The other gets the full package: weekly check-ins, mini-goals, coping tips. In December, who kept it? It's not the one you'd pay for.",
+  "guess": "The group that got a few check-in emails was more likely to report keeping its New Year's resolutions than the group that got the full support package. People who framed their resolutions as something to start were also more successful than those who framed them as something to stop.",
+  "suggestion": "Keep the support simple and make the goal about what you'll do: 'I'll cook dinner at home three nights a week' instead of 'I'll stop eating out so much.'",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S349",
+  "text": "In a randomized experiment on New Year's resolutions with over 1,000 adults, people given some support (a little information and follow-up) kept their resolutions more often (62%) than people given extended support with interim goals and more exercises (53%), who did no better than the control group.",
+  "recognised": true,
+  "study": "Oscarsson, Carlbring, Andersson, and Rozental, 2020, PLOS ONE"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S350",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same money goal for 2027. She writes down: stop buying takeout. He writes down: cook dinner every Friday. A year later, only one of them kept it.",
+  "guess": "He kept his resolution. In a study of New Year\u2019s resolutions, 59% of people with goals framed as starting a behavior reported success after a year, compared with 47% of those with goals framed as stopping a behavior.",
+  "suggestion": "Rewrite your resolution as a specific action you\u2019ll take: instead of \u201cstop buying takeout,\u201d try \u201ccook dinner every Friday.\u201d",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S350",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same money goal for 2027. She writes down: stop buying takeout. He writes down: cook dinner every Friday. A year later, only one of them kept it.",
+  "guess": "The study found that people were more likely to keep New Year\u2019s resolutions framed around something they wanted to do than something they wanted to stop doing. So he was more likely to keep his resolution.",
+  "suggestion": "Turn a \u2018stop doing X\u2019 resolution into a specific action you can repeat: instead of \u2018stop buying takeout,\u2019 try \u2018cook dinner every Friday.\u2019",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S350",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same money goal for 2027. She writes down: stop buying takeout. He writes down: cook dinner every Friday. A year later, only one of them kept it. And the reason is one word.",
+  "guess": "He was more likely to keep his resolution. The study found that people who set approach goals (start doing something) reported more success after a year than those who set avoidance goals (stop doing something). The one word is probably \u201cframing.\u201d",
+  "suggestion": "Write your resolution as a specific action you\u2019ll take: instead of \u201cstop buying takeout,\u201d try \u201ccook dinner at home every Friday.\u201d",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S350",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same money goal for 2027. She writes down: stop buying takeout. He writes down: cook dinner every Friday. A year later, only one of them kept it. And the reason is one word.",
+  "guess": "The word is framing. After a year, about 59% of people who set a goal to start doing something reported success, compared with 47% of those who set a goal to stop doing something.",
+  "suggestion": "Write your resolution around what you'll do instead of what you'll quit. For example, replace 'stop buying takeout' with 'cook dinner every Friday.'",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S350",
+  "text": "In a large experiment on New Year's resolutions, resolutions phrased as starting something new succeeded more often (59%) than resolutions phrased as quitting or avoiding something (47%) after one year.",
+  "recognised": true,
+  "study": "Oscarsson, Carlbring, Andersson, and Rozental, 2020, PLOS ONE"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S351",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, same $2,000 trip. She went in December. He booked his for March and hasn't left yet. This January, which one is happier?",
+  "guess": "Probably the friend whose trip is still ahead. The study found that people were happier while looking forward to a vacation, but for most, the happiness boost didn\u2019t last after they got home.",
+  "suggestion": "Book your trip ahead of time so you have longer to enjoy looking forward to it.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S351",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, same $2,000 trip. She went in December. He booked his for March and hasn't left yet. This January, which one is happier?",
+  "guess": "Probably the friend who hasn\u2019t left yet. The study found that people were happier while looking forward to a vacation, but for most, the happiness boost didn\u2019t last after they returned.",
+  "suggestion": "Book your vacation well in advance so you have more time to enjoy looking forward to it.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S351",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, same $2,000 trip. She went in December. He booked his for March and hasn't left yet. This January, which one is happier? Her tan is already gone.",
+  "guess": "He\u2019s probably happier in January. The study found that having a vacation to look forward to can boost happiness, while the post-trip boost tends to fade quickly.",
+  "suggestion": "Book your next trip well in advance so you have more time to enjoy looking forward to it.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S351",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, same $2,000 trip. She went in December. He booked his for March and hasn't left yet. This January, which one is happier? Her tan is already gone.",
+  "guess": "The friend who hasn\u2019t left yet is probably happier: the study found that looking forward to a vacation can boost happiness, while the post-trip boost often fades quickly.",
+  "suggestion": "Book your next trip well in advance so you have more time to enjoy looking forward to it.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S351",
+  "text": "In a study of 1,530 Dutch adults measured over months, people with a vacation coming up were happier before the trip than people with no trip; after returning, vacationers were mostly no happier than non-vacationers, and even a very relaxing trip's boost lasted about two weeks.",
+  "recognised": true,
+  "study": "Jeroen Nawijn, Marchand A. Marchand, Ruut Veenhoven, and Ad J. Vingerhoets, 2010, Applied Research in Quality of Life"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S352",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, same $1,000 bonus. One books a weekend away. One buys a new couch. One of them earns half what the other does. A month later, who's happier with what she bought?",
+  "guess": "People with higher incomes tended to get more happiness from experiences, while people with lower incomes were just as happy or happier with material purchases. So who\u2019s happier depends on which sister earns less.",
+  "suggestion": "Don\u2019t assume experiences are always the better buy. If money is tight, something useful you\u2019ll enjoy every day may make you happier than a weekend away.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S352",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, same $1,000 bonus. One books a weekend away. One buys a new couch. One of them earns half what the other does. A month later, who's happier with what she bought?",
+  "guess": "The study found that higher earners tended to get more happiness from experiences, while lower earners were just as happy or happier with things they could keep and use. So the weekend away was more likely to win if the sister who booked it was the higher earner.",
+  "suggestion": "Don\u2019t assume experiences are always the better buy. If money is tight, something you\u2019ll use and enjoy every day may be the better splurge.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S352",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, same $1,000 bonus. One books a weekend away. One buys a new couch. One of them earns half what the other does. A month later, who's happier with what she bought? Everyone says buy experiences.",
+  "guess": "It depends on income. In the study, higher-income people tended to get more happiness from experiences, while lower-income people tended to get more happiness from material purchases. If the sister who bought the couch earns less, she may be happier with her purchase.",
+  "suggestion": "Don't treat 'buy experiences' as a universal rule. If money is tight, something useful you'll enjoy every day may make you happier than a weekend away.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S352",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, same $1,000 bonus. One books a weekend away. One buys a new couch. One of them earns half what the other does. A month later, who's happier with what she bought? Everyone says buy experiences.",
+  "guess": "It depends on income. In the study, higher-income people tended to get more happiness from experiences, while lower-income people tended to get more happiness from material purchases. So if the sister who bought the couch earns less, she may be happier with her choice.",
+  "suggestion": "Don't treat 'buy experiences' as a universal rule. If money is tight, a useful purchase you'll enjoy every day may bring you more happiness than a weekend away.",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S352",
+  "text": "Across several studies, higher-income people got more happiness from experiences than from material purchases, but lower-income people were happier with material purchases or equally happy with both.",
+  "recognised": true,
+  "study": "Lee, Hall, and Wood, 2018, Psychological Science"
+ }
+]

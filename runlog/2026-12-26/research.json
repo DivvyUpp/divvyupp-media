@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-26",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-26T05:57:00-05:00",
+   "finished_at": "2026-12-26T06:25:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 5 New Year's and holiday studies (S348-S352); all 5 failed Gate 1 as guessable (20 of 20 blind reads right, every paper recognised). Shorts pull: two-person titles still lead; no new format met the proof bar; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-26.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-26-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-26-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-26.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-26/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
