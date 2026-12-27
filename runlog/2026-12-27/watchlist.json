@@ -1,0 +1,6 @@
+{"run": "watchlist", "date": "2026-12-27", "attempts": [{
+  "started_at": "2026-12-27T05:09:55-05:00", "finished_at": "2026-12-27T05:18:47-05:00",
+  "status": "ok", "trigger": "scheduled",
+  "summary": "Re-checked all 33 YouTube accounts by handle: none removed (The Budget Mom down to 11 Shorts, Her First 100K and Caleb Hammer on watch). Added Delivrd (near miss, now 21 Shorts), CarEdge, Deshone The Auto Advisor and Legacy Tax (new, from search) to the niche list, now 30. 40 topic searches and 62 near-miss look-ups vetted; left-out accounts logged with reasons.",
+  "outputs": [{"label": "Watchlist", "path": "research/watchlist.md"}, {"label": "Watchlist CSV", "path": "research/watchlist.csv"}]
+}]}
