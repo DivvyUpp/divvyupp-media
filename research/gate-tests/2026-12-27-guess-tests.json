@@ -1,0 +1,210 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 1,
+  "reader": "a",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money.",
+  "guess": "The study found that getting married and moving in with a partner brought broadly similar gains in well-being, and that those gains tended to fade over time.",
+  "suggestion": "Don’t get married just because you expect it to make you happier than living together.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 1,
+  "reader": "b",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money.",
+  "guess": "The study found that married and cohabiting couples reported similar gains in happiness and well-being.",
+  "suggestion": "Don't get married just because you expect it to make you happier than living together.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 2,
+  "reader": "a",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money. Who actually talks about money with their partner?",
+  "guess": "Married couples were more likely than couples living together unmarried to talk about money with their partners, even when their financial circumstances were similar.",
+  "suggestion": "Don't wait until you're married to talk about money. Before moving in together, discuss how you'll split bills, what debts you're carrying, and what you're saving for.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 2,
+  "reader": "b",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money. Who actually talks about money with their partner?",
+  "guess": "Married couples were more likely than unmarried couples living together to talk about money, even when their financial circumstances were similar.",
+  "suggestion": "Don’t wait until marriage to talk about money. Once you move in together, make time to discuss bills, debt, and savings goals.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S362",
+  "text": "Married people were the least likely of all groups to talk money with their partner; dating and cohabiting people did so far more.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S363",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors, same kind of car. One says it costs her about two thousand a year to run. He adds up every receipt: tax, insurance, fuel, parking, repairs.",
+  "guess": "The study found that drivers underestimate the full cost of owning and running a car by about half.",
+  "suggestion": "Put a clear estimate of the total annual cost on car price labels so buyers can compare driving with alternatives like public transport.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S363",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors, same kind of car. One says it costs her about two thousand a year to run. He adds up every receipt: tax, insurance, fuel, parking, repairs.",
+  "guess": "The study found that drivers tend to underestimate the cost of owning and running a car. The full cost can be roughly twice what they think, especially once depreciation is included.",
+  "suggestion": "Show buyers an estimate of the full yearly cost of car ownership so they can compare it with alternatives such as public transport or car sharing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S363",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors, same kind of car. One says it costs her about two thousand a year to run. He adds up every receipt: tax, insurance, fuel, parking, repairs. How far apart are their numbers?",
+  "guess": "About €2,650 a year apart. The study found that drivers underestimated the full cost of owning and running a car by about €221 a month—roughly half the actual cost.",
+  "suggestion": "Put a clear estimate of the full annual ownership cost on cars at the point of sale, so buyers can compare it with alternatives such as public transport.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S363",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors, same kind of car. One says it costs her about two thousand a year to run. He adds up every receipt: tax, insurance, fuel, parking, repairs. How far apart are their numbers?",
+  "guess": "The study found that drivers underestimated the full cost of owning and running a car by about half. If one neighbor guessed 2,000 a year, the other's receipts would put it closer to 4,000—a gap of about 2,000 a year.",
+  "suggestion": "Show buyers the estimated total monthly cost of owning and running a car, not just its purchase price, so they can compare it with alternatives such as public transit.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S363",
+  "text": "Motorists' itemised running costs were almost 50% higher than their gut estimate (median 2,000 vs 2,923 euros); over 70% underestimated.",
+  "recognised": true,
+  "study": "Running a car costs much more than people think — stalling the uptake of green travel, Mark A. Andor, Andreas Gerster, Kenneth T. Gillingham, and Marco Horvath, 2020"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S364",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same street, same size house. She switches her electric bill to autopay. Her neighbor keeps paying it by hand every month.",
+  "guess": "Households that switched to autopay used about 4% more electricity, likely because they paid less attention to their bills.",
+  "suggestion": "Keep autopay if it’s convenient, but set a monthly reminder to open your bill and check how many kilowatt-hours you used.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S364",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same street, same size house. She switches her electric bill to autopay. Her neighbor keeps paying it by hand every month.",
+  "guess": "The study found that households used about 4% more electricity after switching to autopay, possibly because they paid less attention to their bills.",
+  "suggestion": "If you use autopay, set a monthly reminder to check your electricity usage and bill.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S364",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same street, same size house. She switches her electric bill to autopay. Her neighbor keeps paying it by hand every month. A year later, whose house uses more power?",
+  "guess": "The house on autopay. The study found that households used about 4% more electricity after switching to automatic payments.",
+  "suggestion": "If you use autopay, set a monthly reminder to open your bill and check how many kilowatt-hours you used.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S364",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same street, same size house. She switches her electric bill to autopay. Her neighbor keeps paying it by hand every month. A year later, whose house uses more power?",
+  "guess": "The house on autopay used more electricity. The study found that households used about 4% more electricity after switching to automatic payments.",
+  "suggestion": "Keep the convenience of autopay, but set a monthly reminder to check how much electricity you used.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S364",
+  "text": "Enrolling in automatic bill payment raised household electricity use by about 4%.",
+  "recognised": true,
+  "study": "Automatic Bill Payment and Salience Effects: Evidence from Electricity Consumption, Steven E. Sexton, 2015"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S365",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two parents, same goal: better grades. She pays her son $50 for every A. He pays his daughter nothing.",
+  "guess": "Paying students for good grades didn’t reliably improve achievement, but some programs that rewarded specific actions, such as reading books, worked better.",
+  "suggestion": "If you use rewards, tie them to learning habits your child can control rather than to the grades on their report card.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S365",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two parents, same goal: better grades. She pays her son $50 for every A. He pays his daughter nothing.",
+  "guess": "Paying students for A’s did little to improve their grades compared with offering no reward. Incentives worked better when they rewarded specific learning activities, such as reading books.",
+  "suggestion": "If you want to offer a reward, tie it to something your child can directly control, like finishing a book, rather than to the grade on the report card.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S365",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two parents, same goal: better grades. She pays her son $50 for every A. He pays his daughter nothing. At the end of the year, whose kid's grades went up more?",
+  "guess": "Neither group clearly came out ahead: paying kids for A’s didn’t significantly improve grades compared with not paying them.",
+  "suggestion": "If you use rewards, tie them to specific actions kids can control, like reading books or doing practice problems, rather than to report-card grades.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S365",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two parents, same goal: better grades. She pays her son $50 for every A. He pays his daughter nothing. At the end of the year, whose kid's grades went up more?",
+  "guess": "Neither by a meaningful margin: paying $50 per A didn’t significantly improve grades compared with offering no reward.",
+  "suggestion": "If you want to use rewards, tie them to specific actions kids can control, like reading books or completing practice assignments, rather than to report-card grades.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S365",
+  "text": "Paying students for grades, test scores or books read had a statistically zero effect on achievement across 200+ urban schools in three cities.",
+  "recognised": true,
+  "study": "Financial Incentives and Student Achievement: Evidence from Randomized Trials, Roland G. Fryer Jr., 2011"
+ },
+ {
+  "guess": "The study found that cohabiting couples were more likely than married couples to talk openly about money.",
+  "suggestion": "Don't assume marriage puts you on the same page financially. Set up a regular, low-pressure check-in about bills, spending, and shared goals.",
+  "confidence": "low",
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 3,
+  "reader": "a",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money. Who actually talks about money with their partner? And it's not who you think."
+ },
+ {
+  "guess": "The study found that couples who lived together without marrying were more likely to talk about money than married couples, even at similar income levels.",
+  "suggestion": "Set up a regular money check-in with your partner. Start with one shared goal rather than waiting for a bill or an argument to bring it up.",
+  "confidence": "low",
+  "kind": "guess",
+  "pitch": "S362",
+  "opening": 3,
+  "reader": "b",
+  "text": "She just got married. Her sister just moved in with her boyfriend. Same city, same kind of money. Who actually talks about money with their partner? And it's not who you think."
+ }
+]

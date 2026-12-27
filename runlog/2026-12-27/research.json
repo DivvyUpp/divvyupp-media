@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-27",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-27T05:57:00-05:00",
+   "finished_at": "2026-12-27T06:05:29-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 4 studies whose result turns on who or what is counted; S362 (married people are the least likely to talk money with their partner) passed Gate 1, 0 of 4 blind reads right, but needs its paper read before building and must not use a 'not who you think' rehook. The other 3 were guessed. Shorts pull: two-person titles still lead; no new format met the proof bar; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-27.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-27-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-27-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-27.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
