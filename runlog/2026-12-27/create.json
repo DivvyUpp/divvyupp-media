@@ -51,6 +51,25 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-27T16:27:44-05:00",
+   "finished_at": "2026-12-27T16:32:07-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: no Reel built. No new study passed Gate 1 (S373 beat the blind readers but its evidence is too weak). S362, S308 and S326 wait on unread papers; #27 and S357 need Srini's call.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-27.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-create-p3.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

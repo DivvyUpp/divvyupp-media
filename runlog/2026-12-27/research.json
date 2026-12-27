@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-27/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-27T16:27:44-05:00",
+   "finished_at": "2026-12-27T16:32:07-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 3: five studies on money between friends and roommates (S370-S374), 0 Gate 1 passes. Four were guessed. S373 (people offer less when friends can see their Venmo payments) beat 5 of 5 blind readers but failed on evidence: borderline statistics, 33-53 students per group. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-27-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-27-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-27-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

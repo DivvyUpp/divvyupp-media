@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S370",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each have a fifty-dollar bill. One guesses how much her fifty can buy. Then she guesses what her sister's can.",
+  "guess": "She thinks her sister\u2019s $50 will buy more than her own, even though the bills are identical.",
+  "suggestion": "When budgeting, imagine you\u2019re helping someone else stretch the same $50. You might spot options you\u2019d overlook for yourself.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S370",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each have a fifty-dollar bill. One guesses how much her fifty can buy. Then she guesses what her sister's can.",
+  "guess": "She thought her own $50 would buy more than her sister\u2019s, even though the two bills had the same purchasing power.",
+  "suggestion": "When you\u2019re making a budget, estimate what the money would buy for someone else first, then use that estimate as a reality check for your own spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S370",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same store. Same prices. Same fifty dollars. She lists what her fifty can buy. Then what a stranger's fifty can buy. The lists don't match.",
+  "guess": "People thought their own $50 would buy more than a stranger\u2019s $50, even at the same store with identical prices.",
+  "suggestion": "Before you shop, price out your list instead of assuming you can stretch your money further.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S370",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same store. Same prices. Same fifty dollars. She lists what her fifty can buy. Then what a stranger's fifty can buy. The lists don't match.",
+  "guess": "People listed more things a stranger could buy with $50 than they could buy with their own $50, even though the prices were identical.",
+  "suggestion": "If your budget feels tight, try making a shopping list for someone else with the same budget, then see which of their options would work for you.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S371",
+  "opening": 1,
+  "reader": "a",
+  "text": "Maya cancels dinner on Dana an hour before. She feels terrible. So she buys something to make it up. How much does Dana expect her to spend?",
+  "guess": "Maya thinks she needs to spend more to make up for canceling than Dana actually expects.",
+  "suggestion": "Skip the expensive gift. Give a sincere apology and offer to reschedule.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S371",
+  "opening": 1,
+  "reader": "b",
+  "text": "Maya cancels dinner on Dana an hour before. She feels terrible. So she buys something to make it up. How much does Dana expect her to spend?",
+  "guess": "Maya thinks she needs to spend more to make up for canceling than Dana actually expects.",
+  "suggestion": "Skip the expensive gift. Apologize sincerely and offer a specific date to make up the dinner.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S371",
+  "opening": 2,
+  "reader": "a",
+  "text": "Maya cancels dinner. Dana's already dressed. Maya picks an amount to make it up to her. Dana has an amount in mind too.",
+  "guess": "The study found that people who caused an inconvenience offered less compensation than the people inconvenienced thought was fair.",
+  "suggestion": "Before deciding how to make it up to someone, ask them what would feel fair.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S371",
+  "opening": 2,
+  "reader": "b",
+  "text": "Maya cancels dinner. Dana's already dressed. Maya picks an amount to make it up to her. Dana has an amount in mind too.",
+  "guess": "Dana, the person who was inconvenienced, wanted more compensation than Maya thought was enough.",
+  "suggestion": "Instead of guessing what would make it right, ask the person you let down what would feel fair.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S372",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each ask her for two hundred dollars. One is short on rent. The other just got hurt. Which one does she expect to pay her back?",
+  "guess": "She expects the injured friend to repay her. The injury looks like a one-time setback, while being short on rent makes her wonder whether the friend will still be short next month.",
+  "suggestion": "If you ask a friend for a loan, explain what caused the shortfall and give a specific, realistic repayment date.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S372",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each ask her for two hundred dollars. One is short on rent. The other just got hurt. Which one does she expect to pay her back?",
+  "guess": "She expects the injured friend to pay her back. The study found that people saw someone who\u2019d suffered a misfortune as more trustworthy, even without knowing their repayment history.",
+  "suggestion": "Separate sympathy from trust: if repayment matters, ask about the person\u2019s repayment plan rather than judging by why they need the money.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S372",
+  "opening": 2,
+  "reader": "a",
+  "text": "He lends two friends the same two hundred dollars. One needs it for rent. One needs it for an emergency. He only expects one of them to pay him back.",
+  "guess": "He expects the friend who needed rent to repay him. The study found that people were more willing to forgive a loan when it covered an unexpected emergency rather than a routine expense.",
+  "suggestion": "Before lending money to a friend, say explicitly whether it\u2019s a gift or a loan and, if it\u2019s a loan, agree on when it should be repaid.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S372",
+  "opening": 2,
+  "reader": "b",
+  "text": "He lends two friends the same two hundred dollars. One needs it for rent. One needs it for an emergency. He only expects one of them to pay him back.",
+  "guess": "The study found that lenders were less likely to expect repayment when the money was for an emergency than when it was for rent. They treated the emergency loan more like a gift.",
+  "suggestion": "Before handing over money to a friend, say explicitly whether it\u2019s a gift or a loan. If it\u2019s a loan, agree on when it\u2019ll be repaid.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S373",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two roommates, same store, both paying with Venmo. One's payments are private. The other's show up in her friends' feeds. Who's willing to pay more?",
+  "guess": "The roommate whose payments appear in her friends\u2019 feeds is willing to pay more.",
+  "suggestion": "Set your Venmo payments to private if you want to take social pressure out of spending decisions.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S373",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two roommates, same store, both paying with Venmo. One's payments are private. The other's show up in her friends' feeds. Who's willing to pay more?",
+  "guess": "The roommate whose payments show up in her friends\u2019 feeds is willing to pay more than the roommate whose payments are private.",
+  "suggestion": "Set your Venmo payments to private if you want to take social pressure out of spending decisions.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S373",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two roommates pay with the same app. One keeps her payments private. The other lets her friends see every one. Same shopping list. Different spending.",
+  "guess": "The roommate whose payments were visible to friends spent more, despite buying from the same list.",
+  "suggestion": "Set your payments to private if you want to curb spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S373",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two roommates pay with the same app. One keeps her payments private. The other lets her friends see every one. Same shopping list. Different spending.",
+  "guess": "The roommate whose payments were visible to friends spent more on the same shopping list.",
+  "suggestion": "If you\u2019re trying to spend less, set your payment activity to private.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S373",
+  "opening": 3,
+  "reader": "fresh subagent",
+  "text": "Two roommates pay with the same app. One keeps her payments private. The other lets her friends see every one. Same shopping list. Who's willing to pay more?",
+  "guess": "The roommate whose payments are visible to friends is willing to pay more; being seen turns spending into a social signal.",
+  "suggestion": "Switch your payment app's default to private.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S370",
+  "text": "People estimate that their own $50 can buy more everyday products than someone else's $50.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S371",
+  "text": "People who cancel plans think the friend expects them to spend about three times more on a make-up gift than the friend actually expects.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S372",
+  "text": "US adults expect repayment more when the need was predictable (rent, utilities) than when it was unpredictable (an injury).",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S373",
+  "text": "Students assigned to pay with Venmo visible to friends were willing to pay less for everyday items than those whose Venmo payments were private.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S374",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends both got a raise. One tells her best friend. The other keeps quiet, because her best friend is struggling.",
+  "guess": "The study found that keeping good news from a struggling friend can hurt more than sharing it: the friend may feel less trusted and less close when they find out you kept it from them.",
+  "suggestion": "Tell your friend privately and gently, without expecting them to celebrate with you.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S374",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends both got a raise. One tells her best friend. The other keeps quiet, because her best friend is struggling.",
+  "guess": "Keeping good news from a struggling friend backfired: when friends found out later, they felt less trusted and less close than if they\u2019d been told directly.",
+  "suggestion": "Tell your friend about the raise, but share it gently and give them room to react without expecting them to celebrate.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S374",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends both got a raise. One tells her best friend. The other keeps quiet, because her best friend is struggling. A year later, which friendship is closer?",
+  "guess": "The friendship was closer a year later when the friend shared her good news. Keeping it quiet to spare her friend's feelings created distance instead.",
+  "suggestion": "Tell your friend about the raise, but be mindful of the timing and share it without comparing your situations.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S374",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends both got a raise. One tells her best friend. The other keeps quiet, because her best friend is struggling. A year later, which friendship is closer?",
+  "guess": "The friendship was closer a year later when the friend shared her good news. Keeping quiet to spare her friend's feelings backfired.",
+  "suggestion": "Share your wins with close friends, even when they're having a hard time. Be considerate about when and how you tell them rather than hiding the news.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S374",
+  "text": "People feel less close to, and more insulted by, a friend who hides a success than one who shares it.",
+  "recognised": false,
+  "study": ""
+ }
+]
