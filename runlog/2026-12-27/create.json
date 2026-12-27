@@ -1,0 +1,29 @@
+{
+ "run": "create",
+ "date": "2026-12-27",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-27T06:28:00-05:00",
+   "finished_at": "2026-12-27T06:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built: S362 (the only new gate1-pass row) waits on its paper being read (robot page to curl; a headless-browser fetch was stopped by the session's permission check), S308/S326 papers unread, all artifact concepts built, #27 still needs Srini's call. Instagram numbers unavailable (thirteenth day). Funnel 2026-12-26: 0 Instagram landings, 14 in all, 1 sign-up and 1 bank link from direct.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-27.md"
+    },
+    {
+     "label": "Funnel 2026-12-26",
+     "path": "funnel/custom-2026-12-26_2026-12-26.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}
