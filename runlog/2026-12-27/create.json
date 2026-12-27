@@ -24,6 +24,33 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-27T11:27:37-05:00",
+   "finished_at": "2026-12-27T11:33:05-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: no Reel built. S369 (two friends, two gift amounts) was scripted, passed Gate 2 (74.2) and beat the couples Reel's payoff 8 of 8, but a fresh blind reader guessed the result, so rule 9 dropped it before voice or render. S362, S308 and S326 wait on unread papers; #27 and S357 need Srini's call.",
+   "outputs": [
+    {
+     "label": "Create card",
+     "path": "hypotheses/2026-12-27.md"
+    },
+    {
+     "label": "Script",
+     "path": "research/gate-tests/2026-12-27-s369-c.txt"
+    },
+    {
+     "label": "Gate 2",
+     "path": "research/gate-tests/2026-12-27-s369-gate2-c.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

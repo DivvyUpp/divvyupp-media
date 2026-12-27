@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 70.0,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "the friend I always trade birthday gifts with",
+    "message": "Lol can we just do $50 each this year?"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 3,
+   "reaction": 5,
+   "stakes": 3,
+   "instruction": 2,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "My friend who always goes overboard on birthday gifts",
+    "message": "Lol can we make a $50 birthday pact?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the friend I always trade birthday gifts with",
+   "message": "Lol can we just do $50 each this year?"
+  },
+  {
+   "to": "My friend who always goes overboard on birthday gifts",
+   "message": "Lol can we make a $50 birthday pact?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "tell_someone"
+ ],
+ "instruction": 2.0
+}

@@ -1,0 +1,66 @@
+[
+ {
+  "pick": 1,
+  "why": "\u201cFifty bucks. Both ways.\u201d lands as a punchline and gives me an easy way to make birthdays less awkward with a friend.",
+  "send_to": "A close friend I trade birthday gifts with",
+  "dm": "Fifty bucks both ways from now on? \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward reveal pays off with a simple, memorable deal: fifty bucks, both ways. Sending it lets you propose the deal without making it a serious money talk.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? I'm in if you are.",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 1,
+  "why": "The ending gives me a funny, low-pressure way to suggest a fair birthday budget without making it about who earns more.",
+  "send_to": "A friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward reveal pays off with a funny, concrete deal two friends could actually make: $50 each, no guessing or guilt.",
+  "send_to": "A close friend I trade birthday gifts with",
+  "dm": "Should we make this our birthday rule? $50 each, no overthinking \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 1,
+  "why": "\u201cFifty bucks. Both ways.\u201d turns an awkward gift exchange into a deal two friends can actually make. Sending the video is an easy way to suggest it.",
+  "send_to": "A friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? I\u2019m in if you are.",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 2,
+  "why": "Chris turns an awkward gift reveal into a funny, fair rule: fifty bucks, both ways. Sending the video is an easy way to propose the same deal.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks both ways for birthdays? I\u2019m in if you are \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 1,
+  "why": "The $50 pact turns an awkward gift reveal into a joke and gives me a deal I\u2019d actually make with a friend.",
+  "send_to": "A friend I swap birthday gifts with",
+  "dm": "Fifty bucks each for birthdays from now on? \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ },
+ {
+  "pick": 2,
+  "why": "Chris's $50-both-ways rule turns an awkward reveal into a simple deal friends can actually make.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Should we make this our birthday rule? $50 max, both ways \ud83d\ude02",
+  "ours": true,
+  "script": "c"
+ }
+]

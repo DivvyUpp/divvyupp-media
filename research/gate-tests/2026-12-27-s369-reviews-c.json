@@ -1,0 +1,176 @@
+{
+ "hooks": [
+  "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred.",
+  "Maya's buying gifts for two friends. One makes more than she does, one makes less. One gets twice as much.",
+  "Two friends, same birthday week. One card has $50 in it. The other has $100. Both are from Maya.",
+  "He got $50. His friend got $100. Same birthday, same Maya.",
+  "Dan makes more than Maya. Chris makes less. She spent double on one of them.",
+  "Maya makes more than Chris and less than Dan. It's both their birthdays, and she can't spend the same.",
+  "Chris opened his birthday card. Then he saw what Dan got."
+ ],
+ "hook_review": [
+  {
+   "lines": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Wait, who got the hundred?",
+     "about": "Two birthday cards with different amounts of cash. I'm still sorting out who earns what.",
+     "send_to": "No one."
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Did she give more to the friend who earns less, or the one who earns more?",
+     "about": "Whether what your friends earn should change what you spend on them.",
+     "send_to": "My partner, with 'Okay, what would we do?'"
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "Why did Maya give one friend twice as much?",
+     "about": "Two friends getting noticeably different birthday gifts from the same person.",
+     "send_to": "The friend I sanity-check gift budgets with."
+    },
+    {
+     "n": 4,
+     "verdict": "STOP",
+     "question": "Did the guy who got $50 find out?",
+     "about": "One guy getting half what his friend got. I don't know who Maya is yet.",
+     "send_to": "My partner, with 'Would you be mad?'"
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "Spent double on what?",
+     "about": "Three people's salaries and some unexplained spending.",
+     "send_to": "No one."
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Why can't she just spend the same on both?",
+     "about": "Birthday gifts getting complicated because everyone earns different amounts.",
+     "send_to": "My partner, who'd say 'Just set a budget per person.'"
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "What did Dan get that Chris didn't?",
+     "about": "An awkward birthday gift comparison. I don't know yet if it's about money.",
+     "send_to": "No one yet. I'd wait for the reveal."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "n": 1,
+     "verdict": "SCROLL",
+     "question": "Which friend got the $100?",
+     "about": "At first it sounds like a word problem about who earns what.",
+     "send_to": "No one."
+    },
+    {
+     "n": 2,
+     "verdict": "STOP",
+     "question": "Did she give more to the friend who needs it or the one who expects it?",
+     "about": "Whether a friend's salary should change what you spend on their birthday.",
+     "send_to": "The friend who always asks what we're all chipping in."
+    },
+    {
+     "n": 3,
+     "verdict": "STOP",
+     "question": "What made one friend a $100 friend and the other a $50 friend?",
+     "about": "The awkwardness of giving two friends different amounts for birthdays in the same week.",
+     "send_to": "My friend who's always organizing birthday dinners."
+    },
+    {
+     "n": 4,
+     "verdict": "SCROLL",
+     "question": "Wait, who's Maya?",
+     "about": "Two guys got different amounts of birthday cash, but I don't know how they know Maya.",
+     "send_to": "No one."
+    },
+    {
+     "n": 5,
+     "verdict": "SCROLL",
+     "question": "Spent double on what?",
+     "about": "Three salaries and some unexplained spending.",
+     "send_to": "No one."
+    },
+    {
+     "n": 6,
+     "verdict": "STOP",
+     "question": "Why can't she just set the same budget for both?",
+     "about": "Trying to keep birthday gifts fair when your friends make different amounts.",
+     "send_to": "My friend who also has three birthdays this month and is trying to save."
+    },
+    {
+     "n": 7,
+     "verdict": "STOP",
+     "question": "What did Dan get that made Chris look twice?",
+     "about": "The awkward moment you see what someone else got for their birthday.",
+     "send_to": "My friend who notices every little sign of favoritism in the group."
+    }
+   ]
+  }
+ ],
+ "cold": [
+  {
+   "understood_at_2s": "Two birthday cards, different amounts. I don\u2019t yet know who\u2019s giving them or why everyone\u2019s salary matters.",
+   "scroll_away_at": "Probably at \u201cChris makes less.\u201d I\u2019m already sorting out three names before there\u2019s a joke.",
+   "confusing": "I eventually get that Maya gave Chris $100 and Dan $50. But the study compares lower earners with people who make the same, and Dan makes more than Maya. Also, why did Chris see both cards?",
+   "send_to": "My partner, maybe\u2014not the friend I\u2019d make the deal with. Sending it to a friend might sound like I\u2019m calling them broke.",
+   "dm": "Can we just do $50 for birthdays and stop guessing what everyone else is spending?",
+   "motive": "Get us to agree on one spending rule before the next round of birthdays.",
+   "end_emotion": "A little amused and relieved that Chris says the practical thing out loud.",
+   "insulting_to_anyone": "\u201cI felt bad\u201d could sting if you\u2019re the friend who earns less. Chris gets the last word, which helps.",
+   "payoff_0_5": 3
+  },
+  {
+   "understood_at_2s": "Two birthdays, two different cash gifts. I get that I\u2019m supposed to guess who got more, but I haven\u2019t clocked everyone\u2019s income yet.",
+   "scroll_away_at": "Probably at \u201cIn one study.\u201d The double-money reveal got me, but that line sounds like the start of a lecture.",
+   "confusing": "Three names and two income comparisons come fast. I also want to know how Chris saw both cards.",
+   "send_to": "Maybe my closest friend, the one I already joke with about how much we spend on each other.",
+   "dm": "Can we do this and stop trying to outdo each other every birthday?",
+   "motive": "I make good money and still wish I saved more. This gives me a low-awkwardness way to suggest a cap without making it about either person\u2019s salary.",
+   "end_emotion": "A little called out, then relieved. Fifty both ways sounds easier.",
+   "insulting_to_anyone": "\u201cI felt bad\u201d could sting if you\u2019re the friend who earns less. It makes the gift sound like pity.",
+   "payoff_0_5": 4
+  },
+  {
+   "understood_at_2s": "Two birthdays and two different cash gifts. Looks like I'm supposed to guess who gets $100.",
+   "scroll_away_at": "Probably at 'In one study.' I'm already waiting for Chris's reaction, and the stats interrupt it.",
+   "confusing": "At first I wasn't sure whether Maya was giving both cards or whether the friends were exchanging gifts.",
+   "send_to": "The friend I keep trading equally expensive birthday gifts with.",
+   "dm": "Can we just do $50 both ways and stop guessing every year?",
+   "motive": "I'd send it to make a spending limit feel mutual, not like I need to explain what my household can afford.",
+   "end_emotion": "A little relieved. I'd rather agree on a number than wonder what my gift says about my finances.",
+   "insulting_to_anyone": "A little to Chris. 'I felt bad' makes the bigger gift sound like pity. At least Chris gets to set the new rule.",
+   "payoff_0_5": 3
+  },
+  {
+   "understood_at_2s": "Two birthdays, two cards, and somebody\u2019s getting twice as much. I don\u2019t know why yet.",
+   "scroll_away_at": "Probably at \u201cIn one study.\u201d I\u2019m waiting for Chris\u2019s reaction, not more numbers.",
+   "confusing": "\u201cSame pay? Fifty-nine.\u201d It took me a beat to get that they meant a friend who earns the same as you.",
+   "send_to": "My friend who texts me \u201cno gifts\u201d and then shows up with a gift.",
+   "dm": "Can we do $50 both ways? Or just coffee and call it even \ud83d\ude02",
+   "motive": "I\u2019d send it to float a spending cap without making it a whole conversation about what I can afford.",
+   "end_emotion": "A little relieved. Not having to guess what to spend sounds nice.",
+   "insulting_to_anyone": "A little to Chris. Finding out you got more because your friend felt bad for you would sting.",
+   "payoff_0_5": 3
+  },
+  {
+   "understood_at_2s": "Two friends, two birthday cards, different amounts. I\u2019m guessing the question is who gets $100.",
+   "scroll_away_at": "I\u2019d stay for Chris catching the difference. I might swipe at \u201cIn one study\u201d if it starts to feel like a lecture.",
+   "confusing": "It takes me a beat to realize Maya is giving both cards. \u201cSame pay?\u201d also takes a second: same as Maya, not same as each other.",
+   "send_to": "The close friend I already joke with about us just Venmoing each other the same $50 every year.",
+   "dm": "Can we just call it $50 both ways and stop doing birthday math lol",
+   "motive": "Use the joke to suggest a real gift limit without making it a whole money conversation.",
+   "end_emotion": "Amused and a little relieved that Chris just says what he wants.",
+   "insulting_to_anyone": "\u201cI felt bad\u201d could sting if I sent this to a friend who earns less. It might sound like I see their paycheck before I see them.",
+   "payoff_0_5": 4
+  }
+ ]
+}

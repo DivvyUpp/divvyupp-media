@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 72.8,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I always swap birthday gifts with",
+    "message": "Lol can we make this our rule? $50 both ways."
+   }
+  },
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend I always swap birthday gifts with",
+    "message": "Lol should we just call it $50 both ways?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend I always swap birthday gifts with",
+   "message": "Lol can we make this our rule? $50 both ways."
+  },
+  {
+   "to": "My friend I always swap birthday gifts with",
+   "message": "Lol should we just call it $50 both ways?"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "tell_someone"
+ ],
+ "instruction": 1.0
+}

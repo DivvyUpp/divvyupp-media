@@ -1,0 +1,310 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S366",
+  "opening": 1,
+  "reader": "a",
+  "text": "She sent her mom a thousand dollars. No note. A month later, she asks what Mom bought with it.",
+  "guess": "The twist is that Mom didn\u2019t splurge. The study found that people who got cash with no strings attached tended to spend it on everyday needs, not the frivolous purchases others expected.",
+  "suggestion": "If you want to help someone financially, consider giving cash and letting them decide what they need most.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S366",
+  "opening": 1,
+  "reader": "b",
+  "text": "She sent her mom a thousand dollars. No note. A month later, she asks what Mom bought with it.",
+  "guess": "The twist is that Mom didn't splurge. She used the money for everyday needs, echoing a study that found people given cash with no strings attached tended to spend it on practical priorities.",
+  "suggestion": "If you want to help someone, consider giving cash and letting them decide what they need most.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S366",
+  "opening": 2,
+  "reader": "a",
+  "text": "She sent her mom a thousand dollars. Mom thinks about how much of it to spend. Her daughter already knows how much she hopes Mom spends. The two numbers aren't close.",
+  "guess": "The daughter wanted her mom to spend more of the gift than her mom planned to. The twist is that saving the money felt like the responsible thing to do, even though the giver hoped it would be a treat.",
+  "suggestion": "If you\u2019re giving cash and hope the recipient will treat themselves, say so in the note rather than assuming they\u2019ll know.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S366",
+  "opening": 2,
+  "reader": "b",
+  "text": "She sent her mom a thousand dollars. Mom thinks about how much of it to spend. Her daughter already knows how much she hopes Mom spends. The two numbers aren't close.",
+  "guess": "The daughter hoped her mom would spend more of the $1,000 than her mom planned to. The study found that cash gift givers wanted recipients to spend more of the gift, while recipients preferred to save more of it.",
+  "suggestion": "If you\u2019re giving cash and hope it\u2019ll go toward a treat, say so\u2014but leave the choice up to the recipient.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S366",
+  "text": "People who get $1,000 from their adult child would spend about 48% of it; the child wants them to spend about 75%. Receivers see it partly as a loan.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S367",
+  "opening": 1,
+  "reader": "a",
+  "text": "Mom bought a house at 30. Her daughter is 30 and rents. Mom says it's the brunches.",
+  "guess": "The study found that younger adults are less likely to own a home at the same age as their parents were, and that rising home prices relative to incomes explain more of the gap than spending on brunch.",
+  "suggestion": "Stop blaming small luxuries and focus on what would actually make housing more affordable.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S367",
+  "opening": 1,
+  "reader": "b",
+  "text": "Mom bought a house at 30. Her daughter is 30 and rents. Mom says it's the brunches.",
+  "guess": "The study found that younger adults were less likely to own a home at the same age as their parents. Home prices had risen faster than incomes, so brunch wasn't the main culprit.",
+  "suggestion": "Before cutting small pleasures, compare local home prices and monthly payments with your income to see what buying would actually take.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S367",
+  "opening": 2,
+  "reader": "a",
+  "text": "Mom bought a house at 30. Her daughter is 30 and rents. Mom says it's the brunches. So they compared what each of them spent at 30.",
+  "guess": "The daughter wasn't spending more on little luxuries like brunch. The bigger difference was that housing cost much more relative to her income than it did for her mom at the same age.",
+  "suggestion": "If you're saving for a home, compare local prices and the down payment you\u2019d need with what you can realistically save each month, rather than assuming cutting brunch will close the gap.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S367",
+  "opening": 2,
+  "reader": "b",
+  "text": "Mom bought a house at 30. Her daughter is 30 and rents. Mom says it's the brunches. So they compared what each of them spent at 30.",
+  "guess": "The daughter wasn\u2019t blowing more money on brunch. Housing took a bigger share of her income than it did for her mom at the same age, so saving for a down payment was harder even if she spent less on extras.",
+  "suggestion": "Compare housing costs with wages before blaming small luxuries. Skipping brunch won\u2019t close an affordability gap that large.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S367",
+  "text": "Given the same income and age, millennials' spending tastes do not differ much from earlier generations'; they just have lower earnings and fewer assets.",
+  "recognised": true,
+  "study": "Are Millennials Different? by Christopher Kurz, Geng Li, and Daniel J. Vine (Federal Reserve Board, Finance and Economics Discussion Series 2018-080, 2018)."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S368",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors both hit zero the day before payday. One of them is much richer than the other.",
+  "guess": "The richer neighbor is \u2018wealthy hand-to-mouth\u2019: they own more, but most of their wealth is tied up in things like a home or retirement account. The study found that households like this can respond to a cash windfall much like poorer households, spending a sizable share right away.",
+  "suggestion": "Build a cash buffer you can actually access before tying up every spare dollar in long-term assets.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S368",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors both hit zero the day before payday. One of them is much richer than the other.",
+  "guess": "The richer neighbor may be \u2018wealthy hand-to-mouth\u2019: they have money tied up in a home or retirement account but little cash on hand. The study found that these households, like poorer households with little cash, tend to spend a sizable share of a windfall soon after receiving it.",
+  "suggestion": "Track the cash you can actually access, not just your net worth, and build a small cash buffer if you can.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S368",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors both hit zero the day before payday. Which one is more common: the one with nothing, or the one with a house and a 401(k)?",
+  "guess": "The study found that most households living paycheck to paycheck weren\u2019t without assets. Roughly two-thirds had wealth tied up in things like a home or retirement account but little cash on hand.",
+  "suggestion": "Build a small, easy-to-access cash cushion. Home equity and retirement savings count toward your net worth, but they don\u2019t easily cover a bill due before payday.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S368",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors both hit zero the day before payday. Which one is more common: the one with nothing, or the one with a house and a 401(k)?",
+  "guess": "The neighbor with a house and a 401(k) is more common. The study found that most households living paycheck to paycheck had assets, but little cash on hand.",
+  "suggestion": "Build a cash buffer you can tap in an emergency, alongside saving for retirement.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S368",
+  "text": "About a third of US households live hand to mouth, and two-thirds of those own sizable illiquid wealth such as a home or retirement account.",
+  "recognised": true,
+  "study": "The Wealthy Hand-to-Mouth (2014), by Greg Kaplan, Giovanni L. Violante, and Justin Weidner."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers. One makes twice what the other makes. Same sister, same birthday.",
+  "guess": "The brother who earns twice as much doesn\u2019t spend twice as much on his sister\u2019s gift, so the gift eats up a bigger share of the lower earner\u2019s income.",
+  "suggestion": "If you\u2019re going in on a gift together, ask what each person can comfortably afford instead of assuming a 50/50 split is fair.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers. One makes twice what the other makes. Same sister, same birthday.",
+  "guess": "My guess is that it\u2019s a twin study: the brother who got more schooling tended to earn more, even when the researchers compared brothers from the same family.",
+  "suggestion": "When deciding whether to pursue more education, weigh the potential earnings boost against tuition and time out of the workforce.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends' birthdays, same month. One friend makes more than you, one makes less. Who gets the bigger gift?",
+  "guess": "People tended to spend more on the friend who earned more, even though the friend who earned less might get more out of the extra spending.",
+  "suggestion": "Set your gift budget before thinking about either friend's salary, then choose something each friend would actually enjoy.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends' birthdays, same month. One friend makes more than you, one makes less. Who gets the bigger gift?",
+  "guess": "The higher-earning friend got the pricier gift. Givers may have assumed that friend had higher expectations.",
+  "suggestion": "Set your gift budget by what you can afford, not by what your friend earns.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S369",
+  "text": "People spend more on a gift for someone who earns less than they do, out of sympathy.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "a",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less.",
+  "guess": "People tended to spend more on gifts for higher earners. Maya would likely spend more on Dan than on Chris, even though Chris might get more use out of the extra money.",
+  "suggestion": "Set a gift budget you can afford and choose something the recipient will enjoy rather than letting their income dictate what you spend.",
+  "confidence": "low",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "b",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less.",
+  "guess": "The study found that people tended to spend more on birthday gifts for someone who earned more than they did than for someone who earned less.",
+  "suggestion": "Set your gift budget based on what you can afford and what the recipient would enjoy, not on how much they earn.",
+  "confidence": "low",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "a",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less. One of them gets a gift worth about twice as much.",
+  "guess": "Dan, the higher earner, gets the gift worth about twice as much. The twist is that people spend more on recipients who already have more.",
+  "suggestion": "Set your gift budget by what the recipient would enjoy or find useful, not by how much they earn.",
+  "confidence": "low",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "b",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less. One of them gets a gift worth about twice as much.",
+  "guess": "Dan, who earns more than Maya, gets the gift worth about twice as much. The study found that people spent more on gifts for higher earners, even though lower earners might get more out of the extra money.",
+  "suggestion": "Set your gift budget based on what you can afford and what the person would enjoy, not on how much they earn.",
+  "confidence": "low",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 3,
+  "reader": "a",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less. One of them gets a much bigger gift, and Maya has no idea she's doing it.",
+  "guess": "Dan, the higher earner, gets the bigger gift. The study found that people tended to spend more on gifts for higher earners without realizing that the recipient\u2019s income was influencing them.",
+  "suggestion": "Set a gift budget before shopping, and focus on what the recipient would enjoy rather than what they earn.",
+  "confidence": "low",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 3,
+  "reader": "b",
+  "text": "Maya buys two birthday gifts this month. Dan makes more than she does. Chris makes less. One of them gets a much bigger gift, and Maya has no idea she's doing it.",
+  "guess": "Dan, who earns more than Maya, gets the bigger gift. The study found that people tend to spend more on gifts for higher earners, even when they don\u2019t realize income is influencing their choice.",
+  "suggestion": "Set your gift budget before you start shopping, based on what you can afford and how close you are to the recipient\u2014not on what they earn.",
+  "confidence": "medium",
+  "round": 2
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred.",
+  "guess": "Maya gives the $100 to Dan, who earns more, and the $50 to Chris, who earns less. The twist is that people tend to spend more on gifts for wealthier friends, even though the money might mean more to someone who earns less.",
+  "suggestion": "Set a gift budget you can afford and choose what the recipient would appreciate, rather than trying to match their income.",
+  "confidence": "low",
+  "round": 3
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred.",
+  "guess": "Maya might see Chris\u2019s $50 as more generous than Dan\u2019s $100: the smaller gift can feel bigger when it comes from someone who earns less.",
+  "suggestion": "When judging a gift, consider what it took for the giver to give it, not just the amount in the card.",
+  "confidence": "low",
+  "round": 3
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred. Then Chris sees both.",
+  "guess": "Chris might have been happy with $50 on its own, but seeing Dan get $100 made the smaller gift feel like a sign that Maya valued him less.",
+  "suggestion": "If two people are likely to compare birthday gifts, give the same amount or make the reason for the difference clear.",
+  "confidence": "low",
+  "round": 3
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred. Then Chris sees both.",
+  "guess": "My guess is that once Chris saw both cards, he stopped judging his gift on its own. The difference felt like a signal of how much Maya valued each friendship, even if she meant it as an adjustment for income.",
+  "suggestion": "Give comparable birthday gifts when the recipients are likely to compare them. If you want to help someone financially, do it privately and separately.",
+  "confidence": "low",
+  "round": 3
+ },
+ {
+  "kind": "guess",
+  "pitch": "S369",
+  "round": "final, fresh subagent",
+  "text": "Two birthdays. Dan makes more than Maya. Chris makes less. One card has fifty dollars. The other, a hundred.",
+  "guess": "People give more to the friend who earns less: Chris gets the $100 and Dan the $50, because the money means more to someone with less.",
+  "suggestion": "Set one gift amount you can afford for every friend, whatever they earn.",
+  "confidence": "low",
+  "verdict": "RIGHT: fail (PLAYBOOK Contrast-pair rule 9)"
+ }
+]

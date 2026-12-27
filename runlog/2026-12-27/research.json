@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-27/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-27T11:27:37-05:00",
+   "finished_at": "2026-12-27T11:33:05-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pass 2: four studies on money between family and friends (S366-S369). Three were guessed. S369 (people say they'd spend more on a gift for a friend who earns less) beat 14 of 14 model reads but was dropped in Create when a fresh reader guessed it. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-27-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-27-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-27-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-27/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

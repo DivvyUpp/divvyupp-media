@@ -1,0 +1,130 @@
+[
+ {
+  "pick": 2,
+  "why": "It gives viewers a concrete idea to try: share an account for bills without merging all their money.",
+  "send_to": "My partner",
+  "dm": "What do you think about opening a joint account just for shared bills and keeping the rest separate?",
+  "ours": false,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "The gift reveal is funny and awkward, and the $50 cap gives both friends an easy way out of the guessing game.",
+  "send_to": "A friend I trade birthday gifts with",
+  "dm": "This made me laugh. Want to cap birthday gifts at $50 both ways?",
+  "ours": true,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "It gives viewers a practical middle ground: share an account for bills without merging all their money.",
+  "send_to": "My partner",
+  "dm": "What do you think about a joint account just for shared bills? We could keep everything else separate.",
+  "ours": false,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward gift reveal makes the point memorable, and agreeing on the same budget gives both friends an easy way to take the pressure off.",
+  "send_to": "A friend I exchange birthday gifts with",
+  "dm": "Want to do a $50 birthday gift cap, both ways? Takes the guesswork out of it.",
+  "ours": true,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "It gives couples a practical next step: share one account for bills without merging all their money.",
+  "send_to": "my partner",
+  "dm": "What do you think about opening a shared account just for bills and keeping the rest separate?",
+  "ours": false,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "The birthday scene makes the awkwardness of unequal gifts easy to recognize, and the ending gives both friends a simple fix: agree on the same budget.",
+  "send_to": "A friend I swap birthday gifts with",
+  "dm": "Want to cap birthday gifts at $50 each this year? Takes the guesswork out of it.",
+  "ours": true,
+  "script": "a"
+ },
+ {
+  "pick": 1,
+  "why": "The equal gift cap gives both friends an easy way to take the guesswork out of birthday spending.",
+  "send_to": "A friend who always goes overboard on birthday gifts",
+  "dm": "Want to cap birthday gifts at $50 for both of us this year? No pressure to outdo each other.",
+  "ours": true,
+  "script": "a"
+ },
+ {
+  "pick": 2,
+  "why": "The gift reveal is funny, and the ending gives both friends an easy way to take the pressure off: agree on the same budget.",
+  "send_to": "A friend I swap birthday gifts with",
+  "dm": "Should we do a $50 birthday gift cap, both ways?",
+  "ours": true,
+  "script": "a"
+ },
+ {
+  "pick": 1,
+  "why": "\u201cFifty bucks. Both ways.\u201d turns an awkward moment into a simple deal two friends can actually make. Sending it is an easy way to propose the deal without making it about who earns more.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Birthday pact? $50 each, no guessing \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 2,
+  "why": "Chris turns an awkward gift reveal into a simple, mutual rule. The ending gives you a joke and a deal you can actually make.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? I\u2019m in \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 1,
+  "why": "The $50-each rule turns an awkward gift exchange into a warm, funny agreement you can actually make with a friend.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Birthday pact? $50 each, no outdoing each other \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward gift reveal pays off with a funny, specific pact: fifty bucks, both ways. It gives the viewer an inside joke and a deal they can actually make.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? \ud83e\udd1d",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 1,
+  "why": "The $50-both-ways pact resolves the awkwardness and gives me a funny, low-pressure way to suggest it to a friend.",
+  "send_to": "A friend I always trade birthday gifts with",
+  "dm": "New birthday rule? $50 both ways \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward reveal gets a laugh, and the $50 rule gives both friends an easy way to take the pressure off gifts.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Should we make this our rule? $50 both ways, no overthinking.",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 1,
+  "why": "The $50-pact turns an awkward gift exchange into a funny, useful agreement. Sending it is an easy way to suggest the same deal.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks, both ways? I\u2019m in if you are \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ },
+ {
+  "pick": 2,
+  "why": "The awkward gift reveal pays off with a funny, concrete pact: fifty bucks, both ways. Sending the clip is an easy way to propose the same deal.",
+  "send_to": "A close friend I exchange birthday gifts with",
+  "dm": "Fifty bucks both ways from now on? \ud83d\ude02",
+  "ours": true,
+  "script": "b"
+ }
+]
