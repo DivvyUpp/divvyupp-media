@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S375",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same paycheck. One neighbor finds out she earns more than people like her. The other finds out his neighbors earn more than he does.",
+  "guess": "Finding out he earned less than his neighbors made him less satisfied, while finding out she earned more than her peers gave her little or no boost.",
+  "suggestion": "Judge your paycheck by whether it meets your needs and goals, not by how it ranks against other people's.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S375",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same paycheck. One neighbor finds out she earns more than people like her. The other finds out his neighbors earn more than he does.",
+  "guess": "Even though they earned the same amount, learning they were behind made people less satisfied than learning they were ahead made people happier.",
+  "suggestion": "Judge your paycheck by whether it meets your needs and goals, not by how it ranks against your neighbors’ pay.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S375",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same paycheck. One neighbor finds out she earns more than people like her. The other finds out his neighbors earn more than he does. Over the next few months, who spends more?",
+  "guess": "My guess is that the neighbor who learned she earned more than her peers spent more over the next few months, even though her paycheck hadn’t changed.",
+  "suggestion": "Base your spending on what you can afford and what you want to save, not on how your income ranks against your neighbors’.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S375",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same paycheck. One neighbor finds out she earns more than people like her. The other finds out his neighbors earn more than he does. Over the next few months, who spends more?",
+  "guess": "The neighbor who learned she earned more than comparable households spent more over the next few months.",
+  "suggestion": "Base spending decisions on your own budget and savings goals, not on how your income ranks against your neighbors'.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S375",
+  "text": "Randomized study of Dutch households told the average income of people like them: learning peers earn more barely changed total spending in the following months (small effect; some shift toward durable goods); believing you earn more than peers made people much happier.",
+  "recognised": true,
+  "study": "Coibion, Georgarakos, Gorodnichenko, and van Rooij (2024)"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S376",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same bank. Same age. One coworker's app shows her how much three quarters of people her age invest every month. The other's app shows nothing.",
+  "guess": "Seeing the peer benchmark backfired for people who were investing less: instead of catching up, they became less likely to increase their contributions.",
+  "suggestion": "Set a monthly investing goal you can afford rather than using what others your age invest as your target.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S376",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same bank. Same age. One coworker's app shows her how much three quarters of people her age invest every month. The other's app shows nothing.",
+  "guess": "Seeing how much peers invested may have backfired: people who were saving less than their peers became less likely to increase their own contributions.",
+  "suggestion": "Instead of comparing your contributions with those of people your age, set a savings goal that fits your budget and track your own progress.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S376",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same bank. Same age. One coworker's app shows her how much three quarters of people her age invest every month. The other's app shows nothing. Which one starts investing?",
+  "guess": "The coworker who saw the peer benchmark was less likely to start investing than the one who saw nothing. The benchmark may have made her feel too far behind.",
+  "suggestion": "Instead of comparing people with their peers, encourage them to start with a small monthly amount they can afford.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S376",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same bank. Same age. One coworker's app shows her how much three quarters of people her age invest every month. The other's app shows nothing. Which one starts investing?",
+  "guess": "The coworker who saw nothing was more likely to start investing. Seeing how much her peers invested may have made the first step feel out of reach.",
+  "suggestion": "Start with an amount you can afford rather than trying to match what other people your age invest.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S376",
+  "text": "Field experiment with 50,000+ bank clients: showing what peers invest monthly raised clicks for more information by 23% (1.82% to 2.23%) but did not increase investment plan sign-ups or investments.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S377",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors plan next month's money. One writes down a total from memory. The other goes through it category by category: groceries, gas, school, gifts.",
+  "guess": "People who estimated expenses category by category predicted a higher monthly total than people who gave a single estimate from memory.",
+  "suggestion": "Before setting next month's budget, estimate each spending category separately and then add them up so smaller expenses aren't overlooked.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S377",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors plan next month's money. One writes down a total from memory. The other goes through it category by category: groceries, gas, school, gifts.",
+  "guess": "The neighbor who estimated expenses category by category likely came up with a higher total because fewer costs were overlooked.",
+  "suggestion": "Build your monthly budget one category at a time, including occasional expenses like gifts and school costs, then add them up.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S377",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors plan next month's money. One writes down a total from memory. The other goes through it category by category: groceries, gas, school, gifts. Six weeks later, who has more saved?",
+  "guess": "The neighbor who budgeted category by category had more money saved six weeks later.",
+  "suggestion": "Estimate next month’s spending one category at a time, then add up the amounts instead of guessing a single total.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S377",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors plan next month's money. One writes down a total from memory. The other goes through it category by category: groceries, gas, school, gifts. Six weeks later, who has more saved?",
+  "guess": "The neighbor who estimated expenses category by category saved more over the next six weeks.",
+  "suggestion": "When planning next month’s budget, estimate each spending category separately before adding up the total.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S377",
+  "text": "Randomized field experiment with Zambian farmers: people underestimated upcoming spending by 50%; prompting them to think through future expenses by category raised remembered expenses 36-60%, cut immediate spending, and six weeks later treated households held 15% more savings.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S378",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two best friends, one two-hundred-dollar concert. Either she pays for both tickets, or they split it fifty-fifty.",
+  "guess": "The study found that treating a close friend can make the outing feel more special and strengthen the friendship more than splitting the cost evenly.",
+  "suggestion": "If you can both afford it, take turns treating each other instead of splitting every bill.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S378",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two best friends, one two-hundred-dollar concert. Either she pays for both tickets, or they split it fifty-fifty.",
+  "guess": "The study may have found that treating a close friend made the outing feel more rewarding than splitting the cost.",
+  "suggestion": "If it fits your budget, try treating a friend once in a while instead of always splitting the bill.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S378",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two best friends, one two-hundred-dollar concert. Either she pays for both tickets, or they split it fifty-fifty. Which way does she expect to enjoy the night more?",
+  "guess": "She expected to enjoy the concert more if she treated her friend than if they split the bill.",
+  "suggestion": "If you can comfortably afford it, try taking turns treating each other instead of splitting every outing.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S378",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two best friends, one two-hundred-dollar concert. Either she pays for both tickets, or they split it fifty-fifty. Which way does she expect to enjoy the night more?",
+  "guess": "My guess is that she expected to enjoy the concert more if she treated her friend, because giving the ticket would feel good too.",
+  "suggestion": "If it fits both friends’ budgets, try taking turns treating each other instead of splitting every outing.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S378",
+  "text": "Three experiments, 2,640 people: consumers anticipated more happiness from a shared experience when paying the full amount rather than 50:50, when sharing with a close friend (not with a weak tie, where expected reciprocity lowered it).",
+  "recognised": false,
+  "study": ""
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-28",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-28T05:57:00-05:00",
+   "finished_at": "2026-12-28T06:05:30-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 4 recent studies where the expected effect didn't happen. S375 (learning your neighbors earn more barely changed spending) and S376 (showing peers' investing got more clicks but no more investing) passed Gate 1, 0 of 4 blind reads right each. S375's paper must be read before building. The other 2 were guessed. Shorts pull: two-person titles still lead; no new format met the proof bar; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-28.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-28-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-28-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-28.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}
