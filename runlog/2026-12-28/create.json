@@ -69,6 +69,44 @@
      "path": "runlog/2026-12-28/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-28T16:27:44-05:00",
+   "finished_at": "2026-12-28T16:48:14-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built one Reel, S383 (two sisters: does holding the cash make you save less?). It passed Gates 2 and 3 (67.2 / 68.0) and every blind guess was wrong, but the fresh check failed it twice on accuracy and preferred the couples Reel's payoff both times, so it was dropped, not queued. Video sent to Srini as a file.",
+   "outputs": [
+    {
+     "label": "Card",
+     "path": "hypotheses/2026-12-28.md"
+    },
+    {
+     "label": "Script",
+     "path": "research/gate-tests/2026-12-28-s383-h.txt"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-28-s383-gate3-r2.json"
+    },
+    {
+     "label": "Fresh checks",
+     "path": "research/gate-tests/2026-12-28-s383-fresh-check.json"
+    },
+    {
+     "label": "Payoff comparison",
+     "path": "research/gate-tests/2026-12-28-s383-s10-h.json"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/S383AskMeFriday.tsx"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-create-p3.json"
+    }
+   ]
   }
  ]
 }

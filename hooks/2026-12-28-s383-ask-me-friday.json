@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-28-s383-ask-me-friday",
+ "study": "S383",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "note": "Study Reel, study-bank S383 (Spantig 2021). Two sisters; holding the cash vs deciding first: same savings. Sisters and the bet are an illustrative example.",
+ "scenes": [
+  {
+   "text": "[quick pace] [worried] \"Once cash is in my hand, it's gone.\" Her sister: \"Then decide before you get it.\""
+  },
+  {
+   "text": "[quick pace] So who saves more? The sister holding the cash, or the one who hasn't seen it yet? \"Twenty bucks says you do.\""
+  },
+  {
+   "text": "[quick pace] Three hundred women got paid for a study. Half chose with cash in hand, half before. Both saved the same."
+  },
+  {
+   "text": "[quick pace] \"You owe me twenty.\" \"Fine. Then ask me Friday, cash in hand.\" \"Ask what?\" \"How much I'm saving.\" Send this to the sister who'd ask."
+  }
+ ],
+ "max_gap": 0.4,
+ "format": "remotion",
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.88
+ }
+}

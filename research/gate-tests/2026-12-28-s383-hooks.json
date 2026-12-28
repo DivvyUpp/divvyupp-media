@@ -1,0 +1,94 @@
+{
+ "high": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I actually save more if I decided how much to keep before payday?",
+    "about_at_2s": "Two sisters testing whether deciding what to save before you get paid makes a difference.",
+    "send_to": "My younger brother, who's always saying he'll save whatever's left at the end of the month."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why does it matter that one of them hasn't seen the cash?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "What does she blame the cash for?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Asking who, for what?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Is this just about physical cash, or does it happen when I see my checking balance too?",
+    "about_at_2s": "A $20 bet between sisters about whether having cash in hand makes it harder to save.",
+    "send_to": "nobody"
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "How much more does the sister who decides ahead of payday end up keeping?",
+    "about_at_2s": "Same paycheck, different timing: one sister decides what to do with the money before it arrives, the other after.",
+    "send_to": "My spouse, because we keep waiting until the end of the month to move money into savings."
+   }
+  ]
+ },
+ "parent": {
+  "lines": [
+   {
+    "n": 1,
+    "verdict": "STOP",
+    "question": "Would I actually save more if I set some aside before I had the money in my hand?",
+    "about_at_2s": "Two sisters testing whether deciding what to save ahead of time keeps you from spending it.",
+    "send_to": "My spouse, who sits down with me to figure out which bills come out of each paycheck."
+   },
+   {
+    "n": 2,
+    "verdict": "SCROLL",
+    "question": "Why hasn't the other sister gotten her cash yet?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 3,
+    "verdict": "SCROLL",
+    "question": "What does she owe twenty bucks for?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 4,
+    "verdict": "SCROLL",
+    "question": "Asking who for what?",
+    "about_at_2s": "",
+    "send_to": ""
+   },
+   {
+    "n": 5,
+    "verdict": "STOP",
+    "question": "Does having the cash in your hand really make it harder to save?",
+    "about_at_2s": "Two sisters bet twenty bucks on whether holding cash makes you save less.",
+    "send_to": "My sister, who jokes that the cash in her wallet is already spent."
+   },
+   {
+    "n": 6,
+    "verdict": "STOP",
+    "question": "How much more does the one who plans ahead end up keeping?",
+    "about_at_2s": "A payday comparison: one sister makes her money plan before she gets paid, the other after.",
+    "send_to": "My spouse, especially on a Friday when daycare and the grocery run both come out of that check."
+   }
+  ]
+ }
+}

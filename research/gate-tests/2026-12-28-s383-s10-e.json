@@ -1,0 +1,130 @@
+[
+ {
+  "pick": 2,
+  "to": "my sister",
+  "message": "Seriously, ask me Friday how much I’m putting away.",
+  "why": "The ending gives me an actual reason to send it: I’m asking my sister to check in, not just forwarding money advice. The twenty-dollar callback makes it funny instead of preachy.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. Don’t let me dodge it.",
+  "why": "“Ask me Friday” sounds like something I’d actually text my sister. Sending the joint-account video would feel like dropping a hint about our finances.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving. Don’t let me dodge it.",
+  "why": "The ending gives us a joke and a specific reason to text on Friday. The joint-account tip is practical, but sending it to my partner would feel like hinting at a serious money talk.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving. Don’t let me dodge it.",
+  "why": "The ending gives me an actual reason to send it: I’m asking my sister to do something she’d enjoy doing anyway. The joint-account ending feels more like dropping a money conversation in my partner’s inbox.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me on payday how much I'm putting away.",
+  "why": "The lost bet made me laugh, but the Friday callback is what makes it worth sending. It gives my sister something specific to ask me instead of just passing along money advice.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. Seriously.",
+  "why": "The ending gives me an actual reason to send it: I’m asking my sister to check in, not just forwarding money advice.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m putting away.",
+  "why": "The ending turns the lost bet into a joke and gives us a reason to talk Friday. It feels like asking for a nudge, not sending a lecture.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I'm saving. I mean it this time.",
+  "why": "“Ask me Friday” sounds like something I’d actually text my sister. Sending the joint-account video to my partner would feel like dropping a hint instead of starting a conversation.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m putting aside.",
+  "why": "The ending gives us something specific to do without pretending there’s a savings hack. It feels like an inside joke and a real check-in, not unsolicited money advice.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. Seriously.",
+  "why": "The ending gives me a specific reason to send it: I’m asking my sister to check in, not just forwarding money advice.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m putting away. Don’t let me get away with ‘whatever’s left.’",
+  "why": "The ending gives us a specific thing to do together without pretending the study proved that deciding early makes you save more.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving. Don’t let me dodge it.",
+  "why": "The ending gives me a real reason to send it: I’m asking my sister to check in, not just forwarding money advice. Video 2 would feel like I was hinting that we need to change our bank accounts.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m putting away. I’ll ask you too.",
+  "why": "The twenty-dollar callback makes me laugh, and the Friday question gives me an easy reason to send it. Video 1’s ending would feel like I was hinting at a serious money talk.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "my sister",
+  "message": "Ask me Friday how much I’m saving. Don’t let me get away with ‘we’ll see.’",
+  "why": "“Ask me Friday” gives my sister something specific to do and makes the send feel like an inside joke. “Send this to your partner” could come across as a hint that I want to change our finances.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Ask me Friday how much I'm putting away. Don't let me get away with 'whatever's left.'",
+  "why": "The ending gives my sister something specific to ask me. That feels more natural to send than a video that might sound like I'm hinting we should change how we split the bills.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I'm saving. For real.",
+  "why": "The ending turns the joke into a specific favor I’d actually ask my sister for. Sending Video 2 to my partner would feel like hinting that we need to change our finances.",
+  "order": "mine_first",
+  "mine": true
+ }
+]

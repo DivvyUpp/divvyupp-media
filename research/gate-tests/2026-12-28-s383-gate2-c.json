@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 68.6,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol, I’m Ana. Ask me Friday how much I’m saving."
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol, ask me how much I’m saving on Friday. I might actually do it if you ask."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Lol, I’m Ana. Ask me Friday how much I’m saving."
+  },
+  {
+   "to": "my sister",
+   "message": "Lol, ask me how much I’m saving on Friday. I might actually do it if you ask."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "tell_someone"
+ ],
+ "instruction": 1.0
+}

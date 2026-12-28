@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 67.2,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol you’d collect the $20 AND ask me on Friday."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Okay, ask me Friday how much I'm saving. No $20 bet though 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Lol you’d collect the $20 AND ask me on Friday."
+  },
+  {
+   "to": "my sister",
+   "message": "Okay, ask me Friday how much I'm saving. No $20 bet though 😂"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S383-F",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People set aside more money when they decided how much to save before receiving it than when they decided with the cash already in hand.",
+  "suggestion": "Pick a savings amount before payday and set up an automatic transfer so it goes into savings as soon as you're paid.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-F",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer for the day you get paid.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-F",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? Ana: \"Twenty bucks says it's the cash.\"",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Pick an amount to save before payday and set up an automatic transfer so it goes into savings as soon as you get paid.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-F",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? Ana: \"Twenty bucks says it's the cash.\"",
+  "guess": "People saved more when they decided how much to save before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Set up an automatic payday transfer so part of your paycheck goes into savings before you can spend it.",
+  "confidence": "medium"
+ }
+]

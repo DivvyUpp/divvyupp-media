@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S383-H",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" Her sister: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Before your next payday, pick an amount to save and set up an automatic transfer for payday.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-H",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" Her sister: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer so it goes into savings before you can spend it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-H",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" Her sister: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? \"Twenty bucks says you do.\"",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Pick an amount to save before your next payday, and set up an automatic transfer so it goes straight into savings.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-H",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" Her sister: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? \"Twenty bucks says you do.\"",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Pick an amount to save before your next payday, and set up an automatic transfer so it goes straight into savings.",
+  "confidence": "medium"
+ }
+]

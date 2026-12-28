@@ -1,0 +1,66 @@
+[
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "What do you think about a joint account just for shared bills? We’d still keep our own accounts.",
+  "why": "The ending gives us one concrete thing to talk about without asking us to merge all our money.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m putting aside. Seriously.",
+  "why": "The $20 callback makes the ending funny, and the Friday check-in gives me a real reason to send it.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "What do you think about trying a joint account just for bills?",
+  "why": "The ending gives me a specific, low-pressure idea to bring up. The second video's Friday check-in is sweet, but it doesn't feel like it follows from the study's result.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "What do you think about one shared account just for bills? We could keep everything else separate.",
+  "why": "The ending gives me a specific, low-pressure idea to bring up without having to buy the claim that a joint account will make us happier.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "What do you think about trying one joint account just for bills and keeping everything else separate?",
+  "why": "The ending gives us something specific to talk about without making it a whole merge-our-finances conversation. Video 2’s $20 joke is fun, but the Friday check-in doesn’t follow from the study.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m putting aside. I’ll ask you too.",
+  "why": "The ending gives us a specific question to ask each other on payday. That feels more natural to send than a nudge to open a joint account.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "my partner",
+  "message": "Want to try a shared account just for bills and keep everything else separate?",
+  "why": "The ending gives me a specific, low-pressure way to start a money conversation. The second ending asks for a Friday check-in, but the study result doesn’t tell me whether that would help.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving. Don’t let me dodge it.",
+  "why": "The $20 callback made me laugh, and the Friday question gives my sister a reason to text me back. The joint-account ending feels more like advice I’d give in a conversation than a clip I’d send.",
+  "order": "mine_first",
+  "mine": true
+ }
+]

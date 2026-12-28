@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 60.0,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol this is us. Ask me how much I’m saving on Friday 😂"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol this is us. Ask me how much I’m saving on Friday."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 68.0,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Lol this is us. Ask me how much I’m saving on Friday 😂"
+  },
+  {
+   "to": "my sister",
+   "message": "Lol this is us. Ask me how much I’m saving on Friday."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "story"
+ ],
+ "instruction": 1.0
+}

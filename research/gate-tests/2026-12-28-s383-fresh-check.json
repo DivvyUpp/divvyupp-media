@@ -1,0 +1,19 @@
+[
+ {
+  "round": 1,
+  "verdict": "FAIL",
+  "must_fix": [
+   "'It's not the cash' overclaims: the study tested saving, not spending"
+  ],
+  "payoff_pick": "S10",
+  "frame0_guess": "the one who hasn't seen it saves more (high): wrong, so the guess test passes"
+ },
+ {
+  "round": 2,
+  "verdict": "FAIL",
+  "must_fix": [
+   "'hasn't seen it yet' is wrong: the bills were shown to everyone before the interviews (paper sec. 2.4); say 'hasn't been paid yet'"
+  ],
+  "payoff_pick": "S10"
+ }
+]

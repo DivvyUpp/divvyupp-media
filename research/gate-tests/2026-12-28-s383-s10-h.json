@@ -1,0 +1,130 @@
+[
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving. I know you’ll actually ask.",
+  "why": "The ending gives us a joke and a concrete follow-up. Video 1’s ending would feel more like dropping a joint-account proposal into my partner’s texts.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My partner",
+  "message": "What do you think about a shared account just for bills? We'd keep the rest separate.",
+  "why": "The ending gives me a concrete idea worth sending, without asking us to merge all our money.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving.",
+  "why": "The $20 callback made me laugh, and the last line gives my sister a real reason to text me back.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My partner",
+  "message": "Would you be up for trying one shared account just for rent and groceries? We could keep everything else separate.",
+  "why": "It gives me a concrete, low-pressure conversation starter. I don't have to buy the idea that a joint account makes couples happier to think splitting bills could be simpler.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving.",
+  "why": "The ending gives us a joke and a real reason to check in. Sending it feels less like handing someone unsolicited money advice.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "What do you think about trying one shared account just for bills and keeping everything else separate?",
+  "why": "The ending gives me a specific, low-pressure conversation starter without asking us to combine all our money.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving.",
+  "why": "The ending turns the joke into a specific favor I’d actually ask my sister for. The joint-account ending feels more like sending my partner unsolicited advice.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My partner",
+  "message": "What do you think about one joint account just for rent and groceries? We could keep everything else separate.",
+  "why": "It gives me a specific, low-pressure conversation to start. Video 1 ends with a cute callback, but I'd be less likely to send it just to ask someone to check up on my savings.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "You’d actually ask me on Friday. And then ask for the twenty.",
+  "why": "The bet pays off with a joke, and the ending gives my sister something to tease me about instead of making me sound like I’m sending her homework.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "What would you think about one shared account just for bills? We could keep everything else separate.",
+  "why": "Even if I’m not sold on the happiness claim, the ending gives us a specific idea to talk about without making it a whole merge-our-finances conversation.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "Would you be up for one shared account just for bills? We could keep everything else separate.",
+  "why": "The ending gives me something specific to bring up without asking us to merge all our money. The second has a fun callback, but I’d be less likely to send it just to ask for a Friday check-in.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I'm saving 😂",
+  "why": "The Friday callback makes it feel like an inside joke, not unsolicited money advice.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "my sister",
+  "message": "Ask me Friday how much I’m saving. No $20 bet this time.",
+  "why": "The ending gives us a joke and a specific question to ask. Sending it feels less like telling someone what to do with their money.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. Don’t let me change the subject.",
+  "why": "The ending turns the joke into a small favor I’d actually ask my sister for. Sending the joint-account video would feel like hinting at a bigger money conversation.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "What do you think about a joint account just for rent and groceries? We'd keep everything else separate.",
+  "why": "The ending gives me a concrete idea to bring up without making it a whole conversation about merging our finances.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "What do you think about one joint account just for rent and groceries? We'd keep everything else separate.",
+  "why": "The ending gives me a specific idea to float without making it a big conversation about merging all our money.",
+  "order": "mine_first",
+  "mine": false
+ }
+]

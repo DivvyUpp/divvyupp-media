@@ -1,0 +1,277 @@
+{
+ "couple": {
+  "understood_at_2s": "I hear someone describe a familiar payday problem: once the money is in reach, it disappears. No timestamps or still frames were supplied, so the seconds below are estimates from the script.",
+  "changed_by_5s": "Bea offers a counterclaim: decide what to save before the money arrives. Now I want to know whether deciding early actually helps.",
+  "scroll_away_second": "13s (estimated), at \u201cIn a study, three hundred women in the Philippines\u2026\u201d The sisters just placed a bet, but the story cuts away before either one does anything with her money.",
+  "question_waiting_on": "Will Bea save more because she decides before payday, or does having the cash in hand make no difference?",
+  "payoff_answered": "Partial, 3/5. \u201cThey saved the same. Forty-two percent\u201d gives me a surprising answer about holding cash, but the setup made me want an answer about deciding in advance. The script never shows that the study tested that.",
+  "unexplained_premises": "What did \u201cHalf didn\u2019t\u201d do before making the savings decision, and did either group make a plan in advance? What is the 42% a percentage of? Ana bets on Bea, but the result is a tie; \u201cYou owe me twenty\u201d never explains who won or why. We also never see what Ana actually saves on Friday.",
+  "spine": {
+   "commit": "About 2s: \u201cOnce cash is in my hand, it\u2019s gone\u201d gets a recognition nod; the explicit invitation to pick a sister arrives after 3s.",
+   "tension": "About 11s: \u201cAna bets twenty bucks on Bea\u201d gives the guess a stake, but that stake stops building when the story switches to the study.",
+   "reveal": "About 21s: \u201cThey saved the same. Forty-two percent\u201d states a counterintuitive tie; the supplied script doesn\u2019t show it.",
+   "mirror": "About 26s: \u201cAsk me Friday: how much am I saving?\u201d gives me a question to use on payday, but leaves the amount and the action open."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "\u201cOnce cash is in my hand, it\u2019s gone\u201d names the payday version of the argument we keep having: how did the money disappear when we earn enough?"
+   },
+   "scroll_stopping": {
+    "pts": 3,
+    "evidence": "\u201cOnce cash is in my hand, it\u2019s gone\u201d sounds familiar enough for a pause, but it doesn\u2019t give me a surprise or a choice in the first two seconds."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "\u201cAna bets twenty bucks on Bea\u201d makes me want to see who wins, but \u201cIn a study\u2026\u201d interrupts the sisters\u2019 story right when I expect to see their choices."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "\u201cThey saved the same. Forty-two percent\u201d rewards my guess about holding cash, but it doesn\u2019t settle Bea\u2019s opening advice to \u201cdecide before you get it.\u201d"
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "\u201cAsk me Friday: how much am I saving?\u201d is a prompt I could put in a reminder, but there\u2019s no reason to reopen the Reel once I\u2019ve heard it."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "\u201cSend this to the sister who\u2019d ask you\u201d names a recipient, but forwarding \u201chow much am I saving?\u201d to my spouse would feel like asking for a money check-in without saying so."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "\u201cThey saved the same\u201d overturns the opening assumption that physically holding cash makes it harder to save."
+   },
+   "visual_experience": {
+    "pts": 0,
+    "evidence": "At \u201cThey saved the same. Forty-two percent,\u201d I have the spoken result but no supplied frame that lets me discover or compare the outcomes visually."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild confusion about the twenty bucks, followed by a flicker of recognition at the Friday question.",
+  "sender_look": "If I sent it to my spouse, I\u2019d look like I was hinting that we need another payday conversation, not sharing a tool that would make it easier.",
+  "total": 55.0
+ },
+ "high": {
+  "understood_at_2s": "My first impression is that someone spends cash as soon as she gets it. At $180K in my early 40s, I worry about how little I've saved, but cash in hand isn't how I experience that problem. No timestamps or still frames were supplied, so the seconds below are estimates from the script.",
+  "changed_by_5s": "It looks like Ana has a recurring Friday habit. I still don't know what I'm supposed to guess or why this Friday matters.",
+  "scroll_away_second": "About 2s. 'Once cash is in my hand' sounds like the setup to a familiar budgeting tip, not a reason to stop.",
+  "question_waiting_on": "If I stay long enough to hear the bet: Does deciding before you get paid actually make you save more than deciding with the money already in hand?",
+  "payoff_answered": "Weak. 'They saved the same. Forty-two percent.' answers who saved more in the study, but the script never shows that one group decided before receiving the cash, which is the advice I thought the bet was testing.",
+  "unexplained_premises": "What exactly did each group decide, and when? Did 42% mean the share of cash saved or the share of participants who saved? Why does Ana owe Bea $20 if Ana bet on Bea and neither side won? We never see Ana choose an amount or find out what happens on Friday.",
+  "spine": {
+   "commit": "Missing in the first 3s. The first explicit invitation to pick a side is around 9s: 'So who saves more?'",
+   "tension": "Around 16s: 'Ana bets twenty bucks on Bea.' There's a stake, but it doesn't build, and the script never establishes what a tie would cost.",
+   "reveal": "Around 29s: 'They saved the same. Forty-two percent.' The tie is a genuine surprise, but it's stated in the script; there's no supplied frame showing how the viewer discovers it.",
+   "mirror": "Around 35s: 'But ask me Friday: how much am I saving?' I can borrow the question, but the Reel leaves the check for Friday and doesn't get me to name my own number tonight."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "'But ask me Friday: how much am I saving?' addresses the gap between earning and saving, even though the cash-in-hand setup doesn't sound like my payday."
+   },
+   "scroll_stopping": {
+    "pts": 1,
+    "evidence": "'Once cash is in my hand, it's gone' sounds like a familiar overspending confession rather than a question I need answered."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "'So who saves more?' gives me a concrete reason to wait for the result, but it comes after I'd have scrolled."
+   },
+   "payoff": {
+    "pts": 2,
+    "evidence": "'They saved the same. Forty-two percent.' gives me a surprising result without showing whether the study tested Bea's advice to decide in advance."
+   },
+   "saveability": {
+    "pts": 1,
+    "evidence": "'Ask me Friday: how much am I saving?' is a reminder I could set now, not something I'd reopen the Reel to use."
+   },
+   "shareability": {
+    "pts": 1,
+    "evidence": "'Send this to the sister who'd ask you' names a recipient but gives me little to send her besides a request to keep me accountable."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "'They saved the same' is a fresher turn than the expected lesson that the sister who plans ahead wins."
+   },
+   "visual_experience": {
+    "pts": 0,
+    "evidence": "'They saved the same. Forty-two percent.' is supplied as dialogue, with no frame available to judge whether the visuals help me discover the tie."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly puzzled, not sad: I'm still wondering why a tie costs Ana twenty bucks when the Reel asks me to send it.",
+  "sender_look": "It would mostly make me look like I'm admitting I don't save enough and asking my sister to check up on me, not like I'm giving her something useful.",
+  "total": 34.0
+ },
+ "single": {
+  "understood_at_2s": "I hear the start of a familiar confession: cash in hand is cash I'm about to spend. I don't yet know why this is worth stopping for.",
+  "changed_by_5s": "I know this is Ana's Friday pattern, but the sisters' disagreement hasn't turned into a question I can answer yet.",
+  "scroll_away_second": "20s (estimated from the script). Once the bet gives way to the study setup, I'd swipe rather than wait for the result.",
+  "question_waiting_on": "Does the person who hasn't held the cash yet save more, or is Bea's advice less useful than it sounds?",
+  "payoff_answered": "Yes, narrowly: the study groups tied at 42%, which surprised me. But the result answers whether holding cash first mattered when there was a saving bonus, not whether making a plan before payday helps Ana save.",
+  "unexplained_premises": "Why does Ana owe Bea $20 if the groups tied and Ana bet on Bea? The tie rule is never explained. The script also doesn't say what the 42% measures or finish Ana's story by showing what she actually saves on Friday.",
+  "spine": {
+   "commit": "2s (estimated), weak: \u201cOnce cash is in my hand, it's gone\u201d gets a small \u201cthat's me,\u201d but the invitation to pick a winner comes after the first three seconds.",
+   "tension": "18s (estimated): \u201cAna bets twenty bucks on Bea\u201d gives the prediction a cost, but the stake doesn't build once the study starts.",
+   "reveal": "31s (estimated): \u201cThey saved the same. Forty-two percent.\u201d The tie is unexpected, but the script announces it; no supplied frame shows me discovering it.",
+   "mirror": "36s (estimated): \u201cBut ask me Friday: how much am I saving?\u201d gives me a question to ask myself on payday."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "\u201cThat's Ana, every Friday\u201d names the payday frustration I recognize, but nothing connects it to having little left after the bills."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "\u201cOnce cash is in my hand, it's gone\u201d sounds like a familiar complaint, not yet a choice or surprise I'd stop for."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "\u201cSo who saves more?\u201d gives me a real prediction to test, but it arrives after the opening exchange and then asks me to sit through the study setup."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "\u201cThey saved the same. Forty-two percent\u201d gives me a surprising tie, but \u201cYou owe me twenty\u201d leaves the bet's ending unexplained."
+   },
+   "saveability": {
+    "pts": 1,
+    "evidence": "\u201cAsk me Friday: how much am I saving?\u201d is a useful reminder, but there's no check or method I'd reopen the Reel to use."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "\u201cSend this to the sister who'd ask you\u201d names a recipient, but my natural DM would be asking her to keep tabs on me rather than sending her something useful."
+   },
+   "originality": {
+    "pts": 4,
+    "evidence": "\u201cHalf held it first. Half didn't. They saved the same\u201d gives me a less predictable answer than the usual advice to set money aside before I can spend it."
+   },
+   "visual_experience": {
+    "pts": 0,
+    "evidence": "At \u201cThey saved the same. Forty-two percent,\u201d the supplied script gives me the spoken result but no still frame to judge whether the visuals help me discover it."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "A little sheepish in the last three seconds: I'm thinking about needing a Friday reminder, not excited to share the result.",
+  "sender_look": "Sending it would mostly say, \u201cI need you to check whether I saved anything this Friday,\u201d which exposes my situation more than it makes me look helpful.",
+  "total": 48.0
+ },
+ "parent": {
+  "understood_at_2s": "I hear the start of a familiar complaint: once the cash is in my hand, it\u2019s as good as spent. I don\u2019t yet know what I\u2019m being asked to find out.",
+  "changed_by_5s": "Ana says this happens every Friday, and her sister is entering the story. That makes it a payday habit, but I\u2019m not yet choosing a side. All seconds are estimates because the supplied script has no timestamps or still frames.",
+  "scroll_away_second": "About 16 seconds, at \u201cIn a study, three hundred women in the Philippines\u2026\u201d: I wanted to see which sister was right, and now I\u2019m listening to study setup instead of seeing what happens on Friday.",
+  "question_waiting_on": "Does deciding how much to save before payday actually leave you with more money saved than deciding once you have the cash?",
+  "payoff_answered": "Narrowly, yes: the script says both groups saved the same amount under the study\u2019s conditions. The tie surprised me, but I only hear the result; I don\u2019t see it, and I never find out what Ana actually saves.",
+  "unexplained_premises": "The script never says when the second group got to handle the cash relative to the savings decision, what the 42% is a percentage of, or why Ana owes $20 on a tie. Ana\u2019s own payday story ends before we see what she sets aside.",
+  "spine": {
+   "commit": "Missing in the first 3 seconds: the opening may get a nod, but the explicit choice, \u201cSo who saves more?\u201d, arrives around 8 seconds.",
+   "tension": "About 14 seconds: \u201cAna bets twenty bucks on Bea\u201d puts money on the guess, but the stakes don\u2019t build after that.",
+   "reveal": "About 25 seconds: \u201cThey saved the same. Forty-two percent.\u201d It\u2019s a surprising tie, stated rather than shown in the supplied material.",
+   "mirror": "About 30 seconds: \u201cBut ask me Friday: how much am I saving?\u201d gives me a question I could answer about my own next payday."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 4,
+    "evidence": "\u201cBut ask me Friday: how much am I saving?\u201d is a real question when I\u2019m dividing one paycheck between childcare, bills, and savings."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "\u201cOnce cash is in my hand, it\u2019s gone\u201d sounds familiar, but the first two seconds give me no surprise or choice to make."
+   },
+   "retention": {
+    "pts": 3,
+    "evidence": "\u201cSo who saves more?\u201d gives me a guess to test, but \u201cIn a study, three hundred women in the Philippines\u2026\u201d shifts away from the sisters just as I expect to see their choices play out."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "\u201cThey saved the same. Forty-two percent\u201d answers the bet with a surprising tie, but the percentage has no stated denominator and \u201cYou owe me twenty\u201d leaves the bet\u2019s outcome unexplained."
+   },
+   "saveability": {
+    "pts": 1,
+    "evidence": "\u201cAsk me Friday: how much am I saving?\u201d is a useful reminder, but there\u2019s no method or reference I\u2019d reopen the Reel for."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "\u201cSend this to the sister who\u2019d ask you\u201d names a recipient, but I\u2019d rather text her the Friday question directly than make her watch the study setup."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "\u201cThen decide before you get it\u201d followed by \u201cThey saved the same\u201d upends a familiar piece of payday advice."
+   },
+   "visual_experience": {
+    "pts": 0,
+    "evidence": "\u201cThey saved the same. Forty-two percent\u201d is the reveal line, but no frame is supplied to show how I\u2019d discover the tie visually."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mild frustration: in the last three seconds I\u2019m being told to send it, and I still want to know what Ana actually puts aside on Friday.",
+  "sender_look": "Sending it would mostly say I want my sister to hold me accountable for saving, not that I found something especially useful for her.",
+  "total": 50.0
+ },
+ "early": {
+  "understood_at_2s": "I hear the start of a familiar confession: if I have cash on me, I spend it. Nothing yet makes me think this is about my next direct deposit. All seconds are estimates from the script; no timed frames were supplied.",
+  "changed_by_5s": "I know this is Ana's Friday habit, not a one-off. I still don't know what it costs her or what I'm supposed to guess.",
+  "scroll_away_second": "11s (estimated), at 'So who saves more?' I'd guess the sister who decides ahead and keep scrolling because I haven't been given a reason to doubt that answer.",
+  "question_waiting_on": "Does getting the cash before making the choice actually change how much someone saves?",
+  "payoff_answered": "Partly. The tie at 42% beats my guess, but it's reported rather than shown, and the study as described tests when people hold cash, not whether they decide how much to save before payday.",
+  "unexplained_premises": "The script never explains why a tie means Ana owes Bea twenty dollars, what the 42% is a percentage of, or whether Ana actually picks an amount and saves it the next Friday.",
+  "spine": {
+   "commit": "Missing in the first 3s for me. The first explicit choice is at about 11s: 'So who saves more?'",
+   "tension": "About 17s: 'Ana bets twenty bucks on Bea.' That's a stake, but it doesn't build.",
+   "reveal": "About 28s: 'They saved the same. Forty-two percent.' The tie is unexpected, but the supplied script only tells me the result.",
+   "mirror": "About 34s: 'But ask me Friday: how much am I saving?' I can ask that about my next payday, though the Reel leaves the check implicit."
+  },
+  "scores": {
+   "audience_relevance": {
+    "pts": 3,
+    "evidence": "'But ask me Friday: how much am I saving?' gets at whether I actually set aside part of my paycheck, even though the opening frames the problem as spending physical cash."
+   },
+   "scroll_stopping": {
+    "pts": 2,
+    "evidence": "'Once cash is in my hand, it's gone' sounds like a familiar spending confession, not a reason to stop within two seconds."
+   },
+   "retention": {
+    "pts": 2,
+    "evidence": "'So who saves more?' opens a question, but 'Then decide before you get it' has already handed me an obvious answer without giving me a reason to doubt it."
+   },
+   "payoff": {
+    "pts": 3,
+    "evidence": "'They saved the same. Forty-two percent' overturns my guess, but 'You owe me twenty' treats a tie as a lost bet without explaining why."
+   },
+   "saveability": {
+    "pts": 2,
+    "evidence": "'How much am I saving?' is a useful payday prompt, but I'd set a reminder rather than save the Reel to find that one question again."
+   },
+   "shareability": {
+    "pts": 2,
+    "evidence": "'Send this to the sister who'd ask you' names a recipient, but it gives me no better reason to send the clip than to text her and ask for a Friday check-in."
+   },
+   "originality": {
+    "pts": 3,
+    "evidence": "'Half held it first. Half didn't. They saved the same' gives the familiar save-before-you-spend setup a result I didn't expect."
+   },
+   "visual_experience": {
+    "pts": 0,
+    "evidence": "No still frame was supplied for 'They saved the same. Forty-two percent,' so I can't credit the visuals with helping me discover the tie."
+   }
+  },
+  "dm": {
+   "to": "nobody",
+   "message": "nobody"
+  },
+  "end_emotion": "Mildly amused by the sisters, not sad or motivated enough to act.",
+  "sender_look": "Sending it would mostly say I want my sister to keep me accountable for saving, not that I've found something especially useful for her.",
+  "total": 46.0
+ }
+}

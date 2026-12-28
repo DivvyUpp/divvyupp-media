@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S383-C",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the money, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Pick an amount to save before payday and set up an automatic transfer so it’s saved before you can spend it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-C",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the money, or the one who hasn't seen it yet?",
+  "guess": "The study likely found that people saved more when they decided how much to set aside before receiving the money than when they decided with cash already in hand.",
+  "suggestion": "Pick an amount to save before payday, and set up an automatic transfer so it goes straight into savings when you get paid.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-C",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\"",
+  "guess": "People were more likely to save when they decided how much to set aside before getting paid.",
+  "suggestion": "Before payday, pick an amount to save and schedule an automatic transfer for the day your pay arrives.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-C",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\"",
+  "guess": "People saved more when they committed to setting money aside before they received it, rather than deciding once it was in their hands.",
+  "suggestion": "Before your next payday, pick an amount to save and schedule an automatic transfer for payday.",
+  "confidence": "medium"
+ }
+]

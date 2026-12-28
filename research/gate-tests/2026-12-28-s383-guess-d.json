@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S383-D",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with cash in hand.",
+  "suggestion": "Before payday, pick an amount to save and set up an automatic transfer for the day you get paid.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-D",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet?",
+  "guess": "People saved more when they decided how much to set aside before receiving the money than when they decided with the cash in hand.",
+  "suggestion": "Before payday, pick an amount to save and schedule an automatic transfer for when you get paid.",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-D",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? Ana bets twenty bucks on Bea.",
+  "guess": "People set aside more money when they decided how much to save before receiving it than when they decided with the cash already in hand.",
+  "suggestion": "Pick an amount to save before payday, then set up an automatic transfer for when your paycheck lands.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383-D",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Once cash is in my hand, it's gone.\" That's Ana, every Friday. Her sister Bea: \"Then decide before you get it.\" So who saves more? The sister holding the cash, or the one who hasn't seen it yet? Ana bets twenty bucks on Bea.",
+  "guess": "People set aside more money when they decided how much to save before receiving it than when they made the same decision with cash in hand.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer so you don't have to make the decision once the money arrives.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. Seriously.",
+  "why": "The $20 callback made me laugh, and the ending gives me an easy way to ask my sister to check in without sending her a lecture.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. I’m serious 😂",
+  "why": "The Friday callback gives me an actual text to send. The joint-account ending is useful, but sending it would feel like bringing up a money decision by dropping a video in my partner’s inbox.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I’m saving.",
+  "why": "The bet pays off with a joke, and the last line gives me a reason to send it. I’m asking for a check-in, not telling her how to handle her money.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My partner",
+  "message": "Would you be up for one shared account just for bills? We could keep everything else separate.",
+  "why": "The ending gives us a concrete idea to talk about without asking us to merge all our money. I’d send it as a conversation starter, not as proof it’ll make us happier.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Will you ask me Friday how much I'm saving?",
+  "why": "The Friday callback gives me a reason to send it: I'm asking my sister to check in, not forwarding money advice she didn't ask for.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 1,
+  "to": "My sister",
+  "message": "Ask me Friday how much I’m saving. I’m serious 😂",
+  "why": "The ending turns the joke into a small favor I’d actually ask my sister for. Sending Video 2 would feel like hinting that I want to change how we handle money.",
+  "order": "mine_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My sister",
+  "message": "Okay, ask me Friday how much I actually saved.",
+  "why": "The ending turns the lost bet into a joke and gives me a real reason to send it: I know she'd actually ask.",
+  "order": "s10_first",
+  "mine": true
+ },
+ {
+  "pick": 2,
+  "to": "My partner",
+  "message": "Would it make things easier if we had one account just for shared bills and kept the rest separate?",
+  "why": "The ending gives me a specific idea to bring up without making it sound like we need to combine all our money.",
+  "order": "mine_first",
+  "mine": false
+ }
+]
