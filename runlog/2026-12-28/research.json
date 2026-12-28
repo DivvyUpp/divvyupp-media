@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-28/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-28T16:27:44-05:00",
+   "finished_at": "2026-12-28T16:42:13-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 4 studies on what people blame for not saving. S383 (holding the cash didn't make 300 women in the Philippines save less) passed Gate 1, 0 of 5 blind reads right, paper read. S384, S385 and S386 were guessed. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-28-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-28-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-28-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }

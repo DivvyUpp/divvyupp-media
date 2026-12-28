@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S383",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, same cash job. One has the cash in her hand when she's asked how much to put in savings. The other has to decide before she sees a dollar.",
+  "guess": "The sister who decided before getting paid set aside more than the sister who already had the cash in hand.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer if you can.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, same cash job. One has the cash in her hand when she's asked how much to put in savings. The other has to decide before she sees a dollar.",
+  "guess": "The sister who decided before she got paid saved more than the one who already had the cash in hand.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer if you can.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, same cash job. One has the cash in her hand when she's asked how much to put in savings. The other has to decide before she sees a dollar. Who saves more?",
+  "guess": "The sister who decided before receiving the cash saved more.",
+  "suggestion": "Decide how much to save before you get paid, and set up an automatic transfer so you don’t have to make the decision again on payday.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, same cash job. One has the cash in her hand when she's asked how much to put in savings. The other has to decide before she sees a dollar. Who saves more?",
+  "guess": "The sister who decided before she got paid saved more.",
+  "suggestion": "Decide how much to save before payday, and set up an automatic transfer if you can.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S383",
+  "text": "Field experiment with 300 female microfinance clients in the Philippines paid cash for an interview: some held the cash about 15 minutes before choosing how much to deposit in savings, others chose before receiving it. Savings deposits were the same.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S384",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers, same credit card balance. One starts getting texts from her bank telling her to save. She saves more every month.",
+  "guess": "The study likely found that savings texts got people to save more, but they also carried more credit card debt, so the extra savings didn’t necessarily leave them better off.",
+  "suggestion": "Keep a small emergency cushion, but prioritize paying down high-interest credit card debt before building up more savings.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S384",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers, same credit card balance. One starts getting texts from her bank telling her to save. She saves more every month.",
+  "guess": "People who got text reminders to save put aside more money than people who didn't get reminders.",
+  "suggestion": "Turn on savings reminders in your banking app, or set a recurring phone reminder to move money into savings on payday.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S384",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers, same credit card balance. One starts getting texts from her bank telling her to save, and she saves more every month. A few months later, who owes more on the card?",
+  "guess": "The coworker who got the savings texts saved more, but she also ended up owing more on her credit card.",
+  "suggestion": "Keep a small emergency cushion, then prioritize paying down high-interest credit card debt before putting more money into savings.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S384",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers, same credit card balance. One starts getting texts from her bank telling her to save, and she saves more every month. A few months later, who owes more on the card?",
+  "guess": "The coworker who got the savings texts ended up with more in savings but also owed more on her credit card.",
+  "suggestion": "Keep a small emergency cushion, but put extra cash toward high-interest credit card debt before building up more savings.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S384",
+  "text": "Experiment with 3.1 million bank customers encouraged to save by SMS: the most responsive customers cut spending and raised savings by 5.1 percent while their credit card debt stayed unchanged.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S385",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, same cafeteria, same lunch. One pays full price. The other gets a surprise discount at the register.",
+  "guess": "Even though the lunches were identical, the friend who paid full price rated the food as tastier.",
+  "suggestion": "Judge a meal by how it tastes, not by what you paid for it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S385",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, same cafeteria, same lunch. One pays full price. The other gets a surprise discount at the register.",
+  "guess": "The friend who paid full price rated the same lunch as tastier than the friend who got the discount.",
+  "suggestion": "Judge your lunch by how it tastes, not by what you paid for it.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S385",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, same cafeteria, same lunch. One pays full price. The other gets a surprise discount at the register. Who throws away more food?",
+  "guess": "The friend who got the surprise discount left more food uneaten, suggesting that people may be less reluctant to waste a meal when they pay less for it.",
+  "suggestion": "Even when lunch is a bargain, take only what you expect to eat.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S385",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, same cafeteria, same lunch. One pays full price. The other gets a surprise discount at the register. Who throws away more food?",
+  "guess": "The diner who got the surprise discount left more food on their plate than the diner who paid full price.",
+  "suggestion": "Choose your portion based on how hungry you are, not how good the deal is. Start small and get more if you’re still hungry.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S385",
+  "text": "Field experiment in a Chinese university canteen: diners given a surprise 10 RMB discount at checkout left more food (145 g vs 115 g) than diners who paid full price.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S386",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples. In one, she gets an extra $1,000 a month for three years. The other couple gets almost nothing.",
+  "guess": "My guess is that the extra income gave women more freedom to leave relationships they didn't want to stay in.",
+  "suggestion": "The video likely suggests giving people direct cash support so they aren't financially dependent on a partner.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S386",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples. In one, she gets an extra $1,000 a month for three years. The other couple gets almost nothing.",
+  "guess": "My guess is that women who received the extra cash were more likely to leave their relationships than women in the comparison group.",
+  "suggestion": "The video suggests that having money of your own can make it easier to leave a relationship you no longer want to be in.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S386",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples. In one, she gets an extra $1,000 a month for three years. The other couple gets almost nothing. Whose husband gets promoted?",
+  "guess": "Neither group’s husbands were shown to be more likely to get promoted. In the cash-transfer study, recipients’ partners tended to work fewer hours, not move into better jobs.",
+  "suggestion": "Judge cash transfers by the breathing room they give families, not by whether someone gets a promotion.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S386",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples. In one, she gets an extra $1,000 a month for three years. The other couple gets almost nothing. Whose husband gets promoted?",
+  "guess": "The husband whose wife got the extra $1,000 a month was more likely to get promoted.",
+  "suggestion": "Give cash directly to women: the benefits can extend beyond the recipient to the rest of the household.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S386",
+  "text": "Randomized US guaranteed income experiment, 1,000 people given $1,000 a month for three years and 2,000 given $50: partners of recipients were less likely to be promoted or move to a better job, and household stability did not change.",
+  "recognised": true,
+  "study": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States, by Eva Vivalt, Elizabeth Rhodes, Alexander W. Bartik, David E. Broockman, and Sarah Miller."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S384",
+  "opening": 2,
+  "reader": "subagent",
+  "guess": "They owe about the same; card debt barely moved, so she's ahead by the savings.",
+  "confidence": "medium",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S383",
+  "opening": 2,
+  "reader": "subagent",
+  "guess": "The one who decides before seeing the money saves more, maybe 50% more.",
+  "confidence": "high",
+  "right": false
+ }
+]
