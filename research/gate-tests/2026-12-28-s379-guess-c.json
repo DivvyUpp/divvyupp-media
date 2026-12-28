@@ -1,0 +1,66 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more?",
+  "guess": "Dan spends more. The study found that people were more likely to spend a windfall when their peers got one too than when they received the same amount alone.",
+  "suggestion": "Decide how much of a bonus to save before you see what everyone else is spending.",
+  "confidence": "low",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more?",
+  "guess": "Dan spends more. The study likely found that people spent more of a surprise bonus when their peers got one too than when they were the only recipient.",
+  "suggestion": "Decide how much of a bonus to save before coworkers’ spending starts to shape what feels normal.",
+  "confidence": "low",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more? It gets decided at lunch.",
+  "guess": "Dan spends more. The study found that people spent more of the same windfall when their peers got one too. At lunch, coworkers talking about what they’ll buy makes spending feel like the norm.",
+  "suggestion": "Decide how much of a surprise bonus you want to save before your coworkers’ spending plans influence yours.",
+  "confidence": "low",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more? It gets decided at lunch.",
+  "guess": "Dan spends more. The study likely found that people were more willing to spend a windfall when their peers got one too: hearing coworkers talk about what they’ll buy makes spending feel like the thing to do.",
+  "suggestion": "Decide how much of a surprise bonus to save before talking spending plans with coworkers.",
+  "confidence": "low",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more?",
+  "guess": "Maya spends more: a windfall only she got feels like free money.",
+  "confidence": "low to medium",
+  "right": false
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379-C",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Same surprise bonus. A thousand bucks. Only Maya got hers. Dan's whole team got theirs. Who spends more? It gets decided at lunch.",
+  "guess": "Dan spends more: the team talks at lunch and spending becomes the norm.",
+  "confidence": "medium",
+  "right": true
+ }
+]

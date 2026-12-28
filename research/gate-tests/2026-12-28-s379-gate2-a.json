@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 54.3,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My work friend",
+    "message": "“You people are expensive” is me every time our chat starts planning lunch."
+   }
+  },
+  {
+   "story": 3,
+   "turn": 2,
+   "reaction": 3,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 2,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my work group chat",
+    "message": "“You people are expensive” is exactly how I feel every time someone asks where we're ordering lunch."
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My work friend",
+   "message": "“You people are expensive” is me every time our chat starts planning lunch."
+  },
+  {
+   "to": "my work group chat",
+   "message": "“You people are expensive” is exactly how I feel every time someone asks where we're ordering lunch."
+  }
+ ],
+ "weakest": [
+  "turn",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

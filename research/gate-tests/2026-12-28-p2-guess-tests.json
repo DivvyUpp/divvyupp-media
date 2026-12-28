@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S379",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same surprise thousand-dollar bonus. Maya is the only one at work who got it. Everyone on Dan's team got one.",
+  "guess": "Maya probably got more of a happiness boost from the same $1,000 because it felt like a special reward. Dan’s bonus felt less special when everyone on his team got one.",
+  "suggestion": "When something good happens, enjoy what it means for you instead of judging it by what everyone else got.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same surprise thousand-dollar bonus. Maya is the only one at work who got it. Everyone on Dan's team got one.",
+  "guess": "Maya was likely happier about the bonus: the same $1,000 felt more rewarding when it set her apart than when everyone got it.",
+  "suggestion": "When something good happens, focus on what it means for you rather than on what everyone else got.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same surprise thousand-dollar bonus. Maya is the only one at work who got it. Everyone on Dan's team got one. Who plans to spend more of it?",
+  "guess": "Maya planned to spend more. The study found that people earmarked more of a surprise bonus for spending when they got it alone than when their coworkers got the same bonus.",
+  "suggestion": "Decide how much to save or spend based on your own budget, not on who else got a bonus.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same surprise thousand-dollar bonus. Maya is the only one at work who got it. Everyone on Dan's team got one. Who plans to spend more of it?",
+  "guess": "Maya planned to spend more. The study found that people were more willing to spend a windfall when they alone received it than when their peers got the same amount.",
+  "suggestion": "Before spending a surprise bonus, decide how much to save or spend based on your own goals, not on who else got one.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S379",
+  "text": "Randomized survey experiment with Italian employees: asked to split a hypothetical 1,000 euro employer bonus, people planned to spend about 36% if all coworkers got it too and 30% if they were the only one and everyone knew.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S380",
+  "opening": 1,
+  "reader": "a",
+  "text": "One couple talks about who pays which bill all the time. The other couple never does.",
+  "guess": "Couples who talked openly about how they split bills tended to report greater relationship satisfaction than couples who avoided the topic.",
+  "suggestion": "Set aside time to talk about who pays for what and whether the arrangement feels fair to both of you.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S380",
+  "opening": 1,
+  "reader": "b",
+  "text": "One couple talks about who pays which bill all the time. The other couple never does.",
+  "guess": "Couples who talked openly about money tended to report higher relationship satisfaction than couples who avoided the topic.",
+  "suggestion": "Set aside a regular, low-pressure time to talk about bills and shared financial goals.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S380",
+  "opening": 2,
+  "reader": "a",
+  "text": "One couple talks about who pays which bill all the time. The other couple never does. Ask all four who really handles the money. Which couple agrees?",
+  "guess": "Couples who talked regularly about money were more likely to agree on who handled the household finances.",
+  "suggestion": "Don't assume you're on the same page. Have a regular money check-in and explicitly agree on who's responsible for what.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S380",
+  "opening": 2,
+  "reader": "b",
+  "text": "One couple talks about who pays which bill all the time. The other couple never does. Ask all four who really handles the money. Which couple agrees?",
+  "guess": "Couples who talked regularly about bills were more likely to agree on who handled the household finances. Couples who rarely talked about money were more likely to give different answers.",
+  "suggestion": "Have a short, regular money check-in with your partner so you both know who pays which bills and how you make financial decisions together.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S380",
+  "text": "Survey of 684 Dutch couples: partners each overestimate how much of the household's payment work they do; how often they discuss the split was mostly unrelated to the size of that gap.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S381",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors in the same county. One gets a one-time check for fourteen hundred dollars. The other doesn't.",
+  "guess": "The study found that people who got the $1,400 check were better able to cover essentials and experienced less short-term financial hardship than people who didn't.",
+  "suggestion": "Use direct cash payments to help households weather financial shocks.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S381",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors in the same county. One gets a one-time check for fourteen hundred dollars. The other doesn't.",
+  "guess": "The study found that people who received the $1,400 stimulus check were less likely to struggle to pay for essentials in the weeks after the payment.",
+  "suggestion": "The video suggests using direct cash payments to help households through financial shocks.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S381",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors in the same county. One gets a one-time check for fourteen hundred dollars. The other doesn't. Nine months later, who owes more?",
+  "guess": "Nine months later, the neighbor who got the $1,400 check owed about as much as the one who didn’t. The check may have helped in the short term, but it didn’t produce a lasting drop in debt.",
+  "suggestion": "If the goal is lasting debt reduction, try recurring support rather than relying on a one-time check.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S381",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors in the same county. One gets a one-time check for fourteen hundred dollars. The other doesn't. Nine months later, who owes more?",
+  "guess": "My guess is that nine months later, the people who got the $1,400 check owed less on average than those who didn’t.",
+  "suggestion": "The video suggests using direct cash payments to help households get out from under debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S381",
+  "text": "Credit report data on a county program in Iowa that gave a one-time $1,400 payment: recipients' total debt rose by about $2,060, mostly mortgage and auto debt, for nine months.",
+  "recognised": true,
+  "study": "A credit-report study of Johnson County, Iowa’s Direct Assistance Program, which distributed one-time $1,400 payments. I can identify the program but not verify the paper’s title or authors."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S382",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each get an extra two thousand dollars. One gets it as a tax refund. The other gets it spread through her paychecks.",
+  "guess": "The sister who got the lump-sum refund was more likely to set some of it aside, while the extra money in each paycheck tended to disappear into everyday spending.",
+  "suggestion": "If you get the money through your paychecks, set up an automatic transfer to savings on payday so it can build into a lump sum.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S382",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each get an extra two thousand dollars. One gets it as a tax refund. The other gets it spread through her paychecks.",
+  "guess": "People who got the $2,000 as a lump-sum refund were more likely to save some of it or put it toward a big purchase. People who got it in their paychecks tended to spend it on everyday expenses.",
+  "suggestion": "If you get the money in your paychecks, set up an automatic transfer to savings so the extra cash builds into a lump sum.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S382",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters each get an extra two thousand dollars. One gets it as a tax refund. The other gets it spread through her paychecks. Who invests more of it?",
+  "guess": "The sister who got the $2,000 tax refund invested more. The study found that people were more likely to set aside a lump sum than the same amount spread across their paychecks.",
+  "suggestion": "Set up an automatic investment on payday so the extra money doesn’t get absorbed into everyday spending.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S382",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters each get an extra two thousand dollars. One gets it as a tax refund. The other gets it spread through her paychecks. Who invests more of it?",
+  "guess": "The sister who got the $2,000 tax refund invested more. The smaller amounts blended into her sister’s regular spending.",
+  "suggestion": "Set up an automatic transfer to savings or investments on payday so the extra money doesn’t get absorbed into everyday spending.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S382",
+  "text": "US account data: people invest a larger share of wages than of tax refunds, and the gap is bigger for people with automatic investing.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S379",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Same surprise thousand-dollar bonus. Maya is the only one at work who got it. Everyone on Dan's team got one. Who plans to spend more of it?",
+  "guess": "Maya, the only one who got it, spends more.",
+  "confidence": "medium",
+  "right": false
+ },
+ {
+  "kind": "guess",
+  "pitch": "S380",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "One couple talks about who pays which bill all the time. The other couple never does. Ask all four who really handles the money. Which couple agrees?",
+  "guess": "Neither couple agrees more; talking about bills does not help, each partner credits themselves.",
+  "confidence": "low to medium",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S381",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Two neighbors in the same county. One gets a one-time check for fourteen hundred dollars. The other doesn't. Nine months later, who owes more?",
+  "guess": "The neighbor who got the check owes more: borrowed again or used it as a down payment.",
+  "confidence": "medium",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S382",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Two sisters each get an extra two thousand dollars. One gets it as a tax refund. The other gets it spread through her paychecks. Who invests more of it?",
+  "guess": "The refund sister invests more; paycheck money blends into spending.",
+  "confidence": "medium",
+  "right": false
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "pick": 1,
+  "to": "my partner",
+  "message": "Would you be up for trying a joint account just for rent and groceries? We could keep everything else separate.",
+  "why": "I’m not sold on a joint account making us happier, but splitting shared bills through one account sounds worth trying. The Miami ending feels like a skit more than something I’d send.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "Would you be up for trying one shared account for bills and keeping everything else separate?",
+  "why": "I'm not sold that a joint account makes couples happier, but the bills-only idea is concrete and worth talking about.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "my partner",
+  "message": "What do you think about one shared account for rent and groceries, but keeping the rest separate?",
+  "why": "I’m not sold on a joint account making us happier, but the ending gives us something specific to talk about without asking us to merge everything.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "What do you think about trying a shared account just for bills? We could keep everything else separate.",
+  "why": "I'm not sold that a joint account makes couples happier, but the ending gives us something concrete to try without merging all our money.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "My partner",
+  "message": "Would you be up for trying a shared account just for rent and groceries? We’d keep the rest separate.",
+  "why": "It gives me a low-pressure way to start a real conversation. The second ending asks an entire lunch table to agree on how to spend their bonuses, based on a study about what people imagined they’d do.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "Would it make our lives easier to have one shared account just for bills? We could keep everything else separate.",
+  "why": "I don't need to buy the claim that a joint account makes couples happier to think it might simplify our bills.",
+  "order": "mine_first",
+  "mine": false
+ },
+ {
+  "pick": 1,
+  "to": "my partner",
+  "message": "What do you think about opening one account just for bills and keeping the rest separate?",
+  "why": "It gives us something concrete to talk about without asking us to merge everything. The Miami ending is funnier, but what people say they'd spend on an imaginary bonus doesn't sell me on the takeaway.",
+  "order": "s10_first",
+  "mine": false
+ },
+ {
+  "pick": 2,
+  "to": "my partner",
+  "message": "Would you try a shared account just for bills? We could keep everything else separate.",
+  "why": "I’m not sold on one account making couples happier, but the ending gives us something specific to talk about without asking us to merge all our money.",
+  "order": "mine_first",
+  "mine": false
+ }
+]

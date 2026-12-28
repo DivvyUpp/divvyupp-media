@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-28/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-28T11:27:00-05:00",
+   "finished_at": "2026-12-28T11:33:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 4 recent studies on extra money. S379 (people plan to spend more of a bonus when the whole team gets one) and S382 (people invest more of their wages than of a tax refund) passed Gate 1, 0 of 5 blind reads right each. S382's paper is blocked here, so it can't be built yet. S380 and S381 were guessed. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-28-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-28-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-28-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

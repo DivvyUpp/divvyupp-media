@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 74.3,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 2,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who always starts planning a trip on payday",
+    "message": "The way you’d yell ‘boo’ if I said I was saving it 😂"
+   }
+  },
+  {
+   "story": 5,
+   "turn": 3,
+   "reaction": 5,
+   "stakes": 4,
+   "instruction": 1,
+   "conflict": 4,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My friend who’s always pitching a Miami trip",
+    "message": "This is you the second I say I’m saving my bonus 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My friend who always starts planning a trip on payday",
+   "message": "The way you’d yell ‘boo’ if I said I was saving it 😂"
+  },
+  {
+   "to": "My friend who’s always pitching a Miami trip",
+   "message": "This is you the second I say I’m saving my bonus 😂"
+  }
+ ],
+ "weakest": [
+  "turn",
+  "tell_someone",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

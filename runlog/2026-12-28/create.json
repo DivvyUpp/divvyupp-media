@@ -35,6 +35,40 @@
      "path": "runlog/2026-12-28/preflight-create-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-28T11:28:00-05:00",
+   "finished_at": "2026-12-28T11:34:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "No Reel built. S379 (the office bonus) passed Gate 2 at 74.3, but 5 of 6 blind readers guessed the final opening and all 8 readers preferred the couples Reel's payoff, so it was dropped before any voice. S382 (tax refund vs paycheck) is held until its paper can be read.",
+   "outputs": [
+    {
+     "label": "Card",
+     "path": "hypotheses/2026-12-28.md"
+    },
+    {
+     "label": "Script C",
+     "path": "research/gate-tests/2026-12-28-s379-c.txt"
+    },
+    {
+     "label": "Gate 2",
+     "path": "research/gate-tests/2026-12-28-s379-gate2-c.json"
+    },
+    {
+     "label": "Guess test",
+     "path": "research/gate-tests/2026-12-28-s379-guess-c.json"
+    },
+    {
+     "label": "Payoff comparison",
+     "path": "research/gate-tests/2026-12-28-s379-s10-c.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-create-p2.json"
+    }
+   ]
   }
  ]
 }
