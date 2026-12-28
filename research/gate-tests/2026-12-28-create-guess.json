@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-28",
+ "run": "create p1",
+ "row": "S375",
+ "opening": "Same pay. Nina finds out her friends earn less than she thought. Sam finds out his friends earn more. Over the next few months, who spends more?",
+ "context_given": "it is about a real study and ends with a suggestion",
+ "reader": "fresh subagent, no tools, never saw script/result/study",
+ "guess": "Sam spends more: feeling poorer next to his friends, he spends to keep up; Nina doesn't raise her spending.",
+ "confidence": "medium",
+ "paper_result": "Bad-news group shifts spending toward durables and cuts nondurables/services; total spending effect small; happiness rises with perceived relative income, concentrated in the good-news group.",
+ "verdict": "right (names the keep-up shift toward durables in the bad-news group) -> fail, dropped before voice (Contrast-pair rule 9)"
+}

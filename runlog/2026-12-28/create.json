@@ -1,0 +1,40 @@
+{
+ "run": "create",
+ "date": "2026-12-28",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-28T06:27:30-05:00",
+   "finished_at": "2026-12-28T06:34:02-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Weekly review W52: 0 Reels posted (target 5), 105 site landings (65 Reddit, 0 Instagram), 3 sign-ups / 3 bank links all sources (on track / ahead), Instagram numbers unavailable all week; Growth Tracker updated. No Reel built: S375's paper was read (open Cleveland Fed copy) but a fresh blind reader guessed the opening (Sam spends more to keep up), so rule 9 dropped it; S376's paper is blocked (ScienceDirect 403).",
+   "outputs": [
+    {
+     "label": "Card and weekly review",
+     "path": "hypotheses/2026-12-28.md"
+    },
+    {
+     "label": "Weekly funnel",
+     "path": "funnel/2026-W52.json"
+    },
+    {
+     "label": "Funnel 2026-12-27",
+     "path": "funnel/custom-2026-12-27_2026-12-27.json"
+    },
+    {
+     "label": "Guess test",
+     "path": "research/gate-tests/2026-12-28-create-guess.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-28/preflight-create-p1.json"
+    }
+   ]
+  }
+ ]
+}
