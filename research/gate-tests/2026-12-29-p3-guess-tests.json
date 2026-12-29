@@ -1,0 +1,200 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S393",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, same parents, same house, same money lessons. At 45, one always has savings. The other never does.",
+  "guess": "My guess is that it cites a Swedish twin study that estimated genetic differences accounted for about a third of the variation in saving habits. The video ends by saying that growing up with the same money lessons doesn’t guarantee the same habits, and that a predisposition isn’t destiny.",
+  "suggestion": "Set up an automatic transfer to savings on payday so you don’t have to make the decision every month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S393",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, same parents, same house, same money lessons. At 45, one always has savings. The other never does.",
+  "guess": "My guess is that it cites a Swedish twin study: genetic differences accounted for about a third of the variation in saving habits, while the influence of a shared upbringing faded by middle age. The video ends by saying the sister who saves isn't necessarily more disciplined, and the sister who doesn't isn't doomed.",
+  "suggestion": "Set up an automatic transfer to savings on payday so you don't have to make the decision every month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S393",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, same parents, same house, same money lessons. At 45, one always has savings. The other never does. So how much of that is on Mom and Dad?",
+  "guess": "A Swedish twin study found that genetic differences explained about a third of the variation in saving habits, while the influence of a shared upbringing faded by middle age. The video likely ends by saying that Mom and Dad matter early on, but they don’t explain why the sisters save differently at 45.",
+  "suggestion": "Set up an automatic transfer to savings on payday so you don’t have to rely on willpower.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S393",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, same parents, same house, same money lessons. At 45, one always has savings. The other never does. So how much of that is on Mom and Dad?",
+  "guess": "A twin study found that genetic differences accounted for about a third of the variation in saving habits, while the influence of a shared upbringing faded by the mid-40s. The video ends by saying that Mom and Dad may get less of the credit—or blame—than you'd think.",
+  "suggestion": "Set up an automatic transfer to savings on payday so you don't have to decide whether to save each month.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S393",
+  "text": "Among Swedish twins, genetic differences explain about a third of the variation in savings rates; growing up in the same family explains some of it when people are young, but the parenting effect decays to about zero by middle age.",
+  "recognised": true,
+  "study": "Henrik Cronqvist and Stephan Siegel (2015), “The Origins of Savings Behavior,” Journal of Political Economy 123(1): 123–169."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S394",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, same size house, both happy with it. Then someone builds a giant house on one sister's street.",
+  "guess": "The sister with the new mansion on her street became less satisfied with her own home, even though nothing about it had changed. The video ends by pointing out that the mansion changed what she compared her home to, not what she had.",
+  "suggestion": "When you feel pressure to upgrade, ask whether your home no longer meets your needs or whether your idea of what’s normal has shifted.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S394",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, same size house, both happy with it. Then someone builds a giant house on one sister's street.",
+  "guess": "The sister with the new mansion on her street starts feeling less satisfied with her own home, even though nothing about it changed. The video ends by pointing out that the mansion changed what she compared her house to, not how good it was.",
+  "suggestion": "Before spending money to keep up with your neighbors, ask whether your home still meets your needs.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S394",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters, same size house, both happy with it. Then someone builds a giant house on one sister's street. What does it cost her?",
+  "guess": "The sister with the new mansion on her street became less satisfied with her own home, even though nothing about it changed. The payoff is that the mansion cost her some of the enjoyment she used to get from her house.",
+  "suggestion": "When deciding whether to upgrade, ask whether your home no longer meets your needs or whether someone else's home just changed what feels normal.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S394",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters, same size house, both happy with it. Then someone builds a giant house on one sister's street. What does it cost her?",
+  "guess": "The sister with the new mansion on her street becomes less satisfied with her own home, even though nothing about it changed. The cost is that a house she was happy with now feels too small.",
+  "suggestion": "Before spending money to upgrade, ask whether your home no longer meets your needs or whether the neighbors just changed what feels normal.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S394",
+  "text": "US homeowners exposed to newly built very large houses nearby reported lower satisfaction with their own home and were more likely to expand their homes and take on more debt.",
+  "recognised": true,
+  "study": "Clément Bellet, “The McMansion Effect: Top Size Inequality, House Satisfaction and Home Improvement in U.S. Suburbs.”"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S395",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends each have eighty dollars. One just got it back for returning shoes. The other had it in her account all along.",
+  "guess": "The study found that people were more willing to spend the $80 when it came from a refund than when it was already in their account. The video ends with the punch line: same $80, different mental label.",
+  "suggestion": "Treat a refund as your own money coming back, not as a bonus. If you wouldn’t make the purchase with money already in your account, don’t make it just because a refund came in.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S395",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends each have eighty dollars. One just got it back for returning shoes. The other had it in her account all along.",
+  "guess": "The friend who returned the shoes is more likely to spend her $80. The video ends by pointing out that a refund can feel like extra money, even though it’s just your own money coming back.",
+  "suggestion": "Put the refund back into the budget category it came from before deciding whether to spend it again.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S395",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends each have eighty dollars. One just got it back for returning shoes. The other had it in her account all along. Who still has it on Friday?",
+  "guess": "The friend who had the $80 in her account all along is more likely to still have it on Friday. The study found that people were more willing to spend a refund than other money they already had. The video ends with the twist: the same $80 feels like spending money because you’d already written it off.",
+  "suggestion": "If you want to keep a refund, move it into savings as soon as it comes through.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S395",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends each have eighty dollars. One just got it back for returning shoes. The other had it in her account all along. Who still has it on Friday?",
+  "guess": "The friend who already had the $80 is more likely to still have it on Friday. The study found that people are more likely to spend a refund than an equivalent amount of money they already had. The video probably ends with the twist: it feels like extra cash, even though it was yours all along.",
+  "suggestion": "When a refund comes in, move it back into the budget category it came from or transfer it straight to savings.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S395",
+  "text": "Across 10 studies (N = 2,710) people were more likely to spend money refunded for returned purchases, and to spend it on treats, than money they'd normally use.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S396",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, same movie, same ten-dollar ticket. Last month Dan turned down a discount pack. Ben was never offered one.",
+  "guess": "Ben buys the $10 ticket, but Dan is less likely to. Having passed up a better deal makes the same $10 ticket feel like a worse buy to Dan. This is called inaction inertia.",
+  "suggestion": "Ask yourself: Would I buy this at today's price if I'd never seen the earlier deal?",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S396",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, same movie, same ten-dollar ticket. Last month Dan turned down a discount pack. Ben was never offered one.",
+  "guess": "Dan was less likely than Ben to buy the $10 ticket. The video ends by calling this inaction inertia: passing up a better deal can make a later offer feel worse, even when it’s the same offer everyone else gets.",
+  "suggestion": "Ask yourself: Would I pay $10 to see this movie if I’d never heard about the discount pack?",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S396",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, same movie, same ten-dollar ticket. Last month Dan turned down a discount pack. Ben was never offered one. Who stays home tonight?",
+  "guess": "Dan is more likely to stay home. The video ends by revealing that the same $10 ticket feels like a worse deal to Dan because he passed up a better one. The study calls this inaction inertia.",
+  "suggestion": "Ask yourself: If I’d never seen the earlier discount, would this movie be worth $10 to me tonight?",
+  "confidence": "high"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S396",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, same movie, same ten-dollar ticket. Last month Dan turned down a discount pack. Ben was never offered one. Who stays home tonight?",
+  "guess": "Dan is more likely to stay home. The earlier discount makes the same $10 ticket feel like a worse deal to him than it does to Ben. The video ends by calling this inaction inertia: passing up a good deal can make you more likely to pass up the next one.",
+  "suggestion": "Ask yourself: If I’d never seen the earlier deal, would I pay $10 to see this movie tonight?",
+  "confidence": "high"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S396",
+  "text": "In a replication with 659 US participants, people predicted that a man who had passed up a discounted three-movie pack would be less likely to pay full price for the third movie than a man who was never offered the pack, although both faced the same ticket price.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S393",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Two sisters, same parents, same house, same money lessons. At 45, one always has savings. The other never does. So how much of that is on Mom and Dad?",
+  "guess": "Twin study: upbringing explains very little of how much people save by middle age; about a third is genetic.",
+  "suggestion": "Stop blaming your parents or yourself; set up an automatic transfer.",
+  "confidence": "medium"
+ }
+]

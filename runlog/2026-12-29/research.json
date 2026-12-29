@@ -65,6 +65,36 @@
      "path": "runlog/2026-12-29/preflight-research-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-29T16:27:49-05:00",
+   "finished_at": "2026-12-29T16:34:16-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Two held papers could be read. S308's (the $20 lunch) backs the Reel built on 2026-12-22, so its hold is cleared. S390's (the Italian tax rebate) contradicts our reading, so it is withdrawn. 4 new pitches (S393-S396) were all guessed. No new Gate 1 pass; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-29-p3.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-29-p3-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-29-p3-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-29/preflight-research-p3.json"
+    }
+   ]
   }
  ]
 }
