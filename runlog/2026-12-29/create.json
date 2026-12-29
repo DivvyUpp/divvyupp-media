@@ -1,0 +1,8 @@
+{"run": "create", "date": "2026-12-29", "attempts": [{
+  "pass": 1,
+  "started_at": "2026-12-29T06:27:30-05:00", "finished_at": "2026-12-29T06:31:46-05:00",
+  "status": "blocked", "trigger": "scheduled",
+  "summary": "No Reel built. The only new idea, S390 (a tax rebate in every paycheck didn't change total spending, Italy), can't be built until its paper is read, and both copies are blocked here. Instagram numbers still unavailable (fifteenth day); nothing posted, so no postmortems.",
+  "blocker": "S390's paper: Springer PDF returns 503, the Sapienza IRIS copy 403. Send the PDF or allow those sites. Windsor reads paused: disconnect YouTube in Windsor or upgrade.",
+  "outputs": [{"label": "Hypotheses", "path": "hypotheses/2026-12-29.md"}, {"label": "Pre-flight", "path": "runlog/2026-12-29/preflight-create-p1.json"}, {"label": "Funnel 2026-12-28", "path": "funnel/custom-2026-12-28_2026-12-28.json"}]
+}]}
