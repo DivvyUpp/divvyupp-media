@@ -1,0 +1,82 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S308-r2",
+  "opening": 1,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "She’s the one still thinking about the $20. The study found that unpaid loans tend to stay on lenders’ minds longer than on borrowers’. The video ends with the possibility that he simply forgot.",
+  "suggestion": "Send a friendly, specific reminder: “Hey, could you send me that $20 when you get a chance?”",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2",
+  "opening": 1,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "My guess is she’s the one still thinking about the $20. The study found that lenders keep small unpaid loans in mind longer than borrowers do. The video ends by pointing out that his silence might mean he forgot, not that he’s refusing to pay.",
+  "suggestion": "Send a friendly, specific reminder: “Hey, could you send me that $20 when you get a chance?”",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2",
+  "opening": 2,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. She texts: \"Dinner Friday?\" Is this about the money? \"Busy, sorry.\"",
+  "guess": "The study found that borrowers worry more about small unpaid debts than lenders realize. The twist is that he thinks dinner is a setup to ask for the $20, but she just wants to see him.",
+  "suggestion": "Bring up the $20 directly and repay it or agree on when you will, rather than letting the awkwardness keep you from seeing each other.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2",
+  "opening": 2,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. She texts: \"Dinner Friday?\" Is this about the money? \"Busy, sorry.\"",
+  "guess": "My guess is that he’s the one who can’t stop thinking about the $20. The study found that borrowers can feel awkward enough about an unpaid loan to avoid the friend they owe. The video ends by revealing that she just wanted to have dinner, but he read the invitation as a reminder to pay her back.",
+  "suggestion": "Talk about the loan directly instead of guessing what a text means. If you owe the money and can’t repay it yet, say when you can.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2b",
+  "opening": 1,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. She texts: \"Dinner Friday?\" Nobody mentions the money. So who's bothered?",
+  "guess": "My guess: she’s the one still thinking about the $20. The video ends with a reveal: he reads “Dinner Friday?” as just a dinner invitation, while she’s wondering whether he’ll finally bring up the debt. The study may have found that unpaid personal loans stay on lenders’ minds longer than borrowers realize.",
+  "suggestion": "Ask directly and casually instead of waiting for him to bring it up: “Looking forward to Friday! Could you send me that $20 from last time?”",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2b",
+  "opening": 1,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it. She texts: \"Dinner Friday?\" Nobody mentions the money. So who's bothered?",
+  "guess": "My guess is that he’s the one who can’t stop thinking about it. The study found that borrowers worry more about an overdue debt straining the friendship than lenders do. The video ends by revealing that she texted because she wanted to see him, not because she was hinting at the $20.",
+  "suggestion": "Pay her back or tell her when you can. Don’t read a dinner invitation as a coded reminder.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2b",
+  "opening": 2,
+  "reader": "a",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "The study found that unpaid favors fade faster from the recipient’s mind than from the giver’s. The video ends by revealing that she’s still thinking about the $20, while he’s forgotten he owes it.",
+  "suggestion": "Send a friendly, direct reminder before assuming he’s avoiding repayment.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S308-r2b",
+  "opening": 2,
+  "reader": "b",
+  "text": "He owes her twenty dollars, three months now. One of them can't stop thinking about it.",
+  "guess": "She’s the one still thinking about it. The study found that unpaid loans stay on lenders’ minds longer than borrowers expect. The video ends with the twist that he may have simply forgotten, while she’s still wondering whether it would be rude to ask.",
+  "suggestion": "Agree on a repayment date up front. If it passes, send a friendly reminder instead of assuming the borrower remembers.",
+  "confidence": "low"
+ }
+]

@@ -928,7 +928,8 @@ def take(spec, tmp):
     # Trim silence before the first word, but never past where the sound actually starts: ElevenLabs' timestamp for
     # the first word can land ~0.2 s late, and trusting it cut "Couples" to "ples" (2026-11-28).
     lead_in = min(words[0][1], voice_onset(audio))
-    if lead_in > 0.05: cuts.append((0.0, lead_in - 0.04))
+    lm = spec.get("lead_margin", 0.04)                                     # silence kept before the first word
+    if lead_in > lm + 0.01: cuts.append((0.0, lead_in - lm))
     # Edits (cuts) only where the take is truly silent (C01, 2026-12-01: "chopped up"). ElevenLabs' word times and a
     # loose quiet test both treat soft consonants ("sh", "s", "f") as silence, so a cut there chops the word. A cut
     # now needs the WHOLE span plus 50 ms on each side under a strict level (2% of the loud 95th percentile), and

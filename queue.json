@@ -1782,5 +1782,23 @@
     "youtube_url": "https://www.youtube.com/watch?v=zWChV2wyJVw",
     "youtube_id": "zWChV2wyJVw",
     "media_id": "17925311247458300"
+  },
+  {
+    "kind": "main",
+    "status": "pending_review",
+    "post_date": "2026-12-29",
+    "format": "remotion",
+    "hypothesis": "hypotheses/2026-12-29.md",
+    "lane": "exploit",
+    "id": "2026-12-29-s308-owes-her-20-r2",
+    "parent_id": "2026-12-22-s308-owes-her-20",
+    "file": "reels/2026-12-29-s308-owes-her-20-r2.mp4",
+    "cover": "reels/2026-12-29-s308-owes-her-20-r2_cover.jpg",
+    "spec": "hooks/2026-12-29-s308-owes-her-20-r2.json",
+    "hook": "He owes her $20, three months now. One of them can't stop thinking about it. (Study Reel S308)",
+    "caption": "He owes her $20 for lunch. It's been three months. One of them can't stop thinking about it.\n\nIn one study, people imagined a $5 loan between friends, still unpaid after three months. Some imagined being owed the money, some imagined owing it.\n\nHow many rated their unease 4 or 5 out of 5?\n• Lenders: 15%\n• Borrowers: 77.5%\n\nCaveats: these were imagined loans, not real ones, and the sum was small. The percentages are our own count from the data the researchers posted. It covers the 399 people who were told nothing about how rich the friend was, and seems to include some people the researchers left out for failing an attention check. They say their own results were virtually the same with everyone included. When the friend was described as very wealthy, the gap was smaller. The two friends, the $20 lunch and the texts are an example, not from the study.\n\nOur tip, not the study's: if you owe a friend a small one, send it tonight. Then say yes to dinner.\n\nStudy: Morvinski & Shani, \"Misaligned mindsets between borrowers and lenders of small interpersonal loans,\" Organizational Behavior and Human Decision Processes, 2022. Link in the comments.\n\nDivvyUpp is free while we're in beta. Get started at divvyupp.com\n\n#personalfinance #moneyandfriends #friendship #research",
+    "tiktok_caption": "He owes her $20 for lunch. It's been three months. One of them can't stop thinking about it.\n\nIn one study, people imagined a $5 loan between friends, still unpaid after three months. Some imagined being owed the money, some imagined owing it.\n\nHow many rated their unease 4 or 5 out of 5?\n• Lenders: 15%\n• Borrowers: 77.5%\n\nCaveats: these were imagined loans, not real ones, and the sum was small. The percentages are our own count from the data the researchers posted. It covers the 399 people who were told nothing about how rich the friend was, and seems to include some people the researchers left out for failing an attention check. They say their own results were virtually the same with everyone included. When the friend was described as very wealthy, the gap was smaller. The two friends, the $20 lunch and the texts are an example, not from the study.\n\nOur tip, not the study's: if you owe a friend a small one, send it tonight. Then say yes to dinner.\n\nStudy: Morvinski & Shani, \"Misaligned mindsets between borrowers and lenders of small interpersonal loans,\" Organizational Behavior and Human Decision Processes, 2022.\n\nDivvyUpp is free while we're in beta. divvyupp.com\n\n#personalfinance #moneyandfriends #friendship #research",
+    "gate3_score": 55.8,
+    "first_comment": "📄 The study: Morvinski & Shani, \"Misaligned mindsets between borrowers and lenders of small interpersonal loans,\" Organizational Behavior and Human Decision Processes, 2022\nhttps://doi.org/10.1016/j.obhdp.2022.104117"
   }
 ]

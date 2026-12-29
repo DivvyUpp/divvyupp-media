@@ -43,6 +43,44 @@
      "path": "runlog/2026-12-29/preflight-create-p2.json"
     }
    ]
+  },
+  {
+   "pass": 3,
+   "started_at": "2026-12-29T16:33:00-05:00",
+   "finished_at": "2026-12-29T16:50:15-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "1 Reel ready for review: the $20 lunch (S308), rebuilt after its paper was read. Gates 2-3 passed (42.9 / 55.8), the blind readers guessed wrong, and the fresh check passed it and preferred it to the couples Reel. First Reel queued since 2026-12-10. Instagram numbers still unavailable (Windsor reads paused).",
+   "outputs": [
+    {
+     "label": "Hypotheses",
+     "path": "hypotheses/2026-12-29.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-29-s308-r2-gate3.json"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-29-s308-r2-guess.json"
+    },
+    {
+     "label": "Zone check",
+     "path": "runlog/2026-12-29/s308-zones.png"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-29/preflight-create-p3.json"
+    }
+   ],
+   "reels": [
+    {
+     "id": "2026-12-29-s308-owes-her-20-r2",
+     "hook": "He owes her $20, three months now. One of them can't stop thinking about it.",
+     "status": "pending_review",
+     "file": "reels/2026-12-29-s308-owes-her-20-r2.mp4"
+    }
+   ]
   }
  ]
 }
