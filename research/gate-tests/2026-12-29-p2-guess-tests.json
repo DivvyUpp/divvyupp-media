@@ -1,0 +1,153 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S391",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers, same pay. One finds out her raise starts in two months. The other isn't getting one.",
+  "guess": "The study likely found that just knowing a raise was coming boosted job satisfaction before the first bigger paycheck arrived.",
+  "suggestion": "If a raise is confirmed but won’t take effect right away, tell the employee early rather than waiting until payday.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S391",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers, same pay. One finds out her raise starts in two months. The other isn't getting one.",
+  "guess": "The coworker expecting a raise felt more satisfied with her job even before her pay went up.",
+  "suggestion": "If a raise is already approved, tell the employee ahead of time rather than waiting for it to show up in their paycheck.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S391",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers, same pay. One finds out her raise starts in two months. The other isn't getting one. Before the raise lands, who's spending more?",
+  "guess": "The coworker expecting a raise spent more even before her paycheck went up.",
+  "suggestion": "Decide how much of the raise you want to save, but wait until it actually hits your paycheck to spend any of it.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S391",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers, same pay. One finds out her raise starts in two months. The other isn't getting one. Before the raise lands, who's spending more?",
+  "guess": "The coworker expecting a raise started spending more before her paycheck went up.",
+  "suggestion": "Keep budgeting on your current pay, and decide how much of the raise to save before it arrives.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S391",
+  "text": "Using German bank data (about 35,000 users) and a survey of 3,851 employees, workers with a coming permanent raise did not measurably increase spending or overdraft borrowing before it arrived; spending jumped in the month it landed. Over 80% of those who got a raise said their spending didn't change before the first higher paycheck.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "not-pitched (repeat of an existing row: paying for a friend)",
+  "opening": 1,
+  "reader": "a",
+  "text": "Movie night. Two best friends split the tickets. At the next register, one friend pays for both.",
+  "guess": "The study found that taking turns treating each other can make friends feel closer than splitting every bill.",
+  "suggestion": "Next time, try saying, “I’ll get this one; you get the next,” instead of splitting the cost.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "not-pitched (repeat of an existing row: paying for a friend)",
+  "opening": 1,
+  "reader": "b",
+  "text": "Movie night. Two best friends split the tickets. At the next register, one friend pays for both.",
+  "guess": "The study found that taking turns treating each other made friends feel closer than splitting every purchase.",
+  "suggestion": "Instead of splitting both bills, try having one friend buy the tickets and the other get the snacks.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "not-pitched (repeat of an existing row: paying for a friend)",
+  "opening": 2,
+  "reader": "a",
+  "text": "Movie night. Two best friends split the tickets. At the next register, one friend pays for both. Who feels better about what they spent?",
+  "guess": "The study found that friends felt better about their spending when they took turns treating each other than when they split every bill.",
+  "suggestion": "Next time, try saying, ‘I’ll get this one; you get the next.’",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "not-pitched (repeat of an existing row: paying for a friend)",
+  "opening": 2,
+  "reader": "b",
+  "text": "Movie night. Two best friends split the tickets. At the next register, one friend pays for both. Who feels better about what they spent?",
+  "guess": "The friend who paid for both tickets felt better about the purchase. Spending money on someone else can make you happier than spending it only on yourself.",
+  "suggestion": "Instead of splitting the bill every time, take turns treating each other.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "not-pitched (repeat of an existing row: paying for a friend)",
+  "text": "In three experiments with 2,640 people, participants expected to be happier paying the full cost of a cheap outing for a best friend than splitting it; with an acquaintance, how the cost was split made no difference.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S391",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "guess": "Neither: they spend about the same until the raise lands; she only starts spending more once the money hits her pay.",
+  "suggestion": "Set up an automatic transfer of part of the raise before the first bigger payday.",
+  "confidence": "low",
+  "right": true
+ },
+ {
+  "kind": "guess",
+  "pitch": "S392",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples. In both, she gets a raise. In one, he knows exactly what she makes. In the other, he doesn't.",
+  "guess": "The study found that a woman’s raise was more likely to cause tension when her partner knew it meant she now earned more than he did.",
+  "suggestion": "The video suggests that couples talk about what earning more means to each of them, rather than treating pay as a measure of who matters more.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S392",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples. In both, she gets a raise. In one, he knows exactly what she makes. In the other, he doesn't.",
+  "guess": "The study found that when a raise pushed a woman’s pay above her male partner’s, relationship satisfaction dipped if he knew what she earned, but not if he didn’t.",
+  "suggestion": "Talk about what earning more or less means to each of you, rather than letting the old expectation that men should earn more shape the conversation.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S392",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples. In both, she gets a raise. In one, he knows exactly what she makes. In the other, he doesn't. Which wife ends up with a bigger share of the fun money?",
+  "guess": "The wife whose husband didn’t know exactly what she earned ended up with a bigger share of the discretionary spending money after her raise.",
+  "suggestion": "Consider keeping some personal spending money separate rather than pooling every dollar.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S392",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples. In both, she gets a raise. In one, he knows exactly what she makes. In the other, he doesn't. Which wife ends up with a bigger share of the fun money?",
+  "guess": "My guess is that the wife whose husband didn't know exactly what she earned kept a bigger share of the fun money after her raise.",
+  "suggestion": "Agree on how much each partner contributes to shared expenses, while giving both some money they can spend without having to account for every purchase.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S392",
+  "text": "In a Dutch household panel (847 couples, 4,459 couple-years), a partner's share of the couple's personal spending rose with their share of the income only among couples where at least one partner lacked full knowledge of the other's income. In fully informed couples there was no link.",
+  "recognised": false,
+  "study": ""
+ }
+]

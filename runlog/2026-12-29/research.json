@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-29/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-29T11:27:00-05:00",
+   "finished_at": "2026-12-29T11:31:48-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Pitched 2 studies whose papers open here. Both were guessed: people don't spend a raise before it lands (S391), and hidden income changes who gets the spending money (S392). No Gate 1 pass; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-29-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-29-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-29-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-29/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }
