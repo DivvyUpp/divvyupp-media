@@ -1,0 +1,200 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S387",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two brothers, both years behind on private student loans. One brother's loans get wiped out because the lender lost the paperwork. The other keeps paying.",
+  "guess": "The study found that borrowers whose student loans were wiped out were more likely to move and change jobs, earned more, and paid down other debts.",
+  "suggestion": "The video suggests that student debt relief can give borrowers the freedom to pursue better opportunities, not just lower their monthly bills.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S387",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two brothers, both years behind on private student loans. One brother's loans get wiped out because the lender lost the paperwork. The other keeps paying.",
+  "guess": "The study found that borrowers whose student loans were wiped out paid down other debts, were more likely to move or change jobs, and earned more than similar borrowers whose loans remained.",
+  "suggestion": "The video suggests that student debt forgiveness could help struggling borrowers get back on their feet.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S387",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two brothers, both years behind on private student loans. One brother's loans get wiped out because the lender lost the paperwork. The other keeps paying. Three years later, who owes more on everything else?",
+  "guess": "The brother whose student loans weren’t wiped out owed more on other debts: borrowers who got relief ended up with about 26% less non-student debt.",
+  "suggestion": "The video suggests that forgiving student loans for borrowers in distress could help them pay down other debts and regain financial stability.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S387",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two brothers, both years behind on private student loans. One brother's loans get wiped out because the lender lost the paperwork. The other keeps paying. Three years later, who owes more on everything else?",
+  "guess": "Borrowers whose private student loans were wiped out ended up owing less on their other debts and were less likely to default than borrowers who didn't get relief.",
+  "suggestion": "The video suggests that targeted student debt forgiveness could help struggling borrowers regain their financial footing.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S387",
+  "text": "Defaulted private student loan borrowers whose debt was discharged because the lender could not prove chain of title (lost paperwork) cut their other debt by 11% and other delinquent accounts by 24%, moved and changed jobs more, and earned about $3,000 more over three years than borrowers still in default.",
+  "recognised": true,
+  "study": "Marco Di Maggio, Ankit Kalda, and Vincent W. Yao (2019), “Second Chance: Life without Student Debt.”"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S388",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two couples, both married, both working. In one, they've each saved about the same amount. In the other, he holds most of the savings.",
+  "guess": "The study found that spouses had a more equal say in household financial decisions when their savings were similar than when the husband held most of the savings.",
+  "suggestion": "The video suggests that couples make a savings plan that helps both partners build savings in their own names.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S388",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two couples, both married, both working. In one, they've each saved about the same amount. In the other, he holds most of the savings.",
+  "guess": "The study found that wives had less say in household financial decisions when their husbands held most of the savings, even when both spouses worked.",
+  "suggestion": "The video suggests making sure both partners have savings they can access independently.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S388",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two couples, both married, both working. In one, they've each saved about the same amount. In the other, he holds most of the savings. Which couple keeps their money separate?",
+  "guess": "The study found that couples were more likely to keep their money separate when the husband held most of the savings than when both spouses had saved similar amounts.",
+  "suggestion": "The video suggests talking openly about the savings gap and considering a joint account for shared goals.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S388",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two couples, both married, both working. In one, they've each saved about the same amount. In the other, he holds most of the savings. Which couple keeps their money separate?",
+  "guess": "The study found that couples were more likely to keep their money separate when the husband held most of the savings than when both spouses had saved about the same amount.",
+  "suggestion": "The video suggests talking openly about what each spouse has saved and deciding together what to pool and what to keep separate.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S388",
+  "text": "German Socio-Economic Panel, about 14,000 couples: couples with equal wealth were less likely to manage money independently and more likely to manage it jointly; equal labor incomes were linked to more independent management in western Germany.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S389",
+  "opening": 1,
+  "reader": "a",
+  "text": "She gets a big raise and now earns more than her husband. A year later, they look at who does what at home.",
+  "guess": "The study found that wives who earned more than their husbands still tended to do more housework.",
+  "suggestion": "The video suggests talking openly about who does what at home and agreeing on a fair split rather than defaulting to traditional gender roles.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S389",
+  "opening": 1,
+  "reader": "b",
+  "text": "She gets a big raise and now earns more than her husband. A year later, they look at who does what at home.",
+  "guess": "The study found that wives who earned more than their husbands still did more of the housework.",
+  "suggestion": "The video suggests sitting down together and agreeing on a fair split of chores rather than defaulting to traditional gender roles.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S389",
+  "opening": 2,
+  "reader": "a",
+  "text": "She gets a big raise and now earns more than her husband. A year later, who keeps track of the bills, the birthdays and the doctor visits?",
+  "guess": "The study found that even after women started earning more than their husbands, they still carried most of the household mental load.",
+  "suggestion": "Divide responsibility for noticing, planning, and following through, not just for doing the chores.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S389",
+  "opening": 2,
+  "reader": "b",
+  "text": "She gets a big raise and now earns more than her husband. A year later, who keeps track of the bills, the birthdays and the doctor visits?",
+  "guess": "Even after she started earning more than her husband, she still did most of the work of keeping track of bills, birthdays, and appointments.",
+  "suggestion": "Divide responsibility for household tasks explicitly, so each partner owns their share from noticing what needs doing to following through.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S389",
+  "text": "Survey of 2,133 partnered US parents: women's employment and earnings reduced their share of physical housework but not their share of cognitive labor (anticipating and tracking household needs).",
+  "recognised": true,
+  "study": "Ana Catalano Weeks and Leah Ruppanner (2024)"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S390",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers in Italy, same pay. One starts getting an extra tax rebate in every paycheck. The other just misses the cutoff.",
+  "guess": "Workers who received the rebate spent more than workers who just missed the cutoff, rather than saving all of the extra money.",
+  "suggestion": "The video suggests using targeted paycheck rebates to boost consumer spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S390",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers in Italy, same pay. One starts getting an extra tax rebate in every paycheck. The other just misses the cutoff.",
+  "guess": "Workers who received the rebate spent more than otherwise similar workers who just missed the cutoff.",
+  "suggestion": "The video suggests that putting tax relief directly into paychecks can help boost spending.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S390",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers in Italy, same pay. One starts getting an extra tax rebate in every paycheck. The other just misses the cutoff. A year later, who spends more?",
+  "guess": "The coworker who got the rebate spent more over the following year, though not all of the extra money.",
+  "suggestion": "If the goal is to boost spending, target paycheck rebates at workers who are most likely to spend the extra cash.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S390",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers in Italy, same pay. One starts getting an extra tax rebate in every paycheck. The other just misses the cutoff. A year later, who spends more?",
+  "guess": "The coworker who received the rebate spent more over the following year, though not by the full amount of the rebate.",
+  "suggestion": "If policymakers want to boost household spending, they could deliver tax relief in regular paychecks.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognise",
+  "pitch": "S390",
+  "text": "Italy's Renzi Bonus monthly tax rebate, studied with linked administrative-survey data and a regression kink design at the 24,000 euro income threshold: no statistically significant effect on total household consumption; small positive effect only on 'other goods and services'.",
+  "recognised": false,
+  "study": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S390",
+  "opening": 2,
+  "reader": "fresh-subagent",
+  "text": "Two coworkers in Italy, same pay. One starts getting an extra tax rebate in every paycheck. The other just misses the cutoff. A year later, who spends more?",
+  "guess": "The worker who got the rebate spent noticeably more (food, car payments), strongest among people with little cash; it named Italy's Renzi bonus.",
+  "suggestion": "Move any extra pay into savings automatically before it is absorbed into everyday spending.",
+  "confidence": "low"
+ }
+]
