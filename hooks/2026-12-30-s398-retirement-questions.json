@@ -1,0 +1,28 @@
+{
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ },
+ "lead_margin": 0.1,
+ "id": "2026-12-30-s398-retirement-questions",
+ "topic_family": "retirement planning and saving",
+ "note": "Study Reel S398. Crossley, de Bresser, Delaney & Winter, IFS Working Paper W14/06, doi 10.1920/wp.ifs.2014.1406. LISS panel (Netherlands): retirement-needs module (~60 items) fielded January 2008, offered at random to 2,755 of 5,435 eligible people; savings from linked tax-office records, 1,275 households. IV: participation lowered 2008 saving by 1,683 euros, 3.5 percentage points of income (sample mean -1%, SD 19). Effect from high-education households; ITT -10/-15 pts at 55+. Authors: a salience shock, possibly about lower housing costs in retirement. Paper read 2026-12-30. The two sisters and the quote are illustrative; 'keep the transfer' is our tip.",
+ "scenes": [
+  {
+   "text": "[quick pace] Two sisters in their fifties. One spends an evening working out what she'll need in retirement. Her sister watches TV. By December, who saved more?"
+  },
+  {
+   "text": "[playful] \"You'll thank me later,\" says the planner. [quick pace] In a Dutch experiment, households got those questions at random. Then the tax records came in."
+  },
+  {
+   "text": "[quick pace] The ones who answered saved three and a half points less of their income. The questions seemed to reassure them."
+  },
+  {
+   "text": "[quick pace] Did the retirement math and felt fine? Keep the transfer anyway. Send this to the parent who just ran the numbers."
+  }
+ ]
+}

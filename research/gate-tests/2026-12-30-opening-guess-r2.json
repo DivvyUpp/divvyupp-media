@@ -1,0 +1,38 @@
+[
+ {
+  "guess": "People were more willing to spend a windfall than the same amount they\u2019d earned. The giveaway money felt like a bonus, even though both had the same buying power.",
+  "suggestion": "Before spending a windfall, ask: \u2018Would I buy this if I\u2019d worked overtime for the money?\u2019 If not, put it toward savings or another goal.",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-C",
+  "reader": "a",
+  "text": "Two coworkers. He won $630 in a giveaway. She earned $630 on overtime. Same $600 phone. Whose money goes first? He grins: \"Free money. I'm buying.\""
+ },
+ {
+  "guess": "The study found that people were more willing to spend a windfall than money they\u2019d earned, even when the amounts were identical. The giveaway money felt like a bonus, so he was more likely to buy the phone.",
+  "suggestion": "Before spending a windfall, ask yourself: \u2018Would I buy this if I\u2019d worked overtime for the money?\u2019",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-C",
+  "reader": "b",
+  "text": "Two coworkers. He won $630 in a giveaway. She earned $630 on overtime. Same $600 phone. Whose money goes first? He grins: \"Free money. I'm buying.\""
+ },
+ {
+  "guess": "The sister who planned likely saved more. The study found that people who worked out how much they\u2019d need in retirement tended to save more than those who didn\u2019t.",
+  "suggestion": "Set aside an evening to estimate what you\u2019ll need in retirement, then use that estimate to set a monthly savings target.",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S398-C",
+  "reader": "a",
+  "text": "Two sisters in their fifties. One spends an evening working out what she'll need in retirement. Her sister watches TV. By December, who saved more? \"You'll thank me later,\" says the planner."
+ },
+ {
+  "guess": "The sister who worked out how much she\u2019d need for retirement saved more by December.",
+  "suggestion": "Set aside an evening to estimate what you\u2019ll need in retirement, then use that estimate to set a monthly savings goal.",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S398-C",
+  "reader": "b",
+  "text": "Two sisters in their fifties. One spends an evening working out what she'll need in retirement. Her sister watches TV. By December, who saved more? \"You'll thank me later,\" says the planner."
+ }
+]

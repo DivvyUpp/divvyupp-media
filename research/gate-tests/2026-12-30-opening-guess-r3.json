@@ -1,0 +1,20 @@
+[
+ {
+  "guess": "People were more willing to spend a windfall than the same amount they\u2019d earned through work. In the video, the giveaway winner is more likely to buy the phone.",
+  "suggestion": "Before spending a windfall, ask yourself: Would I still buy this if I\u2019d worked overtime for the money?",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-D",
+  "reader": "a",
+  "text": "Two coworkers, same $600 phone in the cart. He won $630 in a giveaway. She worked two weekends of overtime for it. Whose money goes first? He grins: \"Free money. I'm buying.\" She's still staring at the cart."
+ },
+ {
+  "guess": "People were more willing to spend a windfall than money they\u2019d worked for, even when the amounts were the same.",
+  "suggestion": "Before spending a windfall, ask yourself: Would I still buy this if I\u2019d worked overtime for the money?",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-D",
+  "reader": "b",
+  "text": "Two coworkers, same $600 phone in the cart. He won $630 in a giveaway. She worked two weekends of overtime for it. Whose money goes first? He grins: \"Free money. I'm buying.\" She's still staring at the cart."
+ }
+]

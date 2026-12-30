@@ -1,0 +1,38 @@
+[
+ {
+  "guess": "His, on average. The study found that people were more willing to spend a windfall than the same amount of money they\u2019d worked for.",
+  "suggestion": "Before buying, ask: \u2018Would I still spend $600 on this phone if I\u2019d earned the money working overtime?\u2019",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-B",
+  "reader": "a",
+  "text": "Two coworkers, same $600 phone in the cart. He just won $630 in a giveaway. She gave up two weekends of overtime for $630. He grins: \"Free money. I'm buying.\" So whose money goes first?"
+ },
+ {
+  "guess": "His money goes first. The study found that people were more willing to spend a windfall than money they\u2019d worked for, even when the amounts were the same.",
+  "suggestion": "Before spending a windfall, ask yourself: Would I still buy this if the money had come from my paycheck?",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S397-B",
+  "reader": "b",
+  "text": "Two coworkers, same $600 phone in the cart. He just won $630 in a giveaway. She gave up two weekends of overtime for $630. He grins: \"Free money. I'm buying.\" So whose money goes first?"
+ },
+ {
+  "guess": "The sister who answered the retirement questions saved more by December. The study found that asking people about retirement planning could prompt them to save more.",
+  "suggestion": "Set aside time to answer a retirement-planning questionnaire, then use your answers to decide whether to increase your contributions.",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S398-B",
+  "reader": "a",
+  "text": "Two sisters in their fifties. One spends an evening on sixty retirement questions. \"You'll thank me later,\" she tells her sister, who skips it. By December, who saved more?"
+ },
+ {
+  "guess": "The sister who answered the retirement questions saved more. The study found that simply asking people to think through retirement prompted them to save more.",
+  "suggestion": "Set aside time to work through a retirement-planning questionnaire, even if you don\u2019t have a plan yet.",
+  "confidence": "low",
+  "kind": "guess",
+  "pitch": "S398-B",
+  "reader": "b",
+  "text": "Two sisters in their fifties. One spends an evening on sixty retirement questions. \"You'll thank me later,\" she tells her sister, who skips it. By December, who saved more?"
+ }
+]

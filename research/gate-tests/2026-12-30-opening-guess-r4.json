@@ -1,0 +1,20 @@
+[
+ {
+  "guess": "The sister who answered the retirement-planning questions saved more by December. The study found that prompting people to think through retirement was enough to increase how much they saved.",
+  "suggestion": "Set aside an evening to answer a few concrete retirement questions: when you want to retire, how much you\u2019ll need, and how much you can set aside each month.",
+  "confidence": "medium",
+  "kind": "guess",
+  "pitch": "S398-R",
+  "reader": "a",
+  "text": "Two sisters, both saving every month. One spends an evening on retirement-planning questions. One watches TV. Who saved more by December? \"You'll thank me later,\" says the planner."
+ },
+ {
+  "guess": "The sister who answered the retirement-planning questions saved more by December.",
+  "suggestion": "Set aside an evening to answer a few retirement-planning questions, then use your answers to pick a concrete monthly savings target.",
+  "confidence": "low",
+  "kind": "guess",
+  "pitch": "S398-R",
+  "reader": "b",
+  "text": "Two sisters, both saving every month. One spends an evening on retirement-planning questions. One watches TV. Who saved more by December? \"You'll thank me later,\" says the planner."
+ }
+]
