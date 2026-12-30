@@ -1,0 +1,40 @@
+{
+ "run": "research",
+ "date": "2026-12-30",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-30T05:57:00-05:00",
+   "finished_at": "2026-12-30T06:40:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Looked for recent replications where a famous money effect came out the other way, papers read first. S397 (in a 2026 replication, earned overtime money got spent on a phone more readily than a giveaway win) and S398 (answering retirement-needs questions made Dutch households save less) pass Gate 1, 0 of 5 blind reads right each; S399 was guessed. Shorts pull: no new format met the proof bar; backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-30.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-30-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-30-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-30.csv"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-30/preflight-research-p1.json"
+    }
+   ]
+  }
+ ]
+}

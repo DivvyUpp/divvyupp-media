@@ -1,0 +1,216 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S397",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630.",
+  "guess": "People were more willing to spend the $630 when it came from a giveaway than when they earned it working overtime.",
+  "suggestion": "Treat windfalls like earned income: put the money toward a goal you already chose instead of treating it as extra spending money.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S397",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630.",
+  "guess": "The coworker who won the money was more willing to spend it on the phone than the coworker who earned the same amount working overtime.",
+  "suggestion": "Give windfalls the same budget rules as your paycheck: ask whether you'd make the same purchase with money you earned.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S397",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now?",
+  "guess": "The study likely found that people were more willing to buy the phone with giveaway money than with the same amount earned through overtime.",
+  "suggestion": "Treat windfalls like earned income: pause and ask whether you'd still buy the item if you'd worked for the money.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S397",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now?",
+  "guess": "People were more likely to buy the phone with giveaway money than with the same amount earned through overtime. A windfall feels easier to spend.",
+  "suggestion": "Before spending a windfall, ask whether you\u2019d make the same purchase if you\u2019d earned the money. If not, consider putting it toward savings instead.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S397",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now?",
+  "recognised": true,
+  "study": "Likely The Psychology of Windfall Gains (Arkes et al., 1994).",
+  "result": "Participants were more willing to spend or gamble unexpected payments than equivalent payments they knew were coming. The phone scenario illustrates the finding; it was not part of the study."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S398",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it.",
+  "guess": "The study likely found that people who answered detailed questions about their retirement needs went on to save more than those who skipped the exercise.",
+  "suggestion": "Set aside an evening to estimate what you\u2019ll spend in retirement, then use that estimate to set a savings target.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S398",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it.",
+  "guess": "The sister who answered the detailed questions was more likely to start saving for retirement or increase her contributions.",
+  "suggestion": "Set aside an evening to work through a retirement-planning questionnaire and use your answers to set a savings target.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S398",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more?",
+  "guess": "The sister who answered the detailed retirement questions likely saved more over the following year.",
+  "suggestion": "Set aside time to estimate what you\u2019ll need in retirement, then use that estimate to set a savings goal.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S398",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more?",
+  "guess": "The sister who answered the detailed retirement questions likely saved more over the following year.",
+  "suggestion": "Spend an evening working through a retirement-planning questionnaire to get specific about what you'll need and how much to save.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S398",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more?",
+  "recognised": false,
+  "study": "I can't reliably identify the study from the opening alone.",
+  "result": "I can't verify which sister saved more."
+ },
+ {
+  "kind": "guess",
+  "pitch": "S399",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down.",
+  "guess": "People whose pay fluctuated reported more financial stress than people who earned the same amount on average but got a steady paycheck.",
+  "suggestion": "Budget around a low-pay week and set aside extra from higher-pay weeks to cover the gaps.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S399",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down.",
+  "guess": "People whose pay fluctuated reported more financial stress than people with the same average pay and a steady paycheck.",
+  "suggestion": "Budget around a low-pay week and set aside extra from higher-pay weeks to smooth out your spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S399",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down. An emergency bill is coming. Who saves more for it?",
+  "guess": "My guess is that the friend with the steady paycheck saved more for the emergency, even though they earned the same on average.",
+  "suggestion": "If your pay varies, budget around a low-pay week and move some of the extra from better weeks into an emergency fund.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S399",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down. An emergency bill is coming. Who saves more for it?",
+  "guess": "My guess is that the friend with the steady paycheck saved more for the emergency, even though both earned the same amount on average.",
+  "suggestion": "If your pay varies, set aside a percentage of each paycheck so you save more in higher-pay weeks.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S399",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down. An emergency bill is coming. Who saves more for it?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "guess_rehook",
+  "pitch": "S397",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now? And it's not who you think.",
+  "guess": "The coworker who won the $630 was more likely to buy the phone right away: people tend to spend windfalls more readily than money they earned.",
+  "suggestion": "Give unexpected money a job before spending it, just as you would with a paycheck.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess_rehook",
+  "pitch": "S397",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now? And it's not who you think.",
+  "guess": "My guess is that the overtime worker was more likely to buy the phone: earning the money made the purchase feel deserved.",
+  "suggestion": "Decide in advance how much to put toward your savings goal, whether the money comes from work or a windfall.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess_rehook",
+  "pitch": "S398",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more? And it's not who you think.",
+  "guess": "My guess is that the sister who skipped the detailed retirement questionnaire saved more over the following year.",
+  "suggestion": "Start with a small automatic contribution rather than waiting until you\u2019ve worked out exactly how much you\u2019ll need in retirement.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess_rehook",
+  "pitch": "S398",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more? And it's not who you think.",
+  "guess": "My guess is that the sister who skipped the detailed retirement questionnaire saved more over the following year.",
+  "suggestion": "Start with a manageable automatic retirement contribution rather than waiting until you\u2019ve worked out exactly how much you\u2019ll need.",
+  "confidence": "low"
+ },
+ {
+  "kind": "subagent",
+  "pitch": "S397",
+  "text": "Two coworkers, both saving for a $600 phone. One wins $630 in a store giveaway. The other works overtime for $630. Who buys the phone now?",
+  "guess": "The overtime worker is less likely to buy the phone now; earned money is treated as more valuable than a windfall.",
+  "confidence": "medium",
+  "right": false
+ },
+ {
+  "kind": "subagent",
+  "pitch": "S398",
+  "text": "Two sisters in their fifties. One spends an evening answering detailed questions about what she'll need in retirement. The other skips it. A year later, who saved more?",
+  "guess": "The sister who answered the retirement-needs questions saved more.",
+  "confidence": "medium",
+  "right": false
+ },
+ {
+  "kind": "subagent",
+  "pitch": "S399",
+  "text": "Two friends, same average pay. Her paycheck is the same every week. His swings up and down. An emergency bill is coming. Who saves more for it?",
+  "guess": "The variable-pay friend saves more; people with irregular income build bigger buffers.",
+  "confidence": "low",
+  "right": true
+ }
+]
