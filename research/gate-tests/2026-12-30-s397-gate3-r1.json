@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 34.3,
+ "reads": [
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My coworker who picks up weekend shifts with me",
+    "message": "I totally guessed the giveaway guy. But after two Saturdays, I'd be like ‘I earned that phone’ too 😂"
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 1,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 0,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My coworker who picks up weekend shifts with me",
+    "message": "I guessed the giveaway guy. Then I remembered how often I say ‘I earned it’ after a weekend shift lol."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 42.3,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "fail",
+ "dm": [
+  {
+   "to": "My coworker who picks up weekend shifts with me",
+   "message": "I totally guessed the giveaway guy. But after two Saturdays, I'd be like ‘I earned that phone’ too 😂"
+  },
+  {
+   "to": "My coworker who picks up weekend shifts with me",
+   "message": "I guessed the giveaway guy. Then I remembered how often I say ‘I earned it’ after a weekend shift lol."
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

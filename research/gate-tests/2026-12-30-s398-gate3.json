@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.6,
+ "reads": [
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 3,
+   "dm": {
+    "to": "Mom",
+    "message": "Thought of you after we talked about retirement. I would've guessed the people who ran the numbers saved more."
+   },
+   "visual_hook": 2
+  },
+  {
+   "story": 2,
+   "turn": 4,
+   "reaction": 1,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "Mom",
+    "message": "This made me think of you running the retirement numbers last weekend. I would've guessed the planners saved more."
+   },
+   "visual_hook": 2
+  }
+ ],
+ "visual_hook": 2.0,
+ "combined": 56.6,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "Mom",
+   "message": "Thought of you after we talked about retirement. I would've guessed the people who ran the numbers saved more."
+  },
+  {
+   "to": "Mom",
+   "message": "This made me think of you running the retirement numbers last weekend. I would've guessed the planners saved more."
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "conflict",
+  "story"
+ ],
+ "instruction": 1.0
+}

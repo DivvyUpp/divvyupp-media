@@ -1,0 +1,28 @@
+{
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.3,
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ },
+ "lead_margin": 0.1,
+ "id": "2026-12-30-s397-overtime-phone",
+ "topic_family": "windfall vs earned money",
+ "note": "Study Reel S397. Teng, Zhang, Qi et al., Royal Society Open Science 2026, doi 10.1098/rsos.262099 (open copy PMC13823358), registered replication of Arkes et al. 1994 Study 1. 703 US adults (Prolific), each read one version: earn $1,200 a week, shopping for a ~$600 phone; either won $630 in a store's online giveaway (n=350) or earned $630 working overtime two weekends (n=353). Chose to buy: 245/350 = 70% vs 270/353 = 76.5% (chi2 p = .052); 1-7 scale 4.91 vs 5.20, p = .040, g = -0.15. Original 1994 result went the other way. Authors suspect winners felt the money was undeserved. Paper read 2026-12-30. The two coworkers and the grin line are illustrative; 'give it a job before it lands' is our tip.",
+ "scenes": [
+  {
+   "text": "[brisk] Two coworkers, same six-hundred-dollar phone. He won six-thirty in a giveaway. She worked two weekends of overtime for it. Whose money goes first?"
+  },
+  {
+   "text": "[quick pace] He grins: \"Free money. I'm buying.\""
+  },
+  {
+   "text": "[quick pace] In a replication, seven hundred people imagined one of these. Giveaway winners: seventy percent bought. Overtime earners: seventy-six and a half."
+  },
+  {
+   "text": "[quick pace] Small gap, wrong way round. She'd earned it. The winners felt they hadn't. Give overtime a job before it lands. Send this to your shift buddy."
+  }
+ ]
+}

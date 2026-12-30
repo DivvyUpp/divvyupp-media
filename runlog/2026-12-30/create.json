@@ -1,0 +1,33 @@
+{
+ "run": "create",
+ "date": "2026-12-30",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-30T06:27:00-05:00",
+   "finished_at": "2026-12-30T07:25:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built both of today's Gate 1 ideas in full, S397 (overtime money vs a giveaway win, coworkers) and S398 (retirement questions, two sisters), papers read first. Both passed Gates 2 and 3 and every guess test, but the fresh final check failed both and preferred the couples Reel's payoff; S398's one rewrite then failed Gate 2. Both dropped, nothing queued. Instagram numbers still unavailable (Windsor reads paused).",
+   "outputs": [
+    {
+     "label": "Cards and verdicts",
+     "path": "hypotheses/2026-12-30.md"
+    },
+    {
+     "label": "Cold review",
+     "path": "research/gate-tests/2026-12-30-cold-review.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-30/preflight-create-p1.json"
+    },
+    {
+     "label": "Funnel 2026-12-29",
+     "path": "funnel/custom-2026-12-29_2026-12-29.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}
