@@ -1,0 +1,102 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S400",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters each have $400 left after the bills. One gets asked, \"What matters more to you, building savings or paying off debt?\" Then she decides where hers goes. Nobody asks the other one anything.",
+  "guess": "The sister who was asked was more likely to put the $400 toward a financial goal she cared about.",
+  "suggestion": "Before deciding what to do with extra money, ask yourself which matters more to you right now: building savings or paying down debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters each have $400 left after the bills. One gets asked, \"What matters more to you, building savings or paying off debt?\" Then she decides where hers goes. Nobody asks the other one anything.",
+  "guess": "The sister who was asked what mattered to her was more likely to put the $400 toward a financial goal instead of spending it.",
+  "suggestion": "Before deciding what to do with leftover money, ask yourself which matters more right now: building savings or paying down debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters each have $400 left after the bills. One gets asked, \"What matters more to you, building savings or paying off debt?\" Then she decides where hers goes. Nobody asks the other one anything. Who saves more?",
+  "guess": "The sister who was asked saves more.",
+  "suggestion": "Before deciding what to do with leftover money, pause and ask yourself whether saving or paying down debt matters more to you right now.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters each have $400 left after the bills. One gets asked, \"What matters more to you, building savings or paying off debt?\" Then she decides where hers goes. Nobody asks the other one anything. Who saves more?",
+  "guess": "The sister who was asked saves more. The study likely found that pausing to think about a financial goal changes what people do with leftover money.",
+  "suggestion": "Before you decide what to do with money left after bills, ask yourself what matters more right now: building savings or paying down debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S401",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends come to her birthday. One brings a $30 gift. The other brings a $300 gift.",
+  "guess": "The birthday girl appreciates both gifts about equally, even though the friend who spent $300 expected the higher price to make a bigger difference.",
+  "suggestion": "Pick a gift she'd actually enjoy rather than spending more to show how much you care.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S401",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends come to her birthday. One brings a $30 gift. The other brings a $300 gift.",
+  "guess": "The birthday girl doesn’t appreciate the $300 gift ten times as much. The study found that givers expect pricier gifts to earn more appreciation, but recipients don’t necessarily feel that way.",
+  "suggestion": "Instead of stretching your budget, choose a gift that fits what the person actually likes or needs.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S401",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends come to her birthday. One brings a $30 gift. The other brings a $300 gift. Which one makes her happier?",
+  "guess": "The $300 gift doesn’t necessarily make her happier. The study found that gift givers expect pricier gifts to be appreciated more, but recipients’ appreciation doesn’t track the price the same way.",
+  "suggestion": "Choose something she’ll actually want or use instead of spending more just to impress her.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S401",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends come to her birthday. One brings a $30 gift. The other brings a $300 gift. Which one makes her happier?",
+  "guess": "The $300 gift doesn’t necessarily make her happier. Gift givers tend to overestimate how much the price affects the recipient’s appreciation.",
+  "suggestion": "Spend within your budget and pick something she’ll actually want instead of paying more to impress her.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two sisters each have $400 left after the bills. One gets asked, \"What matters more to you, building savings or paying off debt?\" Then she decides where hers goes. Nobody asks the other one anything. Who saves more?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S401",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two friends come to her birthday. One brings a $30 gift. The other brings a $300 gift. Which one makes her happier?",
+  "recognised": true,
+  "study": "Francis J. Flynn and Gabrielle S. Adams (2009), “Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation.”",
+  "result": "Gift givers expected more expensive gifts to be appreciated more, but recipients’ reported appreciation was not related to the gift’s price."
+ }
+]

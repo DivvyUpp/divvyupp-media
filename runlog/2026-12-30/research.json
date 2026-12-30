@@ -35,6 +35,36 @@
      "path": "runlog/2026-12-30/preflight-research-p1.json"
     }
    ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-30T11:27:00-05:00",
+   "finished_at": "2026-12-30T11:36:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Looked for open US studies on leftover money. S400 passes Gate 1 (0 of 5 blind reads right): in a Philadelphia Fed experiment, asking about savings-vs-debt priorities first cut the share who'd save a leftover $400 from 42.8% to 32.2%. S401 (expensive gifts) was guessed. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-30-p2.md"
+    },
+    {
+     "label": "Pitches",
+     "path": "research/gate-tests/2026-12-30-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-30-p2-guess-tests.json"
+    },
+    {
+     "label": "Study bank",
+     "path": "research/study-bank.md"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-30/preflight-research-p2.json"
+    }
+   ]
   }
  ]
 }

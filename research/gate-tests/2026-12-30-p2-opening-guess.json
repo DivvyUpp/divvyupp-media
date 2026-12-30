@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S400A",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters, four hundred dollars left each. Mom asks Ana: \"What matters more, savings or paying off debt?\" Nobody asks Jo. So who saves more?",
+  "guess": "Ana saves more: being asked to think about saving makes her more likely to set money aside.",
+  "suggestion": "Before deciding what to do with leftover money, pause and ask yourself how much you want to save.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400A",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters, four hundred dollars left each. Mom asks Ana: \"What matters more, savings or paying off debt?\" Nobody asks Jo. So who saves more?",
+  "guess": "Ana saves more than Jo, even though Mom only asked her what mattered more and didn’t tell her what to do.",
+  "suggestion": "Before deciding what to do with leftover money, ask yourself which matters more right now: building savings or paying down debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400B",
+  "opening": 1,
+  "reader": "a",
+  "text": "Mom calls Ana: \"What matters more, savings or paying off debt?\" Nobody calls her sister Jo. They each have four hundred dollars left. Who saves more?",
+  "guess": "Ana saves more. The call prompts her to think about saving before she decides what to do with the $400.",
+  "suggestion": "Set a reminder or ask someone to check in with you about your savings goals before you decide how to use leftover money.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400B",
+  "opening": 1,
+  "reader": "b",
+  "text": "Mom calls Ana: \"What matters more, savings or paying off debt?\" Nobody calls her sister Jo. They each have four hundred dollars left. Who saves more?",
+  "guess": "Ana saves more. The call may have prompted her to think about what to do with the $400.",
+  "suggestion": "Try a quick money check-in with someone you trust before deciding how much to save or put toward debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400A",
+  "opening": 1,
+  "reader": "r",
+  "text": "Two sisters, four hundred dollars left each. Mom asks Ana: \"What matters more, savings or paying off debt?\" Nobody asks Jo. So who saves more?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400B",
+  "opening": 1,
+  "reader": "r",
+  "text": "Mom calls Ana: \"What matters more, savings or paying off debt?\" Nobody calls her sister Jo. They each have four hundred dollars left. Who saves more?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ }
+]

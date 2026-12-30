@@ -1,0 +1,32 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S400F",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred left after bills. Who saves more?",
+  "guess": "The study found that she saves more, even though they have the same amount left after bills.",
+  "suggestion": "Build a small emergency cushion, then put extra money toward high-interest debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400F",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred left after bills. Who saves more?",
+  "guess": "The study found that she was more likely to save some of the $400, while he was more likely to put it toward debt.",
+  "suggestion": "Build a small emergency cushion first, then put extra money toward high-interest debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400F",
+  "opening": 1,
+  "reader": "r",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred left after bills. Who saves more?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 68.6,
+ "reads": [
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Mom would ask one of us and somehow make it a test 😂"
+   }
+  },
+  {
+   "story": 4,
+   "turn": 4,
+   "reaction": 3,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my sister",
+    "message": "Lol why can I hear you saying “You told Mom savings!”"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my sister",
+   "message": "Mom would ask one of us and somehow make it a test 😂"
+  },
+  {
+   "to": "my sister",
+   "message": "Lol why can I hear you saying “You told Mom savings!”"
+  }
+ ],
+ "weakest": [
+  "reaction",
+  "stakes",
+  "conflict"
+ ],
+ "instruction": 1.0
+}

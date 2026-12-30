@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S400D",
+  "opening": 1,
+  "reader": "a",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred dollars left after bills. Who saves more?",
+  "guess": "She puts more of the $400 into savings, while he puts more toward paying down debt.",
+  "suggestion": "Build a small emergency cushion, then put most of your extra cash toward high-interest debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400D",
+  "opening": 1,
+  "reader": "b",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred dollars left after bills. Who saves more?",
+  "guess": "She puts more of the $400 into savings, while he puts more toward paying down debt.",
+  "suggestion": "Build a small emergency cushion, then put extra money toward high-interest debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400D",
+  "opening": 2,
+  "reader": "a",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred dollars left after bills. Who saves more?",
+  "guess": "She puts more of the $400 into savings, while he puts more toward paying down debt.",
+  "suggestion": "Build a small emergency cushion, then put extra money toward high-interest debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400D",
+  "opening": 2,
+  "reader": "b",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred dollars left after bills. Who saves more?",
+  "guess": "She saves more, even though they each have $400 left after bills.",
+  "suggestion": "Set up an automatic savings transfer on payday while keeping up with debt payments.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400D",
+  "opening": 2,
+  "reader": "r",
+  "text": "\"Savings first, or debt?\" Her mom asks her, not him. They each have four hundred dollars left after bills. Who saves more?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ }
+]

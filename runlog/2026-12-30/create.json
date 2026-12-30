@@ -28,6 +28,33 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-30T11:38:00-05:00",
+   "finished_at": "2026-12-30T11:46:00-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built S400 in full (her mom asks 'savings first, or debt?', nobody asks him; Philadelphia Fed study). It passed Gates 2 and 3 (54.3 / 69.1), but a fresh reader shown the opening frame guessed the twist, and the final check preferred the couples Reel's payoff. Dropped under the guess-test rule; nothing queued. S308 r2 from yesterday still waits for review.",
+   "outputs": [
+    {
+     "label": "Card and verdict",
+     "path": "hypotheses/2026-12-30.md"
+    },
+    {
+     "label": "Gate 3 checks",
+     "path": "research/gate-tests/2026-12-30-p2-s400-gate3-checks.md"
+    },
+    {
+     "label": "Gate 3 score",
+     "path": "research/gate-tests/2026-12-30-p2-s400-gate3.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-30/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }

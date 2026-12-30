@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S400C",
+  "opening": 1,
+  "reader": "a",
+  "text": "Same four hundred dollars left. Mom asks Ana: \"Savings first, or debt?\" Nobody asks her sister Jo. Who saves more?",
+  "guess": "Ana saves more. Being asked to choose makes saving an option she actively considers rather than something she does with whatever is left.",
+  "suggestion": "After covering required payments, ask yourself how much of the money left over you want to save before putting extra toward debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400C",
+  "opening": 1,
+  "reader": "b",
+  "text": "Same four hundred dollars left. Mom asks Ana: \"Savings first, or debt?\" Nobody asks her sister Jo. Who saves more?",
+  "guess": "Ana saves more. Being asked what to do with the $400 makes her more likely to set some aside.",
+  "suggestion": "Before spending leftover money, pause and decide how much to save and how much to put toward debt.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400C",
+  "opening": 2,
+  "reader": "a",
+  "text": "Same four hundred dollars left. Mom asks Ana: \"Savings first, or debt?\" Nobody asks her sister Jo. Who saves more? \"Savings, obviously,\" says Ana.",
+  "guess": "Ana saves more. Being asked to choose makes saving a deliberate decision rather than an afterthought.",
+  "suggestion": "When you have money left over, decide how much to save before the balance gets absorbed into everyday spending.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S400C",
+  "opening": 2,
+  "reader": "b",
+  "text": "Same four hundred dollars left. Mom asks Ana: \"Savings first, or debt?\" Nobody asks her sister Jo. Who saves more? \"Savings, obviously,\" says Ana.",
+  "guess": "Jo saves more. Being asked to choose between saving and paying down debt made Ana less likely to save, even though she said saving came first.",
+  "suggestion": "Set up an automatic savings transfer so you don’t have to make the choice each time.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S400C",
+  "opening": 2,
+  "reader": "r",
+  "text": "Same four hundred dollars left. Mom asks Ana: \"Savings first, or debt?\" Nobody asks her sister Jo. Who saves more? \"Savings, obviously,\" says Ana.",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ }
+]

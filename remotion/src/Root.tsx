@@ -4,6 +4,7 @@ import {S303TellSomeone, S303TellSomeoneCover, END_S303T} from './S303TellSomeon
 import {S383AskMeFriday, S383AskMeFridayCover, END_S383} from './S383AskMeFriday';
 import {S357NeverSold, S357NeverSoldCover, END_S357N} from './S357NeverSold';
 import {S308R2, S308R2Cover, END_S308R} from './S308R2';
+import {S400SavingsOrDebt, S400SavingsOrDebtCover, END_S400} from './S400SavingsOrDebt';
 import {S397Overtime, S397OvertimeCover, END_S397O} from './S397Overtime';
 import {S398Retirement, S398RetirementCover, END_S398R} from './S398Retirement';
 import {S308OwesHer, S308OwesHerCover, END_S308O} from './S308OwesHer';
@@ -240,6 +241,8 @@ export const RemotionRoot: React.FC = () => (<>
   <Composition id="S308OwesHer" component={S308OwesHer} durationInFrames={END_S308O} {...V}/>
   <Composition id="S308R2" component={S308R2} durationInFrames={END_S308R} {...V}/>
   <Composition id="S308R2Cover" component={S308R2Cover} durationInFrames={1} {...V}/>
+  <Composition id="S400SavingsOrDebt" component={S400SavingsOrDebt} durationInFrames={END_S400} {...V}/>
+  <Composition id="S400SavingsOrDebtCover" component={S400SavingsOrDebtCover} durationInFrames={1} {...V}/>
   <Composition id="S397Overtime" component={S397Overtime} durationInFrames={END_S397O} {...V}/>
   <Composition id="S397OvertimeCover" component={S397OvertimeCover} durationInFrames={1} {...V}/>
   <Composition id="S398Retirement" component={S398Retirement} durationInFrames={END_S398R} {...V}/>
