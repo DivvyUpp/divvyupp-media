@@ -1,70 +1,100 @@
 {
- "run": "research",
- "date": "2026-12-30",
- "attempts": [
-  {
-   "pass": 1,
-   "started_at": "2026-12-30T05:57:00-05:00",
-   "finished_at": "2026-12-30T06:40:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Looked for recent replications where a famous money effect came out the other way, papers read first. S397 (in a 2026 replication, earned overtime money got spent on a phone more readily than a giveaway win) and S398 (answering retirement-needs questions made Dutch households save less) pass Gate 1, 0 of 5 blind reads right each; S399 was guessed. Shorts pull: no new format met the proof bar; backlog unchanged.",
-   "outputs": [
+  "run": "research",
+  "date": "2026-12-30",
+  "attempts": [
     {
-     "label": "Research brief",
-     "path": "research/2026-12-30.md"
+      "pass": 1,
+      "started_at": "2026-12-30T05:57:00-05:00",
+      "finished_at": "2026-12-30T06:40:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for recent replications where a famous money effect came out the other way, papers read first. S397 (in a 2026 replication, earned overtime money got spent on a phone more readily than a giveaway win) and S398 (answering retirement-needs questions made Dutch households save less) pass Gate 1, 0 of 5 blind reads right each; S399 was guessed. Shorts pull: no new format met the proof bar; backlog unchanged.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-30.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-30-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-30-guess-tests.json"
+        },
+        {
+          "label": "Shorts pull",
+          "path": "research/shorts-2026-12-30.csv"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-research-p1.json"
+        }
+      ]
     },
     {
-     "label": "Pitches",
-     "path": "research/gate-tests/2026-12-30-pitches.md"
+      "pass": 2,
+      "started_at": "2026-12-30T11:27:00-05:00",
+      "finished_at": "2026-12-30T11:36:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for open US studies on leftover money. S400 passes Gate 1 (0 of 5 blind reads right): in a Philadelphia Fed experiment, asking about savings-vs-debt priorities first cut the share who'd save a leftover $400 from 42.8% to 32.2%. S401 (expensive gifts) was guessed. Backlog unchanged.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-30-p2.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-30-p2-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-30-p2-guess-tests.json"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-research-p2.json"
+        }
+      ]
     },
     {
-     "label": "Guess tests",
-     "path": "research/gate-tests/2026-12-30-guess-tests.json"
-    },
-    {
-     "label": "Shorts pull",
-     "path": "research/shorts-2026-12-30.csv"
-    },
-    {
-     "label": "Study bank",
-     "path": "research/study-bank.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-30/preflight-research-p1.json"
+      "pass": 3,
+      "started_at": "2026-12-30T16:27:00-05:00",
+      "finished_at": "2026-12-30T16:32:10-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Looked for studies on two people making a money decision. All five pitches failed the guess test (S402-S406). Closest: in an Indian field experiment, couples who talked a job offer over first took it about half as often; four model reads missed it, a fresh reader named it. Papers for S382, S376 and S362 are still blocked. Backlog unchanged.",
+      "outputs": [
+        {
+          "label": "Research brief",
+          "path": "research/2026-12-30-p3.md"
+        },
+        {
+          "label": "Pitches",
+          "path": "research/gate-tests/2026-12-30-p3-pitches.md"
+        },
+        {
+          "label": "Guess tests",
+          "path": "research/gate-tests/2026-12-30-p3-guess-tests.json"
+        },
+        {
+          "label": "Study bank",
+          "path": "research/study-bank.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-research-p3.json"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "pass": 2,
-   "started_at": "2026-12-30T11:27:00-05:00",
-   "finished_at": "2026-12-30T11:36:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Looked for open US studies on leftover money. S400 passes Gate 1 (0 of 5 blind reads right): in a Philadelphia Fed experiment, asking about savings-vs-debt priorities first cut the share who'd save a leftover $400 from 42.8% to 32.2%. S401 (expensive gifts) was guessed. Backlog unchanged.",
-   "outputs": [
-    {
-     "label": "Research brief",
-     "path": "research/2026-12-30-p2.md"
-    },
-    {
-     "label": "Pitches",
-     "path": "research/gate-tests/2026-12-30-p2-pitches.md"
-    },
-    {
-     "label": "Guess tests",
-     "path": "research/gate-tests/2026-12-30-p2-guess-tests.json"
-    },
-    {
-     "label": "Study bank",
-     "path": "research/study-bank.md"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-30/preflight-research-p2.json"
-    }
-   ]
-  }
- ]
+  ]
 }

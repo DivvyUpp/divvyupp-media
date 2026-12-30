@@ -1,60 +1,79 @@
 {
- "run": "create",
- "date": "2026-12-30",
- "attempts": [
-  {
-   "pass": 1,
-   "started_at": "2026-12-30T06:27:00-05:00",
-   "finished_at": "2026-12-30T07:25:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Built both of today's Gate 1 ideas in full, S397 (overtime money vs a giveaway win, coworkers) and S398 (retirement questions, two sisters), papers read first. Both passed Gates 2 and 3 and every guess test, but the fresh final check failed both and preferred the couples Reel's payoff; S398's one rewrite then failed Gate 2. Both dropped, nothing queued. Instagram numbers still unavailable (Windsor reads paused).",
-   "outputs": [
+  "run": "create",
+  "date": "2026-12-30",
+  "attempts": [
     {
-     "label": "Cards and verdicts",
-     "path": "hypotheses/2026-12-30.md"
+      "pass": 1,
+      "started_at": "2026-12-30T06:27:00-05:00",
+      "finished_at": "2026-12-30T07:25:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Built both of today's Gate 1 ideas in full, S397 (overtime money vs a giveaway win, coworkers) and S398 (retirement questions, two sisters), papers read first. Both passed Gates 2 and 3 and every guess test, but the fresh final check failed both and preferred the couples Reel's payoff; S398's one rewrite then failed Gate 2. Both dropped, nothing queued. Instagram numbers still unavailable (Windsor reads paused).",
+      "outputs": [
+        {
+          "label": "Cards and verdicts",
+          "path": "hypotheses/2026-12-30.md"
+        },
+        {
+          "label": "Cold review",
+          "path": "research/gate-tests/2026-12-30-cold-review.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-create-p1.json"
+        },
+        {
+          "label": "Funnel 2026-12-29",
+          "path": "funnel/custom-2026-12-29_2026-12-29.json"
+        }
+      ],
+      "reels": []
     },
     {
-     "label": "Cold review",
-     "path": "research/gate-tests/2026-12-30-cold-review.md"
+      "pass": 2,
+      "started_at": "2026-12-30T11:38:00-05:00",
+      "finished_at": "2026-12-30T11:42:00-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Built S400 in full (her mom asks 'savings first, or debt?', nobody asks him; Philadelphia Fed study). It passed Gates 2 and 3 (54.3 / 69.1), but a fresh reader shown the opening frame guessed the twist, and the final check preferred the couples Reel's payoff. Dropped under the guess-test rule; nothing queued. S308 r2 from yesterday still waits for review.",
+      "outputs": [
+        {
+          "label": "Card and verdict",
+          "path": "hypotheses/2026-12-30.md"
+        },
+        {
+          "label": "Gate 3 checks",
+          "path": "research/gate-tests/2026-12-30-p2-s400-gate3-checks.md"
+        },
+        {
+          "label": "Gate 3 score",
+          "path": "research/gate-tests/2026-12-30-p2-s400-gate3.json"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-create-p2.json"
+        }
+      ],
+      "reels": []
     },
     {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-30/preflight-create-p1.json"
-    },
-    {
-     "label": "Funnel 2026-12-29",
-     "path": "funnel/custom-2026-12-29_2026-12-29.json"
+      "pass": 3,
+      "started_at": "2026-12-30T16:31:07-05:00",
+      "finished_at": "2026-12-30T16:32:10-05:00",
+      "status": "ok",
+      "trigger": "scheduled",
+      "summary": "Nothing built: no new study passed Gate 1, and every older approved row is built, dropped, waiting on Srini or has an unread paper. Nothing queued. S308 r2 from yesterday still waits for review.",
+      "outputs": [
+        {
+          "label": "Card",
+          "path": "hypotheses/2026-12-30.md"
+        },
+        {
+          "label": "Pre-flight",
+          "path": "runlog/2026-12-30/preflight-create-p3.json"
+        }
+      ],
+      "reels": []
     }
-   ],
-   "reels": []
-  },
-  {
-   "pass": 2,
-   "started_at": "2026-12-30T11:38:00-05:00",
-   "finished_at": "2026-12-30T11:42:00-05:00",
-   "status": "ok",
-   "trigger": "scheduled",
-   "summary": "Built S400 in full (her mom asks 'savings first, or debt?', nobody asks him; Philadelphia Fed study). It passed Gates 2 and 3 (54.3 / 69.1), but a fresh reader shown the opening frame guessed the twist, and the final check preferred the couples Reel's payoff. Dropped under the guess-test rule; nothing queued. S308 r2 from yesterday still waits for review.",
-   "outputs": [
-    {
-     "label": "Card and verdict",
-     "path": "hypotheses/2026-12-30.md"
-    },
-    {
-     "label": "Gate 3 checks",
-     "path": "research/gate-tests/2026-12-30-p2-s400-gate3-checks.md"
-    },
-    {
-     "label": "Gate 3 score",
-     "path": "research/gate-tests/2026-12-30-p2-s400-gate3.json"
-    },
-    {
-     "label": "Pre-flight",
-     "path": "runlog/2026-12-30/preflight-create-p2.json"
-    }
-   ],
-   "reels": []
-  }
- ]
+  ]
 }

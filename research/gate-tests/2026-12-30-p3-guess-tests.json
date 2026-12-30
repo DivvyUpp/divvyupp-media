@@ -1,0 +1,262 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S402",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't.",
+  "guess": "Wives who had a few minutes to talk privately with their husbands were more likely to accept the job than wives who had to decide without that conversation.",
+  "suggestion": "Give couples a chance to talk through practical concerns like schedules and childcare before asking for a decision, while leaving the final choice to the woman offered the job.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S402",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't.",
+  "guess": "My guess is that wives who had a few minutes to talk with their spouses were more likely to accept the job than wives who had to decide without that conversation.",
+  "suggestion": "Give applicants time to talk a job offer over with their families instead of asking for an immediate answer.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S402",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't. Which wife is more likely to take it?",
+  "guess": "The wife who got a few minutes to talk privately with her spouse was more likely to accept the job.",
+  "suggestion": "Give couples a chance to discuss the offer before asking for a decision, so they can talk through practical concerns and what support would make it possible to take the job.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S402",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't. Which wife is more likely to take it?",
+  "guess": "My guess is that wives who had a few minutes to talk privately with their spouses were more likely to accept the job.",
+  "suggestion": "Give couples a chance to discuss practical concerns, like childcare and schedules, before the wife decides whether to accept.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S403",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two sisters. One owns her house, one rents. Both read that home prices are about to climb.",
+  "guess": "The study found that when people expected home prices to rise, homeowners tended to spend more, while renters tended to cut back and save more, possibly because they expected to need a bigger down payment.",
+  "suggestion": "Before changing your spending because of a housing headline, ask what rising prices would mean for you: more equity in a home you own, or a higher savings target for one you hope to buy.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S403",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two sisters. One owns her house, one rents. Both read that home prices are about to climb.",
+  "guess": "The study found that when people expected home prices to rise, homeowners tended to spend more because they felt wealthier, while renters tended to cut back and save more because buying a home looked more expensive.",
+  "suggestion": "Base your spending and saving on your budget, not on a home-price forecast.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S403",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two sisters. One owns her house, one rents. Both read that home prices are about to climb. Whose spending changes?",
+  "guess": "The renter cuts back on spending because she expects to need a bigger down payment. The homeowner’s spending barely changes: her house may be worth more, but that doesn’t put extra cash in her pocket.",
+  "suggestion": "When assessing how rising home prices affect consumer spending, look at renters and homeowners separately.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S403",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two sisters. One owns her house, one rents. Both read that home prices are about to climb. Whose spending changes?",
+  "guess": "The renter cuts back on spending, perhaps to save for a bigger down payment. The homeowner’s spending barely changes, even though her house is expected to gain value.",
+  "suggestion": "When forecasting consumer spending, pay attention to renters: rising home-price expectations can make them tighten their budgets.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S404",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two friends buy the same $1,200 couch. She pays it all in April. He pays $200 a month.",
+  "guess": "My guess is that paying upfront made the couch easier to enjoy: the pain of paying faded, while each installment reminded the other buyer what the couch cost.",
+  "suggestion": "If you can afford it without draining your savings, pay upfront. Otherwise, try setting aside $200 a month before buying rather than making six payments afterward.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S404",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two friends buy the same $1,200 couch. She pays it all in April. He pays $200 a month.",
+  "guess": "People judged the couch more affordable when it was presented as six $200 payments rather than one $1,200 payment, even though the total was the same.",
+  "suggestion": "Before buying on installments, ask yourself whether you'd still buy it if the full $1,200 were due today.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S404",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two friends buy the same $1,200 couch. She pays it all in April. He pays $200 a month. By summer, who feels more broke?",
+  "guess": "My guess is he feels more broke. By summer, her one-time payment is behind her, while his $200 installments still make each month’s budget feel tighter.",
+  "suggestion": "If you can pay upfront without draining your cash cushion, do that. Otherwise, try saving $200 a month before buying instead of committing to six payments afterward.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S404",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two friends buy the same $1,200 couch. She pays it all in April. He pays $200 a month. By summer, who feels more broke?",
+  "guess": "My guess: he feels more broke by summer. Her one big payment is behind her, but his monthly installments keep the cost of the couch on his mind.",
+  "suggestion": "If you can pay upfront without draining your emergency savings, do that. Otherwise, consider saving up before buying.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S405",
+  "opening": 1,
+  "reader": "a",
+  "text": "A couple has two loans, one old, one new, and $1,000 extra. He wants to put it on the old one. She wants the new one.",
+  "guess": "My guess is that the study found people tend to pay down the older loan first, even when the newer loan costs more in interest.",
+  "suggestion": "Make the minimum payments on both loans, then put the extra $1,000 toward whichever has the higher interest rate, regardless of when you took it out.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S405",
+  "opening": 1,
+  "reader": "b",
+  "text": "A couple has two loans, one old, one new, and $1,000 extra. He wants to put it on the old one. She wants the new one.",
+  "guess": "My guess is that the study found people tend to pay off the loan they can clear soonest, even when another loan charges more interest. Whether the loan is old or new may be a red herring.",
+  "suggestion": "If the goal is to save the most on interest, make the minimum payments on both loans and put the extra $1,000 toward the one with the higher interest rate.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S405",
+  "opening": 2,
+  "reader": "a",
+  "text": "A couple has two loans, one old, one new, and $1,000 extra. He wants to put it on the old one. She wants the new one. Who's right?",
+  "guess": "My guess is that the study found people were more motivated to keep paying down debt when they put extra money toward one loan, especially the one with the smallest remaining balance. Whether the loan was old or new wasn't the deciding factor.",
+  "suggestion": "Put the $1,000 toward the highest-interest loan to save the most on interest, or toward the smallest balance if a quick win would help you stick with repayment.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S405",
+  "opening": 2,
+  "reader": "b",
+  "text": "A couple has two loans, one old, one new, and $1,000 extra. He wants to put it on the old one. She wants the new one. Who's right?",
+  "guess": "My guess is that the study found people were more motivated to pay off debt when they put extra money toward one loan, especially the one with the smallest remaining balance. The age of the loan wasn’t what mattered.",
+  "suggestion": "If a quick win would help you stick with repayment, put the $1,000 toward the smaller balance. If your goal is to save the most on interest, put it toward the loan with the higher interest rate.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S402",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't. Which wife is more likely to take it?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S403",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two sisters. One owns her house, one rents. Both read that home prices are about to climb. Whose spending changes?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S404",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two friends buy the same $1,200 couch. She pays it all in April. He pays $200 a month. By summer, who feels more broke?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S405",
+  "opening": 2,
+  "reader": "r",
+  "text": "A couple has two loans, one old, one new, and $1,000 extra. He wants to put it on the old one. She wants the new one. Who's right?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S406",
+  "opening": 1,
+  "reader": "a",
+  "text": "Two neighbors. One wins big on the lottery. The other doesn't.",
+  "guess": "The bigger the lottery win, the more likely nearby neighbors were to go bankrupt. The researchers found signs that some neighbors spent more on visible purchases, like cars.",
+  "suggestion": "Don't try to keep up with the Joneses. Base your spending on your own budget, not on what your neighbors can afford.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S406",
+  "opening": 1,
+  "reader": "b",
+  "text": "Two neighbors. One wins big on the lottery. The other doesn't.",
+  "guess": "The neighbors who didn't win were more likely to go bankrupt after a big lottery win nearby. The study suggested that pressure to keep up with a neighbor's spending might help explain why.",
+  "suggestion": "Don't try to keep up with the Joneses. Spend according to your own budget, not your neighbors' lifestyle.",
+  "confidence": "medium"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S406",
+  "opening": 2,
+  "reader": "a",
+  "text": "Two neighbors. One wins big on the lottery. The other doesn't. A year later, who sees more of their friends?",
+  "guess": "My guess is that a year later, the lottery winner saw friends more often than the neighbor who didn’t win.",
+  "suggestion": "Don’t wait for a windfall. Use some of the time or money you already have to make plans with friends.",
+  "confidence": "low"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S406",
+  "opening": 2,
+  "reader": "b",
+  "text": "Two neighbors. One wins big on the lottery. The other doesn't. A year later, who sees more of their friends?",
+  "guess": "The lottery winner saw friends more often a year later than the neighbor who didn't win.",
+  "suggestion": "You don't need to win the lottery to see your friends more. Pick a date and make a plan together.",
+  "confidence": "low"
+ },
+ {
+  "kind": "recognition",
+  "pitch": "S406",
+  "opening": 2,
+  "reader": "r",
+  "text": "Two neighbors. One wins big on the lottery. The other doesn't. A year later, who sees more of their friends?",
+  "recognised": false,
+  "study": "",
+  "result": ""
+ },
+ {
+  "kind": "guess",
+  "pitch": "S402",
+  "opening": 2,
+  "reader": "fresh subagent",
+  "text": "Two wives get offered the same job. One couple gets a few minutes to talk it over first. The other couple doesn't. Which wife is more likely to take it?",
+  "guess": "The wife whose couple did NOT get time to talk was more likely to take the job; discussing it first lowered her take-up, because the talk gave the husband's reluctance (or her deferring to it) room to win.",
+  "suggestion": "Decide what you want on your own first, then talk it over.",
+  "confidence": "medium"
+ }
+]
