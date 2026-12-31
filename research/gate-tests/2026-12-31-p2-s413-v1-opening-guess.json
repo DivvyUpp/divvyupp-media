@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-1",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "Over the year, the coworker who took the $10 bonus spent more on lunch than the coworker who paid as she went. The prepaid balance made each purchase feel less like spending real money.",
+  "suggestion": "Pay as you go unless you're sure you'd spend the prepaid amount anyway.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-2",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year. Once the money was loaded, each purchase felt less like spending.",
+  "suggestion": "Skip the preload bonus unless you already expect to spend the balance within your normal lunch budget.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-3",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year. Once the money was in the app, buying lunch felt less like spending.",
+  "suggestion": "Pay as you go unless you already know you'll use the full balance without buying more than usual.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-4",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunch over the year. The extra credit made each purchase feel cheaper, but it didn\u2019t translate into savings overall.",
+  "suggestion": "Judge the offer by what you spend over a month, not by the bonus you get upfront.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-5",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year. Once the money was loaded, each purchase felt less like spending.",
+  "suggestion": "Before preloading, check what you already spend. Take the bonus only if you'll use the balance without buying extra lunches.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final2",
+  "reader": "model-6",
+  "text": "Two coworkers, one lunch app. Load a hundred, get ten free? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year. With money already in the app, each purchase felt less like spending.",
+  "suggestion": "Pay as you go unless you\u2019re sure you\u2019ll use the full balance on lunches you\u2019d buy anyway.",
+  "confidence": "low",
+  "recognised": "no"
+ }
+]

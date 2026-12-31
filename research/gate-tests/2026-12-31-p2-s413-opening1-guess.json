@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-1",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The study found that women were less likely than men to take the financial bet, but the women who invested earned at least as much over the year.",
+  "suggestion": "Judge a financial offer by its risks and likely returns, not by how confidently someone else says yes.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-2",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The study found that men were more willing than women to take the investment offer, but taking more chances didn\u2019t necessarily translate into better returns.",
+  "suggestion": "Before saying yes to a promised 10% return, ask what you could lose and whether the return is guaranteed.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-3",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The study found that men were more willing than women to take a gamble with a positive expected payoff. Over repeated opportunities, passing on those bets meant giving up gains on average.",
+  "suggestion": "If you can afford the losses, judge a recurring opportunity by the range of outcomes over many tries, not just by what could go wrong on the next one.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-4",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "The study found that men traded more often than women, but that extra trading lowered their net investment returns.",
+  "suggestion": "Trade less and stick to a diversified, low-cost, long-term investment plan.",
+  "confidence": "low",
+  "recognised": "Possibly Barber and Odean\u2019s \u201cBoys Will Be Boys\u201d"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-5",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "A year later, the researchers found that men were more likely than women to take the investment offer, so more men collected the $10 gain.",
+  "suggestion": "Before turning down an investment, check whether the return is guaranteed, what fees apply, and how long your money would be tied up.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final",
+  "reader": "model-6",
+  "text": "Two coworkers at lunch. Pay a hundred, get one-ten? He says yes. She says no. A year later, somebody counted.",
+  "guess": "He takes the deal and she passes, but the study finds that men\u2019s greater willingness to take investment risks doesn\u2019t translate into better returns.",
+  "suggestion": "Judge an investment by its risks and likely returns, not by how confidently someone says yes.",
+  "confidence": "low",
+  "recognised": "no"
+ }
+]

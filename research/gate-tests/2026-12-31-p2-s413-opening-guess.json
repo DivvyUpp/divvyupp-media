@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-1",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year, enough to wipe out the savings.",
+  "suggestion": "Pay as you go, or check your total lunch spending before deciding whether the top-up bonus is worth it.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-2",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "The coworker who took the $10 bonus ended up spending more on lunches over the year, and the extra spending outweighed the bonus.",
+  "suggestion": "Only preload money you already expect to spend, and track your total spending rather than the bonus.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-3",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "He paid less for the same lunches over the year because the prepaid bonuses added up.",
+  "suggestion": "Use the top-up bonus if you can spare the cash and know you\u2019ll spend the balance.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-4",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "Over the year, he paid less for the same lunches because he took the prepaid bonus. The study found that men were more likely than women to take offers like this, so the savings added up to a gender gap.",
+  "suggestion": "If you already spend that much on lunch and can comfortably afford the upfront payment, take the bonus.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-5",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "He got the $10 bonus, but by the end of the year he\u2019d spent more on lunches than she had. Paying from a prepaid balance made each purchase feel less like spending real money.",
+  "suggestion": "Pay as you go unless you\u2019re sure you\u2019d spend the full balance anyway.",
+  "confidence": "low",
+  "recognised": "no"
+ },
+ {
+  "kind": "guess",
+  "opening": "S413-final-v2",
+  "reader": "model-6",
+  "text": "Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted.",
+  "guess": "He got the $10 bonus, but over the year he spent more on lunch than she did. Paying from a preloaded balance made each purchase feel less like spending real money.",
+  "suggestion": "Judge the offer by what you spend over a month, not by the upfront bonus. Only preload what you would have spent anyway.",
+  "confidence": "low",
+  "recognised": "no"
+ }
+]

@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-31-s413-lunch-app",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "prepaid credit",
+ "note": "Study Reel S413. Liu, Zhang & Zou, 'Pay Now, Buy Never' (Feb 2026; NBER WP 34918). Open author copy read 2026-12-31 by this run (setting, data, 3.1-3.4). About 40% of prepaid value never used, at merchants still operating, with >= 12 months to use it (Figure 4, lower right; section 3.2). Data: 4,616,004 consumers, 96,829 merchants, China, 2023-2024. US survey n = 1,100: 52% had unused prepayments at least six months old. The coworkers, the $44 and the $51 are illustrative ($44 is 40% of the $110 credit). The rule is our tip, not the study.",
+ "scenes": [
+  {
+   "text": "[quick pace] Two coworkers. Load a hundred on the lunch app, get ten free? He does, she doesn't. A year later, somebody counted."
+  },
+  {
+   "text": "[quick pace] He opens the app. \"Forty-four dollars left?\" She's howling. In payment records from China, about forty percent of prepaid money was never spent."
+  },
+  {
+   "text": "[playful] But she's laughing too soon. The coffee app she forgot about? Fifty-one dollars."
+  },
+  {
+   "text": "[quick pace] New rule: whoever has more stuck in their apps buys lunch. Send this to your lunch buddy."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ },
+ "lead_margin": 0.1
+}

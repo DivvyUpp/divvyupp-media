@@ -1,0 +1,17 @@
+Load $100, get $10 free? Check what's still sitting in your apps first.
+
+Researchers looked at payment records from a platform in China, 2023-2024, covering prepaid credit at mostly small restaurants. The most common deal: pay 100, get 10 extra. At places that were still open, with at least a year to use the money:
+• about 40% of the prepaid value was never spent
+• about 17% of the prepayments were never touched at all
+
+The same researchers asked 1,100 people in the US: 52% said they had unused prepayments at least six months old. The top reason was simply forgetting.
+
+Caveats: this describes what people did; it wasn't an experiment, and it's a working paper. Customers who did come back spent more there than before. The two coworkers, the $44 and the $51 are an example, not from the study.
+
+Our tip, not the study's: open your apps together and add up what's stuck. Bigger balance buys lunch. And only load money at a place you already go to.
+
+Study: Liu, Zhang & Zou, "Pay Now, Buy Never: The Economics of Consumer Prepayment Schemes," NBER working paper, 2026. Link in the comments.
+
+DivvyUpp is free while we're in beta. Get started at divvyupp.com
+
+#personalfinance #moneytips #lunchbreak #research

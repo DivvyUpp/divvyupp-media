@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 77.1,
+ "reads": [
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "the coworker I usually get lunch with",
+    "message": "Okay, how much do we have sitting in our coffee apps? Loser buys lunch 😂"
+   }
+  },
+  {
+   "story": 5,
+   "turn": 4,
+   "reaction": 4,
+   "stakes": 3,
+   "instruction": 1,
+   "conflict": 3,
+   "you_callout": false,
+   "tell_someone": 4,
+   "sender_look": 4,
+   "dm": {
+    "to": "My work lunch buddy",
+    "message": "Okay, how much do we have stuck in our lunch apps? Loser buys lunch 😂"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "the coworker I usually get lunch with",
+   "message": "Okay, how much do we have sitting in our coffee apps? Loser buys lunch 😂"
+  },
+  {
+   "to": "My work lunch buddy",
+   "message": "Okay, how much do we have stuck in our lunch apps? Loser buys lunch 😂"
+  }
+ ],
+ "weakest": [
+  "stakes",
+  "conflict",
+  "turn"
+ ],
+ "instruction": 1.0
+}

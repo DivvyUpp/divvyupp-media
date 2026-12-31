@@ -32,6 +32,41 @@
     }
    ],
    "reels": []
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-31T11:31:47-05:00",
+   "finished_at": "2026-12-31T11:52:24-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built S413 (two coworkers, a load-$100-get-$10 lunch app, and the money still stuck in both their apps a year later). It passed Gate 2 (72.8), Gate 3 (80.6) and every guess test, but the independent check failed two versions on small visual points. Those are now fixed, so it is Srini's call; nothing was queued. Instagram numbers still unavailable (Windsor reads paused).",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-31.md"
+    },
+    {
+     "label": "All checks",
+     "path": "research/gate-tests/2026-12-31-p2-s413-checks.md"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-31-p2-s413-gate3.json"
+    },
+    {
+     "label": "Caption draft",
+     "path": "research/gate-tests/2026-12-31-p2-s413-caption.txt"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/S413LunchApp.tsx"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-31/preflight-create-p2.json"
+    }
+   ],
+   "reels": []
   }
  ]
 }
