@@ -1,0 +1,61 @@
+{
+ "stage": "render",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 48.5,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 2,
+   "sender_look": 3,
+   "dm": {
+    "to": "My partner",
+    "message": "What if we tried splitting our refund into smaller transfers this year instead of taking it all at once?"
+   },
+   "visual_hook": 3
+  },
+  {
+   "story": 3,
+   "turn": 3,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner, who I file taxes with",
+    "message": "The refund idea caught my eye. What if we tried splitting ours into little payday transfers this year?"
+   },
+   "visual_hook": 3
+  }
+ ],
+ "visual_hook": 3.0,
+ "combined": 60.5,
+ "bar": 50,
+ "borderline_from": 43,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "My partner",
+   "message": "What if we tried splitting our refund into smaller transfers this year instead of taking it all at once?"
+  },
+  {
+   "to": "My partner, who I file taxes with",
+   "message": "The refund idea caught my eye. What if we tried splitting ours into little payday transfers this year?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

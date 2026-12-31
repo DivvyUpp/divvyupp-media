@@ -1,0 +1,57 @@
+{
+ "stage": "script",
+ "model": "gpt-6.2-sol",
+ "rubric": "v2",
+ "experience_score": 52.8,
+ "reads": [
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 0,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "my partner",
+    "message": "Didn’t expect the smaller payments to come out ahead. What do you think about splitting up our refund this year?"
+   }
+  },
+  {
+   "story": 3,
+   "turn": 4,
+   "reaction": 2,
+   "stakes": 2,
+   "instruction": 1,
+   "conflict": 1,
+   "you_callout": false,
+   "tell_someone": 3,
+   "sender_look": 4,
+   "dm": {
+    "to": "My partner",
+    "message": "Didn’t expect the smaller payments to come out ahead. Think we should try splitting up our refund this year?"
+   }
+  }
+ ],
+ "bar": 40,
+ "borderline_from": 33,
+ "verdict": "pass",
+ "dm": [
+  {
+   "to": "my partner",
+   "message": "Didn’t expect the smaller payments to come out ahead. What do you think about splitting up our refund this year?"
+  },
+  {
+   "to": "My partner",
+   "message": "Didn’t expect the smaller payments to come out ahead. Think we should try splitting up our refund this year?"
+  }
+ ],
+ "weakest": [
+  "conflict",
+  "reaction",
+  "stakes"
+ ],
+ "instruction": 1.0
+}

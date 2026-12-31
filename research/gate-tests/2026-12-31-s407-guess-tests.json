@@ -1,0 +1,34 @@
+{
+ "row": "S407",
+ "date": "2026-12-31",
+ "pass": 1,
+ "tests": [
+  {
+   "stage": "opening v1 (script A) + frame-0 description",
+   "opening": "Two sisters get the same extra cash for two years. One gets it twice a month. The other gets a big chunk every three months. Eighteen months in, one of them is way ahead.",
+   "guess": "the every-3-months sister ends up ahead in savings/assets/durables",
+   "ahead": "every-3-months",
+   "confidence": "medium",
+   "recognised": "no (thought of GiveDirectly lump-sum work)",
+   "verdict": "wrong -> pass"
+  },
+  {
+   "stage": "final opening (script B) + frame-0 description, before the voice",
+   "opening": "Same extra cash, two sisters, two years. One gets it twice a month. Her sister gets a big chunk every three months and grins: 'Mine's the saving money.' Eighteen months in, one is way ahead.",
+   "guess": "the quarterly sister ends up ahead in savings or assets",
+   "ahead": "every-3-months",
+   "confidence": "low",
+   "recognised": "no; noted the grin might set her up to be wrong",
+   "verdict": "wrong -> pass"
+  },
+  {
+   "stage": "Gate 3: voiced opening + frame 0 still (fresh subagent, saw only the image)",
+   "opening": "Same extra cash, two sisters, two years. One ends up way ahead. One gets it twice a month. Her sister gets a big chunk every three months and grins: 'Mine's the saving money.'",
+   "guess": "the twice-a-month sister ends up ahead; the quarterly lump gets spent; split windfalls into small regular amounts",
+   "ahead": "twice-a-month",
+   "confidence": "low",
+   "recognised": "no; said the smug 'Mine's the saving money' line sounds like the claim that gets proven wrong",
+   "verdict": "RIGHT -> fail (rule 9): Reel dropped"
+  }
+ ]
+}

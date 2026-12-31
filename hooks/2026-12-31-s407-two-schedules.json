@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-31-s407-two-schedules",
+ "format": "remotion",
+ "voice": "elevenlabs:cgSgspJ2msm6clMCkdW9:eleven_v3",
+ "speed": 1.2,
+ "max_gap": 0.4,
+ "topic_family": "payment frequency and saving",
+ "note": "Study Reel S407. Constantino, Chaudry & Morduch (2026), RSF 12(1):220-46, doi 10.7758/rsf.2026.12.1.09, Table 2 (households with minors, N = 813). Paper read 2026-12-31 by this run. Twice-monthly arm: non-housing assets +$4,791.55 vs controls (p < .05), net assets +$8,369.10 (p < .01); quarterly arm: assets -$3,107.91 (n.s.), net +$685.39 (n.s.); twice-monthly vs quarterly on assets p = .02. Debt fell in both arms (-$3,578 n.s., -$3,793 p < .05; p = .94 between). Assets include the estimated value of durable goods. Survey response 51%, no differential attrition. The sisters, the grin and the refund are illustrative. Paycheck-sized transfers are our tip, not the study.",
+ "scenes": [
+  {
+   "text": "[quick pace] Same extra cash, two sisters, two years. One ends up way ahead. One gets it twice a month. Her sister gets a big chunk every three months and grins: \"Mine's the saving money.\""
+  },
+  {
+   "text": "[quick pace] The twice-a-month sister pays bills. Eighteen months in, a trial counted what eight hundred thirteen families owned."
+  },
+  {
+   "text": "[quick pace] Twice a month: forty-eight hundred dollars more in assets than families with none. Big chunks? No gain."
+  },
+  {
+   "text": "[quick pace] The grinning sister splits her refund into paycheck-sized transfers. Send this to whoever you file with."
+  }
+ ],
+ "voice_settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.84
+ },
+ "lead_margin": 0.1
+}

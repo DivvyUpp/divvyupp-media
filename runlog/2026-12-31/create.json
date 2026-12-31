@@ -1,0 +1,37 @@
+{
+ "run": "create",
+ "date": "2026-12-31",
+ "attempts": [
+  {
+   "pass": 1,
+   "started_at": "2026-12-31T06:28:00-05:00",
+   "finished_at": "2026-12-31T06:44:04-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "Built S407 in full (two sisters, same extra cash paid twice a month vs every three months; Compton guaranteed-income trial, paper read). It passed Gate 2 (52.8) and Gate 3 (60.5), but a fresh reader shown the opening and frame 0 guessed the twist (low confidence), so it was dropped under the guess-test rule. Nothing queued; Instagram numbers still unavailable (Windsor reads paused).",
+   "outputs": [
+    {
+     "label": "Hypothesis card",
+     "path": "hypotheses/2026-12-31.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-31-s407-guess-tests.json"
+    },
+    {
+     "label": "Gate 3",
+     "path": "research/gate-tests/2026-12-31-s407-gate3.json"
+    },
+    {
+     "label": "Composition",
+     "path": "remotion/src/S407TwoSchedules.tsx"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-31/preflight-create-p1.json"
+    }
+   ],
+   "reels": []
+  }
+ ]
+}
