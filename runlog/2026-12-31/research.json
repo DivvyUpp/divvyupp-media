@@ -10,11 +10,52 @@
    "pass": 1,
    "summary": "One new Gate 1 pass: in Compton's randomized guaranteed-income pilot, families paid twice a month ended up with more assets than families paid the same total every three months (S407). Three other pitches failed (two guessed, one with no move); no new format met the proof bar; backlog unchanged.",
    "outputs": [
-    {"label": "Research brief", "path": "research/2026-12-31.md"},
-    {"label": "Study pitches", "path": "research/gate-tests/2026-12-31-pitches.md"},
-    {"label": "Guess tests", "path": "research/gate-tests/2026-12-31-guess-tests.json"},
-    {"label": "Shorts pull", "path": "research/shorts-2026-12-31.csv"},
-    {"label": "Pre-flight", "path": "runlog/2026-12-31/preflight-research-p1.json"}
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-31.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-31-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-31-guess-tests.json"
+    },
+    {
+     "label": "Shorts pull",
+     "path": "research/shorts-2026-12-31.csv"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-31/preflight-research-p1.json"
+    }
+   ]
+  },
+  {
+   "pass": 2,
+   "started_at": "2026-12-31T11:27:20-05:00",
+   "finished_at": "2026-12-31T11:31:47-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "summary": "One new Gate 1 pass: about 40% of the money people prepaid for a restaurant bonus was never spent (S413, payment records from China plus a US survey). Two pitches were guessed and one is held because the paper wouldn't open. Backlog unchanged.",
+   "outputs": [
+    {
+     "label": "Research brief",
+     "path": "research/2026-12-31-p2.md"
+    },
+    {
+     "label": "Study pitches",
+     "path": "research/gate-tests/2026-12-31-p2-pitches.md"
+    },
+    {
+     "label": "Guess tests",
+     "path": "research/gate-tests/2026-12-31-p2-guess-tests.json"
+    },
+    {
+     "label": "Pre-flight",
+     "path": "runlog/2026-12-31/preflight-research-p2.json"
+    }
    ]
   }
  ]
