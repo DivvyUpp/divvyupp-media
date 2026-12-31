@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "guess",
+  "pitch": "S407",
+  "reader": "fresh-subagent",
+  "text": "Two families get the same extra cash for two years. One gets it twice a month. The other gets it in one big chunk every three months.",
+  "guess": "Roughly the same overall; the every-three-months families put more into debt, saving or durables; the twice-a-month families spent it on everyday bills and felt less week-to-week stress.",
+  "suggestion": "Put lump sums toward big goals or debt and let regular payments cover regular bills.",
+  "confidence": "low",
+  "recognised": "no (thought of GiveDirectly lump-sum vs monthly)",
+  "verdict": "wrong on the reveal (assets higher in the twice-monthly arm); the debt part matches, so debt must not be the reveal"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S408",
+  "reader": "fresh-subagent",
+  "text": "Same extra six hundred dollars a month, for two years. One home is a single mom. The other is a mom and dad.",
+  "guess": "The single-mom home turned the money into clear gains; in the two-parent home one parent (likely the dad) cut back on paid work or the money got absorbed.",
+  "suggestion": "Couples: decide together exactly where extra money goes.",
+  "confidence": "low",
+  "recognised": "no",
+  "verdict": "right (two-parent homes earned less; single parents gained): gate1-fail"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S409",
+  "reader": "fresh-subagent",
+  "text": "Two friends buy the same jacket. She buys it new for two hundred dollars. He finds it second-hand for sixty.",
+  "guess": "The person who paid $60 enjoys it just as much or more; the $200 buyer feels obliged to wear it (sunk cost).",
+  "suggestion": "Judge a purchase by use and enjoyment, not price; consider second-hand.",
+  "confidence": "low",
+  "recognised": "no",
+  "verdict": "right (no gap once purchases were made): gate1-fail"
+ },
+ {
+  "kind": "guess",
+  "pitch": "S410",
+  "reader": "fresh-subagent",
+  "text": "Two coworkers. Payroll overpays one of them two hundred dollars by mistake. The other one watches.",
+  "guess": "The watcher becomes more likely to bend the rules; dishonesty spreads.",
+  "suggestion": "Return money you weren't owed openly.",
+  "confidence": "low",
+  "recognised": "no",
+  "verdict": "wrong; row fails Gate 1 on move and DM instead"
+ }
+]

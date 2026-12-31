@@ -1,0 +1,21 @@
+{
+ "run": "research",
+ "date": "2026-12-31",
+ "attempts": [
+  {
+   "started_at": "2026-12-31T05:57:30-05:00",
+   "finished_at": "2026-12-31T06:03:07-05:00",
+   "status": "ok",
+   "trigger": "scheduled",
+   "pass": 1,
+   "summary": "One new Gate 1 pass: in Compton's randomized guaranteed-income pilot, families paid twice a month ended up with more assets than families paid the same total every three months (S407). Three other pitches failed (two guessed, one with no move); no new format met the proof bar; backlog unchanged.",
+   "outputs": [
+    {"label": "Research brief", "path": "research/2026-12-31.md"},
+    {"label": "Study pitches", "path": "research/gate-tests/2026-12-31-pitches.md"},
+    {"label": "Guess tests", "path": "research/gate-tests/2026-12-31-guess-tests.json"},
+    {"label": "Shorts pull", "path": "research/shorts-2026-12-31.csv"},
+    {"label": "Pre-flight", "path": "runlog/2026-12-31/preflight-research-p1.json"}
+   ]
+  }
+ ]
+}
