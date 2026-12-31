@@ -1,3 +1,5 @@
+**PAUSED (Srini, 2026-12-31): stop now and do nothing, quietly. See "PAUSED" at the top of `PLAYBOOK.md`.**
+
 # Create run (pass 1 daily at 06:27 ET; passes 2 and 3 at about 11:27 and 16:27 ET)
 
 Learn from what posted, then make today's Reel around one clear bet. Never post in this run.

@@ -5,6 +5,14 @@ in `runs/` (`runs/research.md`, `runs/create.md`, `runs/post.md`). If a routine'
 these files win: the loop is changed by editing the repo, not the routine.
 Videos are served publicly by GitHub Pages at `https://divvyupp.github.io/divvyupp-media/<path>`.
 
+## PAUSED: Instagram Reels (Srini, 2026-12-31)
+Srini is recording videos himself for YouTube and will come back to Instagram later. **Until Srini says to resume, the
+Research, Create and Post runs stop here:** no pre-flight, no research, no building, no posting, no run log, no commit, no
+notification. This wins over everything below and over `runs/*.md`. The Metrics pull, the weekly funnel and the Watchlist
+run are not part of the pause. **To resume** (only when Srini says so): delete this section and the PAUSED line at the
+top of `runs/research.md`, `runs/create.md` and `runs/post.md`.
+Waiting for his return, neither approved: S308 r2 (`queue.json`, pending_review) and S413 (card `hypotheses/2026-12-31.md`).
+
 ## Ground rules (never break these)
 - **Never tell viewers to pay minimums (Srini, 2026-11-30).** Debt moves say where the EXTRA money goes ("all the extra
   to the highest rate, clear it first, then the next"), never "pay the minimum on every card", which sounds like

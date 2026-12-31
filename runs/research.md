@@ -1,3 +1,5 @@
+**PAUSED (Srini, 2026-12-31): stop now and do nothing, quietly. See "PAUSED" at the top of `PLAYBOOK.md`.**
+
 # Research run (pass 1 daily at 05:57 ET; passes 2 and 3 at 11:27 and 16:27 ET)
 
 Your job is to look outward. Find better and better ways to make short-form content that works, and turn them into
