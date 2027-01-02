@@ -1,0 +1,19 @@
+{
+  "_note": "Comment keywords for Reel captions. Create may put 'Comment <KEYWORD>' in a caption only when live is true. Set live to true only after Srini has switched the matching ManyChat flow on (engage/SETUP-SRINI.md). Flow copy: engage/flows.md.",
+  "keywords": [
+    {
+      "keyword": "CALL",
+      "flow": "Flow 1: CALL",
+      "use_on": "The Money Line episodes only",
+      "caption_line": "Want your money on the show? Comment CALL.",
+      "live": false
+    },
+    {
+      "keyword": "PLAN",
+      "flow": "Flow 2: PLAN",
+      "use_on": "Any Reel whose story ends on what to do next (not study Reels)",
+      "caption_line": "Comment PLAN and we'll DM you how the daily number works.",
+      "live": false
+    }
+  ]
+}
